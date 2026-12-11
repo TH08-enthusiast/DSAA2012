@@ -6,7 +6,7 @@ Current progress: **A–E complete** (2026-12-06 first version; 2026-12-11 the t
 - A (formerly A1+A2): 200 audits (61.0% strict errors, within the window) + two independent pools of 700 rows each (1,400 rows total, 51.4% aligned, `max_length=320`, vectors cached)
 - B: full labeling of all 1,400 rows (719 aligned); train/val 188/47 from wave 1; test = 405 anchors (120 + 285) with two controlled perturbation types, 810 positives and 810 negatives per type
 - C/D: random 0.900 vs perturbed 0.499, gap **+0.401** (independent CI 0.370–0.433; paired 0.407, CI 0.385–0.426); cosine 0.888 vs 0.502
-- E: report E/report/report_en.pdf (4 pages of main text), slides E/slides/slides_en.pdf (13 content slides + references), video script; the Chinese originals live in the main project folder
+- E: finished deliverables only — report PDFs (English 6 pages, Chinese 7 pages) and slide decks (PDF + PPTX with speaker notes, 14 pages each, both languages) under `E/report/` and `E/slides/`; the generators, figures and video scripts stay in the working copy
 
 See [A/README.md](A/README.md), [B/README.md](B/README.md), [C/README.md](C/README.md), [D/README.md](D/README.md).
 
@@ -47,7 +47,7 @@ project/
 ├── D/                         Stage D: evaluation and error analysis
 │   ├── README.md
 │   └── results/               d_analysis, by_wave, errors_*.csv
-├── E/                         Stage E: report, slides, video script
+├── E/                         Stage E: report PDFs and slide decks (products only)
 ├── HANDOFF.md
 └── README.md
 ```
