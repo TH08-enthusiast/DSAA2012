@@ -1,0 +1,92 @@
+[
+ {
+  "shard": 0,
+  "n": 98,
+  "seconds": 32.5,
+  "returncode": 1,
+  "warnings": 190,
+  "n_errors": 4,
+  "tail": [
+   "C:\\Users\\SOSOS\\Documents\\Obsidian\\Academic\\materials\\DL\\project\\B\\tmp\\lean_verify_wave2_shard_00.lean:1086:8: warning: declaration uses `sorry`",
+   "C:\\Users\\SOSOS\\Documents\\Obsidian\\Academic\\materials\\DL\\project\\B\\tmp\\lean_verify_wave2_shard_00.lean:1096:8: warning: declaration uses `sorry`",
+   "C:\\Users\\SOSOS\\Documents\\Obsidian\\Academic\\materials\\DL\\project\\B\\tmp\\lean_verify_wave2_shard_00.lean:1105:8: warning: declaration uses `sorry`",
+   "C:\\Users\\SOSOS\\Documents\\Obsidian\\Academic\\materials\\DL\\project\\B\\tmp\\lean_verify_wave2_shard_00.lean:1109:8: warning: declaration uses `sorry`",
+   ""
+  ]
+ },
+ {
+  "shard": 1,
+  "n": 98,
+  "seconds": 32.4,
+  "returncode": 1,
+  "warnings": 188,
+  "n_errors": 10,
+  "tail": [
+   "C:\\Users\\SOSOS\\Documents\\Obsidian\\Academic\\materials\\DL\\project\\B\\tmp\\lean_verify_wave2_shard_01.lean:996:8: warning: declaration uses `sorry`",
+   "C:\\Users\\SOSOS\\Documents\\Obsidian\\Academic\\materials\\DL\\project\\B\\tmp\\lean_verify_wave2_shard_01.lean:1008:8: warning: declaration uses `sorry`",
+   "C:\\Users\\SOSOS\\Documents\\Obsidian\\Academic\\materials\\DL\\project\\B\\tmp\\lean_verify_wave2_shard_01.lean:1019:8: warning: declaration uses `sorry`",
+   "C:\\Users\\SOSOS\\Documents\\Obsidian\\Academic\\materials\\DL\\project\\B\\tmp\\lean_verify_wave2_shard_01.lean:1023:8: warning: declaration uses `sorry`",
+   ""
+  ]
+ },
+ {
+  "shard": 2,
+  "n": 97,
+  "seconds": 33.0,
+  "returncode": 1,
+  "warnings": 187,
+  "n_errors": 6,
+  "tail": [
+   "C:\\Users\\SOSOS\\Documents\\Obsidian\\Academic\\materials\\DL\\project\\B\\tmp\\lean_verify_wave2_shard_02.lean:1062:8: warning: declaration uses `sorry`",
+   "C:\\Users\\SOSOS\\Documents\\Obsidian\\Academic\\materials\\DL\\project\\B\\tmp\\lean_verify_wave2_shard_02.lean:1068:8: warning: declaration uses `sorry`",
+   "C:\\Users\\SOSOS\\Documents\\Obsidian\\Academic\\materials\\DL\\project\\B\\tmp\\lean_verify_wave2_shard_02.lean:1073:8: warning: declaration uses `sorry`",
+   "C:\\Users\\SOSOS\\Documents\\Obsidian\\Academic\\materials\\DL\\project\\B\\tmp\\lean_verify_wave2_shard_02.lean:1080:8: warning: declaration uses `sorry`",
+   ""
+  ]
+ },
+ {
+  "shard": 3,
+  "n": 97,
+  "seconds": 32.4,
+  "returncode": 1,
+  "warnings": 191,
+  "n_errors": 2,
+  "tail": [
+   "C:\\Users\\SOSOS\\Documents\\Obsidian\\Academic\\materials\\DL\\project\\B\\tmp\\lean_verify_wave2_shard_03.lean:1042:8: warning: declaration uses `sorry`",
+   "C:\\Users\\SOSOS\\Documents\\Obsidian\\Academic\\materials\\DL\\project\\B\\tmp\\lean_verify_wave2_shard_03.lean:1045:8: warning: declaration uses `sorry`",
+   "C:\\Users\\SOSOS\\Documents\\Obsidian\\Academic\\materials\\DL\\project\\B\\tmp\\lean_verify_wave2_shard_03.lean:1048:8: warning: declaration uses `sorry`",
+   "C:\\Users\\SOSOS\\Documents\\Obsidian\\Academic\\materials\\DL\\project\\B\\tmp\\lean_verify_wave2_shard_03.lean:1054:8: warning: declaration uses `sorry`",
+   ""
+  ]
+ },
+ {
+  "shard": 4,
+  "n": 97,
+  "seconds": 32.4,
+  "returncode": 1,
+  "warnings": 184,
+  "n_errors": 6,
+  "tail": [
+   "C:\\Users\\SOSOS\\Documents\\Obsidian\\Academic\\materials\\DL\\project\\B\\tmp\\lean_verify_wave2_shard_04.lean:1097:8: warning: declaration uses `sorry`",
+   "C:\\Users\\SOSOS\\Documents\\Obsidian\\Academic\\materials\\DL\\project\\B\\tmp\\lean_verify_wave2_shard_04.lean:1100:8: warning: declaration uses `sorry`",
+   "C:\\Users\\SOSOS\\Documents\\Obsidian\\Academic\\materials\\DL\\project\\B\\tmp\\lean_verify_wave2_shard_04.lean:1103:8: warning: declaration uses `sorry`",
+   "C:\\Users\\SOSOS\\Documents\\Obsidian\\Academic\\materials\\DL\\project\\B\\tmp\\lean_verify_wave2_shard_04.lean:1109:8: warning: declaration uses `sorry`",
+   ""
+  ]
+ },
+ {
+  "shard": 5,
+  "n": 97,
+  "seconds": 32.6,
+  "returncode": 1,
+  "warnings": 187,
+  "n_errors": 8,
+  "tail": [
+   "C:\\Users\\SOSOS\\Documents\\Obsidian\\Academic\\materials\\DL\\project\\B\\tmp\\lean_verify_wave2_shard_05.lean:1038:8: warning: declaration uses `sorry`",
+   "C:\\Users\\SOSOS\\Documents\\Obsidian\\Academic\\materials\\DL\\project\\B\\tmp\\lean_verify_wave2_shard_05.lean:1041:8: warning: declaration uses `sorry`",
+   "C:\\Users\\SOSOS\\Documents\\Obsidian\\Academic\\materials\\DL\\project\\B\\tmp\\lean_verify_wave2_shard_05.lean:1044:8: warning: declaration uses `sorry`",
+   "C:\\Users\\SOSOS\\Documents\\Obsidian\\Academic\\materials\\DL\\project\\B\\tmp\\lean_verify_wave2_shard_05.lean:1050:8: warning: declaration uses `sorry`",
+   ""
+  ]
+ }
+]

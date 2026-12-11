@@ -1,0 +1,22 @@
+[
+ {"problem_id": "Goedel-Pset-1305884", "verdict": "aligned", "error_type": "", "evidence": "四个解 0,1 与 x²-x+1/1005=0 的两根,平方和 2-2/1005=2008/1005"},
+ {"problem_id": "Goedel-Pset-1303470", "verdict": "partial", "error_type": "partial_formalization;encoding_bug", "evidence": "三问只处理第三问,且 S3 表达式写成四项(多出 10*b*c);列举的 4 种摆法也不完整"},
+ {"problem_id": "Goedel-Pset-1307673", "verdict": "misaligned", "error_type": "encoding_bug", "evidence": "ℕ 下 1/10=0,使 h₁ 退化为 x/y=86;与 x%y=7 并存时结论 y=70 不成立"},
+ {"problem_id": "Goedel-Pset-1304900", "verdict": "misaligned", "error_type": "false_claim", "evidence": "命题要求 k 为奇数,但 3=1+2 是 k=2 的连续整数和,反例成立;且原题问的是表示个数,非该引理"},
+ {"problem_id": "Goedel-Pset-1303880", "verdict": "malformed", "error_type": "encoding_bug", "evidence": "M 未在绑定中声明即使用,语句无法编译;结论 x-y=y² 在 x=2,y=1 下退化为 1=1,与两问都无关"},
+ {"problem_id": "Goedel-Pset-1303950", "verdict": "misaligned", "error_type": "false_claim", "evidence": "解集为 (-1,1/3) 时 a=-3,b=-2,a-b=-1;formal 断言 a-b=3 与之矛盾"},
+ {"problem_id": "Goedel-Pset-1301718", "verdict": "misaligned", "error_type": "encoding_bug", "evidence": "ℕ 下 112/160=0,三个分层比例等式都退化为 0=14 等假命题;正确值应为 14,2,4"},
+ {"problem_id": "Goedel-Pset-1300367", "verdict": "partial", "error_type": "partial_formalization", "evidence": "主不等式已形式化,但“找使等号成立的 f 与 x”一问缺失;证明体还引用了 pow_arithmetic_mean_geometric_mean 等疑似不存在引理"},
+ {"problem_id": "Goedel-Pset-1304991", "verdict": "misaligned", "error_type": "false_claim;semantic_drift", "evidence": "原级数 k 的系数为 1,2,4(倍增),formal 写成 5+(n+1)k;按原级数解出 k=20/3,formal 断言 k=15 亦与其自身假设不符"},
+ {"problem_id": "Goedel-Pset-1308324", "verdict": "aligned", "error_type": "", "evidence": "x=y=z=2 满足两式且唯一;证明体引用的 pow_arithmetic_mean_geometric_mean 等疑似不存在,但不影响陈述"},
+ {"problem_id": "Goedel-Pset-1300084", "verdict": "misaligned", "error_type": "encoding_bug", "evidence": "陈述残缺(h₁ 写成 S.card≠3 之类无意义条件),且 24 分成三个互异正整数应为 222 种,formal 断言 265"},
+ {"problem_id": "Goedel-Pset-1308028", "verdict": "aligned", "error_type": "", "evidence": "面积比 π(1/2)²/4=π/16,即选项 A"},
+ {"problem_id": "Goedel-Pset-1307722", "verdict": "aligned", "error_type": "", "evidence": "f(0)=1 唯一,f(x)=x²+1;n=1,s=1 故 n·s=1,formal 的结论等价"},
+ {"problem_id": "Goedel-Pset-1302213", "verdict": "partial", "error_type": "condition_loss", "evidence": "informal 的约束条件在文本中缺失;formal 只保留 ab=8 的 AM-GM 部分,无法核对完整对应"},
+ {"problem_id": "Goedel-Pset-1305762", "verdict": "aligned", "error_type": "", "evidence": "1..12 均匀,期望 13/2;outcomes 含 0 不影响和"},
+ {"problem_id": "Goedel-Pset-1301098", "verdict": "aligned", "error_type": "", "evidence": "边长 2→表面积 24→三倍 72→边长 2√3→体积 24√3,即选项 C"},
+ {"problem_id": "Goedel-Pset-1307026", "verdict": "misaligned", "error_type": "conclusion_mismatch", "evidence": "原题问数列中是否有回文数;formal 只断言存在 n 使 a n=1998+131n(对一切 n 成立),完全未涉及回文性"},
+ {"problem_id": "Goedel-Pset-1306451", "verdict": "partial", "error_type": "partial_formalization", "evidence": "只形式化第 1 问 x³-y³≥4x ⇒ x²>2y,第 2 问缺失"},
+ {"problem_id": "Goedel-Pset-1302991", "verdict": "misaligned", "error_type": "false_claim", "evidence": "解出 x=(5-m)/2,由 x>0 得 m<5、由 x≠2 得 m≠1;formal 断言 m=1 恰是被排除的值"},
+ {"problem_id": "Goedel-Pset-1300125", "verdict": "aligned", "error_type": "", "evidence": "投影为 (√2/2-1)b=(-2+√2)/2·b,即选项 D"}
+]

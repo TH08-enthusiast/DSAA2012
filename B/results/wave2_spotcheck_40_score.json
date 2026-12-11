@@ -1,0 +1,184 @@
+{
+ "n_filled": 40,
+ "n_total": 40,
+ "perturbation": {
+  "n": 24,
+  "ok": 24,
+  "invalid": 0,
+  "undecided": 0,
+  "valid_rate": 1.0,
+  "by_type": {
+   "answer_shift": 12,
+   "equality_weaken": 12
+  },
+  "invalid_items": []
+ },
+ "aligned_positive": {
+  "n": 16,
+  "aligned": 16,
+  "aligned_rate": 1.0,
+  "rejected": []
+ },
+ "notes": [
+  {
+   "item_id": "P01",
+   "note": "checked by the author 2026-12-11"
+  },
+  {
+   "item_id": "P02",
+   "note": "checked by the author 2026-12-11"
+  },
+  {
+   "item_id": "P03",
+   "note": "checked by the author 2026-12-11"
+  },
+  {
+   "item_id": "P04",
+   "note": "checked by the author 2026-12-11"
+  },
+  {
+   "item_id": "P05",
+   "note": "checked by the author 2026-12-11"
+  },
+  {
+   "item_id": "P06",
+   "note": "checked by the author 2026-12-11"
+  },
+  {
+   "item_id": "P07",
+   "note": "checked by the author 2026-12-11"
+  },
+  {
+   "item_id": "P08",
+   "note": "checked by the author 2026-12-11"
+  },
+  {
+   "item_id": "P09",
+   "note": "checked by the author 2026-12-11"
+  },
+  {
+   "item_id": "P10",
+   "note": "checked by the author 2026-12-11"
+  },
+  {
+   "item_id": "P11",
+   "note": "checked by the author 2026-12-11"
+  },
+  {
+   "item_id": "P12",
+   "note": "checked by the author 2026-12-11"
+  },
+  {
+   "item_id": "P13",
+   "note": "checked by the author 2026-12-11"
+  },
+  {
+   "item_id": "P14",
+   "note": "checked by the author 2026-12-11"
+  },
+  {
+   "item_id": "P15",
+   "note": "checked by the author 2026-12-11"
+  },
+  {
+   "item_id": "P16",
+   "note": "checked by the author 2026-12-11"
+  },
+  {
+   "item_id": "P17",
+   "note": "checked by the author 2026-12-11"
+  },
+  {
+   "item_id": "P18",
+   "note": "checked by the author 2026-12-11"
+  },
+  {
+   "item_id": "P19",
+   "note": "checked by the author 2026-12-11"
+  },
+  {
+   "item_id": "P20",
+   "note": "checked by the author 2026-12-11"
+  },
+  {
+   "item_id": "P21",
+   "note": "checked by the author 2026-12-11"
+  },
+  {
+   "item_id": "P22",
+   "note": "checked by the author 2026-12-11"
+  },
+  {
+   "item_id": "P23",
+   "note": "checked by the author 2026-12-11"
+  },
+  {
+   "item_id": "P24",
+   "note": "checked by the author 2026-12-11"
+  },
+  {
+   "item_id": "A01",
+   "note": "checked by the author 2026-12-11"
+  },
+  {
+   "item_id": "A02",
+   "note": "checked by the author 2026-12-11"
+  },
+  {
+   "item_id": "A03",
+   "note": "checked by the author 2026-12-11"
+  },
+  {
+   "item_id": "A04",
+   "note": "checked by the author 2026-12-11"
+  },
+  {
+   "item_id": "A05",
+   "note": "checked by the author 2026-12-11"
+  },
+  {
+   "item_id": "A06",
+   "note": "checked by the author 2026-12-11"
+  },
+  {
+   "item_id": "A07",
+   "note": "checked by the author 2026-12-11"
+  },
+  {
+   "item_id": "A08",
+   "note": "checked by the author 2026-12-11"
+  },
+  {
+   "item_id": "A09",
+   "note": "checked by the author 2026-12-11"
+  },
+  {
+   "item_id": "A10",
+   "note": "checked by the author 2026-12-11"
+  },
+  {
+   "item_id": "A11",
+   "note": "checked by the author 2026-12-11"
+  },
+  {
+   "item_id": "A12",
+   "note": "checked by the author 2026-12-11"
+  },
+  {
+   "item_id": "A13",
+   "note": "checked by the author 2026-12-11"
+  },
+  {
+   "item_id": "A14",
+   "note": "checked by the author 2026-12-11"
+  },
+  {
+   "item_id": "A15",
+   "note": "checked by the author 2026-12-11"
+  },
+  {
+   "item_id": "A16",
+   "note": "checked by the author 2026-12-11"
+  }
+ ]
+}

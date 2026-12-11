@@ -1,0 +1,108 @@
+{
+ "batches": 10,
+ "new_per_batch": 70,
+ "known_per_batch": 5,
+ "seed": 20261212,
+ "composition": {
+  "batch_01": {
+   "known_ids": [
+    "Goedel-Pset-635581",
+    "Goedel-Pset-1086737",
+    "Goedel-Pset-391673",
+    "Goedel-Pset-1026346",
+    "Goedel-Pset-1070011"
+   ],
+   "n_new": 70
+  },
+  "batch_02": {
+   "known_ids": [
+    "Goedel-Pset-305579",
+    "Goedel-Pset-1488178",
+    "Goedel-Pset-843066",
+    "Goedel-Pset-402589",
+    "Goedel-Pset-720350"
+   ],
+   "n_new": 70
+  },
+  "batch_03": {
+   "known_ids": [
+    "Goedel-Pset-547735",
+    "Goedel-Pset-1110845",
+    "Goedel-Pset-104450",
+    "Goedel-Pset-1677080",
+    "Goedel-Pset-68451"
+   ],
+   "n_new": 70
+  },
+  "batch_04": {
+   "known_ids": [
+    "Goedel-Pset-917033",
+    "Goedel-Pset-1192466",
+    "Goedel-Pset-312118",
+    "Goedel-Pset-1429751",
+    "Goedel-Pset-1215014"
+   ],
+   "n_new": 70
+  },
+  "batch_05": {
+   "known_ids": [
+    "Goedel-Pset-97685",
+    "Goedel-Pset-1003219",
+    "Goedel-Pset-894509",
+    "Goedel-Pset-1123012",
+    "Goedel-Pset-217322"
+   ],
+   "n_new": 70
+  },
+  "batch_06": {
+   "known_ids": [
+    "Goedel-Pset-722118",
+    "Goedel-Pset-49725",
+    "Goedel-Pset-570048",
+    "Goedel-Pset-1682321",
+    "Goedel-Pset-1358114"
+   ],
+   "n_new": 70
+  },
+  "batch_07": {
+   "known_ids": [
+    "Goedel-Pset-853817",
+    "Goedel-Pset-727431",
+    "Goedel-Pset-1355207",
+    "Goedel-Pset-283595",
+    "Goedel-Pset-1336237"
+   ],
+   "n_new": 70
+  },
+  "batch_08": {
+   "known_ids": [
+    "Goedel-Pset-1555742",
+    "Goedel-Pset-1048962",
+    "Goedel-Pset-1542644",
+    "Goedel-Pset-509447",
+    "Goedel-Pset-36346"
+   ],
+   "n_new": 70
+  },
+  "batch_09": {
+   "known_ids": [
+    "Goedel-Pset-1543389",
+    "Goedel-Pset-1092311",
+    "Goedel-Pset-828148",
+    "Goedel-Pset-1020418",
+    "Goedel-Pset-853852"
+   ],
+   "n_new": 70
+  },
+  "batch_10": {
+   "known_ids": [
+    "Goedel-Pset-772279",
+    "Goedel-Pset-858482",
+    "Goedel-Pset-870726",
+    "Goedel-Pset-1701104",
+    "Goedel-Pset-595523"
+   ],
+   "n_new": 70
+  }
+ }
+}

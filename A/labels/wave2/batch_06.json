@@ -1,0 +1,456 @@
+{
+ "batch": 6,
+ "n": 75,
+ "rows": [
+  {
+   "index": 582,
+   "problem_id": "Goedel-Pset-719557",
+   "informal_statement": "Girl Scout cookies come packed in some boxes to a case. Scout Deborah sold 31 boxes of Lemon Chalet Cremes and there will be 7 boxes not packed to a case. How many boxes are packed to a case?",
+   "formal_statement_clean": "theorem boxes_packed_to_case\n  (total_boxes : ℕ)\n  (unpacked_boxes : ℕ)\n  (h1 : total_boxes = 31)\n  (h2 : unpacked_boxes = 7)\n  : total_boxes - unpacked_boxes = 24 := by sorry"
+  },
+  {
+   "index": 410,
+   "problem_id": "Goedel-Pset-334386",
+   "informal_statement": "Prove that if \\( n \\) is even, then the numbers \\( 1,2,3, \\ldots, n^{2} \\) can be arranged in an \\( n \\times n \\) square table such that the sums of the numbers in each column are the same.",
+   "formal_statement_clean": "theorem lean_workbook_plus_29117  (n : ℕ)\n  (h₀ : 0 < n)\n  (h₁ : Even n) :\n  ∃ A : Matrix (Fin n) (Fin n) ℕ,\n    ∀ i j, A i j = (i * n + j) ∧\n    ∀ i, ∑ j, A i j = (2 * n + 1) := by sorry"
+  },
+  {
+   "index": 637,
+   "problem_id": "Goedel-Pset-84433",
+   "informal_statement": "Given the parabola $y=\\left(a-1\\right)x^{2}+2x$ opens downwards, the range of $a$ is ______.",
+   "formal_statement_clean": "theorem lean_workbook_plus_27679  (a : ℝ)\n  (h₀ : (a - 1) < 0) :\n  a < 1 := by sorry"
+  },
+  {
+   "index": 9034,
+   "problem_id": "Goedel-Pset-570048",
+   "informal_statement": "An athlete's heart beats an average of 120 times per minute while running. How many times does the athlete's heart beat during a 30-mile race if the athlete runs at a pace of 6 minutes per mile?",
+   "formal_statement_clean": "theorem lean_workbook_plus_62778  (h₀ : 6 * 30 = 180)\n  (h₁ : 180 * 120 = 21600) :\n  6 * 30 * 120 = 21600 := by sorry"
+  },
+  {
+   "index": 529,
+   "problem_id": "Goedel-Pset-598865",
+   "informal_statement": "Find the values of $C$ and $D$ such that\n\\[\\frac{6x-3}{x^2-8x+15} = \\frac{C}{x-3} + \\frac{D}{x-5}.\\]",
+   "formal_statement_clean": "theorem lean_workbook_47726 (C D : ℝ) : (∀ x, (6*x-3)/(x^2-8*x+15) = C/(x-3) + D/(x-5)) ↔ C = -15/2 ∧ D = 27/2 := by sorry"
+  },
+  {
+   "index": 385,
+   "problem_id": "Goedel-Pset-275710",
+   "informal_statement": "The distance from point $P(3m+1,2m-5)$ to both coordinate axes is equal. Find the value of $m$.",
+   "formal_statement_clean": "theorem point_equal_distance_from_axes {m : ℝ}\n  (h : abs (3*m + 1) = abs (2*m - 5)) : m = -6 ∨ m = 4/5 := by sorry"
+  },
+  {
+   "index": 613,
+   "problem_id": "Goedel-Pset-796340",
+   "informal_statement": "What is the value of \n\\[2-(-3)-4-(-5)-6-(-7)-8?\\]\n$\\textbf{(A)}\\ 1 \\quad\\textbf{(B)}\\ -1 \\quad\\textbf{(C)}\\ 0 \\quad\\textbf{(D)}\\ 3 \\quad\\textbf{(E)}\\ -3$",
+   "formal_statement_clean": "theorem lean_workbook_plus_22414 :\n  2 - (-3) - 4 - (-5) - 6 - (-7) - 8 = -1 := by sorry"
+  },
+  {
+   "index": 195,
+   "problem_id": "Goedel-Pset-139832",
+   "informal_statement": "If $\\Diamond6_{9}=\\Diamond3_{10}$ and $\\Diamond$ represents a digit, solve for $\\Diamond$.",
+   "formal_statement_clean": "theorem lean_workbook_plus_42094  (d : ℕ)\n  (h₀ : d < 10)\n  (h₁ : 9 * d + 6 = 10 * d + 3) :\n  d = 3 := by sorry"
+  },
+  {
+   "index": 308,
+   "problem_id": "Goedel-Pset-1653528",
+   "informal_statement": "Given the sets $P={x|x^2+x-6=0}$ and $S={x|ax+1=0}$ with $S \\subseteq P$, find the possible values of $a$.",
+   "formal_statement_clean": "theorem set_inclusion_possible_values {a : ℝ} :\n  let P : Set ℝ := {x | x^2 + x - 6 = 0}\n  let S : Set ℝ := {x | a * x + 1 = 0}\n  S ⊆ P → a = 0 ∨ a = 1/3 ∨ a = -1/2 := by sorry"
+  },
+  {
+   "index": 114,
+   "problem_id": "Goedel-Pset-121906",
+   "informal_statement": "Determine the range of values that $m$ can take if point $(0, 0)$ and point $(-1, 1)$ are on the same side of the line $2x + y + m = 0$.",
+   "formal_statement_clean": "theorem lean_workbook_54854 (m : ℝ) : (m < 0 ∨ m > 1) ↔ (0 * m + 0 + m) * (-1 * m + 1 + m) > 0 := by sorry"
+  },
+  {
+   "index": 391,
+   "problem_id": "Goedel-Pset-294789",
+   "informal_statement": "From the number 1234567...5657585960, remove 100 digits so that the remaining number is: a) the smallest; b) the largest.",
+   "formal_statement_clean": "theorem lean_workbook_plus_44249  (a b c : ℝ)\n  (h₀ : 0 < a ∧ 0 < b ∧ 0 < c)\n  (h₁ : a + b + c = 1) :\n  (a + b) * (b + c) * (c + a) ≤ 8 / 27 := by sorry"
+  },
+  {
+   "index": 303,
+   "problem_id": "Goedel-Pset-1632951",
+   "informal_statement": "Alberto spent $2457 on a new engine for his car. Samara spent $25 on oil, $467 on tires and $79 on detailing for her car. How many more dollars did Alberto spend on his car?",
+   "formal_statement_clean": "theorem lean_workbook_25537  (alberto_samara : ℝ)\n  (h₀ : alberto_samara = 2457 - (25 + 467 + 79)) :\n  alberto_samara = 1886 := by sorry"
+  },
+  {
+   "index": 196,
+   "problem_id": "Goedel-Pset-1403639",
+   "informal_statement": "The points $(8, -4)$ and $(-2, 0)$ are the endpoints of a diameter of a circle. What is the sum of the coordinates of the center of this circle?",
+   "formal_statement_clean": "theorem lean_workbook_plus_14105  (x1 y1 x2 y2 : ℝ)\n  (h₀ : x1 = 8 ∧ y1 = -4)\n  (h₁ : x2 = -2 ∧ y2 = 0)\n  (h₂ : x3 = (x1 + x2) / 2)\n  (h₃ : y3 = (y1 + y2) / 2) :\n  x3 + y3 = 1 := by sorry"
+  },
+  {
+   "index": 553,
+   "problem_id": "Goedel-Pset-655735",
+   "informal_statement": " Find all real values of $x$ which satisfy\n\\[\\frac{2}{x+2} + \\frac{5}{x+4} \\leq 2 - x.\\] ",
+   "formal_statement_clean": "theorem lean_workbook_plus_46148 (x : ℝ) : (2 / (x + 2) + 5 / (x + 4) ≤ 2 - x) ↔ x ≤ 1 := by sorry"
+  },
+  {
+   "index": 9031,
+   "problem_id": "Goedel-Pset-49725",
+   "informal_statement": " How many ways can you choose 2 objects from a set of $n$ objects where $n$ is an even positive integer? ",
+   "formal_statement_clean": "theorem lean_workbook_plus_23325 (n : ℕ) (h : Even n) : (n.choose 2) = (n / 2) * (n - 1) := by sorry"
+  },
+  {
+   "index": 99,
+   "problem_id": "Goedel-Pset-1193228",
+   "informal_statement": "Let $A=\\{x \\mid |2x-3|>1\\}$ and $B=\\{x \\mid x^2+x-6>0\\}$. Which of the following statements is correct?\n(A) $B \\subseteq A$\n(B) $A \\subseteq B$\n(C) $A \\cap B = A$\n(D) $A \\cup B = \\mathbb{R}$",
+   "formal_statement_clean": "theorem subset_problem : let A := {x : ℝ | |2*x-3| > 1}\n                        let B := {x : ℝ | x^2 + x - 6 > 0}\n                        B ⊆ A := by sorry"
+  },
+  {
+   "index": 597,
+   "problem_id": "Goedel-Pset-765747",
+   "informal_statement": "What is the value of \\(12^2 + 2(12)(5) + 5^2\\)?",
+   "formal_statement_clean": "theorem square_twelve_plus_five : 12^2 + 2*(12*5) + 5^2 = 289 := by sorry"
+  },
+  {
+   "index": 540,
+   "problem_id": "Goedel-Pset-629047",
+   "informal_statement": "Given two circles, ⊙A and ⊙B, are tangent to each other, and the distance between their centers is 5. If the radius of ⊙A is 2, then the radius of ⊙B is     .",
+   "formal_statement_clean": "theorem circles_tangent_radius (d : ℝ) (r₁ r₂ : ℝ) :\n    d > 0 ∧ r₁ > 0 ∧ r₂ > 0 →\n    (d = r₁ + r₂ ∨ d = |r₁ - r₂|) ↔\n    r₂ = d + r₁ ∨ r₂ = d - r₁ := by sorry\ntheorem tangent_circles_specific_case :\n    ∃ r₂ : ℝ, r₂ > 0 ∧\n    (5 = 2 + r₂ ∨ 5 = |2 - r₂|) ∧\n    (r₂ = 3 ∨ r₂ = 7) := by sorry"
+  },
+  {
+   "index": 248,
+   "problem_id": "Goedel-Pset-1518634",
+   "informal_statement": "\nShow that the expression\n\n$$\n1+2+2^{2}+3^{2}+\\ldots+2^{5 n-1}\n$$\n\nis divisible by 31 for every integer value of \\( n \\).",
+   "formal_statement_clean": "theorem geometric_sum_div_31 (n : ℕ) :\n  31 ∣ (∑ k in Finset.range (5 * n), 2^k) := by sorry"
+  },
+  {
+   "index": 433,
+   "problem_id": "Goedel-Pset-381940",
+   "informal_statement": "Calculate the sum of the coefficients in the polynomial $3(x^6 - x^3 + 4x^2 - 7) - 5(x^4 + 3x) + 2(x^7 - 6)$.",
+   "formal_statement_clean": "theorem lean_workbook_plus_78100 :\n  3 * (1^6 - 1^3 + 4 * 1^2 - 7) - 5 * (1^4 + 3 * 1) + 2 * (1^7 - 6) = -39 := by sorry"
+  },
+  {
+   "index": 349,
+   "problem_id": "Goedel-Pset-184928",
+   "informal_statement": "Quadrilateral \\(ABCD\\) is such that \\(\\angle BAC = \\angle CAD = 60^\\circ\\) and \\(AB + AD = AC\\). It is also known that \\(\\angle ACD = 23^\\circ\\). How many degrees is \\(\\angle ABC\\)?",
+   "formal_statement_clean": "theorem lean_workbook_plus_50010  (a b c d : ℝ)\n  (h₀ : 0 < a ∧ 0 < b ∧ 0 < c ∧ 0 < d)\n  (h₁ : a + b = c)\n  (h₂ : a + d = c)\n  (h₃ : a + c + d = 180)\n  (h₄ : a + b + d = 180)\n  (h₅ : a + b + c = 180)\n  (h₆ : b + c + d = 180)\n  (h₇ : a + c = 120)\n  (h₈ : b + d = 120)\n  (h₉ : a + b = 60)\n  (h₁₀ : a + d = 60)\n  (h₁₁ : a + c + d = 240)\n  (h₁₂ : a + b + d = 240)\n  (h₁₃ : a + b + c = 240)\n  (h₁₄ : b + c + d = 240)\n  (h₁₅ : a + c = 180)\n  (h₁₆ : b + d = 180)\n  (h₁₇ : a + b = 120)\n  (h₁₈ : a + d = 120)\n  (h₁₉ : a + c + d = 300)\n  (h₂₀ : a + b + d = 300)\n  (h₂₁ : a + b + c = 300)\n  (h₂₂ : b + c + d = 300)\n  (h₂₃ : a + c = 240)\n  (h₂₄ : b + d = 240)\n  (h₂₅ : a + b = 180)\n  (h₂₆ : a + d = 180)\n  : a + b + c + d = 360 := by sorry"
+  },
+  {
+   "index": 171,
+   "problem_id": "Goedel-Pset-1331869",
+   "informal_statement": "Consider the terms of an arithmetic sequence: $2, \\frac{2x+1}{3}, 2x+4, \\ldots$. Solve for $x$.",
+   "formal_statement_clean": "theorem lean_workbook_plus_47537  (x : ℝ)\n  (h₀ : (2 : ℝ) - 2 = (2 * x + 1) / 3 - 2)\n  (h₁ : (2 * x + 4) - (2 * x + 1) / 3 = (2 * x + 4) - 2) :\n  x = -8 := by sorry"
+  },
+  {
+   "index": 339,
+   "problem_id": "Goedel-Pset-1719658",
+   "informal_statement": "For some positive integer $n$, the number $120n^3$ has $120$ positive integer divisors, including $1$ and the number $120n^3$. How many positive integer divisors does the number $64n^4$ have?",
+   "formal_statement_clean": "theorem divisors_count (n : ℕ) (hn : n > 0)\n    (h_div : (divisors (120 * n^3)).card = 120) :\n    (divisors (64 * n^4)).card = 375 := by sorry"
+  },
+  {
+   "index": 295,
+   "problem_id": "Goedel-Pset-1619273",
+   "informal_statement": "Given that the point $(9,7)$ is on the graph of $y=f(x)$, there is one point that must be on the graph of $3y=\\frac{f(3x)}{3} + 3$. What is the sum of coordinates of that point?",
+   "formal_statement_clean": "theorem point_on_transformed_function\n    (f : ℝ → ℝ) (h1 : f 9 = 7) :\n    let g := fun (x y : ℝ) ↦ 3*y - f (3*x)/3 - 3\n    g 3 (16/9) = 0 ∧ 3 + 16/9 = 43/9 := by sorry"
+  },
+  {
+   "index": 454,
+   "problem_id": "Goedel-Pset-429277",
+   "informal_statement": "Let $\\mathbf{P}$ be the matrix for projecting onto the vector $\\begin{pmatrix} 4 \\\\ 5 \\end{pmatrix}.$ Calculate $\\mathbf{P} + I$, where $I$ is the identity matrix.",
+   "formal_statement_clean": "theorem lean_workbook_plus_16306  (p : Matrix (Fin 2) (Fin 2) ℝ)\n  (h₀ : p = (1 / 41) •!![16, 20; 20, 25])\n  (h₁ : 0 < 41) :\n  p + (1 : Matrix (Fin 2) (Fin 2) ℝ) =!![57 / 41, 20 / 41; 20 / 41, 66 / 41] := by sorry"
+  },
+  {
+   "index": 616,
+   "problem_id": "Goedel-Pset-800885",
+   "informal_statement": "Find [a]*[b] when a is a prime number and b is a multiple of 5, where [a] = a^2 + 3 and [b] = 2b - 4. Then, calculate [p]*[q], where p=7 and q=10.",
+   "formal_statement_clean": "def bracketPrime (a : ℕ) : ℕ := a^2 + 3\n\ndef bracketMult5 (b : ℕ) : ℕ := 2*b - 4\n\ntheorem bracket_product_7_10 :\n    bracketPrime 7 * bracketMult5 10 = 832 := by sorry"
+  },
+  {
+   "index": 62,
+   "problem_id": "Goedel-Pset-1115307",
+   "informal_statement": "In triangle $ABC$, $AB = 5$, $BC = 12$, $AC = 13$, and $BM$ is the median from vertex $B$ to side $AC$. If $BM = k \\sqrt{2}$, find $k$.",
+   "formal_statement_clean": "theorem median_length_right_triangle\n    (A B C M : ℝ × ℝ)\n    (hA : A = (0, 5))\n    (hB : B = (0, 0))\n    (hC : C = (12, 0))\n    (hM : M = (6, 5/2)) :\n    dist B M = (13 * Real.sqrt 2)/4 := by sorry"
+  },
+  {
+   "index": 488,
+   "problem_id": "Goedel-Pset-49126",
+   "informal_statement": "Given $\\tan \\alpha = -2$, the value of $2\\sin \\alpha \\cos \\alpha - \\cos^2 \\alpha$ is ______.",
+   "formal_statement_clean": "theorem trig_value_proof (α : ℝ) (h : tan α = -2) : 2 * sin α * cos α - cos α ^ 2 = -1 := by sorry"
+  },
+  {
+   "index": 635,
+   "problem_id": "Goedel-Pset-84384",
+   "informal_statement": "Paige used three of her pencils. Now she has some pencils left. She initially had 94 pencils. How many pencils does Paige have now?",
+   "formal_statement_clean": "theorem pencils_remaining : 94 - 3 = 91 := by sorry"
+  },
+  {
+   "index": 420,
+   "problem_id": "Goedel-Pset-364870",
+   "informal_statement": "What is the mass percentage of Al in Aluminum oxide?",
+   "formal_statement_clean": "theorem aluminum_oxide_mass_percentage\n    (mass_al : ℝ) (mass_o : ℝ)\n    (h_mass_al : mass_al = 26.98)\n    (h_mass_o : mass_o = 16.00) :\n    let molar_mass_al2o3 := 2 * mass_al + 3 * mass_o\n    let mass_al_in_al2o3 := 2 * mass_al\n    abs ((mass_al_in_al2o3 / molar_mass_al2o3) * 100 - 52.91) < 0.01 := by sorry"
+  },
+  {
+   "index": 565,
+   "problem_id": "Goedel-Pset-687224",
+   "informal_statement": "Given that the equation of the tangent line to the curve $y=f(x)$ at the point $M(1,f)$ is $y=\\frac{1}{2}x+3$, find $f'$.",
+   "formal_statement_clean": "theorem tangent_line_derivative\n    (f : ℝ → ℝ)\n    (hf : Differentiable ℝ f)\n    (h_tangent : ∀ x, (deriv f 1) * (x - 1) + f 1 = (1/2) * x + 3)\n    : deriv f 1 = 1/2 := by sorry"
+  },
+  {
+   "index": 390,
+   "problem_id": "Goedel-Pset-291873",
+   "informal_statement": "Simplify the following expression: \\[4y - 2y^2 + 3 - (8 - 4y + y^2).\\]",
+   "formal_statement_clean": "theorem expression_simplification (y : ℝ) :\n  4*y - 2*y^2 + 3 - (8 - 4*y + y^2) = 8*y - 3*y^2 - 5 := by sorry"
+  },
+  {
+   "index": 419,
+   "problem_id": "Goedel-Pset-359452",
+   "informal_statement": "Consider five consecutive integers: $n-2$, $n-1$, $n$, $n+1$, $n+2$. Find a simplified expression for the sum of these five consecutive integers.",
+   "formal_statement_clean": "theorem lean_workbook_47278 (n : ℤ) : (n - 2 + (n - 1) + n + (n + 1) + (n + 2)) = 5 * n := by sorry"
+  },
+  {
+   "index": 577,
+   "problem_id": "Goedel-Pset-714603",
+   "informal_statement": "Given in the arithmetic sequence $\\{a_n\\}$, $a_1$ and $a_{2017}$ are the two roots of the equation $x^2-10x+16=0$, then the value of $a_2+a_{1009}+a_{2016}$ is \\_\\_\\_\\_\\_.",
+   "formal_statement_clean": "theorem arithmetic_seq_sum\n    (a : ℕ → ℝ)\n    (h_arith : ∀ n, a (n + 1) - a n = a 2 - a 1)\n    (h_root1 : a 1 ^ 2 - 10 * a 1 + 16 = 0)\n    (h_root2 : a 2017 ^ 2 - 10 * a 2017 + 16 = 0)\n    : a 2 + a 1009 + a 2016 = 15 := by sorry"
+  },
+  {
+   "index": 293,
+   "problem_id": "Goedel-Pset-1615854",
+   "informal_statement": "Simplify $\\sqrt{200}$.",
+   "formal_statement_clean": "theorem lean_workbook_plus_52289 (x : ℝ) (hx : x = 200) : Real.sqrt x = 10 * Real.sqrt 2 := by sorry"
+  },
+  {
+   "index": 288,
+   "problem_id": "Goedel-Pset-1599509",
+   "informal_statement": "The distinct real roots of the equation $(x^3 - 3x^2 + x - 2)(x^3 - x^2 - 4x + 7) + 6x^2 - 15x + 18 = 0$ are.",
+   "formal_statement_clean": "theorem roots_of_equation (x : ℝ) :\n  (x = 1 ∨ x = 2 ∨ x = -2 ∨ x = 1 + Real.sqrt 2 ∨ x = 1 - Real.sqrt 2) →\n  (x^3 - 3*x^2 + x - 2)*(x^3 - x^2 - 4*x + 7) + 6*x^2 - 15*x + 18 = 0 := by sorry"
+  },
+  {
+   "index": 201,
+   "problem_id": "Goedel-Pset-1412697",
+   "informal_statement": "What is the value of $n$ such that $10^n = 10^{-3} \\times \\sqrt{\\frac{10^{85}}{0.0001}} \\div 10^2$?",
+   "formal_statement_clean": "theorem lean_workbook_plus_58627  (n : ℝ)\n  (h₀ : 10^n = 10^(-3:ℤ) * Real.sqrt (10^85 / 0.0001) / 10^2) :\n  n = 39.5 := by sorry"
+  },
+  {
+   "index": 594,
+   "problem_id": "Goedel-Pset-758042",
+   "informal_statement": "The sum of 20 consecutive integers is a triangular number. What is the smallest such sum?",
+   "formal_statement_clean": "theorem lean_workbook_52349  (n : ℤ)\n  (h₀ : 0 < n)\n  (h₁ : ∑ k in Finset.Icc n (n + 19), k = 190) :\n  ∑ k in Finset.Icc n (n + 19), k = 190 := by sorry"
+  },
+  {
+   "index": 608,
+   "problem_id": "Goedel-Pset-783529",
+   "informal_statement": "Seven natural numbers are written in a circle. Prove that there are two adjacent numbers whose sum is even.",
+   "formal_statement_clean": "theorem lean_workbook_plus_22752  (a b c d e f g : ℕ)\n  (h₀ : 0 < a ∧ 0 < b ∧ 0 < c ∧ 0 < d ∧ 0 < e ∧ 0 < f ∧ 0 < g)\n  (h₁ : a + b + c + d + e + f + g = 7) :\n  Even (a + b) ∨ Even (b + c) ∨ Even (c + d) ∨ Even (d + e) ∨ Even (e + f) ∨ Even (f + g) ∨ Even (g + a) := by sorry"
+  },
+  {
+   "index": 233,
+   "problem_id": "Goedel-Pset-1483425",
+   "informal_statement": " Find the base of a parallelogram with a certain height and an area of 576 square cm. The height of the parallelogram is 48 cm. What is the base length? ",
+   "formal_statement_clean": "theorem lean_workbook_plus_72575 (base height area : ℝ) (h₁ : area = base * height) (h₂ : height = 48) (h₃ : area = 576) : base = 12 := by sorry"
+  },
+  {
+   "index": 322,
+   "problem_id": "Goedel-Pset-1681742",
+   "informal_statement": " If $\\displaystyle\\frac{q}{r} = 8$, $\\displaystyle\\frac{s}{r} = 12$, and $\\displaystyle \\frac{s}{t} = 4$, then what is $\\displaystyle\\frac{t}{q}$? ",
+   "formal_statement_clean": "theorem lean_workbook_36243  (q r s t : ℝ)\n  (h₀ : q / r = 8)\n  (h₁ : s / r = 12)\n  (h₂ : s / t = 4) :\n  t / q = 3 / 8 := by sorry"
+  },
+  {
+   "index": 9015,
+   "problem_id": "Goedel-Pset-1358114",
+   "informal_statement": " Given that $m$, $m+1$, and $m+2$ are the lengths of the sides of an obtuse triangle, find the range of the real number $m$. ",
+   "formal_statement_clean": "theorem lean_workbook_plus_39362  (m : ℝ)\n  (h₀ : 0 < m)\n  (h₁ : m + 1 + m + 2 > m + 1)\n  (h₂ : m + 2 > m + 1)\n  (h₃ : (m + 2)^2 > m^2 + (m + 1)^2)\n  (h₄ : m < 3) :\n  1 < m ∧ m < 3 := by sorry"
+  },
+  {
+   "index": 256,
+   "problem_id": "Goedel-Pset-1540051",
+   "informal_statement": "Given that $α$ and $β$ are acute angles, and $(1-\\tan α)(1-\\tan β)=2$, find the radian measure of $α+β$.",
+   "formal_statement_clean": "theorem lean_workbook_plus_67651  (α β : ℝ)\n  (h₀ : 0 < α ∧ 0 < β)\n  (h₁ : α + β < Real.pi)\n  (h₂ : (1 - Real.tan α) * (1 - Real.tan β) = 2) :\n  α + β = 3 * Real.pi / 4 := by sorry"
+  },
+  {
+   "index": 441,
+   "problem_id": "Goedel-Pset-393283",
+   "informal_statement": "What is the smallest three-digit number that is a multiple of 5 and a multiple of 8 and a multiple of 2?",
+   "formal_statement_clean": "theorem smallest_three_digit_multiple :\n  (∀ n : ℕ, 100 ≤ n ∧ n < 120 → ¬(n % 5 = 0 ∧ n % 8 = 0)) ∧\n  120 % 5 = 0 ∧\n  120 % 8 = 0 := by sorry"
+  },
+  {
+   "index": 465,
+   "problem_id": "Goedel-Pset-448943",
+   "informal_statement": "In 5 years, Andy will be twice as old as Rahim is now. Rahim is 6 now. How much older is Andy than Rahim, right now, in years?",
+   "formal_statement_clean": "theorem age_difference\n\n  (rahims_current_age : ℕ)\n  (h_rahim_age : rahims_current_age = 6)\n  (andys_current_age : ℕ)\n  (h_andy_future : andys_current_age + 5 = 2 * rahims_current_age) :\n\n  andys_current_age - rahims_current_age = 1 := by sorry"
+  },
+  {
+   "index": 693,
+   "problem_id": "Goedel-Pset-974681",
+   "informal_statement": "Square $PQRS$ is inscribed in the region bound by the parabola $y = x^2 - 6x + 5$ and the $x$-axis, as shown below. Find the area of square $PQRS$.",
+   "formal_statement_clean": "theorem inscribed_square_area :\n  let parabola (x : ℝ) := x^2 - 6*x + 5\n\n  let s : ℝ := -1 + 2*Real.sqrt 5\n\n  ∃ (area : ℝ), area = 64 - 16*Real.sqrt 5 := by sorry"
+  },
+  {
+   "index": 530,
+   "problem_id": "Goedel-Pset-600592",
+   "informal_statement": "Prove that we can draw a line (by a ruler and a compass) from a vertice of a convex quadrilateral such that, the line divides the quadrilateral to two equal areas.",
+   "formal_statement_clean": "theorem lean_workbook_plus_21396  (a b c d : ℝ)\n  (h₀ : 0 < a ∧ 0 < b ∧ 0 < c ∧ 0 < d)\n  (h₁ : a + b + c + d = 4)\n  (h₂ : a^2 + b^2 + c^2 + d^2 = 4) :\n  ∃ x y, x + y = 2 ∧ 0 < x ∧ 0 < y := by sorry"
+  },
+  {
+   "index": 54,
+   "problem_id": "Goedel-Pset-1103876",
+   "informal_statement": "Calculate the sum of all integers between 100 and 500 which end in 7.\n$\\textbf{(A)}\\ 12080\\qquad\\textbf{(B)}\\ 11800\\qquad\\textbf{(C)}\\ 11520\\qquad\\textbf{(D)}\\ 11240\\qquad\\textbf{(E)}\\ 11060$",
+   "formal_statement_clean": "theorem lean_workbook_plus_28798  (n : ℕ)\n  (h₀ : n = 40)\n  (a : ℕ)\n  (h₁ : a = 107)\n  (d : ℕ)\n  (h₂ : d = 10)\n  (S : ℕ)\n  (h₃ : S = ∑ k in Finset.Icc 1 n, (a + (k - 1) * d)) :\n  S = 12080 := by sorry"
+  },
+  {
+   "index": 230,
+   "problem_id": "Goedel-Pset-1475930",
+   "informal_statement": "Determine how many out of the 30 different complex numbers $z$ such that $z^{30} = 1$ have the property that $z^5$ is a real number.",
+   "formal_statement_clean": "theorem lean_workbook_plus_62168  (S : Finset ℂ)\n  (h₀ : ∀ z : ℂ, z ∈ S ↔ z^30 = 1) :\n  Finset.card (Finset.filter (fun z : ℂ => (z^5).im = 0) S) = 10 := by sorry"
+  },
+  {
+   "index": 299,
+   "problem_id": "Goedel-Pset-1624250",
+   "informal_statement": "Simplify $\\frac{x+2}{4} + \\frac{3-4x}{5} + \\frac{7x-1}{10}$. Express your answer as a single fraction.",
+   "formal_statement_clean": "theorem fraction_simplification (x : ℝ) :\n  (x + 2) / 4 + (3 - 4*x) / 5 + (7*x - 1) / 10 = (3*x + 20) / 20 := by sorry"
+  },
+  {
+   "index": 369,
+   "problem_id": "Goedel-Pset-22908",
+   "informal_statement": "What is the cost price of a certain stock at 4% discount, with 1/5% brokerage, if the final price is Rs 96.2?",
+   "formal_statement_clean": "theorem stock_price_calculation (final_price : ℝ)\n    (h_final : final_price = 96.2)\n    (discount_rate : ℝ)\n    (h_discount : discount_rate = 0.04)\n    (brokerage_rate : ℝ)\n    (h_brokerage : brokerage_rate = 0.002) :\n    ∃ cost_price : ℝ,\n    final_price = (1 - discount_rate) * cost_price ∧\n    abs (cost_price * (1 + brokerage_rate) - 100.41) < 0.01 := by sorry"
+  },
+  {
+   "index": 225,
+   "problem_id": "Goedel-Pset-1465629",
+   "informal_statement": "If x, y, and z are positive integers and x = 4, y = 7, and z, then what is the least possible value of x - y - z?",
+   "formal_statement_clean": "theorem lean_workbook_plus_42986  (x y z : ℤ)\n  (h₀ : 0 < x ∧ 0 < y ∧ 0 < z)\n  (h₁ : x = 4)\n  (h₂ : y = 7) :\n  x - y - z = -4 := by sorry"
+  },
+  {
+   "index": 589,
+   "problem_id": "Goedel-Pset-752354",
+   "informal_statement": " Shawn has 13 blocks. Mildred has 2 blocks and finds another 84 blocks. How many blocks does Mildred end up with? ",
+   "formal_statement_clean": "theorem lean_workbook_plus_56916 : 2 + 84 = 86 := by sorry"
+  },
+  {
+   "index": 3,
+   "problem_id": "Goedel-Pset-1003805",
+   "informal_statement": "In a right triangle, there is only one altitude. (True or False)",
+   "formal_statement_clean": "theorem lean_workbook_plus_5968  (x : ℝ)\n  (h₀ : x = 3)\n  (h₁ : x = 2) :\n  x = 3 ∧ x = 2 := by sorry"
+  },
+  {
+   "index": 212,
+   "problem_id": "Goedel-Pset-1434821",
+   "informal_statement": "How many even four-digit numbers are there such that the sum of the tens and units digits is 12?",
+   "formal_statement_clean": "theorem lean_workbook_13617  (S : Finset ℕ)\n  (h₀ : ∀ (n : ℕ), n ∈ S ↔ 1000 ≤ n ∧ n ≤ 9999 ∧ Even n ∧ (n % 100) % 10 + (n % 100) / 10 = 12) :\n  S.card = 27 := by sorry"
+  },
+  {
+   "index": 627,
+   "problem_id": "Goedel-Pset-8195",
+   "informal_statement": "p, q, and r together earn Rs. 1620 in 9 days. p and r can earn Rs. 600 in 5 days. q and r in 7 days can earn Rs. 910. How much amount does r can earn per day?",
+   "formal_statement_clean": "theorem lean_workbook_53243  (p q r : ℝ)\n  (h₀ : 9 * (p + q + r) = 1620)\n  (h₁ : 5 * (p + r) = 600)\n  (h₂ : 7 * (q + r) = 910) :\n  r = 70 := by sorry"
+  },
+  {
+   "index": 355,
+   "problem_id": "Goedel-Pset-198136",
+   "informal_statement": " Let $a,b,c,d,p$ and $q$ be positive integers satisfying $ad-bc=1$ and $\\frac{a}{b}>\\frac{p}{q}>\\frac{c}{d}$.\n\nProve that:\n\n$(a)$ $q\\ge b+d$\n\n$(b)$ If $q=b+d$, then $p=a+c$. ",
+   "formal_statement_clean": "theorem lean_workbook_plus_57134  (a b c d p q : ℕ)\n  (h₀ : 0 < a ∧ 0 < b ∧ 0 < c ∧ 0 < d)\n  (h₁ : 0 < p ∧ 0 < q)\n  (h₂ : a * d - b * c = 1)\n  (h₃ : a / b > p / q)\n  (h₄ : p / q > c / d) :\n  q ≥ b + d ∧ (q = b + d → p = a + c) := by sorry"
+  },
+  {
+   "index": 370,
+   "problem_id": "Goedel-Pset-239880",
+   "informal_statement": "In a geometric sequence with a common ratio of 2, if $a_1 + a_2 = 3$, then the value of $a_3 + a_4$ is \\_\\_\\_\\_\\_\\_.",
+   "formal_statement_clean": "theorem geometric_seq_sum (a : ℕ → ℝ)\n    (h_geom : ∀ n : ℕ, a (n + 1) = 2 * a n)\n    (h_sum : a 1 + a 2 = 3) :\n    a 3 + a 4 = 12 := by sorry"
+  },
+  {
+   "index": 19,
+   "problem_id": "Goedel-Pset-104222",
+   "informal_statement": "the length of a rectangular plot is 10 mtr more than its width . the cost of fencing the plot along its perimeter at the rate of rs . 6.5 mtr is rs . 1170 . the perimeter of the plot is ?",
+   "formal_statement_clean": "theorem lean_workbook_plus_13452  (w : ℝ)\n  (h₀ : 6.5 * (2 * (w + 10 + w)) = 1170) :\n  2 * (w + 10 + w) = 180 := by sorry"
+  },
+  {
+   "index": 559,
+   "problem_id": "Goedel-Pset-667364",
+   "informal_statement": "Let\n\\[\n\\mathbf{C} = \\begin{pmatrix} 3 & 1 \\\\ -8 & -3 \\end{pmatrix}.\n\\]\nCompute $\\mathbf{C}^{50}$.",
+   "formal_statement_clean": "theorem matrix_power_50 :\n  let C : Matrix (Fin 2) (Fin 2) ℚ := !![3, 1; -8, -3]\n  C^50 = !![1, 0; 0, 1] := by sorry"
+  },
+  {
+   "index": 479,
+   "problem_id": "Goedel-Pset-473547",
+   "informal_statement": "In a right-angled triangle, the altitude drawn to the hypotenuse is $12 \\mathrm{~cm}$; the difference between the segments of the hypotenuse is $7 \\mathrm{~cm}$. What are the sides of the triangle?",
+   "formal_statement_clean": "theorem lean_workbook_plus_24089  (x y z : ℝ)\n  (h₀ : 0 < x ∧ 0 < y ∧ 0 < z)\n  (h₁ : x + y = 25)\n  (h₂ : x^2 + y^2 = z^2)\n  (h₃ : z = 12)\n  (h₄ : x - y = 7) :\n  x = 16 ∧ y = 9 ∧ z = 15 := by sorry"
+  },
+  {
+   "index": 1,
+   "problem_id": "Goedel-Pset-1001342",
+   "informal_statement": "How many different prime values of \\( x \\) will make this statement true: there are exactly \\( 3 \\) positive two-digit multiples of \\( x \\)?",
+   "formal_statement_clean": "theorem three_two_digit_multiples_prime\n  {p : ℕ} (hp_prime : Nat.Prime p)\n  (h_three_multiples : (3 * p < 100) ∧ (4 * p ≥ 100) ∧\n                       (p ≥ 10) ∧ (3 * p ≤ 99)) :\n  p = 29 ∨ p = 31 := by sorry"
+  },
+  {
+   "index": 396,
+   "problem_id": "Goedel-Pset-300577",
+   "informal_statement": "Determine the sum of all single-digit replacements for $y$ such that the number ${62{,}y16}$ is divisible by 6.",
+   "formal_statement_clean": "theorem digit_replacement_for_divisibility :\n  ∀ y : ℕ,\n  y < 10 →\n  (62000 + y * 100 + 16) % 6 = 0 →\n  y = 3 := by sorry"
+  },
+  {
+   "index": 624,
+   "problem_id": "Goedel-Pset-814141",
+   "informal_statement": " The degree of the monomial $3ab$ is ______. ",
+   "formal_statement_clean": "theorem lean_workbook_43751 (x y : ℕ) : (x + y) = 2 := by sorry"
+  },
+  {
+   "index": 138,
+   "problem_id": "Goedel-Pset-1265283",
+   "informal_statement": "Calculate $\\frac{(4!)!}{4!}$.\nA) $18!$\nB) $20!$\nC) $23!$\nD) $25!$\nE) $22!$",
+   "formal_statement_clean": "theorem lean_workbook_plus_21490 :\n  (4!)! / 4! = 23! := by sorry"
+  },
+  {
+   "index": 607,
+   "problem_id": "Goedel-Pset-781946",
+   "informal_statement": "The equation $\\sqrt{x + 12} - \\frac{8}{\\sqrt{x + 12}} = 4$ needs to be solved for real values of $x$.\nA) $4 + 8\\sqrt{3}$  \nB) $4 - 8\\sqrt{3}$  \nC) $4 \\pm 8\\sqrt{3}$  \nD) No real solutions",
+   "formal_statement_clean": "theorem lean_workbook_plus_45077  (x : ℝ)\n  (h₀ : 0 ≤ x + 12)\n  (h₁ : Real.sqrt (x + 12) - 8 / Real.sqrt (x + 12) = 4) :\n  x = 4 + 8 * Real.sqrt 3 ∨ x = 4 - 8 * Real.sqrt 3 := by sorry"
+  },
+  {
+   "index": 158,
+   "problem_id": "Goedel-Pset-1302127",
+   "informal_statement": " Find the pairs of positive natural numbers \\( m, n \\) such that \\( mn \\) divides \\( 3^m + 1 \\) and \\( mn \\) divides \\( 3^n + 1 \\). ",
+   "formal_statement_clean": "theorem lean_workbook_plus_27525 : ¬∃ (m n : ℕ), (m * n) ∣ (3^m + 1) ∧ (m * n) ∣ (3^n + 1) := by sorry"
+  },
+  {
+   "index": 265,
+   "problem_id": "Goedel-Pset-1562971",
+   "informal_statement": "In the sequence $\\{a_n\\}$, $a_1=2$, $a_{n+1}=2a_n-1$. Find $a_3$.",
+   "formal_statement_clean": "theorem sequence_third_term_is_five (a : ℕ → ℕ)\n    (h1 : a 1 = 2)\n    (hrec : ∀ n, a (n + 1) = 2 * a n - 1)\n    : a 3 = 5 := by sorry"
+  },
+  {
+   "index": 139,
+   "problem_id": "Goedel-Pset-1267419",
+   "informal_statement": "Given $\\sqrt{2} \\lt m \\lt \\sqrt{11}$, and $m$ is an integer, please write down a value of $m$ that satisfies the condition ____.",
+   "formal_statement_clean": "theorem exists_int_between_sqrt2_11 : ∃ m : ℤ, Real.sqrt 2 < m ∧ m < Real.sqrt 11 := by sorry"
+  },
+  {
+   "index": 226,
+   "problem_id": "Goedel-Pset-1466097",
+   "informal_statement": "Factor the following expression: $74a^2 + 222a + 148$.",
+   "formal_statement_clean": "theorem lean_workbook_plus_33831 (a : ℤ) : 74 * a ^ 2 + 222 * a + 148 = 74 * (a + 2) * (a + 1) := by sorry"
+  },
+  {
+   "index": 438,
+   "problem_id": "Goedel-Pset-389723",
+   "informal_statement": " A batsman makes a score of 90 runs in the 11th inning and thus increases his average by 5. What is his average after the 11th inning? ",
+   "formal_statement_clean": "theorem lean_workbook_plus_69570  (a : ℝ)\n  (h₀ : 11 * (a + 5) = 10 * a + 90) :\n  a + 5 = 40 := by sorry"
+  },
+  {
+   "index": 28,
+   "problem_id": "Goedel-Pset-1061982",
+   "informal_statement": "Let $\\theta$ be an acute angle, and let\n\\[\\sin \\frac{\\theta}{2} = \\sqrt{\\frac{x + 1}{2x}}.\\]\nExpress $\\cot \\theta$ in terms of $x.$",
+   "formal_statement_clean": "theorem cot_theta_from_sin_half_angle (θ x : ℝ) (hθ : 0 < θ) (hx : 0 < x)\n    (h_acute : θ < Real.pi/2)\n    (h_sin_half : sin (θ/2) = Real.sqrt ((x + 1)/(2*x))) :\n    cot θ = (x - 1)/Real.sqrt (2*x - 1) := by sorry"
+  },
+  {
+   "index": 9039,
+   "problem_id": "Goedel-Pset-722118",
+   "informal_statement": "If \\( a, b, c \\) are positive integers and satisfy \\( c=(a+b i)^{3}-107 i \\), where \\( i^{2}=-1 \\), find \\( c \\).",
+   "formal_statement_clean": "theorem complex_cube_minus_107i :\n  ∀ (a b : ℕ), a > 0 → b > 0 →\n  (3 * a^2 * b - b^3 - 107 = 0) →\n  (a^3 - 3 * a * b^2 = 198) := by sorry"
+  },
+  {
+   "index": 574,
+   "problem_id": "Goedel-Pset-70969",
+   "informal_statement": "Determine the value of $f^{-1}(2)$ if $f^{-1}(x)$ is the inverse function of $f(x) = \\frac{x}{2x+1}$.",
+   "formal_statement_clean": "theorem lean_workbook_plus_31609  (f : ℝ → ℝ)\n  (h₀ : ∀ x, f x = x / (2 * x + 1))\n  (h₁ : ∀ x, 0 < x) :\n  f⁻¹ 2 = -2 / 3 := by sorry"
+  },
+  {
+   "index": 9022,
+   "problem_id": "Goedel-Pset-1682321",
+   "informal_statement": "If the number of intersection points among the three lines $x + y + 1 = 0$, $2x - y + 8 = 0$, and $ax + 3y - 5 = 0$ does not exceed 2, then the set of all possible values of $a$ is __________.",
+   "formal_statement_clean": "theorem lean_workbook_plus_48659 (a : ℝ) : (a ∈ ({-3, -6} : Finset ℝ) ↔ (∃! x : ℝ, ∃! y : ℝ, x + y + 1 = 0 ∧ 2*x - y + 8 = 0 ∧ a*x + 3*y - 5 = 0)) := by sorry"
+  }
+ ]
+}

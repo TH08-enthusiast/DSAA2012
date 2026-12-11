@@ -1,0 +1,16 @@
+[
+ {"problem_id": "Goedel-Pset-1301108", "verdict": "aligned", "error_type": "", "evidence": "令 u=(6x-15)/(4x-5),u²-3u-10=0 得 u=5 或 -2,解出 x=5/7、25/14,最大 25/14"},
+ {"problem_id": "Goedel-Pset-1303256", "verdict": "misaligned", "error_type": "conclusion_mismatch", "evidence": "原题是圆上红蓝交替标记的博弈问题;formal 只断言 range n 中奇数的个数为 0 或 1,与游戏毫无关系"},
+ {"problem_id": "Goedel-Pset-1301833", "verdict": "misaligned", "error_type": "conclusion_mismatch", "evidence": "formal 变成 ∃R ∀M N∈[0,2R], M·N=2R(M+N),与垂心、两圆交点、面积最大与定圆全无对应(题面本身也残缺)"},
+ {"problem_id": "Goedel-Pset-1302461", "verdict": "aligned", "error_type": "", "evidence": "A∩B={0,3}"},
+ {"problem_id": "Goedel-Pset-1306283", "verdict": "aligned", "error_type": "", "evidence": "逐次 Z: 3/4 → 7/8 → 7/16,与 formal 的逐步计算完全一致"},
+ {"problem_id": "Goedel-Pset-1305748", "verdict": "misaligned", "error_type": "conclusion_mismatch", "evidence": "formal 只要求存在一对 (p,q)(且去掉了绝对值),却被当等价于 β≥√2/4;第(2)问的 {a_n} 与“有限多对”完全没有出现"},
+ {"problem_id": "Goedel-Pset-1305517", "verdict": "misaligned", "error_type": "condition_loss", "evidence": "前提里没有“直线过焦点”:取 A=(0,0)、B=(6,√24) 满足中点 x=3 与抛物线,弦长 √60≈7.75≠8,命题为假"},
+ {"problem_id": "Goedel-Pset-1303064", "verdict": "weak", "error_type": "vacuous", "evidence": "S 被定义成 {d | 0<d≤9},不等式 2.05d>2.050 完全没有进入命题;个数 9 正确"},
+ {"problem_id": "Goedel-Pset-1309042", "verdict": "partial", "error_type": "partial_formalization", "evidence": "只形式化第(2)问 2a(1-ln2a)≤1(在 a=1/2 取等,成立);第(1)问求 φ(a) 未表达,informal 本身还缺 f(x)"},
+ {"problem_id": "Goedel-Pset-1300322", "verdict": "aligned", "error_type": "", "evidence": "由 x₁x₂(1+k²)+kb(x₁+x₂)+b²=0 乘开后整理恰好得 Ab²+Cb²+2Eb+F+Fk²-2Dkb=0,与 formal 一致"},
+ {"problem_id": "Goedel-Pset-1302871", "verdict": "partial", "error_type": "weak_claim", "evidence": "原题问围栏费用(=πd·单价),formal 弱化成下界 3.14159·d ≥ 219.91:π 用近似常数、且只给必要条件,没有断言取等"},
+ {"problem_id": "Goedel-Pset-1300626", "verdict": "misaligned", "error_type": "encoding_bug", "evidence": "过滤用的是 range 7(含 0),a 或 b 为 0 时会多出 (0,5)(0,6)(5,0)(6,0) 等,实际应为 24 个,formal 断言 20"},
+ {"problem_id": "Goedel-Pset-1302835", "verdict": "misaligned", "error_type": "encoding_bug", "evidence": "h₁ 与 h₂ 同时要求 l x=2+x cosα 和 l x=1+x sinα,对一切 x 不可能成立,前提矛盾;α=3π/4 这个答案本身正确但未被正确表达"},
+ {"problem_id": "Goedel-Pset-1309064", "verdict": "misaligned", "error_type": "encoding_bug", "evidence": "求和项 (k-1)/3 在 ℕ 下取整,和为 784+376=1160,不等于 1176;作为有理数求和才是 1176"}
+]

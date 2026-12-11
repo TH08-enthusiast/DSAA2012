@@ -1,0 +1,20 @@
+[
+ {"problem_id": "Goedel-Pset-1305813", "verdict": "aligned", "error_type": "", "evidence": "解得 m=36、w=9,m/w=4"},
+ {"problem_id": "Goedel-Pset-1300843", "verdict": "aligned", "error_type": "", "evidence": "渐近线 y=±3x 上 x=1 得 P(1,3),焦点 (±√10,0),面积 1/2·2√10·3=3√10 即选项 A"},
+ {"problem_id": "Goedel-Pset-1307773", "verdict": "aligned", "error_type": "", "evidence": "12km/h=200m/min,72s 周长 240m,边长 60m;换算结果 240 已直接写入前提"},
+ {"problem_id": "Goedel-Pset-1301445", "verdict": "misaligned", "error_type": "semantic_drift;false_claim", "evidence": "A(t) 应是被弦与曲线围成的面积 t^{α+1}(α-1)/(2(α+1)),formal 写成 t^{α+1}/(α+1);M(t) 也取成 s=t 的退化三角;正确 c(α)=α^{α/(α-1)}/(α+1),α=2 时为 4/3,formal 给 (2-α)/6=0"},
+ {"problem_id": "Goedel-Pset-1307494", "verdict": "weak", "error_type": "vacuous", "evidence": "只证 3/50=3/50 这一恒等式,抽牌过程、同花色与第二张为花牌的条件完全未进入命题"},
+ {"problem_id": "Goedel-Pset-1299519", "verdict": "aligned", "error_type": "", "evidence": "cos α=3/5 ⇒ sin α=4/5 ⇒ sin(π+α)=-4/5 即选项 B"},
+ {"problem_id": "Goedel-Pset-1307414", "verdict": "misaligned", "error_type": "condition_loss", "evidence": "informal 没有给出 t,单凭它无法确定 x+4;formal 额外假定 t=7 才得 x=-8、x+4=-4,与原题不是同一命题"},
+ {"problem_id": "Goedel-Pset-1307315", "verdict": "aligned", "error_type": "", "evidence": "108in=9ft,加 3ft 走道后 15ft×12ft=180ft²=20yd²,即选项 C"},
+ {"problem_id": "Goedel-Pset-1307249", "verdict": "aligned", "error_type": "", "evidence": "∠APB=90° 的 P 在以 AB 为直径的圆 x²+y²=m² 上;与 (3,4) 半径 1 的圆相交需 |5-1|≤m≤5+1,即 4≤m≤6"},
+ {"problem_id": "Goedel-Pset-1306094", "verdict": "aligned", "error_type": "", "evidence": "超出 4.75 磅按 10 个半磅计,50+10×15=200 分=2 美元,即选项 B"},
+ {"problem_id": "Goedel-Pset-1304161", "verdict": "aligned", "error_type": "", "evidence": "首根 4+8i 的相反数 -4-8i 为另一根;formal 用 (-z)²=z² 说明"},
+ {"problem_id": "Goedel-Pset-1306497", "verdict": "aligned", "error_type": "", "evidence": "3=5(x-1)-3x ⇒ 8=2x ⇒ x=4"},
+ {"problem_id": "Goedel-Pset-1302217", "verdict": "aligned", "error_type": "", "evidence": "A=[-4,5],B=[-2,∞),交集 [-2,5]"},
+ {"problem_id": "Goedel-Pset-1307253", "verdict": "misaligned", "error_type": "conclusion_mismatch", "evidence": "原题问是否存在角平分线交点全在外的平行四边形;formal 变成“存在一点 P 在平行四边形内”,角平分线完全没有出现"},
+ {"problem_id": "Goedel-Pset-1305002", "verdict": "aligned", "error_type": "", "evidence": "650-175-250=225"},
+ {"problem_id": "Goedel-Pset-1304035", "verdict": "misaligned", "error_type": "encoding_bug", "evidence": "h₃ 写 w=3/5(a+b) 得 w=0.1,与 h₄ a·w=1800 直接矛盾,命题空真;答案 3000 由 1800/(3/5) 得出但未被正确表达"},
+ {"problem_id": "Goedel-Pset-1304502", "verdict": "misaligned", "error_type": "false_claim;vacuous", "evidence": "μ=5798/366、d=15、M=16 全部硬编码后只证数值不等式;按题面频数(29 个数各 12 次、30 共 11 次、31 共 7 次)均值 5767/366≈15.76、中位数 16,formal 的 d=15 与统计量均不符"},
+ {"problem_id": "Goedel-Pset-1305133", "verdict": "misaligned", "error_type": "encoding_bug", "evidence": "h1 用 ℕ 除法 ford=dodge/3,只推出 dodge∈{60,61,62};dodge=61 也满足全部前提而结论不成立"}
+]

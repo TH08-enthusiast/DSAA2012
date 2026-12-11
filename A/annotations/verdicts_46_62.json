@@ -1,0 +1,19 @@
+[
+ {"problem_id": "Goedel-Pset-1309152", "verdict": "partial", "error_type": "partial_formalization", "evidence": "只处理第(Ⅱ)问并断言最优 80km/h、油耗 11.25 升(算式与导数均正确);第(Ⅰ)问 40km/h 的耗油量缺失"},
+ {"problem_id": "Goedel-Pset-1303902", "verdict": "partial", "error_type": "condition_loss", "evidence": "原题的“恰有 4 个不同实根”这一决定 c 的条件被完全丢弃,c 被直接固定为 3+√2 i;只保留了 |c|=√11 的结论"},
+ {"problem_id": "Goedel-Pset-1308377", "verdict": "aligned", "error_type": "", "evidence": "λ=np=20 的泊松概率 e^-20·20^5/5!≈5.50e-5,与 0.000055 相差 <1e-6;用的是泊松近似而非精确二项概率"},
+ {"problem_id": "Goedel-Pset-1306225", "verdict": "aligned", "error_type": "", "evidence": "“a_n 是完全平方”与 ∃k, k²=a_n 一致,递推与初值均按原题写入"},
+ {"problem_id": "Goedel-Pset-1307229", "verdict": "partial", "error_type": "partial_formalization", "evidence": "只证了第 1 问 b(n+1)=2b(n);第 2 问由 S_6≠T_4、S_5=-9 求 k 缺失"},
+ {"problem_id": "Goedel-Pset-1307044", "verdict": "aligned", "error_type": "", "evidence": "207 项 = 51 个完整周期 + 末尾 i,-1,-i,和为 -1"},
+ {"problem_id": "Goedel-Pset-1301392", "verdict": "weak", "error_type": "vacuous", "evidence": "BM=AB 被写成 True,结论是 ∃ 三个数等于 50/110/20 且和为 180,该存在命题恒真,与给定角毫无联系"},
+ {"problem_id": "Goedel-Pset-1303085", "verdict": "aligned", "error_type": "", "evidence": "量词否定规则,∀x ¬(x²+1<0),正确"},
+ {"problem_id": "Goedel-Pset-1304113", "verdict": "aligned", "error_type": "", "evidence": "64+4t²=196 ⇒ t²=33 ⇒ t=√33"},
+ {"problem_id": "Goedel-Pset-1304423", "verdict": "aligned", "error_type": "", "evidence": "模 m 状态对共 m² 个,故周期 ≤m²;表述与原题一致"},
+ {"problem_id": "Goedel-Pset-1299884", "verdict": "aligned", "error_type": "", "evidence": "时针 222.5°、分针 150°、夹角 72.5°"},
+ {"problem_id": "Goedel-Pset-1304911", "verdict": "partial", "error_type": "partial_formalization", "evidence": "只形式化 (a) 部分(可容许集含零集);(b) 在 Z³ 中构造反例缺失"},
+ {"problem_id": "Goedel-Pset-1300988", "verdict": "aligned", "error_type": "", "evidence": "50/200=1/4 即 25%"},
+ {"problem_id": "Goedel-Pset-1306879", "verdict": "aligned", "error_type": "", "evidence": "4*15/10=6"},
+ {"problem_id": "Goedel-Pset-1306276", "verdict": "aligned", "error_type": "", "evidence": "log₂(1-x)≤3 ⇔ 0<1-x≤8 ⇔ -7≤x<1"},
+ {"problem_id": "Goedel-Pset-1308671", "verdict": "misaligned", "error_type": "encoding_bug", "evidence": "n<4 时无四元组约束,应为 2,4,8,15;formal 给 2,3,6,11,导致 t15=1513,而正确值约 20569"},
+ {"problem_id": "Goedel-Pset-1306893", "verdict": "weak", "error_type": "vacuous", "evidence": "h₃ 已把结论 x+y=-24 当作前提给出,定理退化为循环论证;答案 -6+(-18)=-24 本身正确"}
+]

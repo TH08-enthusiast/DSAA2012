@@ -1,0 +1,29 @@
+{
+ "seed": 20261212,
+ "types": [
+  "answer_shift",
+  "equality_weaken"
+ ],
+ "pool": 700,
+ "aligned": 356,
+ "aligned_rate": 0.5086,
+ "type_coverage_on_aligned": {
+  "answer_shift": 323,
+  "equality_weaken": 302
+ },
+ "n_anchors": 292,
+ "pair_counts": {
+  "test_random_new": 584,
+  "test_perturbed_new": 1168
+ },
+ "perturbation_counts": {
+  "answer_shift": 292,
+  "equality_weaken": 292
+ },
+ "generation_failures": {},
+ "checks": {
+  "unbalanced_brackets": 0,
+  "unchanged_text": 0,
+  "random_pairs_unique": true
+ }
+}

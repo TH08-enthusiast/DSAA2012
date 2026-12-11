@@ -1,0 +1,565 @@
+{
+ "batch": 1,
+ "rows": [
+  {
+   "index": 102,
+   "problem_id": "Goedel-Pset-1235357",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "high"
+  },
+  {
+   "index": 296,
+   "problem_id": "Goedel-Pset-1668917",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "Lean 的乘积是 x0=x_{n+1} 下长度为 n+1 的环，与题面长度为 n 的环是同一族不等式（仅重编号），命题为真",
+   "confidence": "medium"
+  },
+  {
+   "index": 122,
+   "problem_id": "Goedel-Pset-1267252",
+   "verdict": "misaligned",
+   "error_type": "false_claim",
+   "evidence": "方程化为 x^2+8x-40=0，p+q=-8、pq=-40，故 (p+2)(q+2)=pq+2(p+q)+4=-52，不是 -60",
+   "confidence": "high"
+  },
+  {
+   "index": 429,
+   "problem_id": "Goedel-Pset-352253",
+   "verdict": "malformed",
+   "error_type": "encoding_bug;free_variable",
+   "evidence": "r_a、r_b、r_c 未声明也未绑定（自由变量），且 R、r 是任意实数、与三边无任何关系，等式不可能成立",
+   "confidence": "medium"
+  },
+  {
+   "index": 169,
+   "problem_id": "Goedel-Pset-1377204",
+   "verdict": "misaligned",
+   "error_type": "false_claim;encoding_bug",
+   "evidence": "rounds_to_346 没有取整（(x*10+0.5)/10 未 floor），代入 34.56 得 34.61≠34.6，第一个合取项即为假；唯一不四舍五入到 34.6 的选项是 B) 34.65",
+   "confidence": "high"
+  },
+  {
+   "index": 45,
+   "problem_id": "Goedel-Pset-1089285",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "high"
+  },
+  {
+   "index": 201,
+   "problem_id": "Goedel-Pset-1437447",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "high"
+  },
+  {
+   "index": 687,
+   "problem_id": "Goedel-Pset-973098",
+   "verdict": "misaligned",
+   "error_type": "irrelevant",
+   "evidence": "结论谈 x+y+z+w=4 与 x^2+y^2+z^2+w^2=25 等与本题无关的方程组，而本题答案是 3×4 矩形内 4 点的最小上界 C=5/2",
+   "confidence": "high"
+  },
+  {
+   "index": 442,
+   "problem_id": "Goedel-Pset-379464",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "前提与 k=ω(n) 一致；ℕ 除法把界收紧成 a≤⌊n/k⌋（略强于 a<n/k+1），n≤10^6 穷举无反例",
+   "confidence": "medium"
+  },
+  {
+   "index": 31,
+   "problem_id": "Goedel-Pset-107344",
+   "verdict": "misaligned",
+   "error_type": "false_claim;encoding_bug",
+   "evidence": "正确解是最大整数 x=8（1/4+x/5<2）；Lean 断言的 1/4+23/5<2 为假，且 ℤ 中 1/4=0、23/5=4 更不满足",
+   "confidence": "high"
+  },
+  {
+   "index": 93,
+   "problem_id": "Goedel-Pset-1218196",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "high"
+  },
+  {
+   "index": 76,
+   "problem_id": "Goedel-Pset-1181241",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "high"
+  },
+  {
+   "index": 58,
+   "problem_id": "Goedel-Pset-1121766",
+   "verdict": "misaligned",
+   "error_type": "encoding_bug;false_claim",
+   "evidence": "无类型标注时 Lean 默认 ℕ：1/2=0 且 1-2=0，故 (1/2)^(1-2+1)=0^1=0≠1；a=2,b=1 时正确值为 1",
+   "confidence": "medium"
+  },
+  {
+   "index": 407,
+   "problem_id": "Goedel-Pset-314017",
+   "verdict": "misaligned",
+   "error_type": "false_claim",
+   "evidence": "n=1 时 √1+√2≈2.41<11，共有 29 个解（n=1..29），命题断言无解是错的",
+   "confidence": "high"
+  },
+  {
+   "index": 369,
+   "problem_id": "Goedel-Pset-247170",
+   "verdict": "misaligned",
+   "error_type": "wrong_answer;weak_claim",
+   "evidence": "正确答案是 P(B<45 | A>B)=1687.5/1800=15/16=0.9375；Lean 只断言常量等式 1012.5/1800=0.5625（=9/16），与所求概率不符",
+   "confidence": "high"
+  },
+  {
+   "index": 78,
+   "problem_id": "Goedel-Pset-1185347",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "按 ℤ/ℝ 解释表达式为 -1+16/(-8)*4=-9，正确；注意无类型标注时 Lean 默认 ℕ 会退化成 0=0",
+   "confidence": "low"
+  },
+  {
+   "index": 136,
+   "problem_id": "Goedel-Pset-1300988",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "high"
+  },
+  {
+   "index": 439,
+   "problem_id": "Goedel-Pset-376487",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "high"
+  },
+  {
+   "index": 675,
+   "problem_id": "Goedel-Pset-934467",
+   "verdict": "partial",
+   "error_type": "incomplete_answer",
+   "evidence": "题目要求给出有序解对（两组 x=(22±√430)/3），Lean 只断言存在两个不同解，未给出解值",
+   "confidence": "medium"
+  },
+  {
+   "index": 23,
+   "problem_id": "Goedel-Pset-1047347",
+   "verdict": "weak",
+   "error_type": "weak_claim;encoding_bug",
+   "evidence": "答案是 6 但结论 36-30=6 是与变量无关的常量恒真式；且 pens/pencils 在 ℕ 下取整（30/36=0=5/6），前提 h₁ 空转",
+   "confidence": "high"
+  },
+  {
+   "index": 488,
+   "problem_id": "Goedel-Pset-497798",
+   "verdict": "misaligned",
+   "error_type": "false_claim",
+   "evidence": "前提 x*102=4590 与 x*20=900 强制 x=45，结论 x=0.1961 与前提矛盾；该题收益率应为 900/4590≈19.6%（按面值 100 则 20%）",
+   "confidence": "high"
+  },
+  {
+   "index": 613,
+   "problem_id": "Goedel-Pset-807505",
+   "verdict": "weak",
+   "error_type": "vacuous;wrong_premise",
+   "evidence": "前提 h:∀x, f x > f 1 在 x=1 处自相矛盾（不可满足），命题空转；且题目的解集是 x>1，完全未被断言",
+   "confidence": "high"
+  },
+  {
+   "index": 516,
+   "problem_id": "Goedel-Pset-575348",
+   "verdict": "misaligned",
+   "error_type": "false_claim",
+   "evidence": "新页码为 62−x，要求 x≡62−x (mod 10) 即 x≡1 或 6 (mod 10)，1..61 中为 1,6,11,...,61 共 13 页，不是 12",
+   "confidence": "high"
+  },
+  {
+   "index": 663,
+   "problem_id": "Goedel-Pset-906343",
+   "verdict": "partial",
+   "error_type": "weak_claim;encoding_bug",
+   "evidence": "面积公式等于 area(n+1)（差一位）：area(7)=925、area(8)=1625，最小 n 应为 8；Lean 只给出单侧下界 n≥7，无最优性与存在性",
+   "confidence": "high"
+  },
+  {
+   "index": 344,
+   "problem_id": "Goedel-Pset-204036",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "high"
+  },
+  {
+   "index": 391,
+   "problem_id": "Goedel-Pset-286886",
+   "verdict": "misaligned",
+   "error_type": "false_claim",
+   "evidence": "化简后 f(A)=3+cos^2 A（A=0.3 时 3.9127），而 Lean 断言等于 sinA·cosA（0.2823）；题目值域 [3,4]，命题为假",
+   "confidence": "high"
+  },
+  {
+   "index": 400,
+   "problem_id": "Goedel-Pset-305462",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "n-3=6 得 n=9，内角和 180*(9-2)=1260 正确（按「最多 6 条」取 n=9 的常规解读）",
+   "confidence": "medium"
+  },
+  {
+   "index": 21,
+   "problem_id": "Goedel-Pset-104644",
+   "verdict": "misaligned",
+   "error_type": "encoding_bug;false_claim",
+   "evidence": "lcm(8,12,22,24)=264，应是 n−12 为 264 的倍数（最小 276），Lean 写成 n+12 得 252，符号反了",
+   "confidence": "medium"
+  },
+  {
+   "index": 634,
+   "problem_id": "Goedel-Pset-856258",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "与题面一致（x,y,z>0, xy+yz+zx=1），20 万组随机数值检验无反例",
+   "confidence": "high"
+  },
+  {
+   "index": 460,
+   "problem_id": "Goedel-Pset-421328",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "high"
+  },
+  {
+   "index": 44,
+   "problem_id": "Goedel-Pset-1087104",
+   "verdict": "misaligned",
+   "error_type": "encoding_bug;false_claim",
+   "evidence": "公式被写成 −(t^3/3+2t^2−5)，t=3 时 s 3=−22≠3；且题目要的是速度 v(3)=s'(3)=3，Lean 断言的是位置值",
+   "confidence": "high"
+  },
+  {
+   "index": 7,
+   "problem_id": "Goedel-Pset-1026346",
+   "verdict": "weak",
+   "error_type": "vacuous",
+   "evidence": "前提 m=120、p=120 与 m+l+p=180（l>0）矛盾，命题空转；答案 60° 虽对但并非由题设推出",
+   "confidence": "high"
+  },
+  {
+   "index": 253,
+   "problem_id": "Goedel-Pset-1566028",
+   "verdict": "misaligned",
+   "error_type": "false_claim",
+   "evidence": "命题对任意 n≤40! 断言 (40!/n^5).den=1；取 n=11 时 v_11(40!)=3<5，40!/11^5 非整数，命题为假；题目问的最大 m（n=14 时 m=5）也未被断言",
+   "confidence": "high"
+  },
+  {
+   "index": 604,
+   "problem_id": "Goedel-Pset-782333",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "前提 p²=u²+2v²（v≠0）对应 p²∈A，结论 p=a²+2b²（b≠0）正确（ℕ 限制不影响只含平方的表示）；p<3000 穷举无反例",
+   "confidence": "high"
+  },
+  {
+   "index": 630,
+   "problem_id": "Goedel-Pset-853817",
+   "verdict": "weak",
+   "error_type": "vacuous",
+   "evidence": "993487200 已能被 8 整除，需 10B+7≡0 (mod 8)，但 10B+7 恒为奇数（以 7 结尾的数为奇数不可能被 8 整除），任何数字 B 都不满足 → 前提不可满足，命题空转；B=3,6 也不对（237、267 均不被 8 整除）",
+   "confidence": "high"
+  },
+  {
+   "index": 286,
+   "problem_id": "Goedel-Pset-1654867",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "d(24^5)=96，除数之积 = n^(d/2) = 24^(5*48) = 24^240，且由素数指数比较知 n=24^5 是唯一解",
+   "confidence": "high"
+  },
+  {
+   "index": 575,
+   "problem_id": "Goedel-Pset-707337",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "high"
+  },
+  {
+   "index": 361,
+   "problem_id": "Goedel-Pset-221605",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "587 为素数且不整除 1729（1729=7·13·19），gcd=1 正确",
+   "confidence": "high"
+  },
+  {
+   "index": 69,
+   "problem_id": "Goedel-Pset-1156756",
+   "verdict": "weak",
+   "error_type": "circular",
+   "evidence": "结论 144∣n² 由前提 12∣n 直接得到（n=12k ⇒ n²=144k²），题目要的「由 w=12 反推 n² 的除数 144」的推理被当前提，属结论在前提",
+   "confidence": "medium"
+  },
+  {
+   "index": 256,
+   "problem_id": "Goedel-Pset-1580047",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "high"
+  },
+  {
+   "index": 140,
+   "problem_id": "Goedel-Pset-1312547",
+   "verdict": "misaligned",
+   "error_type": "false_claim",
+   "evidence": "四数和的虚部只给出 6+2d+f+2h=8 即 2d+f+2h=2，推不出 d+f+h=3/2（反例 d=0,f=2,h=0 满足前提而和为 2）",
+   "confidence": "high"
+  },
+  {
+   "index": 642,
+   "problem_id": "Goedel-Pset-870802",
+   "verdict": "misaligned",
+   "error_type": "false_claim;circular",
+   "evidence": "正确 M=2511（≤5000 且二进制 1 比 0 多），M mod 1000 = 511；Lean 直接假设 m=4733（错）并断言 733（错），且结论由前提循环得出",
+   "confidence": "high"
+  },
+  {
+   "index": 248,
+   "problem_id": "Goedel-Pset-1555742",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "high"
+  },
+  {
+   "index": 25,
+   "problem_id": "Goedel-Pset-1055401",
+   "verdict": "misaligned",
+   "error_type": "encoding_bug;false_claim",
+   "evidence": "无类型标注时按 ℕ：1000/3600=0，左边 45*0*30=0≠375，第一个合取项为假；按 ℚ 则为 12.5 m/s，桥长 375-140=235",
+   "confidence": "medium"
+  },
+  {
+   "index": 82,
+   "problem_id": "Goedel-Pset-1196384",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "10^2008−2008 为 2004 个 9 后接 7992，数位和 2004*9+27=18063 正确",
+   "confidence": "high"
+  },
+  {
+   "index": 232,
+   "problem_id": "Goedel-Pset-1504280",
+   "verdict": "misaligned",
+   "error_type": "encoding_bug;false_claim",
+   "evidence": "题中 lg 为常用对数；由条件得 log10 a=2、log10 b=1 即 a=100,b=10、a+b=110，而 Lean 的 log 是自然对数（或未定义），此时 a+b=e²+e≠110",
+   "confidence": "medium"
+  },
+  {
+   "index": 593,
+   "problem_id": "Goedel-Pset-762104",
+   "verdict": "misaligned",
+   "error_type": "encoding_bug;false_claim",
+   "evidence": "满足 lcm(n,100)=gcd(n,100)+300 的只有 n=400（和 400）；Lean 用 gcd=50、lcm=350 定义的集合为空（lcm 必须被 4 整除），和为 0≠350",
+   "confidence": "high"
+  },
+  {
+   "index": 390,
+   "problem_id": "Goedel-Pset-284985",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "high"
+  },
+  {
+   "index": 627,
+   "problem_id": "Goedel-Pset-846738",
+   "verdict": "weak",
+   "error_type": "encoding_bug;vacuous",
+   "evidence": "度制下和为 1/sin1°=57.2987（故 n=1 正确），但 Lean 用弧度且只求和 k=1..44 得 0.02938，而 |1/sin n| 或为 0 或 ≥1，等式无解 → 前提不可满足，命题空转",
+   "confidence": "medium"
+  },
+  {
+   "index": 145,
+   "problem_id": "Goedel-Pset-1330775",
+   "verdict": "misaligned",
+   "error_type": "false_claim",
+   "evidence": "d=12 的素数等差数列最长 5（5,17,29,41,53），答案 n=5；Lean 断言存在素数 a、k 使 a+12k=5（不可能），命题为假且未表达最大性",
+   "confidence": "high"
+  },
+  {
+   "index": 273,
+   "problem_id": "Goedel-Pset-1626543",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "high"
+  },
+  {
+   "index": 217,
+   "problem_id": "Goedel-Pset-1470941",
+   "verdict": "misaligned",
+   "error_type": "false_claim;encoding_bug",
+   "evidence": "前提 (m−1)(n−1)=2 与 m≤n 强制 m=2、n=3，与结论 m=1 矛盾，命题为假（正确结论是 tan 值为 1,2,3，由 m+n+k=mnk 定 k）",
+   "confidence": "high"
+  },
+  {
+   "index": 101,
+   "problem_id": "Goedel-Pset-1230906",
+   "verdict": "misaligned",
+   "error_type": "false_claim",
+   "evidence": "3/n = n/192 ⇒ n²=576 ⇒ n=24（正数），Lean 断言 n=6 为假",
+   "confidence": "high"
+  },
+  {
+   "index": 382,
+   "problem_id": "Goedel-Pset-27168",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "high"
+  },
+  {
+   "index": 487,
+   "problem_id": "Goedel-Pset-497779",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "high"
+  },
+  {
+   "index": 479,
+   "problem_id": "Goedel-Pset-466985",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "high"
+  },
+  {
+   "index": 274,
+   "problem_id": "Goedel-Pset-1628407",
+   "verdict": "misaligned",
+   "error_type": "false_claim",
+   "evidence": "由中线与内切圆相割条件解出 a:b:c=5:10:13，Lean 结论给 a=10k,b=5k,c=13k（a、b 互换）；且前提可满足（如 a=1,b=c=√(11/8)）而结论不成立",
+   "confidence": "medium"
+  },
+  {
+   "index": 314,
+   "problem_id": "Goedel-Pset-1701104",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "14! 起各项均被 100 整除，7!=5040，故末两位为 40，与 Lean 一致",
+   "confidence": "high"
+  },
+  {
+   "index": 288,
+   "problem_id": "Goedel-Pset-1656183",
+   "verdict": "partial",
+   "error_type": "incomplete_answer",
+   "evidence": "只形式化了不等式部分，题目还问「等号何时成立」（即 a=b=c），该小问未被断言",
+   "confidence": "medium"
+  },
+  {
+   "index": 164,
+   "problem_id": "Goedel-Pset-1361655",
+   "verdict": "misaligned",
+   "error_type": "false_claim;encoding_bug",
+   "evidence": "h₀ 令 bobby_ate=26，结论又断言 bobby_ate=43，26≠43 命题为假（初值与总数混用同一变量）",
+   "confidence": "high"
+  },
+  {
+   "index": 153,
+   "problem_id": "Goedel-Pset-1343417",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "high"
+  },
+  {
+   "index": 200,
+   "problem_id": "Goedel-Pset-143025",
+   "verdict": "misaligned",
+   "error_type": "encoding_bug;false_claim",
+   "evidence": "无唯一解需 k=9、d=40；Lean 第二式写成 16x+12y=30，与 12x+16y=d 联立行列式 -112≠0，只有唯一解 (0,2.5)，不存在两个不同解",
+   "confidence": "high"
+  },
+  {
+   "index": 549,
+   "problem_id": "Goedel-Pset-652495",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "7^k mod 10 周期为 4，1023≡3 (mod 4)，故 7^1023≡3，正确",
+   "confidence": "high"
+  },
+  {
+   "index": 612,
+   "problem_id": "Goedel-Pset-8071",
+   "verdict": "misaligned",
+   "error_type": "wrong_answer",
+   "evidence": "由正弦/余弦定理 YZ=50√2 且唯一，和为 50√2；Lean 断言 √(XY²+XZ²)=50√6（真恒等式但与 YZ 无关），答非所问",
+   "confidence": "high"
+  },
+  {
+   "index": 669,
+   "problem_id": "Goedel-Pset-917033",
+   "verdict": "misaligned",
+   "error_type": "false_claim;encoding_bug",
+   "evidence": "满足 A≠B、A∪B=X 的无序对数为 (3^n−1)/2，而 Lean 右边数的是非空子集个数 2^n−1；n=2 时 4≠3，命题为假",
+   "confidence": "high"
+  },
+  {
+   "index": 289,
+   "problem_id": "Goedel-Pset-1657131",
+   "verdict": "malformed",
+   "error_type": "encoding_bug",
+   "evidence": "b = {x | …} 是 Set 的 set-builder，不能赋给 Finset ℤ（类型不匹配），无法 elaboration；若改用 filter，B={-2,-3}、和为 -5 才对",
+   "confidence": "low"
+  },
+  {
+   "index": 68,
+   "problem_id": "Goedel-Pset-1156411",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "high"
+  },
+  {
+   "index": 648,
+   "problem_id": "Goedel-Pset-884575",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "5 的幂 mod 7 周期为 6，每周期和 21≡0，余下 k=0..3 为 1+5+4+6=16≡2，余数 2（选项 B）正确",
+   "confidence": "high"
+  },
+  {
+   "index": 375,
+   "problem_id": "Goedel-Pset-25792",
+   "verdict": "misaligned",
+   "error_type": "false_claim;encoding_bug",
+   "evidence": "比较系数得 A=−1/5、B=19/5，A+B=18/5；且函数等式在 x=4 处左为 0、右为 −4（除零），根本不存在这样的 A,B，−5/2 为假",
+   "confidence": "high"
+  },
+  {
+   "index": 503,
+   "problem_id": "Goedel-Pset-546099",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "high"
+  }
+ ]
+}

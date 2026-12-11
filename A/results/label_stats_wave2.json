@@ -1,0 +1,143 @@
+{
+ "n": 700,
+ "counts": {
+  "partial": 56,
+  "misaligned": 174,
+  "aligned": 356,
+  "weak": 92,
+  "malformed": 22
+ },
+ "aligned": 356,
+ "aligned_rate": 0.5086,
+ "error_type_counts": {
+  "false_claim": 155,
+  "encoding_bug": 109,
+  "vacuous": 63,
+  "weak_claim": 54,
+  "wrong_value": 36,
+  "unrelated": 11,
+  "circular": 11,
+  "wrong_answer": 9,
+  "unrelated_to_problem": 9,
+  "missing_existence": 7,
+  "tautology": 6,
+  "conclusion_mismatch": 6,
+  "answer_in_premise": 6,
+  "free_variable": 6,
+  "missing_answer": 5,
+  "conclusion_in_premise": 4,
+  "irrelevant_encoding": 4,
+  "trivially_true": 4,
+  "trivial": 3,
+  "extra_premise": 3,
+  "wrong_premise": 3,
+  "no_attainment": 3,
+  "nat_division": 3,
+  "conclusion_restates_premise": 2,
+  "irrelevant": 2,
+  "missing_hypotheses": 2,
+  "constant_only": 2,
+  "missing_conclusion": 2,
+  "missing_premise": 2,
+  "wrong_quantifier": 2,
+  "extra_hypothesis": 2,
+  "circular_premise": 2,
+  "condition_loss": 2,
+  "floor_division": 2,
+  "division_by_zero": 2,
+  "irrelevant_claim": 2,
+  "trivial_conclusion": 1,
+  "one_direction": 1,
+  "semantic_drift": 1,
+  "missing_optimality": 1,
+  "missing_hypothesis": 1,
+  "partial_solution": 1,
+  "no_geometry": 1,
+  "missing_upper_bound": 1,
+  "missing_minimality": 1,
+  "missing_step": 1,
+  "wrong_formula": 1,
+  "integer_division": 1,
+  "constant_check": 1,
+  "approximation": 1,
+  "wrong_statement": 1,
+  "ambiguous_model": 1,
+  "tautological": 1,
+  "wrong_scope": 1,
+  "vacuous_premise": 1,
+  "missing_converse": 1,
+  "missing_case": 1,
+  "one_solution_only": 1,
+  "missing_uniqueness": 1,
+  "restricted_premise": 1,
+  "verifies_given": 1,
+  "no_answer": 1,
+  "missing_solution": 1,
+  "false_premise": 1,
+  "only_constant_check": 1,
+  "premise_mismatch": 1,
+  "unused_hypothesis": 1
+ },
+ "calibration": {
+  "per_batch": {
+   "batch_01": {
+    "n_known": 5,
+    "exact_agreement": 1.0,
+    "binary_agreement": 1.0
+   },
+   "batch_02": {
+    "n_known": 5,
+    "exact_agreement": 1.0,
+    "binary_agreement": 1.0
+   },
+   "batch_03": {
+    "n_known": 5,
+    "exact_agreement": 0.6,
+    "binary_agreement": 0.8
+   },
+   "batch_04": {
+    "n_known": 5,
+    "exact_agreement": 0.8,
+    "binary_agreement": 0.8
+   },
+   "batch_05": {
+    "n_known": 5,
+    "exact_agreement": 1.0,
+    "binary_agreement": 1.0
+   },
+   "batch_06": {
+    "n_known": 5,
+    "exact_agreement": 1.0,
+    "binary_agreement": 1.0
+   },
+   "batch_07": {
+    "n_known": 5,
+    "exact_agreement": 0.6,
+    "binary_agreement": 0.6
+   },
+   "batch_08": {
+    "n_known": 5,
+    "exact_agreement": 0.8,
+    "binary_agreement": 1.0
+   },
+   "batch_09": {
+    "n_known": 5,
+    "exact_agreement": 0.6,
+    "binary_agreement": 0.6
+   },
+   "batch_10": {
+    "n_known": 5,
+    "exact_agreement": 1.0,
+    "binary_agreement": 1.0
+   }
+  },
+  "mean_exact_agreement": 0.84,
+  "mean_binary_agreement": 0.88,
+  "note": "5 human-accepted rows per batch, hidden from the labelers"
+ },
+ "ai_confidence": {
+  "medium": 131,
+  "high": 548,
+  "low": 21
+ }
+}

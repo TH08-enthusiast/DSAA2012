@@ -1,0 +1,426 @@
+{
+ "batch": 7,
+ "n": 70,
+ "rows": [
+  {
+   "index": 212,
+   "problem_id": "Goedel-Pset-1465246",
+   "informal_statement": " A train running at the speed of 100 km/hr crosses a pole in a certain amount of time. The length of the train is 250 meters. How many seconds does it take for the train to cross the pole? ",
+   "formal_statement_clean": "theorem lean_workbook_plus_4436  (t : ℝ)\n  (h₀ : 100 * 1000 / 3600 = t) :\n  t = 90 := by sorry"
+  },
+  {
+   "index": 553,
+   "problem_id": "Goedel-Pset-658681",
+   "informal_statement": "An ellipse in the xy-plane has its foci at (9,20) and (49,55) and is tangent to the x-axis. Find the length of the major axis.",
+   "formal_statement_clean": "theorem lean_workbook_plus_42936  (a : ℝ)\n  (h₀ : 0 < a)\n  (h₁ : 2 * a = Real.sqrt ((49 - 9)^2 + (-55 - 20)^2)) :\n  2 * a = 85 := by sorry"
+  },
+  {
+   "index": 208,
+   "problem_id": "Goedel-Pset-1451409",
+   "informal_statement": " Let complex numbers $z_{1}$ and $z_{2}$ satisfy $|z_{1}|=|z_{2}|=2$, ${z_1}+{z_2}=1+\\sqrt{3}i$. Find $|z_{1}-z_{2}|$. ",
+   "formal_statement_clean": "theorem lean_workbook_plus_43887 (z₁ z₂ : ℂ) (h₁ : ‖z₁‖ = 2 ∧ ‖z₂‖ = 2) (h₂ : z₁ + z₂ = 1 + Real.sqrt 3 * Complex.I) : ‖z₁ - z₂‖ = 2 * Real.sqrt 3 := by sorry"
+  },
+  {
+   "index": 59,
+   "problem_id": "Goedel-Pset-1123012",
+   "informal_statement": "For how many integers \\( n \\) is it true that \\( \\sqrt{n + 2} \\le \\sqrt{3n + 1} < \\sqrt{5n - 8} \\)?",
+   "formal_statement_clean": "theorem lean_workbook_plus_32175  (n : ℕ)\n  (h₀ : 1 ≤ n)\n  (h₁ : 0 < n + 2)\n  (h₂ : 0 < 3 * n + 1)\n  (h₃ : 0 < 5 * n - 8)\n  (h₄ : Real.sqrt (n + 2) ≤ Real.sqrt (3 * n + 1))\n  (h₅ : Real.sqrt (3 * n + 1) < Real.sqrt (5 * n - 8)) :\n  5 ≤ n ∧ n ≤ 7 := by sorry"
+  },
+  {
+   "index": 646,
+   "problem_id": "Goedel-Pset-87945",
+   "informal_statement": "Find the equation of the line that passes through point $A(-2,2)$ and forms a triangle with an area of $1$ with the two coordinate axes.",
+   "formal_statement_clean": "theorem lean_workbook_21235  (k : ℝ)\n  (h₀ : 0 < k)\n  (h₁ : 0 < -1 / k)\n  (h₂ : (k * (-2 / k - 2) + 2) * (2 * k + 2) / 2 = 1) :\n  k = 1 / 2 ∨ k = 2 := by sorry"
+  },
+  {
+   "index": 322,
+   "problem_id": "Goedel-Pset-1719404",
+   "informal_statement": "In the sequence $\\{a_n\\}$, it is known that $a_1=2$, $a_2=3$, and for $n\\geq2$, $a_{n+1}$ is the units digit of $a_n \\cdot a_{n-1}$. Find the value of $a_{2010}$.",
+   "formal_statement_clean": "theorem lean_workbook_plus_18215  (a : ℕ → ℕ)\n  (h₀ : a 1 = 2)\n  (h₁ : a 2 = 3)\n  (h₂ : ∀ n ≥ 2, a (n + 1) = (a n * a (n - 1)) % 10) :\n  a 2010 = 4 := by sorry"
+  },
+  {
+   "index": 159,
+   "problem_id": "Goedel-Pset-1350607",
+   "informal_statement": "The coefficient of $x$ in the expansion of $(x+1)(x-2)^n$ is $-128$. Find $n$.",
+   "formal_statement_clean": "theorem lean_workbook_plus_62501 (n : ℕ) : (n = 6) ↔ (-2 : ℤ)^n + (-2 : ℤ)^(n-1) * n = -128 := by sorry"
+  },
+  {
+   "index": 587,
+   "problem_id": "Goedel-Pset-735823",
+   "informal_statement": "Given the function $f(x)=x^{2}+x$, find the range of $x$ that satisfies the inequality $f(x-2)+f(x) < 0$.",
+   "formal_statement_clean": "theorem no_solutions_quadratic_inequality :\n  ∀ x : ℝ, (x - 2)^2 + (x - 2) + x^2 + x ≥ 0 := by sorry"
+  },
+  {
+   "index": 281,
+   "problem_id": "Goedel-Pset-164520",
+   "informal_statement": "As shown in the figure, the side length of square $ABCD$ is 3. Point $E$ is the midpoint of $DC$, and $AE$ intersects $BD$ at $F$. Find the value of $\\overrightarrow{FD} \\cdot \\overrightarrow{DE}$.",
+   "formal_statement_clean": "theorem square_intersection_dot_product\n    (A B C D E F : ℝ × ℝ)\n    (h_square : A = (0, 3) ∧ B = (3, 3) ∧ C = (3, 0) ∧ D = (0, 0))\n    (h_E : E = (3/2, 0))\n    (h_F : F = (1, 1))\n    (h_F_on_AE : ∃ t : ℝ, F = (1 - t) • A + t • E)\n    (h_F_on_BD : ∃ t : ℝ, F = (1 - t) • B + t • D)\n    : (F.1 - D.1) * (E.1 - D.1) + (F.2 - D.2) * (E.2 - D.2) = -3/2 := by sorry"
+  },
+  {
+   "index": 519,
+   "problem_id": "Goedel-Pset-580301",
+   "informal_statement": "What is the molecular weight of 10 moles of Iron oxide",
+   "formal_statement_clean": "theorem lean_workbook_plus_28798 :\n  (10 : ℝ) * (2 * 55.845 + 3 * 15.999) = 1596.87 := by sorry"
+  },
+  {
+   "index": 238,
+   "problem_id": "Goedel-Pset-1520136",
+   "informal_statement": "The solution set of the inequality $|x+1|-|x-4|>3$ is.",
+   "formal_statement_clean": "theorem lean_workbook_49452  (S : Set ℝ)\n  (h₀ : ∀ (x : ℝ), x ∈ S ↔ 3 < x) :\n  S = {x | 3 < x} := by sorry"
+  },
+  {
+   "index": 40,
+   "problem_id": "Goedel-Pset-1083763",
+   "informal_statement": "If $f(x) = 3-\\sqrt{x}$ and $g(x) = 6x + 3x^2$, what is $f(g(-3))$?",
+   "formal_statement_clean": "theorem lean_workbook_plus_58366  (f g : ℝ → ℝ)\n  (h₀ : ∀ x, f x = 3 - Real.sqrt x)\n  (h₁ : ∀ x, g x = 6 * x + 3 * x^2) :\n  f (g (-3)) = 0 := by sorry"
+  },
+  {
+   "index": 482,
+   "problem_id": "Goedel-Pset-485033",
+   "informal_statement": "a) Prove that if \\( x_{n} \\rightarrow a \\) as \\( n \\rightarrow \\infty \\), then any interval centered at point \\( a \\) is a trap for the sequence \\( \\{ x_{n} \\} \\).\n\nb) Is the converse statement true?",
+   "formal_statement_clean": "theorem lean_workbook_plus_61501 (a : ℝ) (x : ℕ → ℝ) (hx: ∀ n, x n < x (n+1)) (h : ∀ ε > 0, ∃ k : ℕ, ∀ n > k, |x n - a| < ε) : ∀ ε > 0, ∃ k : ℕ, ∀ n > k, x n ∈ Set.Icc (a - ε) (a + ε) := by sorry"
+  },
+  {
+   "index": 524,
+   "problem_id": "Goedel-Pset-588168",
+   "informal_statement": "Roadster's Paving Company used 10 tons of cement to pave Lexi's street and 5.1 tons of cement to pave Tess's street. How much cement did Roadster's Paving Company use in all?",
+   "formal_statement_clean": "theorem cement_total_calculation (lexi_cement : ℝ) (tess_cement : ℝ)\n    (h1 : lexi_cement = 10)\n    (h2 : tess_cement = 5.1) :\n    lexi_cement + tess_cement = 15.1 := by sorry"
+  },
+  {
+   "index": 667,
+   "problem_id": "Goedel-Pset-911464",
+   "informal_statement": "The number 4 has the property that when it is divided by \\( q^{2} \\), the remainder is less than \\( \\frac{q^{q^{2}}}{2} \\), for any \\( q \\). List all numbers that have this property.",
+   "formal_statement_clean": "theorem special_remainder_property (n : ℕ) (hn : n = 1 ∨ n = 4) :\n  ∀ q : ℕ, q ≥ 1 → n % (q^2) < q^(q^2)/2 := by sorry"
+  },
+  {
+   "index": 116,
+   "problem_id": "Goedel-Pset-1262258",
+   "informal_statement": "Factor $72x^3 - 252x^7$.",
+   "formal_statement_clean": "theorem lean_workbook_plus_44958 (x : ℝ) : 72 * x^3 - 252 * x^7 = 36 * x^3 * (2 - 7 * x^4) := by sorry"
+  },
+  {
+   "index": 279,
+   "problem_id": "Goedel-Pset-1640540",
+   "informal_statement": "Solve for $x$: $\\frac{x+10}{x-4} = \\frac{x-3}{x+6}$",
+   "formal_statement_clean": "theorem equation_solution :\n  let x : ℚ := -48/23\n  let lhs := (x + 10)/(x - 4)\n  let rhs := (x - 3)/(x + 6)\n  lhs = rhs := by sorry"
+  },
+  {
+   "index": 427,
+   "problem_id": "Goedel-Pset-348829",
+   "informal_statement": "The coefficient of the $x^2$ term in the expansion of $\\left(1- \\frac{1}{x}\\right)(1+x)^4$ is ______.",
+   "formal_statement_clean": "theorem lean_workbook_plus_28914 (f : ℕ → ℕ) : (Nat.choose 4 2 - Nat.choose 4 3) = 2 := by sorry"
+  },
+  {
+   "index": 644,
+   "problem_id": "Goedel-Pset-877875",
+   "informal_statement": "Evaluate $\\log_9 3$.",
+   "formal_statement_clean": "theorem log_nine_three : log 9 3 = 1/2 := by sorry"
+  },
+  {
+   "index": 26,
+   "problem_id": "Goedel-Pset-1064985",
+   "informal_statement": "Given the sequence $\\{a\\_n\\}$, if $a\\_{n+1}(a\\_n+1)=a\\_n$ and $a\\_1=1$, find the value of $a\\_6$.",
+   "formal_statement_clean": "theorem sequence_value (a : ℕ → ℚ)\n    (h_rec : ∀ n : ℕ, n ≥ 1 → a (n + 1) * (a n + 1) = a n)\n    (h_init : a 1 = 1) :\n    a 6 = 1/6 := by sorry"
+  },
+  {
+   "index": 33,
+   "problem_id": "Goedel-Pset-1074772",
+   "informal_statement": "Given that events $A$ and $B$ are independent, if $P(A)=0.5$ and $P(B)=0.4$, then $P(A∩\\overline{B})=\\_\\_\\_\\_\\_\\_$.",
+   "formal_statement_clean": "theorem lean_workbook_plus_37015  (a b : ℝ)\n  (h₀ : 0 ≤ a ∧ 0 ≤ b)\n  (h₁ : a + b = 1)\n  (h₂ : 0.5 = a)\n  (h₃ : 0.4 = b) :\n  0.3 = a * (1 - b) := by sorry"
+  },
+  {
+   "index": 624,
+   "problem_id": "Goedel-Pset-843066",
+   "informal_statement": "in a box of 7 pencils , a total of 2 are defective . if a customer buys 3 pencils selected at random from the box , what is the probability that neither pencils will be defective ?",
+   "formal_statement_clean": "theorem defective_pencils_probability :\n  let total_pencils : ℕ := 7\n  let defective_pencils : ℕ := 2\n  let selection_size : ℕ := 3\n  let non_defective_pencils : ℕ := total_pencils - defective_pencils\n  (choose non_defective_pencils selection_size : ℚ) /\n  (choose total_pencils selection_size) = 2/7 := by sorry"
+  },
+  {
+   "index": 292,
+   "problem_id": "Goedel-Pset-1663391",
+   "informal_statement": "It costs 4 cents to copy 2 pages. How many pages can you copy for $\\$30$?",
+   "formal_statement_clean": "theorem lean_workbook_plus_30107 :\n  3000 * (2 / 4) = 1500 := by sorry"
+  },
+  {
+   "index": 224,
+   "problem_id": "Goedel-Pset-1488178",
+   "informal_statement": "Prove that if a circular sequence without repetitions $\\Phi_{m}$ contains zero and consists of an odd number of elements, then the number of its elements is three.",
+   "formal_statement_clean": "theorem lean_workbook_28589  (m : ℕ)\n  (h₀ : 0 < m)\n  (h₁ : Odd m)\n  (h₂ : ∃ x y, x ∈ Finset.range m ∧ y ∈ Finset.range m ∧ x ≠ y ∧ (x + 1) % m = y ∧ (y + 1) % m = x) :\n  m = 3 := by sorry"
+  },
+  {
+   "index": 683,
+   "problem_id": "Goedel-Pset-956972",
+   "informal_statement": "The sum of two numbers is $18$ and their difference is $24$. What are the numbers?",
+   "formal_statement_clean": "theorem numbers_from_sum_and_diff\n    (x y : ℝ)\n    (sum_eq : x + y = 18)\n    (diff_eq : x - y = 24)\n    : x = 21 ∧ y = -3 := by sorry"
+  },
+  {
+   "index": 107,
+   "problem_id": "Goedel-Pset-1246483",
+   "informal_statement": "What is the distance, in units, between the points $(2, -3)$ and $(9, 6)$?",
+   "formal_statement_clean": "theorem distance_specific_points :\n    Real.sqrt ((9 - 2)^2 + (6 - (-3))^2) = Real.sqrt 130 := by sorry"
+  },
+  {
+   "index": 628,
+   "problem_id": "Goedel-Pset-852204",
+   "informal_statement": "Rewrite the expression \\(9j^2 - 12j + 27\\) in the form \\(c(j + p)^2 + q\\), where \\(c\\), \\(p\\), and \\(q\\) are constants. What is \\(\\frac{q}{p}\\)?",
+   "formal_statement_clean": "theorem quadratic_completion (j : ℝ) :\n  let expr := 9 * j^2 - 12 * j + 27\n  let c := 9\n  let p := -2/3\n  let q := 23\n  let completed_square := c * (j + p)^2 + q\n  (expr = completed_square) ∧ (q/p = -69/2) := by sorry"
+  },
+  {
+   "index": 65,
+   "problem_id": "Goedel-Pset-1145253",
+   "informal_statement": " Prove that the sum of the squares of five consecutive integers  cannot be a perfect square. ",
+   "formal_statement_clean": "theorem lean_workbook_plus_23656 (n : ℤ) : ¬ (∃ k : ℤ, k^2 = n^2 + (n+1)^2 + (n+2)^2 + (n+3)^2 + (n+4)^2) := by sorry"
+  },
+  {
+   "index": 466,
+   "problem_id": "Goedel-Pset-443096",
+   "informal_statement": "The equation of the line that passes through point A ($\\sqrt{3}, 1$) and has an inclination angle of 60° is \\_\\_\\_\\_\\_\\_.",
+   "formal_statement_clean": "theorem line_equation_through_point_with_slope :\n  let point : ℝ × ℝ := (Real.sqrt 3, 1)\n  let slope : ℝ := Real.sqrt 3\n  let line_eq (x y : ℝ) := Real.sqrt 3 * x - y - 2\n  ∀ x y : ℝ, (y - point.2 = slope * (x - point.1)) ↔ line_eq x y = 0 := by sorry"
+  },
+  {
+   "index": 158,
+   "problem_id": "Goedel-Pset-1350329",
+   "informal_statement": "Mrs. Hilt had some marbles. She lost 15 of them and now has 23 marbles left. How many marbles did she have initially?",
+   "formal_statement_clean": "theorem marbles_problem (remaining : ℕ) (lost : ℕ)\n    (h1 : remaining = 23)\n    (h2 : lost = 15) :\n    remaining + lost = 38 := by sorry"
+  },
+  {
+   "index": 290,
+   "problem_id": "Goedel-Pset-165766",
+   "informal_statement": "Construct a triangle given a side \\( a \\), the altitude from vertex \\( A \\) denoted as \\( m \\), and the median from vertex \\( C \\) denoted as \\( k \\).",
+   "formal_statement_clean": "theorem lean_workbook_plus_62431 (a b c : ℝ) (hx: a > 0 ∧ b > 0 ∧ c > 0) (hab : a + b > c) (hbc : b + c > a) (hca : a + c > b) : a^2 + b^2 + c^2 >= 2 * (a * b + b * c + c * a) := by sorry"
+  },
+  {
+   "index": 383,
+   "problem_id": "Goedel-Pset-27260",
+   "informal_statement": "What is the molecular weight of Ammonium iodide?",
+   "formal_statement_clean": "theorem lean_workbook_plus_27048 : 14.01 + 4 * 1.01 + 126.90 = 144.95 := by sorry"
+  },
+  {
+   "index": 451,
+   "problem_id": "Goedel-Pset-399196",
+   "informal_statement": "Use 240 cm of wire to make a rectangular frame. The ratio of the length, width, and height is 3:2:1. What are the length, width, and height of this rectangle?",
+   "formal_statement_clean": "theorem rectangular_frame_dimensions\n  (total_wire : ℝ)\n  (h_total : total_wire = 240)\n  (h_pos : total_wire > 0) :\n  let perimeter := total_wire / 4\n  let ratio_sum := 3 + 2 + 1\n  let length := perimeter * (3 / ratio_sum)\n  let width := perimeter * (2 / ratio_sum)\n  let height := perimeter * (1 / ratio_sum)\n  length = 30 ∧ width = 20 ∧ height = 10 := by sorry"
+  },
+  {
+   "index": 363,
+   "problem_id": "Goedel-Pset-227527",
+   "informal_statement": "Calculate the area of the following hexagon, which is created by connecting the points on a coordinate grid: (0,0), (2,4), (6,4), (8,0), (6,-4), and (2,-4). Assume each grid unit is a square unit.",
+   "formal_statement_clean": "theorem lean_workbook_50379  (a b c d e f : ℝ)\n  (h₀ : a = 0 ∧ b = 0)\n  (h₁ : c = 2 ∧ d = 4)\n  (h₂ : e = 6 ∧ f = 4)\n  (h₃ : g = 8 ∧ h = 0)\n  (h₄ : i = 6 ∧ j = -4)\n  (h₅ : k = 2 ∧ l = -4)\n  (h₆ : m = 0 ∧ n = 0) :\n  (c + e) * (d + f) / 2 + (i + k) * (j + l) / 2 = 32 := by sorry"
+  },
+  {
+   "index": 155,
+   "problem_id": "Goedel-Pset-1348476",
+   "informal_statement": "Find the value of y from (12) ^ 1 x 6 ^ 4 ÷ some number = y, given that the answer is 36. What is the number?",
+   "formal_statement_clean": "theorem division_problem (n : ℕ) (h : (12 * 6^4) / n = 36) : n = 432 := by sorry"
+  },
+  {
+   "index": 485,
+   "problem_id": "Goedel-Pset-4970",
+   "informal_statement": "Find the least positive integer divisible by each of the integers between 5 through a certain number (including that number). The answer is 2520. What is the ending number in the range?",
+   "formal_statement_clean": "theorem lean_workbook_plus_70782  (n : ℕ)\n  (h₀ : 0 < n)\n  (h₁ : 2520 % n = 0)\n  (h₂ : ∀ m, 5 ≤ m ∧ m < n → 2520 % m = 0) :\n  n = 10 := by sorry"
+  },
+  {
+   "index": 517,
+   "problem_id": "Goedel-Pset-577495",
+   "informal_statement": "Given an angle AOB. Using a right angle, construct:\n\na) an angle twice the size of angle AOB;\n\nb) an angle half the size of angle AOB.",
+   "formal_statement_clean": "theorem lean_workbook_plus_62982 (A B O C : ℝ) (hA : A ≠ 0) (hB : B ≠ 0) (hO : O ≠ 0) (hC : C ≠ 0) (hAB : A + B ≠ 0) (hAUB : A + C ≠ 0) (hOUB : O + B ≠ 0) (hOC : O + C ≠ 0) : ∃ a b c d : ℝ, a ≠ 0 ∧ b ≠ 0 ∧ c ≠ 0 ∧ d ≠ 0 ∧ a + b ≠ 0 ∧ a + c ≠ 0 ∧ d + b ≠ 0 ∧ d + c ≠ 0 ∧ a + d ≠ 0 ∧ b + c ≠ 0 ∧ a + b + c + d ≠ 0 ∧ A = a + b + c + d ∧ B = b + d ∧ O = c + d ∧ C = a + b := by sorry"
+  },
+  {
+   "index": 513,
+   "problem_id": "Goedel-Pset-56693",
+   "informal_statement": " If the seven-digit number \\( 742m834 \\) is divisible by \\( 11 \\), what is \\( m \\)? ",
+   "formal_statement_clean": "theorem lean_workbook_49515  (m : ℕ)\n  (h₀ : 0 < m)\n  (h₁ : m ≤ 9)\n  (h₂ : 11 ∣ (742 * 10^4 + m * 10^3 + 834)) :\n  m = 3 := by sorry"
+  },
+  {
+   "index": 437,
+   "problem_id": "Goedel-Pset-368952",
+   "informal_statement": "Find $4 \\cdot 6 \\cdot 8 + 18 \\div 3^2.$",
+   "formal_statement_clean": "theorem lean_workbook_plus_55908 :\n  4 * 6 * 8 + 18 / 3^2 = 194 := by sorry"
+  },
+  {
+   "index": 397,
+   "problem_id": "Goedel-Pset-299318",
+   "informal_statement": "Let $g(x) = \\displaystyle \\frac{1}{cx+d}$ where $c$ and $d$ are nonzero constants. Find all solutions to $g^{-1}(x) = 2$. Express your answer in terms of $c$ and/or $d$.",
+   "formal_statement_clean": "theorem lean_workbook_46558 (c d x : ℝ) (hc : c ≠ 0) (hd : d ≠ 0) : (x = (1 - 2 * d) / (2 * c) ↔ 1 / (c * x + d) = 2) := by sorry"
+  },
+  {
+   "index": 381,
+   "problem_id": "Goedel-Pset-268392",
+   "informal_statement": "Carrie's mom gave her $91 to go shopping. She bought a sweater for $24, a T-shirt, and a pair of shoes for $11. Carrie is left with $50. How much did the T-shirt cost?",
+   "formal_statement_clean": "theorem shopping_cost_proof\n    (initial_money : ℚ)\n    (sweater_cost : ℚ)\n    (shoes_cost : ℚ)\n    (remaining_money : ℚ)\n    (h1 : initial_money = 91)\n    (h2 : sweater_cost = 24)\n    (h3 : shoes_cost = 11)\n    (h4 : remaining_money = 50) :\n    let tshirt_cost := initial_money - remaining_money - sweater_cost - shoes_cost\n    tshirt_cost = 6 := by sorry"
+  },
+  {
+   "index": 333,
+   "problem_id": "Goedel-Pset-183139",
+   "informal_statement": "Let \\( a \\) and \\( b \\) be positive numbers, and \\( a \\neq 1 \\), \\( b \\neq 1 \\). Prove that:\n$$\n\\frac{a^{5}-1}{a^{4}-1} \\cdot \\frac{b^{5}-1}{b^{4}-1} > \\frac{25}{64}(a+1)(b+1).\n$$",
+   "formal_statement_clean": "theorem inequality_proof {a b : ℝ} (ha_pos : a > 0) (hb_pos : b > 0)\n    (ha_neq : a ≠ 1) (hb_neq : b ≠ 1) :\n    (a^5 - 1)/(a^4 - 1) * (b^5 - 1)/(b^4 - 1) > 25/64 * (a + 1) * (b + 1) := by sorry"
+  },
+  {
+   "index": 505,
+   "problem_id": "Goedel-Pset-547756",
+   "informal_statement": " Let $A,B \\in \\mathbb{R}^{n\\times n}$ such that $AB+B+A=0$. Prove that $AB=BA$. ",
+   "formal_statement_clean": "theorem lean_workbook_plus_82246 (n : ℕ) (A B : Matrix (Fin n) (Fin n) ℝ) (h : A * B + B + A = 0) : A * B = B * A := by sorry"
+  },
+  {
+   "index": 330,
+   "problem_id": "Goedel-Pset-182909",
+   "informal_statement": "Select 3 TVs from 4 type A and 5 type B televisions, ensuring that there is at least one of each type among the TVs selected. How many different combinations are there?",
+   "formal_statement_clean": "theorem lean_workbook_49539 :\n  (Nat.choose 4 1 * Nat.choose 5 2) + (Nat.choose 4 2 * Nat.choose 5 1) = 70 := by sorry"
+  },
+  {
+   "index": 53,
+   "problem_id": "Goedel-Pset-1104702",
+   "informal_statement": "Calculate the value of $8^5 \\cdot 3^5 \\cdot 8^3 \\cdot 3^7=$\nA) $8^8 \\cdot 3^{12}$\nB) $24^8$\nC) $24^{12}$\nD) $24^{20}$\nE) $96^{12}$",
+   "formal_statement_clean": "theorem power_calculation : 8^5 * 3^5 * 8^3 * 3^7 = 8^8 * 3^12 := by sorry"
+  },
+  {
+   "index": 138,
+   "problem_id": "Goedel-Pset-1310559",
+   "informal_statement": "Let A={x|x^2+x+a≤0}, B={x|x^2-x+2ax-1<0}, and C={x|a≤x≤4a-9}, and at least one of the sets A, B, C is non-empty. Find the range of values for a.",
+   "formal_statement_clean": "theorem lean_workbook_56896  (a : ℝ)\n  (h₀ : 0 < a)\n  (h₁ : ∃ x, x^2 + x + a ≤ 0)\n  (h₂ : ∃ x, x^2 - x + (2 * a - 1) * x - 1 < 0)\n  (h₃ : ∃ x, a ≤ x ∧ x ≤ 4 * a - 9) :\n  5 / 8 ≤ a ∧ a < 3 := by sorry"
+  },
+  {
+   "index": 603,
+   "problem_id": "Goedel-Pset-779842",
+   "informal_statement": "A burger at Joe's Diner weighs 180 grams, of which 45 grams are filler. What percent of the burger is not filler?",
+   "formal_statement_clean": "theorem burger_filler_percentage\n    (total_weight : ℝ) (filler_weight : ℝ)\n    (h1 : total_weight = 180)\n    (h2 : filler_weight = 45)\n    : (total_weight - filler_weight) / total_weight * 100 = 75 := by sorry"
+  },
+  {
+   "index": 181,
+   "problem_id": "Goedel-Pset-1398861",
+   "informal_statement": "A quadrilateral inscribed in a circle of radius 17 has diagonals that are mutually perpendicular and are at distances of 8 and 9 from the center of the circle. Find the sides of the quadrilateral.",
+   "formal_statement_clean": "theorem inscribed_quad_sides\n    (R : ℝ) (OK OP : ℝ)\n    (h_R : R = 17)\n    (h_OK : OK = 8)\n    (h_OP : OP = 9) :\n    ∃ (side₁ side₂ : ℝ),\n    side₁ = 4 * (2 * Real.sqrt 13 + 1) ∧\n    side₂ = 4 * (8 + 2 * Real.sqrt 13) := by sorry"
+  },
+  {
+   "index": 193,
+   "problem_id": "Goedel-Pset-1417783",
+   "informal_statement": "a 270 m long train running at the speed of 120 kmph crosses another train running in opposite direction at the speed of 80 kmph in 9 second . what is the length of the other train ?",
+   "formal_statement_clean": "theorem lean_workbook_plus_8252  (l : ℝ)\n  (h₀ : 0 < l)\n  (h₁ : (270 + l) = (120 * 1000 / 3600 + 80 * 1000 / 3600) * 9) :\n  l = 229.95 := by sorry"
+  },
+  {
+   "index": 179,
+   "problem_id": "Goedel-Pset-1393695",
+   "informal_statement": "A basketball player made the following number of free throws in 9 successive games: 6, 18, 15, 14, 19, 12, 19, 15, and 20. What is the median number of successful free throws?",
+   "formal_statement_clean": "theorem basketball_median :\n  let sequence := [6, 18, 15, 14, 19, 12, 19, 15, 20]\n  let sorted_seq := [6, 12, 14, 15, 15, 18, 19, 19, 20]\n  15 = (sorted_seq[4]) := by sorry"
+  },
+  {
+   "index": 64,
+   "problem_id": "Goedel-Pset-1145246",
+   "informal_statement": "Given the sequence $\\{a_n\\}$ with the general term formula $a_n = \\frac{3n-2}{2^{n-1}}$, where $n \\in \\mathbb{N}^*$, find the value of $a_6$.",
+   "formal_statement_clean": "theorem sequence_a6_equals_half :\n  (3 * 6 - 2) / 2^5 = 1/2 := by sorry"
+  },
+  {
+   "index": 67,
+   "problem_id": "Goedel-Pset-1152955",
+   "informal_statement": "The LCM of three numbers is 180. The numbers are in the ratio 2 : 3 : 5. Find the sum of all three numbers.",
+   "formal_statement_clean": "theorem lcm_sum_ratio_problem {a b c : ℕ}\n  (h_ratio1 : 3 * a = 2 * b)\n  (h_ratio2 : 5 * b = 3 * c)\n  (h_lcm : Nat.lcm (Nat.lcm a b) c = 180)\n  : a + b + c = 60 := by sorry"
+  },
+  {
+   "index": 187,
+   "problem_id": "Goedel-Pset-141233",
+   "informal_statement": " A number increased by 40% gives 700. What is the original number? ",
+   "formal_statement_clean": "theorem lean_workbook_13433  (x : ℝ)\n  (h₀ : x * 1.4 = 700) :\n  x = 500 := by sorry"
+  },
+  {
+   "index": 205,
+   "problem_id": "Goedel-Pset-1443121",
+   "informal_statement": "Determine the number of distinct pairs of integers $(x, y)$ such that $0 < x < y$ and $\\sqrt{1156} = \\sqrt{x} + \\sqrt{y}$.\nA) 10\nB) 14\nC) 16\nD) 17\nE) 20",
+   "formal_statement_clean": "theorem lean_workbook_plus_10377  (S : Finset ℕ)\n  (h₀ : ∀ (x : ℕ), x ∈ S ↔ 0 < x ∧ ∃ (a : ℕ), a^2 = x ∧ ∃ (b : ℕ), b^2 = 1156 - x ∧ a + b = 34) :\n  S.card = 16 := by sorry"
+  },
+  {
+   "index": 562,
+   "problem_id": "Goedel-Pset-684201",
+   "informal_statement": "What is the 25th digit after the decimal point of the sum of the decimal equivalents for the fractions $\\frac{1}{8}$ and $\\frac{1}{11}$?",
+   "formal_statement_clean": "theorem decimal_sum_25th_digit :\n  let seq : ℕ → ℕ := fun n =>\n    match n % 7 with\n    | 0 => 1\n    | 1 => 2\n    | 2 => 5\n    | 3 => 0\n    | 4 => 9\n    | 5 => 0\n    | _ => 9\n  let sum_25th := seq 25\n  sum_25th = 0 := by sorry"
+  },
+  {
+   "index": 413,
+   "problem_id": "Goedel-Pset-32473",
+   "informal_statement": " In Kaya's teacher's desk, there are 10 pink highlighters, 15 yellow highlighters, and 8 blue highlighters. How many highlighters are there in all? ",
+   "formal_statement_clean": "theorem lean_workbook_29317  (p y b : ℕ)\n  (h₀ : p = 10)\n  (h₁ : y = 15)\n  (h₂ : b = 8) :\n  p + y + b = 33 := by sorry"
+  },
+  {
+   "index": 529,
+   "problem_id": "Goedel-Pset-596284",
+   "informal_statement": "Thirteen percent of what number is eighty-five?",
+   "formal_statement_clean": "theorem thirteen_percent_equation :\n  ∃ x : ℝ, (x * (13/100) = 85) ∧ |x - 654| < 1 := by sorry"
+  },
+  {
+   "index": 132,
+   "problem_id": "Goedel-Pset-1287903",
+   "informal_statement": "Charlotte lives some miles away from his school. His one way journey takes 6 hours and his average speed is 10 miles per hour. How far does he live from his school?",
+   "formal_statement_clean": "theorem journey_distance\n  (speed : ℝ) (time : ℝ)\n  (h_speed : speed = 10)\n  (h_time : time = 6) :\n  speed * time = 60 := by sorry"
+  },
+  {
+   "index": 94,
+   "problem_id": "Goedel-Pset-1218748",
+   "informal_statement": "a car drives 40 miles on local roads at 20 mph , and 180 miles on the highway at 60 mph , what is the average speed of the entire trip ?",
+   "formal_statement_clean": "theorem car_average_speed\n    (d₁ : ℝ := 40)\n    (d₂ : ℝ := 180)\n    (v₁ : ℝ := 20)\n    (v₂ : ℝ := 60)\n    (h₁ : v₁ > 0)\n    (h₂ : v₂ > 0)\n    : (d₁ + d₂)/(d₁/v₁ + d₂/v₂) = 44 := by sorry"
+  },
+  {
+   "index": 357,
+   "problem_id": "Goedel-Pset-219656",
+   "informal_statement": "A regular octagon is directly inscribed in a circle, and this circle is inscribed in a square whose perimeter is 144 centimeters. Calculate the area of the octagon.",
+   "formal_statement_clean": "theorem lean_workbook_1249  (a : ℝ)\n  (h₀ : 0 < a)\n  (h₁ : 8 * a = 144) :\n  (8 : ℝ) * a^2 * Real.sin (22.5 * Real.pi / 180) * Real.cos (22.5 * Real.pi / 180) = 324 * Real.sqrt 2 := by sorry"
+  },
+  {
+   "index": 13,
+   "problem_id": "Goedel-Pset-103535",
+   "informal_statement": "Lewis earns $2 every week during the harvest. He earned a total of $178. How many weeks did the harvest last?",
+   "formal_statement_clean": "theorem lean_workbook_plus_42747 (total_earned : ℕ) (weekly_earned : ℕ) (h₁ : total_earned = 178) (h₂ : weekly_earned = 2) : total_earned / weekly_earned = 89 := by sorry"
+  },
+  {
+   "index": 540,
+   "problem_id": "Goedel-Pset-630816",
+   "informal_statement": "The length of a room is 5.5 m and width is some meters. The cost of paving the floor by slabs at the rate of $300 per sq. metre is $6187.5. What is the width of the room?",
+   "formal_statement_clean": "theorem lean_workbook_plus_15219 (length width area : ℝ) (h₁ : area = 6187.5 / 300) (h₂ : area = length * width) (h₃ : length = 5.5) : width = 3.75 := by sorry"
+  },
+  {
+   "index": 497,
+   "problem_id": "Goedel-Pset-512653",
+   "informal_statement": "Find the common projection $\\mathbf{p}$, when the vectors $\\begin{pmatrix} 4 \\\\ 2 \\end{pmatrix}$ and $\\begin{pmatrix} 1 \\\\ 5 \\end{pmatrix}$ are both projected onto the same vector $\\mathbf{v}$.",
+   "formal_statement_clean": "theorem projection_point_exists :\n  ∃ (v : ℝ × ℝ), v ≠ (0, 0) ∧\n  let p := ((4 * v.1 + 2 * v.2)/(v.1^2 + v.2^2)) • v\n  let p1 := ((1 * v.1 + 5 * v.2)/(v.1^2 + v.2^2)) • v\n  p = p1 ∧ p = (3, 3) := by sorry"
+  },
+  {
+   "index": 19,
+   "problem_id": "Goedel-Pset-1044599",
+   "informal_statement": "Tony had $20. Tony paid $8 for a ticket to a baseball game. At the game, Tony bought a hot dog for $3. Tony had _____ money then .",
+   "formal_statement_clean": "theorem money_remaining : 20 - 8 - 3 = 9 := by sorry"
+  },
+  {
+   "index": 161,
+   "problem_id": "Goedel-Pset-1355207",
+   "informal_statement": "How many different convex cyclic quadrilaterals are there with integer sides and a perimeter equal to 20?",
+   "formal_statement_clean": "theorem binom_19_3 : Nat.choose 19 3 = 969 := by sorry\ntheorem binom_10_3 : Nat.choose 10 3 = 120 := by sorry\ntheorem cyclic_quad_count :\n  let total_partitions := Nat.choose 19 3\n  let invalid_cases := 4 * Nat.choose 10 3\n  let square_count := 1\n  let rectangle_count := 3\n  let remaining_cases := (total_partitions - invalid_cases - square_count - 2 * rectangle_count) / 4\n  square_count + rectangle_count + remaining_cases = 124 := by sorry"
+  },
+  {
+   "index": 574,
+   "problem_id": "Goedel-Pset-706711",
+   "informal_statement": "Given that \\\\(\\alpha\\\\) is an angle in the third quadrant, and \\\\(\\tan \\alpha= \\dfrac {3}{4}\\\\), then \\\\(\\sin \\alpha=\\\\) \\_\\_\\_\\_\\_\\_ .",
+   "formal_statement_clean": "theorem lean_workbook_plus_14002  (α : ℝ)\n  (h₀ : 180 < α ∧ α < 270)\n  (h₁ : Real.tan α = 3 / 4) :\n  Real.sin α = -3 / 5 := by sorry"
+  },
+  {
+   "index": 631,
+   "problem_id": "Goedel-Pset-853852",
+   "informal_statement": "Let $f(x) = x^2 - 2x + 2$ for integers $x$. Evaluate $f^{-1}\\left(\\frac{f^{-1}(122)}{f^{-1}(18)} + f^{-1}(50)\\right)$.",
+   "formal_statement_clean": "theorem lean_workbook_plus_76359  (f : ℤ → ℤ)\n  (h₀ : ∀ x, f x = x^2 - 2 * x + 2)\n  (h₁ : ∃ x, f x = 122)\n  (h₂ : ∃ x, f x = 18)\n  (h₃ : ∃ x, f x = 50)\n  : ∃ x, f x = 122 / 18 + 50 := by sorry"
+  },
+  {
+   "index": 377,
+   "problem_id": "Goedel-Pset-262136",
+   "informal_statement": "Let $b_1 = 3, b_2 = 5$, and define the sequence $b_{n+2} = b_{n+1} + 2b_n$ for $n \\geq 1$. Find the sum \n\\[\nS = \\sum_{n=1}^\\infty \\frac{b_n}{9^{n+1}}.\n\\]",
+   "formal_statement_clean": "theorem lean_workbook_plus_31387  (b : ℕ → ℕ)\n  (h₀ : b 1 = 3)\n  (h₁ : b 2 = 5)\n  (h₂ : ∀ n ≥ 1, b (n + 2) = b (n + 1) + 2 * b n) :\n  ∑' n : ℕ, b n / 9^(n + 1) = 13 / 288 := by sorry"
+  },
+  {
+   "index": 384,
+   "problem_id": "Goedel-Pset-27293",
+   "informal_statement": "Given a triangle with all sides less than one, prove that there exists an isosceles triangle containing it, where all sides are also less than one.",
+   "formal_statement_clean": "theorem exists_isosceles_triangle_contains\n  {a b c : ℝ} (ha : 0 < a) (hb : 0 < b) (hc : 0 < c)\n  (ha1 : a < 1) (hb1 : b < 1) (hc1 : c < 1)\n  (htri : a + b > c ∧ b + c > a ∧ c + a > b)\n  : ∃ (x y : ℝ),\n    0 < x ∧ 0 < y ∧\n    x < 1 ∧ y < 1 ∧\n    x = y ∧\n    x + y > max a (max b c) ∧\n    max x y < 1 := by sorry"
+  },
+  {
+   "index": 537,
+   "problem_id": "Goedel-Pset-611707",
+   "informal_statement": " How many different 8-digit positive integers exist where all digits are even numbers? ",
+   "formal_statement_clean": "theorem lean_workbook_plus_80014 :\n  ∑ k in Finset.Ico 10000000 100000000, (Nat.digits 10 k).all (· % 2 = 0) = 312500 := by sorry"
+  }
+ ]
+}

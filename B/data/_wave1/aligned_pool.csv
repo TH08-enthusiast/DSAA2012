@@ -1,0 +1,1546 @@
+﻿index,problem_id,split,informal,formal
+1,Goedel-Pset-1003219,train,An airplane flies some miles in 38 hours. Its average speed is 30 miles per hour. How many miles did the airplane fly?,"theorem airplane_distance_calculation
+    (speed : ℝ) (time : ℝ)
+    (h_speed : speed = 30)
+    (h_time : time = 38) :
+    speed * time = 1140 := by sorry
+example : (30 : ℝ) * 38 = 1140 := by sorry"
+5,Goedel-Pset-1020418,train,"If the function $f(x)=x^{2}+2x+a\ln x$ is monotonically decreasing on $(0,1)$, then the range of values for the real number $a$ is _____.","theorem monotone_decreasing_implies_a_bound
+  (a : ℝ)
+  (h_monotone : ∀ x ∈ Set.Ioo 0 1,
+    HasDerivAt (fun x => x^2 + 2*x + a * Real.log x)
+      (2*x + 2 + a/x) x)
+  (h_decreasing : ∀ x ∈ Set.Ioo 0 1,
+    2*x + 2 + a/x ≤ 0) :
+  a ≤ -4 := by sorry"
+8,Goedel-Pset-1026723,val,"Given \\(f(x)= \begin{cases} 2^{x}, & x\leqslant 0 \\ \log_{\frac{1}{2}}x, & x > 0\end{cases}\\), then \\(f[f(4)]=\\) \_\_\_\_\_\_.","theorem piecewise_function_composition :
+  let f : ℝ → ℝ := fun x => if x ≤ 0 then 2^x else Real.log x / Real.log (1/2)
+  f (f 4) = 1/4 := by sorry"
+9,Goedel-Pset-1027805,train,The speed of a car is 90 km in the first hour and some km in the second hour. The average speed of the car is 75 km/h. What is the speed of the car in the second hour?,"theorem car_speed_second_hour
+    (speed_first : ℝ)
+    (speed_second : ℝ)
+    (avg_speed : ℝ)
+    (h1 : speed_first = 90)
+    (h2 : avg_speed = 75)
+    (h3 : avg_speed = (speed_first + speed_second) / 2)
+    : speed_second = 60 := by sorry"
+10,Goedel-Pset-1028782,train,Evaluate the expression $$\frac {2\sin\alpha\cos\alpha-\cos\alpha}{1+\sin^2\alpha -\sin\alpha -\cos^2\alpha }.$$,"theorem rational_trig_simplification (α : ℝ) (h1 : sin α ≠ 0) (h2 : 2 * sin α - 1 ≠ 0) :
+  (2 * sin α * cos α - cos α) / (1 + sin α ^ 2 - sin α - cos α ^ 2) = 1 / tan α := by sorry"
+11,Goedel-Pset-1029991,test,"two employees x and y are paid a total of rs . 770 per week by their employer . if x is paid 120 percent of the sum paid to y , how much is y paid per week ?","theorem lean_workbook_25468  (x y : ℝ)
+  (h₀ : 0 < x ∧ 0 < y)
+  (h₁ : x + y = 770)
+  (h₂ : x = 1.2 * y) :
+  y = 350 := by sorry"
+13,Goedel-Pset-103535,val,Lewis earns $2 every week during the harvest. He earned a total of $178. How many weeks did the harvest last?,theorem lean_workbook_plus_42747 (total_earned : ℕ) (weekly_earned : ℕ) (h₁ : total_earned = 178) (h₂ : weekly_earned = 2) : total_earned / weekly_earned = 89 := by sorry
+14,Goedel-Pset-1040297,test,A rectangular box has a volume of 162 cubic feet. How many cubic yards are in the volume of this box?,"theorem cubic_feet_to_yards :
+
+  (1 : ℚ) * 27 = 3^3 →
+
+  162 / 27 = 6 := by sorry"
+15,Goedel-Pset-1040519,val,bruce purchased 7 kg of grapes at the rate of 70 per kg and 9 kg of mangoes at the rate of 55 per kg . how much amount did he pay to the shopkeeper ?,"theorem shopping_calculation
+  (grape_quantity : ℕ) (grape_rate : ℕ)
+  (mango_quantity : ℕ) (mango_rate : ℕ)
+  (h1 : grape_quantity = 7)
+  (h2 : grape_rate = 70)
+  (h3 : mango_quantity = 9)
+  (h4 : mango_rate = 55) :
+  grape_quantity * grape_rate + mango_quantity * mango_rate = 985 := by sorry"
+16,Goedel-Pset-1043188,val,"Let \[f(x) = \left\{
+\begin{array}{cl}
+x^2 - 2 &\text{ if }x>3, \\
+3x + 1 &\text{ if } -3 \le x \le 3, \\
+x + 4 &\text{ if } x <-3.
+\end{array}
+\right.\]Find $f(-4)+f(0)+f(4)$.","theorem lean_workbook_plus_42483  (f : ℝ → ℝ)
+  (h₀ : ∀ x, x > 3 → f x = x^2 - 2)
+  (h₁ : ∀ x, -3 ≤ x ∧ x ≤ 3 → f x = 3 * x + 1)
+  (h₂ : ∀ x, x < -3 → f x = x + 4) :
+  f (-4) + f 0 + f 4 = 15 := by sorry"
+19,Goedel-Pset-1044599,test,"Tony had $20. Tony paid $8 for a ticket to a baseball game. At the game, Tony bought a hot dog for $3. Tony had _____ money then .",theorem money_remaining : 20 - 8 - 3 = 9 := by sorry
+22,Goedel-Pset-1047126,test,"Given an odd function $f\left(x\right)$ such that when $x \lt 0$, $f\left(x\right)=x^{2}-1$, then $f\left(2\right)=\_\_\_\_\_\_$.","theorem lean_workbook_plus_3484  (f : ℝ → ℝ)
+  (h₀ : ∀ x, f (-x) = -f x)
+  (h₁ : ∀ x < 0, f x = x^2 - 1) :
+  f 2 = -3 := by sorry"
+26,Goedel-Pset-1064985,train,"Given the sequence $\{a\_n\}$, if $a\_{n+1}(a\_n+1)=a\_n$ and $a\_1=1$, find the value of $a\_6$.","theorem sequence_value (a : ℕ → ℚ)
+    (h_rec : ∀ n : ℕ, n ≥ 1 → a (n + 1) * (a n + 1) = a n)
+    (h_init : a 1 = 1) :
+    a 6 = 1/6 := by sorry"
+27,Goedel-Pset-1066531,train,"Simplify first, then evaluate: $(x-1-\frac{3}{x+1})÷\frac{{x}^{2}-2x}{x+1}$, where $x=4$.","theorem simplify_and_evaluate_fraction (x : ℝ) (h1 : x ≠ 0) (h2 : x ≠ -1) (h3 : x ≠ 2) :
+  (((x - 1) - 3/(x + 1)) / ((x^2 - 2*x)/(x + 1))) = (x + 2)/x := by sorry
+theorem evaluate_at_four :
+  let x := 4
+  (((x - 1) - 3/(x + 1)) / ((x^2 - 2*x)/(x + 1))) = 3/2 := by sorry"
+28,Goedel-Pset-1070011,val,"On the coordinate plane, find the area of the part enclosed by the curve  $C: (a+x)y^2=(a-x)x^2\ (x\geq 0)$  for  $a>0$ .","theorem curve_area (a : ℝ) (ha : a > 0) :
+  let f (x : ℝ) := (a - x) * x^2 / (a + x)
+  let curve_area := 2 * ∫ x in (0)..(a), √(f x)
+  curve_area = (a^2/2) * (4 - Real.pi) := by sorry"
+29,Goedel-Pset-1071004,test,The speed of a car is 100 km in the first hour and 80 km in the second hour. What is the average speed of the car?,"theorem car_average_speed
+    (d₁ : ℝ) (d₂ : ℝ) (t₁ : ℝ) (t₂ : ℝ)
+    (h1 : d₁ = 100)
+    (h2 : d₂ = 80)
+    (h3 : t₁ = 1)
+    (h4 : t₂ = 1)
+    : (d₁ + d₂)/(t₁ + t₂) = 90 := by sorry"
+32,Goedel-Pset-1074483,val,"How many zeroes does \(15!\) end with, when \(15!\) is written in base 81?","theorem factorial_15_base_81_zeros : ∃ k : ℕ,
+  (81 * k = 15!) ∧ ¬(∃ m : ℕ, 81^2 * m = 15!) := by sorry"
+34,Goedel-Pset-1076346,train,"Let the function $f(x) = x^2 - \ln x$. Then, the number of zeros is \_\_\_\_\_.","theorem no_zeros_square_minus_log : ∀ x > 0, x^2 - Real.log x ≠ 0 := by sorry"
+35,Goedel-Pset-1076379,train,Laura bought 2 pairs of pants for $54 each and some shirts for $33 each. She gave $250 to the cashier and took $10 in change. How many shirts did she buy?,"theorem lauras_shirts
+    (pants_cost : ℕ := 54)
+    (shirt_cost : ℕ := 33)
+    (num_pants : ℕ := 2)
+    (payment : ℕ := 250)
+    (change : ℕ := 10)
+    : ∃ (num_shirts : ℕ),
+      num_pants * pants_cost + num_shirts * shirt_cost = payment - change ∧
+      num_shirts = 4 := by sorry"
+39,Goedel-Pset-1082184,train,"How many distinct four letter arrangements can be formed by rearranging the letters found in the word [b]FLUFFY[/b]? For example, FLYF and ULFY are two possible arrangements.","theorem fluffy_arrangements :
+
+  24 + (3 * (24/2)) + (3 * (24/6)) = 72 := by sorry"
+40,Goedel-Pset-1083763,train,"If $f(x) = 3-\sqrt{x}$ and $g(x) = 6x + 3x^2$, what is $f(g(-3))$?","theorem lean_workbook_plus_58366  (f g : ℝ → ℝ)
+  (h₀ : ∀ x, f x = 3 - Real.sqrt x)
+  (h₁ : ∀ x, g x = 6 * x + 3 * x^2) :
+  f (g (-3)) = 0 := by sorry"
+42,Goedel-Pset-108569,test,"Let \([x]\) be the largest integer not greater than \(x\). If \(a=\left[(\sqrt{3}-\sqrt{2})^{2009}\right]+16\), find the value of \(a\).",theorem sqrt_diff_power_floor : ⌊(Real.sqrt 3 - Real.sqrt 2)^2009⌋ + 16 = 16 := by sorry
+43,Goedel-Pset-1086737,train,"if 3 ^ x * 4 ^ y = 19683 and x – y = 9 , then x = ?","theorem lean_workbook_52725  (x y : ℕ)
+  (h₀ : 3^x * 4^y = 19683)
+  (h₁ : x - y = 9) :
+  x = 9 := by sorry"
+45,Goedel-Pset-1089285,test," when positive integer x is divided by 7 , the quotient is y and the remainder is 3 . when 2 x is divided by 6 , the quotient is 3 y and the remainder is 2 . what is the value of 11 y – x ? ","theorem lean_workbook_plus_1144  (x y : ℕ)
+  (h₀ : x = 7 * y + 3)
+  (h₁ : 2 * x = 6 * (3 * y) + 2) :
+  11 * y - x = 1 := by sorry"
+47,Goedel-Pset-1092311,train,The equation $$\frac{x^2}{m+2} + \frac{y^2}{m-2} = 1$$ represents a hyperbola. The range of values for $m$ is __________.,"theorem lean_workbook_35394  (m : ℝ)
+  (h₀ : 0 < m + 2)
+  (h₁ : m - 2 < 0) :
+  m ∈ Set.Ioo (-2) 2 := by sorry"
+48,Goedel-Pset-1093285,test,The effective annual rate of interest corresponding to a nominal rate of 8 % per annum payable at a certain frequency is 8.16%. What is the frequency of payment per annum?,"theorem interest_rate_compound_frequency
+    (nominal_rate : ℝ) (effective_rate : ℝ) (n : ℝ)
+    (h_nom : nominal_rate = 0.08)
+    (h_eff : effective_rate = 0.0816)
+    (h_eq : (1 + nominal_rate/n)^n = 1 + effective_rate) :
+    n = 2 := by sorry"
+49,Goedel-Pset-1096906,test,"There were 1,250 bookshelves. Each bookshelf had 45 books. There were _____ books on the shelves.","theorem bookshelf_calculation :
+  1250 * 45 = 56250 := by sorry"
+50,Goedel-Pset-1100426,test,"What is the $x$-coordinate of the point on the $x$-axis that is equidistant from points $A(-4, 0)$ and $B(0, 6)$?","theorem equidistant_point_x_coord :
+  let A : ℝ × ℝ := (-4, 0)
+  let B : ℝ × ℝ := (0, 6)
+  let x : ℝ := 5/2
+
+  ((-4 - x)^2 + (0 - 0)^2) = ((0 - x)^2 + (6 - 0)^2) := by sorry"
+52,Goedel-Pset-1101836,test,"If $\det \mathbf{N} = 3,$ then find $ \det (\mathbf{N}^5).$","theorem det_power_of_matrix {n : ℕ} {R : Type*} [Field R]
+    (N : Matrix (Fin n) (Fin n) R) (h : det N = 3) : det (N ^ 5) = 243 := by sorry"
+53,Goedel-Pset-1104702,train,"Calculate the value of $8^5 \cdot 3^5 \cdot 8^3 \cdot 3^7=$
+A) $8^8 \cdot 3^{12}$
+B) $24^8$
+C) $24^{12}$
+D) $24^{20}$
+E) $96^{12}$",theorem power_calculation : 8^5 * 3^5 * 8^3 * 3^7 = 8^8 * 3^12 := by sorry
+55,Goedel-Pset-1110845,train,"If the solution set of the inequality $(1-m^2)x^2-(1+m)x-1<0$ with respect to $x$ is $\mathbb{R}$, then the range of the real number $m$ is \_\_\_\_\_\_.","theorem quadratic_inequality_solution_set (m : ℝ) :
+  (∀ x : ℝ, (1 - m^2) * x^2 - (1 + m) * x - 1 < 0) →
+  m ≤ -1 ∨ m > 5/3 := by sorry"
+61,Goedel-Pset-1132866,train,Let \( p \) be an odd prime. Prove that \( \sum_{k=1}^{p-1} k^{2p-1} \equiv \frac{p(p+1)}{2} \pmod{p^2} \).,"theorem sum_power_odd_prime (p : ℕ) (hp : Nat.Prime p) (hp_odd : Odd p) :
+  (∑ k in Finset.range (p-1), (k+1)^(2*p-1)) ≡ (p*(p+1))/2 [ZMOD (p^2)] := by sorry"
+62,Goedel-Pset-1135839,test,Colin ran his first mile in 6 minutes.  He ran his next two miles in 5 minutes each and finished his 4th mile in 4 minutes.  What was the average time it took him to run a mile?,"theorem running_time_average :
+  let mile1 : ℚ := 6
+  let mile2 : ℚ := 5
+  let mile3 : ℚ := 5
+  let mile4 : ℚ := 4
+  let total_miles : ℚ := 4
+  (mile1 + mile2 + mile3 + mile4) / total_miles = 5 := by sorry"
+63,Goedel-Pset-1136208,train,in what time will a railway train 80 m long moving at the rate of 36 kmph pass a telegraph post on its way ?,"theorem train_passing_time
+    (train_length : ℝ)
+    (train_speed_kmph : ℝ)
+    (h1 : train_length = 80)
+    (h2 : train_speed_kmph = 36)
+    : train_length / (train_speed_kmph * (1000 / 3600)) = 8 := by sorry"
+65,Goedel-Pset-1145253,train, Prove that the sum of the squares of five consecutive integers  cannot be a perfect square. ,"theorem lean_workbook_plus_23656 (n : ℤ) : ¬ (∃ k : ℤ, k^2 = n^2 + (n+1)^2 + (n+2)^2 + (n+3)^2 + (n+4)^2) := by sorry"
+67,Goedel-Pset-1152955,train,The LCM of three numbers is 180. The numbers are in the ratio 2 : 3 : 5. Find the sum of all three numbers.,"theorem lcm_sum_ratio_problem {a b c : ℕ}
+  (h_ratio1 : 3 * a = 2 * b)
+  (h_ratio2 : 5 * b = 3 * c)
+  (h_lcm : Nat.lcm (Nat.lcm a b) c = 180)
+  : a + b + c = 60 := by sorry"
+68,Goedel-Pset-1156411,train,"If the quadratic function $y=x^{2}-4x-7$ passes through the points $(x_{1}$,$0)$ and $(x_{2}$,$0)$, then the value of $\frac{1}{x_{1}}+\frac{1}{x_{2}}$ is ____.","theorem quadratic_roots_reciprocal_sum
+    (x₁ x₂ : ℝ)
+    (h1 : x₁ * x₁ - 4 * x₁ - 7 = 0)
+    (h2 : x₂ * x₂ - 4 * x₂ - 7 = 0)
+    (h3 : x₁ ≠ 0)
+    (h4 : x₂ ≠ 0) :
+    1/x₁ + 1/x₂ = -4/7 := by sorry"
+71,Goedel-Pset-1157871,val,What is the value of $101^3 + 3(101^2) + 3(101) + 1$?,theorem cubic_expansion_101 : 101^3 + 3*(101^2) + 3*101 + 1 = 1061208 := by sorry
+75,Goedel-Pset-1179666,train, Consider the sets $A=\{x \mid |x-1| > 2\}$ and $B=\{x \mid x(x-5) < 0\}$. Find the intersection $A \cap B$. ,"theorem lean_workbook_plus_44033  (a b : Set ℝ)
+  (h₀ : a = {x | abs (x - 1) > 2})
+  (h₁ : b = {x | x * (x - 5) < 0}) :
+  a ∩ b = {x | 3 < x ∧ x < 5} := by sorry"
+76,Goedel-Pset-1181241,train,"When you multiply a number by 2, subtract it by 37, and then add it by 25 before dividing it by 8 equals 5. What is the number?",theorem lean_workbook_plus_31019 (x : ℝ) : ((2 * x - 37 + 25) / 8) = 5 ↔ x = 26 := by sorry
+77,Goedel-Pset-118158,train,Simplify $3b(3b^2 - 2b + 4) - 2b^2$.,"theorem lean_workbook_plus_55281  (b : ℝ) :
+  3 * b * (3 * b^2 - 2 * b + 4) - 2 * b^2 = 9 * b^3 - 8 * b^2 + 12 * b := by sorry"
+78,Goedel-Pset-1185347,train, Calculate: $-1^{4}+16\div \left(-2\right)^{3}\times |-3-1|$. ,"theorem lean_workbook_10843 :
+  -1^4 + 16 / (-2)^3 * |(-3 - 1)| = -9 := by sorry"
+80,Goedel-Pset-1185934,train,"This restaurant has become popular for its wide \_\_\_\_\_\_ of foods that suit all tastes and pockets.
+
+A. division   B. area   C. range     D. circle","inductive FoodVariety
+  | division
+  | area
+  | range
+  | circle
+
+def isSuitableFoodVariety (w : FoodVariety) : Prop :=
+  match w with
+  | FoodVariety.range => True
+  | _ => False
+
+theorem range_is_correct_answer : isSuitableFoodVariety FoodVariety.range ∧
+  ¬isSuitableFoodVariety FoodVariety.division ∧
+  ¬isSuitableFoodVariety FoodVariety.area ∧
+  ¬isSuitableFoodVariety FoodVariety.circle := by sorry"
+81,Goedel-Pset-1192466,test,"The average (arithmetic mean) of 20, 40, and 60 is 8 more than the average of 10, 70, and what number?","theorem arithmetic_mean_problem :
+  ∀ x : ℚ,
+  (20 + 40 + 60) / 3 = (10 + 70 + x) / 3 + 8 →
+  x = 16 := by sorry"
+82,Goedel-Pset-1196384,test,What is the sum of the digits of \(10^{2008} - 2008\)?,"theorem lean_workbook_plus_69953 :
+  (Nat.digits 10 ((10^2008 - 2008))).sum = 18063 := by sorry"
+83,Goedel-Pset-1199223,train,"Find non-negative integers $a, b, c, d$ such that $5^a + 6^b + 7^c + 11^d = 1999$.	","theorem power_sum_1999 : 5^4 + 6^2 + 7^1 + 11^3 = 1999 := by sorry
+theorem power_sum_1999_bounds :
+  ∀ (a b c d : ℕ),
+    5^a + 6^b + 7^c + 11^d = 1999 →
+    a = 4 ∧ b = 2 ∧ c = 1 ∧ d = 3 := by sorry"
+86,Goedel-Pset-1201749,test,"The purchase price of an article is $48. In order to include 35% of cost for overhead and to provide $18 of net profit, the markup should be","theorem lean_workbook_21010  (overhead net_profit : ℝ)
+  (h₀ : overhead = 0.35 * 48)
+  (h₁ : net_profit = 18) :
+  overhead + net_profit = 34.80 := by sorry"
+91,Goedel-Pset-1215528,train," If $|a| = 4$, $|b| = 2$, and $a$, $b$ have opposite signs, then $|a - b| = \boxed{6}$. ","theorem lean_workbook_plus_24486  (a b : ℝ)
+  (h₀ : abs a = 4)
+  (h₁ : abs b = 2)
+  (h₂ : a * b < 0) :
+  abs (a - b) = 6 := by sorry"
+92,Goedel-Pset-1217730,train," For all positive real numbers \( a, b, c \), prove that:
+$$
+\frac{a}{\sqrt{a^{2}+8 b c}}+\frac{b}{\sqrt{b^{2}+8 c a}}+\frac{c}{\sqrt{c^{2}+8 a b}} \geqslant 1.
+$$ ","theorem lean_workbook_12999  (a b c : ℝ)
+  (h₀ : 0 < a ∧ 0 < b ∧ 0 < c) :
+  1 ≤ a / Real.sqrt (a^2 + 8 * b * c) + b / Real.sqrt (b^2 + 8 * a * c) + c / Real.sqrt (c^2 + 8 * a * b) := by sorry"
+93,Goedel-Pset-1218196,train,"In Mrs. Smith's art class, the ratio of boys to girls is 3:4. If Mrs. Smith has 35 students in her class, what percent of the students are girls?
+A) 42.86%
+B) 50.00%
+C) 57.14%
+D) 66.67%","theorem art_class_ratio
+    (total : ℕ) (boys girls : ℕ)
+    (h_total : total = 35)
+    (h_ratio : boys * 4 = girls * 3)
+    (h_sum : boys + girls = total) :
+    (girls : ℚ) / total * 100 = 400/7 := by sorry"
+95,Goedel-Pset-1220952,val,$\sqrt{\pi^{2}-6\pi+9}=\_\_\_\_\_\_.$,"theorem lean_workbook_plus_53020 :
+  Real.sqrt (Real.pi^2 - 6 * Real.pi + 9) = Real.pi - 3 := by sorry"
+96,Goedel-Pset-1222362,train,How many multiples of 4 are between 50 and 300?,"theorem count_multiples_of_4 :
+  (Finset.filter (fun n => n % 4 = 0 ∧ n > 50 ∧ n ≤ 300) (Finset.range 301)).card = 63 := by sorry"
+97,Goedel-Pset-1222882,train,What is the greatest common divisor of $123^2 + 235^2 + 347^2$ and $122^2 + 234^2 + 348^2$?,theorem gcd_squares : Nat.gcd (123^2 + 235^2 + 347^2) (122^2 + 234^2 + 348^2) = 1 := by sorry
+98,Goedel-Pset-1224672,train,"Calculate the indefinite integral:
+
+$$
+\int \frac{x^{5}+2 x^{4}-2 x^{3}+5 x^{2}-7 x+9}{(x+3)(x-1) x} \, dx
+$$","theorem antiderivative_verification {x : ℝ} (h1 : x ≠ 0) (h2 : x ≠ 1) (h3 : x ≠ -3) :
+  deriv (fun t ↦ t^3/3 + t + 4 * Real.log (abs (t + 3)) +
+         2 * Real.log (abs (t - 1)) - 3 * Real.log (abs t)) x =
+  (x^5 + 2*x^4 - 2*x^3 + 5*x^2 - 7*x + 9)/((x + 3)*(x - 1)*x) := by sorry"
+102,Goedel-Pset-1235357,test,Evaluate $\lfloor (7.3)^2 \rfloor - \lfloor 7.3 \rfloor \cdot \lfloor 7.3 \rfloor.$,theorem floor_difference : ⌊(7.3 : ℝ)^2⌋ - ⌊(7.3 : ℝ)⌋ * ⌊(7.3 : ℝ)⌋ = 4 := by sorry
+103,Goedel-Pset-1238180,test,"If \(3^{2y} = 5\), evaluate \(9^{y+1}\).",theorem power_three_equation (y : ℝ) (h : (3 : ℝ)^(2*y) = 5) : (9 : ℝ)^(y+1) = 45 := by sorry
+105,Goedel-Pset-1241682,test,"One-fourth of one-sixth of $T$ equals one-half of one-eighth of $S$. If $S = 64$, what is the value of $T$?","theorem one_fourth_sixth_equals_half_eighth (S : ℚ) (T : ℚ)
+    (h₁ : S = 64)
+    (h₂ : (1/4 : ℚ) * (1/6 : ℚ) * T = (1/2 : ℚ) * (1/8 : ℚ) * S) :
+    T = 96 := by sorry"
+106,Goedel-Pset-1245008,test,Solve for $y$: $$\log_3 \frac{5y+15}{7y-5} + \log_3 \frac{7y-5}{2y-3} = 3$$,"theorem lean_workbook_21733  (y : ℝ)
+  (h₀ : 0 < y)
+  (h₁ : Real.logb 3 ((5 * y + 15) / (7 * y - 5)) + Real.logb 3 ((7 * y - 5) / (2 * y - 3)) = 3) :
+  y = 96 / 49 := by sorry"
+107,Goedel-Pset-1246483,val,"What is the distance, in units, between the points $(2, -3)$ and $(9, 6)$?","theorem distance_specific_points :
+    Real.sqrt ((9 - 2)^2 + (6 - (-3))^2) = Real.sqrt 130 := by sorry"
+108,Goedel-Pset-1248456,test," When x is multiplied by 3, the result is some more than the result of subtracting x from 26. The value of x is 11. How much more is the result of the multiplication than the subtraction? ","theorem lean_workbook_plus_2625  (x : ℤ)
+  (h₀ : 3 * x = 33)
+  (h₁ : 26 - x = 15) :
+  3 * x - (26 - x) = 18 := by sorry"
+109,Goedel-Pset-1249447,test,"What is the value of $x$ if:
+\begin{align*}
+x &= y + 6, \\
+y &= z + 11, \\
+z &= w + 21, \\
+w &= v + 30, \\
+\text{and } \qquad v = 90?
+\end{align*}","theorem substitution_chain
+    (x y z w v : ℕ)
+    (h1 : x = y + 6)
+    (h2 : y = z + 11)
+    (h3 : z = w + 21)
+    (h4 : w = v + 30)
+    (h5 : v = 90) :
+    x = 158 := by sorry"
+112,Goedel-Pset-125331,train,"Sines of three acute angles form an arithmetic progression, while the cosines of these angles form a geometric progression. Prove that all three angles are equal. ","theorem lean_workbook_plus_18550  (a b c : ℝ)
+  (h₀ : 0 < a ∧ 0 < b ∧ 0 < c)
+  (h₁ : a ≤ b ∧ b ≤ c)
+  (h₂ : sin b = (sin a + sin c) / 2)
+  (h₃ : cos b ^ 2 = cos a * cos c) :
+  a = b ∧ b = c := by sorry"
+113,Goedel-Pset-1253472,train, Let \( n = 2^5 \cdot 3^4 \cdot 5^6 \cdot 6^3 \). Calculate the total number of natural-number factors of \( n \). ,"theorem lean_workbook_plus_26179  (n : ℕ)
+  (h₀ : n = 2^5 * 3^4 * 5^6 * 6^3) :
+  (n.factorization 2 + 1) * (n.factorization 3 + 1) * (n.factorization 5 + 1) = 504 := by sorry"
+116,Goedel-Pset-1262258,test,Factor $72x^3 - 252x^7$.,theorem lean_workbook_plus_44958 (x : ℝ) : 72 * x^3 - 252 * x^7 = 36 * x^3 * (2 - 7 * x^4) := by sorry
+118,Goedel-Pset-1264786,train,the sum of the first 50 positive even integers is 2550 . what is the sum of the even integers from 202 to 300 inclusive ?,"theorem lean_workbook_29977  (n : ℕ)
+  (h₀ : n = 50) :
+  ∑ k in (Finset.filter (λ x => Even x) (Finset.Icc 202 300)), k = 12550 := by sorry"
+119,Goedel-Pset-1265544,test,"In the arithmetic sequence $\{a_n\}$, with $a_1 = 3$ and common difference $d = 2$, find the value of $n$ if $a_n = 25$.","theorem lean_workbook_plus_32641 (n : ℕ) (a : ℕ → ℕ) (h₁ : a 1 = 3) (h₂ : ∀ n, a (n + 1) - a n = 2) (h₃ : a n = 25) : n = 12 := by sorry"
+120,Goedel-Pset-1266246,train,The operation $\&$ is defined as $a \& b = \frac{(a+b)(a-b)}{2}$. What is the value of $8 \& 5$?,"def ampersand (a b : ℚ) : ℚ := (a + b) * (a - b) / 2
+
+theorem ampersand_eight_five : ampersand 8 5 = 19.5 := by sorry"
+121,Goedel-Pset-1266658,test,a man buys an article for $ 10 . and sells it for $ 25 . find the gain percent ?,theorem lean_workbook_plus_44549 (cost_price : ℝ) (selling_price : ℝ) (gain : ℝ) (gain_percent : ℝ) : cost_price = 10 ∧ selling_price = 25 → gain = selling_price - cost_price ∧ gain_percent = (gain / cost_price) * 100 → gain = 15 ∧ gain_percent = 150 := by sorry
+123,Goedel-Pset-1272867,val,Find the number of positive integers $n$ not greater than 2017 such that $n$ divides $20^n + 17k$ for some positive integer $k$.,"theorem lean_workbook_plus_36617 :
+  Finset.card (Finset.filter (λ n => ¬ 17 ∣ n) (Finset.Icc 1 2017)) = 1899 := by sorry"
+125,Goedel-Pset-1275961,train,"A secretary who has been working for 6 years and who earns €10,000 a month has obtained a salary increase of 2%. What is her new salary?","theorem lean_workbook_plus_55757  (x : ℝ)
+  (h₀ : x = 10000) :
+  x * (2 / 100) + x = 10200 := by sorry"
+126,Goedel-Pset-1279822,test,"A rectangular prism has edges of 3, 4, and 6 units. Can the prism be positioned so that the contour of its orthogonal projection onto a given plane is a square?","theorem lean_workbook_plus_41205 :
+  ∃ x y : ℝ, x + y = 4 ∧ 4 * x ^ 2 + y ^ 2 = 36 ∧ 0 < x ∧ 0 < y := by sorry"
+132,Goedel-Pset-1287903,test,Charlotte lives some miles away from his school. His one way journey takes 6 hours and his average speed is 10 miles per hour. How far does he live from his school?,"theorem journey_distance
+  (speed : ℝ) (time : ℝ)
+  (h_speed : speed = 10)
+  (h_time : time = 6) :
+  speed * time = 60 := by sorry"
+133,Goedel-Pset-1288021,test,"If the hexadecimal number $13m502_{(6)}$ is converted to a decimal number and equals $12710$, then the value of $m$ is ______.","theorem lean_workbook_plus_76964  (m : ℕ)
+  (h₀ : 0 < m)
+  (h₁ : m ≤ 9)
+  (h₂ : 13 * 6^5 + 3 * 6^4 + m * 6^3 + 5 * 6^2 + 0 * 6^1 + 2 * 6^0 = 12710) :
+  m = 4 := by sorry"
+134,Goedel-Pset-1291402,train,"If $f(x) = 3x+2$ and $g(x) = (x-1)^2$, what is $f(g(-2))$?","theorem lean_workbook_10640 (f g : ℝ → ℝ) (f_def : ∀ x, f x = 3 * x + 2) (g_def : ∀ x, g x = (x - 1) ^ 2) : f (g (-2)) = 29 := by sorry"
+136,Goedel-Pset-1300988,test,Janet makes 50 snowballs and her brother makes 150 snowballs. What percentage of the snowballs did Janet make?,"theorem janet_snowball_percentage :
+  let janet_snowballs : ℕ := 50
+  let brother_snowballs : ℕ := 150
+  let total_snowballs := janet_snowballs + brother_snowballs
+  (janet_snowballs : ℚ) / total_snowballs = 1/4 := by sorry"
+137,Goedel-Pset-1306145,test, 30 square stone slabs of equal size were needed to cover a floor area of 50.7 sq . m . find the length of each stone slab ? ,"theorem lean_workbook_plus_62092  (x : ℝ)
+  (h₀ : x^2 = 1.69)
+  (h₁ : 0 < x) :
+  x = 1.3 := by sorry"
+141,Goedel-Pset-1314503,train,"Positive numbers \( a, b, \) and \( c \) satisfy the condition \( a^{2} + b^{2} + c^{2} = 1 \). Prove the inequality \( \frac{ab}{c} + \frac{bc}{a} + \frac{ca}{b} \geq \sqrt{3} \).","theorem ratio_sum_ge_sqrt_three {a b c : ℝ} (ha : 0 < a) (hb : 0 < b) (hc : 0 < c)
+    (h_norm : a^2 + b^2 + c^2 = 1) :
+    (a*b)/c + (b*c)/a + (c*a)/b ≥ Real.sqrt 3 := by sorry
+theorem sum_three_square_ge_three_sum_prod {x y z : ℝ} (hx : 0 < x) (hy : 0 < y) (hz : 0 < z) :
+    (x + y + z)^2 ≥ 3*(x*y + y*z + z*x) := by sorry"
+150,Goedel-Pset-1338103,train,Sally grew 5 onions and Fred grew 9 onions.  They gave Sara 4 onions from their garden. Sally and Fred have _____ onions now.,"theorem onions_remaining (sally : ℕ) (fred : ℕ) (given : ℕ)
+    (h1 : sally = 5)
+    (h2 : fred = 9)
+    (h3 : given = 4) :
+    sally + fred - given = 10 := by sorry"
+152,Goedel-Pset-1342121,test,Calculate the result of $(\sqrt{23}-1)(\sqrt{23}+1)$.,"theorem lean_workbook_plus_10727  (a b : ℝ)
+  (h₀ : a = Real.sqrt 23)
+  (h₁ : b = 1) :
+  (a - b) * (a + b) = 22 := by sorry"
+153,Goedel-Pset-1343417,val,"Represent the fractions \(\frac{2}{x^{2} - 1}\) and \(\frac{2x}{x^{2} - 1}\) as the sum of fractions \(\frac{a}{x - 1} + \frac{b}{x + 1}\), where \(a\) and \(b\) are real numbers.","theorem partial_fraction_decomp (x : ℝ) (h₁ : x ≠ 1) (h₂ : x ≠ -1) :
+    let f₁ := 2/(x^2 - 1)
+    let f₂ := 2*x/(x^2 - 1)
+    (f₁ = 1/(x-1) - 1/(x+1)) ∧ (f₂ = 1/(x-1) + 1/(x+1)) := by sorry"
+156,Goedel-Pset-1349784,test,The quotient of two positive integers is $\frac{7}{3}$ and their product is 441. What is the value of the larger of the two integers?,"theorem quotient_product_problem (a b : ℝ) (ha : 0 < a) (hb : 0 < b)
+    (h_quot : b/a = 7/3) (h_prod : a * b = 441) :
+    b = 7 * Real.sqrt 21 := by sorry"
+157,Goedel-Pset-1350226,test,Find the value of $\sin 17^{\circ}\cos 47^{\circ}-\sin 73^{\circ}\cos 43^{\circ}=\_\_\_\_\_\_ \text{.}$,"theorem trig_difference_eq_neg_half :
+  sin (17 * Real.pi / 180) * cos (47 * Real.pi / 180) -
+  sin (73 * Real.pi / 180) * cos (43 * Real.pi / 180) = -1/2 := by sorry"
+158,Goedel-Pset-1350329,test,Mrs. Hilt had some marbles. She lost 15 of them and now has 23 marbles left. How many marbles did she have initially?,"theorem marbles_problem (remaining : ℕ) (lost : ℕ)
+    (h1 : remaining = 23)
+    (h2 : lost = 15) :
+    remaining + lost = 38 := by sorry"
+159,Goedel-Pset-1350607,test,The coefficient of $x$ in the expansion of $(x+1)(x-2)^n$ is $-128$. Find $n$.,theorem lean_workbook_plus_62501 (n : ℕ) : (n = 6) ↔ (-2 : ℤ)^n + (-2 : ℤ)^(n-1) * n = -128 := by sorry
+160,Goedel-Pset-1353351,test,Evaluate $\log_{32}4$.,theorem log_32_4 : logb 32 4 = 2/5 := by sorry
+162,Goedel-Pset-1357710,test,"What is the value of \(\frac{4^{800}}{8^{400}}\)?
+
+A) \(\frac{1}{2^{400}}\)
+
+B) \(\frac{1}{2^{2000}}\)
+
+C) 1
+
+D) \(2^{200}\)
+
+E) \(2^{400}\)","theorem lean_workbook_plus_23692 :
+  (4^800 / 8^400) = 2^400 := by sorry"
+166,Goedel-Pset-1366034,train,"Determine all prime numbers \( p \) such that 
+$$
+5^{p} + 4 \cdot p^{4}
+$$
+is a perfect square, i.e., the square of an integer.","theorem prime_square_sum (p : ℕ) (hp : Nat.Prime p) :
+  (∃ q : ℕ, 5^p + 4*p^4 = q^2) → p = 5 := by sorry"
+171,Goedel-Pset-1381681,train,A magician was selling magic card decks for a certain price each. He started with 16 decks and by the end of the day he had 8 left. He earned 56 dollars. How much did each magic card deck cost?,"theorem lean_workbook_plus_21621  (p : ℝ)
+  (h₀ : 16 - 8 = 8)
+  (h₁ : 56 / 8 = p) :
+  p = 7 := by sorry"
+172,Goedel-Pset-1382316,test,Define \(a \Delta b = a^2 - 2b\). What is the value of \((3^{4 \Delta 10}) \Delta (4^{2 \Delta 3})\)?,"def delta (a b : ℝ) : ℝ := a^2 - 2*b
+
+theorem delta_computation : delta (3^(delta 4 10)) (4^(delta 2 3)) = -819.125/6561 := by sorry"
+173,Goedel-Pset-1385267,test,Five students play chess matches against each other. Each student plays three matches against each of the other students. How many matches are played in total?,"theorem lean_workbook_plus_66346 :
+  (Nat.choose 5 2) * 3 = 30 := by sorry"
+174,Goedel-Pset-138744,test,"Let \[f(n) =
+\begin{cases}
+n^2 + 4n + 3 & \text{ if } n < 5,
+\\ 2n + 1 & \text{ if } n \geq 5.
+\end{cases}
+\]Find $f(f(f(3)))$.","theorem lean_workbook_plus_41999  (f : ℕ → ℕ)
+  (h₀ : ∀ n, n < 5 → f n = n^2 + 4 * n + 3)
+  (h₁ : ∀ n, 5 ≤ n → f n = 2 * n + 1) :
+  f (f (f 3)) = 99 := by sorry"
+175,Goedel-Pset-1387695,train,Moving a decimal point to the right by one place makes a some number to become 2.7 larger than it originally was. Find the original decimal number.,"theorem decimal_point_problem {x : ℝ} (h : 10 * x = x + 2.7) : x = 0.3 := by sorry
+theorem decimal_point_problem_verification :
+  10 * (0.3 : ℝ) = 0.3 + 2.7 := by sorry"
+176,Goedel-Pset-1389726,test,Solve the equation \((9-3x) \cdot 3^x - (x-2)\left(x^2 - 5x + 6\right) = 0\) in the set of real numbers.,"theorem lean_workbook_plus_31817  (x : ℝ)
+  (h₀ : (9 - 3 * x) * 3^x - (x - 2) * (x^2 - 5 * x + 6) = 0) :
+  x = 3 := by sorry"
+179,Goedel-Pset-1393695,test,"A basketball player made the following number of free throws in 9 successive games: 6, 18, 15, 14, 19, 12, 19, 15, and 20. What is the median number of successful free throws?","theorem basketball_median :
+  let sequence := [6, 18, 15, 14, 19, 12, 19, 15, 20]
+  let sorted_seq := [6, 12, 14, 15, 15, 18, 19, 19, 20]
+  15 = (sorted_seq[4]) := by sorry"
+182,Goedel-Pset-1400236,train,Define the operation $\star$ such that $a \star b = a^2b^2 - a + 2$. What is the value of $2 \star 3$?,theorem star_two_three : (2 : ℕ)^2 * (3 : ℕ)^2 - 2 + 2 = 36 := by sorry
+184,Goedel-Pset-1407247,train,"The average age of a, b, and c is some years. If the average age of a and c is 29 years, and the age of b is 26 years, what is the average age of a, b, and c?","theorem lean_workbook_plus_67393  (a b c : ℝ)
+  (h₀ : 0 < a ∧ 0 < b ∧ 0 < c)
+  (h₁ : (a + c) / 2 = 29)
+  (h₂ : b = 26) :
+  (a + b + c) / 3 = 28 := by sorry"
+187,Goedel-Pset-141233,test, A number increased by 40% gives 700. What is the original number? ,"theorem lean_workbook_13433  (x : ℝ)
+  (h₀ : x * 1.4 = 700) :
+  x = 500 := by sorry"
+188,Goedel-Pset-1413189,test,"Betty’s herb garden has 2 more than twice as many oregano plants as basil. If there are 5 basil plants, what is the total number of plants in the garden?","theorem herbs_garden_count
+    (basil : ℕ)
+    (oregano : ℕ)
+    (h1 : basil = 5)
+    (h2 : oregano = 2 * basil + 2)
+    : basil + oregano = 17 := by sorry"
+189,Goedel-Pset-1414786,test,"The dilation, centered at \( 1 + 3i \), with scale factor 3, takes \( -2 + i \) to which complex number?",theorem lean_workbook_50796 (p k z : ℂ) (h₁ : p = 1 + 3 * Complex.I) (h₂ : k = 3) (h₃ : z = -2 + Complex.I) : p + k * (z - p) = -8 - 3 * Complex.I := by sorry
+190,Goedel-Pset-1415320,train,"Suppose I have 10 shirts and 8 ties, but I only want to make outfits using any 5 shirts and any 4 ties. How many unique shirt-and-tie outfits can I make?",theorem outfit_combinations : (choose 10 5) * (choose 8 4) = 17640 := by sorry
+191,Goedel-Pset-1416178,train," Given the sets $A=\{x|x^{2}-5x+6=0\}$ and $B=\{x|mx+1=0\}$, and $A∪B=A$, find the set of values of the real number $m$. ","theorem lean_workbook_52339  (m : ℝ)
+  (A B : Set ℝ)
+  (h₀ : A = {x | x^2 - 5 * x + 6 = 0})
+  (h₁ : B = {x | m * x + 1 = 0})
+  (h₂ : A ∪ B = A) :
+  (m = 0) ∨ (m = -1/2) ∨ (m = -1/3) := by sorry"
+192,Goedel-Pset-1417361,train,"At a pie-eating contest , Erik got through 0.6666666666666666 pie before time was called ; Frank finished just 0.3333333333333333 pie . How much more pie did Erik eat than Frank ? ","theorem pie_eating_difference :
+  (2/3 : ℚ) - (1/3 : ℚ) = (1/3 : ℚ) := by sorry"
+196,Goedel-Pset-14207,test,Find the number of moles of Methane formed on combining 3 moles of Carbon and 6 moles of Hydrogen.,"theorem methane_formation (carbon_moles : ℚ) (hydrogen_moles : ℚ)
+    (h1 : carbon_moles = 3)
+    (h2 : hydrogen_moles = 6) :
+    let methane_moles := min carbon_moles (hydrogen_moles / 2)
+    methane_moles = 3 := by sorry"
+197,Goedel-Pset-1423814,train,"The roller coaster at the state fair costs five tickets per ride. If you had ten tickets, how many times could you ride it?",theorem lean_workbook_plus_64344 : 10 / 5 = 2 := by sorry
+198,Goedel-Pset-1429749,train,Solve for $x$: $$\log_3 \frac{4x+12}{6x-4} +\log_3\frac{6x-4}{2x-3}=2$$,"theorem log_equation_solution :
+  let x : ℝ := 39/14
+  let f₁ := fun (x : ℝ) ↦ (4*x + 12)/(6*x - 4)
+  let f₂ := fun (x : ℝ) ↦ (6*x - 4)/(2*x - 3)
+
+  Real.log (f₁ x)/Real.log 3 + Real.log (f₂ x)/Real.log 3 = 2 := by sorry"
+201,Goedel-Pset-1437447,test,The function $y=a^{x-2}+2$ (where $a > 0$ and $a \neq 1$) always passes through the fixed point _______.,"theorem lean_workbook_plus_32595 (a : ℝ) (ha : a > 0 ∧ a ≠ 1) : ∃ x y, y = a^(x-2) + 2 ∧ x = 2 ∧ y = 3 := by sorry"
+203,Goedel-Pset-1440521,val,The cost price of a radio is some amount and it was sold for Rs. 1335. The loss percentage is 11%. What is the cost price of the radio?,"theorem radio_cost_price
+    (selling_price : ℝ)
+    (loss_percentage : ℝ)
+    (h_selling : selling_price = 1335)
+    (h_loss : loss_percentage = 11)
+    : let cost_price := selling_price / (1 - loss_percentage / 100)
+      cost_price = 1500 := by sorry"
+206,Goedel-Pset-1444673,test,"Given that the sum of the first $n$ terms of the sequence ${a_n}$ is $S_n = 2^n - 1$, find the sum of the first 10 terms of the sequence ${\log_2 a_n}$.","theorem sum_of_log2_sequence :
+  let a : ℕ → ℕ := fun n => 2^(n-1)
+  let S : ℕ → ℕ := fun n => 2^n - 1
+  (∀ n : ℕ, n ≥ 1 → S n = 2^n - 1) →
+  (∀ n : ℕ, n ≥ 1 → a n = S n - if n = 1 then 0 else S (n-1)) →
+  ∑ k in Finset.range 10, (log 2 (a (k+1))) = 45 := by sorry"
+208,Goedel-Pset-1451409,test," Let complex numbers $z_{1}$ and $z_{2}$ satisfy $|z_{1}|=|z_{2}|=2$, ${z_1}+{z_2}=1+\sqrt{3}i$. Find $|z_{1}-z_{2}|$. ",theorem lean_workbook_plus_43887 (z₁ z₂ : ℂ) (h₁ : ‖z₁‖ = 2 ∧ ‖z₂‖ = 2) (h₂ : z₁ + z₂ = 1 + Real.sqrt 3 * Complex.I) : ‖z₁ - z₂‖ = 2 * Real.sqrt 3 := by sorry
+213,Goedel-Pset-1467351,test," If 0.75 : x : : 5 : 6, what is the value of x? ","theorem lean_workbook_41045  (x : ℝ)
+  (h₀ : 0.75 / x = 5 / 6) :
+  x = 0.9 := by sorry"
+214,Goedel-Pset-1468955,test,"A tank is 25 m long, 12 m wide, and some meters deep. The cost of plastering its walls and bottom at the rate of 75 paise per sq. m is 558. How deep is the tank?","theorem lean_workbook_plus_26151  (d : ℝ)
+  (h₀ : 0 < d)
+  (h₁ : 0.75 * (74 * d + 300) = 558) :
+  d = 6 := by sorry"
+215,Goedel-Pset-1469107,train,"Given the function $$f(x)= \begin{cases} x^{3} & x\geq 0 \\ -x^{3} & x<0 \end{cases},$$ if $f(3a-1) \geq 8f(a)$, then the range of the real number $a$ is \_\_\_\_\_\_.","theorem lean_workbook_plus_58561  (a : ℝ)
+  (f : ℝ → ℝ)
+  (h₀ : ∀ x, (x ≥ 0 → f x = x^3) ∧ (x < 0 → f x = -x^3))
+  (h₁ : f (3 * a - 1) ≥ 8 * f a) :
+  a ≤ 1 / 5 ∨ 1 ≤ a := by sorry"
+218,Goedel-Pset-1473660,train,Joan grew some carrots and 14 watermelons. Jessica grew 11 carrots. They grew 40 carrots in all. How many carrots did Joan grow?,"theorem joan_carrots
+    (total : ℕ)
+    (jessica : ℕ)
+    (h1 : total = 40)
+    (h2 : jessica = 11)
+    : total - jessica = 29 := by sorry"
+223,Goedel-Pset-148785,test,x can finish a work in 18 days . y can finish the same work in 15 days . yworked for 10 days and left the job . how many days does x alone need to finish the remaining work ?,"theorem remaining_work_days (x_rate : ℚ) (y_rate : ℚ)
+    (hx : x_rate = 1/18)
+    (hy : y_rate = 1/15)
+    (y_days : ℕ := 10)
+    (total_work : ℚ := 1) :
+    (total_work - y_rate * y_days) / x_rate = 6 := by sorry"
+229,Goedel-Pset-1491771,test,"A 10 yuan note, two 5 yuan notes, and three 20-cent coins amount to ____ yuan ____ cents.","theorem money_sum :
+  let ten_yuan := 10
+  let five_yuan := 5
+  let twenty_cent := 0.2
+  let num_five := 2
+  let num_twenty := 3
+  ten_yuan + (num_five * five_yuan) + (num_twenty * twenty_cent) = 20.6 := by sorry"
+231,Goedel-Pset-1504162,train,"If set $M=\{0, 2, 3, 7\}$, and $N=\{x|x=ab, a\in M, b\in M\}$, then the maximum number of subsets that set $N$ can have is ___.","theorem max_subsets_count :
+  let M : Finset ℕ := {0, 2, 3, 7}
+  let N : Finset ℕ := {0, 6, 14, 21, 4, 9, 49}
+  128 = (2 : ℕ) ^ N.card := by sorry"
+233,Goedel-Pset-1504503,train,"Given the function $f(x) = \begin{cases} 2^{x}, & x > 0 \\ x + 1, & x \leq 0 \end{cases}$, if $f(a) + f(1) = 0$, then the value of $a$ is \_\_\_\_\_\_.","theorem piecewise_function_value (a : ℝ)
+    (h : (if a > 0 then 2^a else a + 1) + (if 1 > 0 then 2^1 else 1 + 1) = 0) :
+    a = -3 := by sorry"
+236,Goedel-Pset-1510117,test,The sum of two numbers is $18$ and their difference is $8$. What is the smaller number?,"theorem lean_workbook_plus_46072  (x y : ℝ)
+  (h₀ : x + y = 18)
+  (h₁ : x - y = 8) :
+  y = 5 := by sorry"
+240,Goedel-Pset-1530602,train, There were 610 people at a play. The admission price was 2 dollars for adults and 1 dollars for children. The admission receipts were 960 dollars. How many adults attended? ,"theorem lean_workbook_34071  (a c : ℕ)
+  (h₀ : a + c = 610)
+  (h₁ : 2 * a + c = 960) :
+  a = 350 := by sorry"
+241,Goedel-Pset-1533682,train,"Determine the number of solutions to
+\[3\sin^3 x - 7 \sin^2 x + 3 \sin x + 1 = 0\]in the range $0 \le x \le 2 \pi$.","theorem cubic_sin_equation_solutions :
+  let f (x : ℝ) := 3 * (sin x)^3 - 7 * (sin x)^2 + 3 * sin x + 1
+  ∃ (x₁ x₂ x₃ : ℝ),
+    (0 ≤ x₁ ∧ x₁ ≤ 2 * Real.pi) ∧
+    (0 ≤ x₂ ∧ x₂ ≤ 2 * Real.pi) ∧
+    (0 ≤ x₃ ∧ x₃ ≤ 2 * Real.pi) ∧
+    f x₁ = 0 ∧ f x₂ = 0 ∧ f x₃ = 0 ∧
+    x₁ ≠ x₂ ∧ x₂ ≠ x₃ ∧ x₁ ≠ x₃ ∧
+    ∀ x : ℝ, (0 ≤ x ∧ x ≤ 2 * Real.pi) → f x = 0 → x = x₁ ∨ x = x₂ ∨ x = x₃ := by sorry"
+242,Goedel-Pset-1540129,train,Let $Q$ be the product of the first $50$ positive odd integers. Find the largest integer $m$ such that $Q$ is divisible by $5^m.$,"def count_divisible_by_power (n : ℕ) (m : ℕ) : ℕ :=
+  n / (5^m)
+
+theorem highest_power_of_five_in_Q :
+  let Q := (100!) / (2^50 * 50!)
+  ∃ m : ℕ, m = 12 ∧ (5^m ∣ Q) ∧ ∀ k > m, ¬(5^k ∣ Q) := by sorry"
+244,Goedel-Pset-1542644,train,"Given that $\sin\left(x + \frac{\pi}{3}\right) = \frac{1}{3}$, find the value of $\sin\left(\frac{5\pi}{3} - x\right) - \cos\left(2x - \frac{\pi}{3}\right)$.","theorem sin_cos_value
+  (x : ℝ)
+  (h : sin (x + Real.pi/3) = 1/3) :
+  sin (5*Real.pi/3 - x) - cos (2*x - Real.pi/3) = 4/9 := by sorry"
+246,Goedel-Pset-1545623,test,"Find all triples  $(a,b,c)$  of real numbers all different from zero that satisfies: 
+
+\begin{eqnarray}  a^4+b^2c^2=16a\nonumber  b^4+c^2a^2=16b \nonumber c^4+a^2b^2=16c \nonumber \end{eqnarray}
+","theorem lean_workbook_25731  (a b c : ℝ)
+  (h₀ : a ≠ 0 ∧ b ≠ 0 ∧ c ≠ 0)
+  (h₁ : a^4 + b^2 * c^2 = 16 * a)
+  (h₂ : b^4 + c^2 * a^2 = 16 * b)
+  (h₃ : c^4 + a^2 * b^2 = 16 * c) :
+  a = 2 ∧ b = 2 ∧ c = 2 := by sorry"
+247,Goedel-Pset-1546720,train,"Julia bought 3 packs of red balls, 10 packs of yellow balls, and 8 packs of green balls. There were 19 balls in each package. How many balls did Julia buy in all?","theorem total_balls_count :
+  let red_packs : ℕ := 3
+  let yellow_packs : ℕ := 10
+  let green_packs : ℕ := 8
+  let balls_per_pack : ℕ := 19
+  red_packs * balls_per_pack + yellow_packs * balls_per_pack + green_packs * balls_per_pack = 399 := by sorry"
+248,Goedel-Pset-1555742,test,"If a number is divided by a certain value, it is reduced by 24. The number is 36. What is the value by which the number is divided?","theorem division_reduction_problem {x : ℝ} (hx : x > 0)
+    (h_eq : 36 / x = 36 - 24) : x = 3 := by sorry"
+249,Goedel-Pset-1558587,val,"If the sides of a rectangle are increased by a certain percentage, the percentage increase in the area is approximately 32.25%. What is the percentage increase in the sides?","theorem rectangle_increase_sides_area
+  (l w : ℝ)
+  (hl : l > 0)
+  (hw : w > 0)
+  : let increase := 0.15
+    let new_l := l * (1 + increase)
+    let new_w := w * (1 + increase)
+    let new_area := new_l * new_w
+    let orig_area := l * w
+    new_area = orig_area * 1.3225 := by sorry"
+251,Goedel-Pset-1563250,train, A 2.5% error in excess is made while measuring the side of a square. What is the percentage of error in the calculated area of the square? ,"theorem lean_workbook_plus_12358  (s : ℝ)
+  (h₀ : 0 < s)
+  (h₁ : 0 < 0.025) :
+  ((s * (1 + 0.025))^2 - s^2) / s^2 * 100 = 5.0625 := by sorry"
+254,Goedel-Pset-1569071,test,"Suppose $a, b, c$ are numbers such that $a+b+c = 0$, $ab+ac+bc = 1$ and $abc = -2$. What is $a^3+b^3+c^3$?","theorem sum_cubes_special_case (a b c : ℝ)
+    (h1 : a + b + c = 0)
+    (h2 : a * b + a * c + b * c = 1)
+    (h3 : a * b * c = -2) :
+    a^3 + b^3 + c^3 = -6 := by sorry"
+256,Goedel-Pset-1580047,val,For what positive value of $t$ is $|8 + 3ti| = 13$?,"theorem complex_magnitude_equals_13 {t : ℝ} (ht : t > 0) :
+  Complex.abs (8 + 3 * t * Complex.I) = 13 → t = Real.sqrt 105 / 3 := by sorry"
+258,Goedel-Pset-1587108,train,Compute $(3 \cos 30^\circ + 3i \sin 30^\circ)^8$. Enter your answer in rectangular form.,"theorem complex_power_30_degrees :
+  let z : ℂ := 3 * Complex.exp (Real.pi * Complex.I * (30/180))
+  (z^8 : ℂ) = -3280.5 - 3280.5 * Real.sqrt 3 * Complex.I := by sorry"
+261,Goedel-Pset-159057,train,"A cuboid is 12 centimeters (cm) wide, 16 centimeters (cm) long, and 14 centimeters (cm) high. What is the surface area of the largest cube that can be cut out of this cube?",theorem lean_workbook_plus_68503 (w l h : ℝ) (hw : w = 12) (hl : l = 16) (hh : h = 14) : 6 * (min w (min l h))^2 = 864 := by sorry
+263,Goedel-Pset-1592285,test,The greatest common divisor of the two numbers 90 and 252 is __________.,theorem gcd_90_252 : Nat.gcd 90 252 = 18 := by sorry
+269,Goedel-Pset-1616192,test,Zach scored 42 points in the football game. Ben scored 21 points. How many more points did Zach score than Ben?,"theorem points_difference (zachPoints benPoints : ℕ)
+    (h1 : zachPoints = 42)
+    (h2 : benPoints = 21) :
+    zachPoints - benPoints = 21 := by sorry"
+271,Goedel-Pset-1621589,train,"A group of children riding on bicycles, tricycles, and scooters passed by Samantha's house. Samantha counted 10 children and 25 wheels. How many tricycles were there?
+A) 3 
+B) 4 
+C) 5 
+D) 6","theorem tricycle_count
+    (b t s : ℕ)
+    (total_children : b + t + s = 10)
+    (total_wheels : 2*b + 3*t + s = 25)
+    (nonneg : b ≥ 0 ∧ t ≥ 0 ∧ s ≥ 0)
+    : t = 5 := by sorry"
+272,Goedel-Pset-1622104,train,"If each exterior angle of a polygon is $40^{\circ}$, then the sum of its interior angles is ______$^{\circ}$.","theorem polygon_interior_angles_sum
+  (n : ℕ)
+  (h_ext : n > 0)
+  (h_ext_angle : n * 40 = 360)
+  : (n - 2) * 180 = 1260 := by sorry"
+273,Goedel-Pset-1626543,train,Evaluate \( |(7 - 4i)(5 + 12i)| \).,theorem complex_abs_product : abs ((7 - 4*I) * (5 + 12*I)) = 13 * Real.sqrt 65 := by sorry
+275,Goedel-Pset-1630710,train,"Given the sets $M=\{x\mid(\frac{1}{2})^{x}\leqslant 1\}$ and $N=\{x\mid\lg (2-x) < 0\}$, determine the value of $M\cap N$.
+
+A) $(1,+\infty )$
+B) $(1,2)$
+C) $[0,2)$
+D) $(0,1)$","theorem intersection_of_sets :
+  let M := {x : ℝ | x ≥ 0}
+  let N := {x : ℝ | 1 < x ∧ x < 2}
+  M ∩ N = {x : ℝ | 1 < x ∧ x < 2} := by sorry"
+276,Goedel-Pset-1633995,test,Two real numbers \(a\) and \(b\) satisfy \(a+b=8\) and \(a^3+b^3=152\). Compute \(ab\).,theorem cube_sum_product (a b : ℝ) (h1 : a + b = 8) (h2 : a^3 + b^3 = 152) : a * b = 15 := by sorry
+277,Goedel-Pset-1634567,test, Adding 19 to A gives 47. How much is A? ,theorem lean_workbook_plus_48460 (A : ℕ) (h : A + 19 = 47) : A = 28 := by sorry
+279,Goedel-Pset-1640540,train,Solve for $x$: $\frac{x+10}{x-4} = \frac{x-3}{x+6}$,"theorem equation_solution :
+  let x : ℚ := -48/23
+  let lhs := (x + 10)/(x - 4)
+  let rhs := (x - 3)/(x + 6)
+  lhs = rhs := by sorry"
+281,Goedel-Pset-164520,train,"As shown in the figure, the side length of square $ABCD$ is 3. Point $E$ is the midpoint of $DC$, and $AE$ intersects $BD$ at $F$. Find the value of $\overrightarrow{FD} \cdot \overrightarrow{DE}$.","theorem square_intersection_dot_product
+    (A B C D E F : ℝ × ℝ)
+    (h_square : A = (0, 3) ∧ B = (3, 3) ∧ C = (3, 0) ∧ D = (0, 0))
+    (h_E : E = (3/2, 0))
+    (h_F : F = (1, 1))
+    (h_F_on_AE : ∃ t : ℝ, F = (1 - t) • A + t • E)
+    (h_F_on_BD : ∃ t : ℝ, F = (1 - t) • B + t • D)
+    : (F.1 - D.1) * (E.1 - D.1) + (F.2 - D.2) * (E.2 - D.2) = -3/2 := by sorry"
+282,Goedel-Pset-1646084,train,"Given $\overrightarrow{a}=(2,1)$ and $\overrightarrow{b}=(3,4)$, the projection of $\overrightarrow{a}$ in the direction of $\overrightarrow{b}$ is ______.","theorem vector_projection_example :
+  let a : ℝ × ℝ := (2, 1)
+  let b : ℝ × ℝ := (3, 4)
+  (a.1 * b.1 + a.2 * b.2) / Real.sqrt (b.1^2 + b.2^2) = 2 := by sorry"
+283,Goedel-Pset-1646277,train,"A certain number of men can do a work in 40 days. If 20 men can do the same work in 68 days, how many men were in the first group?","theorem work_men_days (M : ℕ) (h_pos : M > 0) :
+  M * 40 = 20 * 68 → M = 34 := by sorry"
+284,Goedel-Pset-1647564,train,"The radius of a cylinder is tripled and its height is quadrupled. If its original volume was 10 cubic feet, what is its volume now, in cubic feet?","theorem cylinder_volume_modification (r h : ℝ) (V : ℝ)
+    (hV : V = Real.pi * r^2 * h)
+    (hV_pos : V > 0) :
+    let V' := Real.pi * (3*r)^2 * (4*h)
+    V' = 36 * V := by sorry"
+286,Goedel-Pset-1654867,train,Find all positive integers $n$ such that the product of all positive divisors of $n$ is $24^{240}$.,"theorem lean_workbook_43641  (n : ℕ)
+  (h₀ : 0 < n)
+  (h₁ : ∏ k in (Nat.divisors n), k = 24^240) :
+  n = 24^5 := by sorry"
+291,Goedel-Pset-1658898,train,"The function $f(x)$ is an odd function, and for any $x \in \mathbb{R}$, it satisfies $f(x+2)=f(x)$. Given $f(0.5)=-1$, find the value of $f(7.5)$.","theorem lean_workbook_plus_24839  (f : ℝ → ℝ)
+  (h₀ : ∀ x, f (x + 2) = f x)
+  (h₁ : ∀ x, f (-x) = -f x)
+  (h₂ : f 0.5 = -1) :
+  f 7.5 = 1 := by sorry"
+293,Goedel-Pset-16650,test,"Calculate the difference between $[a-(b-c)]$ and $[(a-b)-c]$.
+$\textbf{(A)}\ -2b \qquad \textbf{(B)}\ -2c \qquad \textbf{(C)}\ 2b \qquad \textbf{(D)}\ 2c \qquad \textbf{(E)}\ 0$",theorem bracket_difference (a b c : ℝ) : (a - (b - c)) - ((a - b) - c) = 2 * c := by sorry
+295,Goedel-Pset-1666540,train,Rose is one-third as old as her mother. The sum of their ages is 100. How old is Rose's mother?,"theorem rose_mother_age_problem
+    (R M : ℚ)
+    (h1 : R = M / 3)
+    (h2 : R + M = 100)
+    : M = 75 := by sorry"
+296,Goedel-Pset-1668917,val,"Let $x_1$, ... , $x_{n+1} \in [0,1] $ and $x_1=x_{n+1} $. Prove that \[ \prod_{i=1}^{n} (1-x_ix_{i+1}+x_i^2)\ge 1. \]
+
+
+A. Khrabrov,  F. Petrov","theorem lean_workbook_plus_10575  (x : ℕ → NNReal)
+  (n : ℕ)
+  (h₀ : 0 < n)
+  (h₁ : ∀ i, x i ∈ Set.Icc 0 1)
+  (h₂ : x 0 = x (n + 1)) :
+  1 ≤ ∏ i in Finset.range (n + 1), (1 - x i * x (i + 1) + (x i)^2) := by sorry"
+297,Goedel-Pset-1669408,train,The measures of the interior angles of a convex hexagon are six consecutive integers. What is the number of degrees in the largest angle?,"theorem lean_workbook_plus_40280  (x : ℝ)
+  (h₀ : 0 < x)
+  (h₁ : x + (x + 1) + (x + 2) + (x + 3) + (x - 1) + (x - 2) = 720) :
+  x + 3 = 122.5 := by sorry"
+300,Goedel-Pset-1678018,train,"Let $a\star b = ab + 2b - a$. If $3\star x = 27$, find the value of $x$.","def star (a b : ℝ) : ℝ := a * b + 2 * b - a
+
+theorem star_equation_solution {x : ℝ} (h : star 3 x = 27) : x = 6 := by sorry
+example : star 3 6 = 27 := by sorry"
+302,Goedel-Pset-1682197,val," Prove that if the numbers $a, b, c$ are the lengths of the sides of some nondegenerate triangle, then the equation $b^2x^2 + (b^2 + c^2 - a^2) x + c^2 = 0$ has imaginary roots. ","theorem lean_workbook_plus_12236 (a b c : ℝ) (hx: a > 0 ∧ b > 0 ∧ c > 0) (hab : a + b > c) (hbc : b + c > a) (hca : a + c > b) : ¬ (∃ x : ℝ, (b^2 * x^2 + (b^2 + c^2 - a^2) * x + c^2 = 0)) := by sorry"
+305,Goedel-Pset-1682993,test," Find all real numbers  $x,y,z$  such that satisfied the following equalities at same time: $\sqrt{x^3-y}=z-1 \wedge \sqrt{y^3-z}=x-1\wedge \sqrt{z^3-x}=y-1$  ","theorem lean_workbook_plus_11078  (x y z : ℝ)
+  (h₀ : 0 ≤ x ∧ 0 ≤ y ∧ 0 ≤ z)
+  (h₁ : Real.sqrt (x^3 - y) = z - 1)
+  (h₂ : Real.sqrt (y^3 - z) = x - 1)
+  (h₃ : Real.sqrt (z^3 - x) = y - 1) :
+  x = 1 ∧ y = 1 ∧ z = 1 := by sorry"
+307,Goedel-Pset-1688673,train,Dan has 5 blue marbles. Mary has 2 times more blue marbles than Dan. How many blue marbles does Mary have?,"theorem mary_marbles_count (dans_marbles : ℕ) (marys_marbles : ℕ)
+    (dans_count : dans_marbles = 5)
+    (mary_twice : marys_marbles = 2 * dans_marbles) :
+    marys_marbles = 10 := by sorry"
+310,Goedel-Pset-1694066,train,"Find the smallest positive angle $x$ that satisfies $\sin 4x \sin 5x = \cos 4x \cos 5x,$ in degrees.","theorem smallest_solution_is_ten_degrees :
+  let x : ℝ := Real.pi / 18
+  (sin (4 * x) * sin (5 * x) = cos (4 * x) * cos (5 * x)) ∧
+  ∀ y : ℝ, 0 < y → y < x → sin (4 * y) * sin (5 * y) ≠ cos (4 * y) * cos (5 * y) := by sorry"
+312,Goedel-Pset-1696475,train,Let the function $f(x) = x|x-a| + b$. Prove that: $f(x)$ is an odd function if and only if $a^2 + b^2 = 0$.,"theorem function_odd_iff_params_zero {a b : ℝ} :
+  let f := fun (x : ℝ) => x * |x - a| + b
+  (∀ x, f (-x) = -f x) ↔ (a^2 + b^2 = 0) := by sorry"
+313,Goedel-Pset-169659,val,"The average of some numbers is 12. If one number is excluded, the average becomes 10. The excluded number is 20. How many numbers were there initially?","theorem number_count_from_averages
+    {n : ℕ} {S : ℝ}
+    (h1 : S / n = 12)
+    (h2 : (S - 20) / (n - 1) = 10)
+    (h_pos : n > 0)
+    (h_pos_after : n > 1)
+    : n = 5 := by sorry"
+314,Goedel-Pset-1701104,test,Calculate the last two digits of the following sum: $$7! + 14! + 21! + \cdots + 98!$$,"theorem sum_factorial_last_digits :
+  (7! + ∑ k in Finset.range 13, (7 + 7 * (k + 1))!) % 100 = 40 := by sorry"
+315,Goedel-Pset-170299,train,"Simplify the expression: $(\frac{{x}^{2}+4}{x}-4)÷\frac{{x}^{2}-4}{{x}^{2}+2x}$, then choose a suitable number from $0$, $1$, $2$ to substitute for $x$ and evaluate the expression.","theorem expression_simplification (x : ℝ)
+    (hx₁ : x ≠ 0) (hx₂ : x ≠ -2) (hx₃ : x ≠ 2) :
+    ((x^2 + 4)/x - 4)/((x^2 - 4)/(x^2 + 2*x)) = x - 2 := by sorry
+theorem expression_at_one :
+    let x := 1
+    ((x^2 + 4)/x - 4)/((x^2 - 4)/(x^2 + 2*x)) = -1 := by sorry"
+317,Goedel-Pset-1705067,train,Find the value of \( y \) if \[ |2y - 44| + |y - 24| = |3y - 66| .\],"theorem absolute_value_equation : ∀ y : ℝ,
+  |2*y - 44| + |y - 24| = |3*y - 66| → y = 23 := by sorry"
+318,Goedel-Pset-1708052,train,"in a division , a student took 63 as divisor instead of 36 . his answer was 24 . the correct answer is -","theorem division_mistake_correction
+    (dividend : ℕ)
+    (h1 : dividend = 63 * 24)
+    : dividend / 36 = 42 := by sorry"
+322,Goedel-Pset-1719404,test,"In the sequence $\{a_n\}$, it is known that $a_1=2$, $a_2=3$, and for $n\geq2$, $a_{n+1}$ is the units digit of $a_n \cdot a_{n-1}$. Find the value of $a_{2010}$.","theorem lean_workbook_plus_18215  (a : ℕ → ℕ)
+  (h₀ : a 1 = 2)
+  (h₁ : a 2 = 3)
+  (h₂ : ∀ n ≥ 2, a (n + 1) = (a n * a (n - 1)) % 10) :
+  a 2010 = 4 := by sorry"
+326,Goedel-Pset-1731896,train,"Use the analytical method to prove: Given $a > b > 0$, prove that $\sqrt{a} - \sqrt{b} < \sqrt{a-b}$.","theorem lean_workbook_plus_15995  (a b : ℝ)
+  (h₀ : 0 < a ∧ 0 < b)
+  (h₁ : a > b) :
+  Real.sqrt a - Real.sqrt b < Real.sqrt (a - b) := by sorry"
+327,Goedel-Pset-174586,train,"If $\displaystyle\frac{q}{r} = 8$, $\displaystyle\frac{s}{r} = 4$, and $\displaystyle \frac{s}{u} = \frac{1}{3}$, then what is $\displaystyle\frac{u}{q}$?",theorem lean_workbook_plus_36319 (q r s u : ℝ) : (q / r = 8 ∧ s / r = 4 ∧ s / u = 1 / 3) → u / q = 3 / 2 := by sorry
+330,Goedel-Pset-182909,train,"Select 3 TVs from 4 type A and 5 type B televisions, ensuring that there is at least one of each type among the TVs selected. How many different combinations are there?","theorem lean_workbook_49539 :
+  (Nat.choose 4 1 * Nat.choose 5 2) + (Nat.choose 4 2 * Nat.choose 5 1) = 70 := by sorry"
+331,Goedel-Pset-182980,train,the speed of a boat in still water is 15 km / hr and the rate of current is 3 km / hr the distance travelled downstream in 12 minutes is :,"theorem boat_downstream_distance
+    (boat_speed : ℝ) (current_speed : ℝ) (time_minutes : ℝ)
+    (h_boat : boat_speed = 15)
+    (h_current : current_speed = 3)
+    (h_time : time_minutes = 12) :
+    let total_speed := boat_speed + current_speed
+    let time_hours := time_minutes / 60
+    let distance := total_speed * time_hours
+    distance = 3.6 := by sorry"
+332,Goedel-Pset-183121,train,Find the matrix that corresponds to reflecting over the line y = x.,"theorem reflection_matrix_over_y_equals_x :
+  let R : Matrix (Fin 2) (Fin 2) ℝ := !![0, 1; 1, 0]
+  let v₁ : Matrix (Fin 2) (Fin 1) ℝ := !![1; 0]
+  let v₂ : Matrix (Fin 2) (Fin 1) ℝ := !![0; 1]
+  R * v₁ = !![0; 1] ∧ R * v₂ = !![1; 0] := by sorry"
+333,Goedel-Pset-183139,val,"Let \( a \) and \( b \) be positive numbers, and \( a \neq 1 \), \( b \neq 1 \). Prove that:
+$$
+\frac{a^{5}-1}{a^{4}-1} \cdot \frac{b^{5}-1}{b^{4}-1} > \frac{25}{64}(a+1)(b+1).
+$$","theorem inequality_proof {a b : ℝ} (ha_pos : a > 0) (hb_pos : b > 0)
+    (ha_neq : a ≠ 1) (hb_neq : b ≠ 1) :
+    (a^5 - 1)/(a^4 - 1) * (b^5 - 1)/(b^4 - 1) > 25/64 * (a + 1) * (b + 1) := by sorry"
+334,Goedel-Pset-183495,train," Solve the following system of equations:
+
+$$
+\left\{\begin{aligned}
+3 x_{1}-x_{2}+3 x_{3} & =5 \\
+2 x_{1}-x_{2}+4 x_{3} & =5 \\
+x_{1}+2 x_{2}-3 x_{3} & =0
+\end{aligned}\right.
+$$ ",theorem lean_workbook_plus_31701 (x : ℝ → ℝ) : (3*x 1 - x 2 + 3*x 3 = 5 ∧ 2*x 1 - x 2 + 4*x 3 = 5 ∧ x 1 + 2*x 2 - 3*x 3 = 0) ↔ x 1 = 1 ∧ x 2 = 1 ∧ x 3 = 1 := by sorry
+335,Goedel-Pset-187952,train,"The terms of the geometric sequence $\{a_n\}$ are all positive, and $a_2 = 8$. If $2a_4$, $a_3$, and $4a_5$ form an arithmetic sequence, find the sum of the first 5 terms of $\{a_n\}$.","theorem geometric_seq_sum_of_arith_condition
+    (a : ℕ → ℝ)
+    (h_pos : ∀ n, a n > 0)
+    (h_geom : ∀ n, a (n + 1) / a n = a 2 / a 1)
+    (h_a2 : a 2 = 8)
+    (h_arith : 2 * a 4 - a 3 = a 3 - 4 * a 5)
+    : a 1 + a 2 + a 3 + a 4 + a 5 = 31 := by sorry"
+340,Goedel-Pset-197281,train,"Let  $a, b$ , and  $c$  be integers that satisfy  $2a + 3b = 52$ ,  $3b + c = 41$ , and  $bc = 60$ . Find  $a + b + c$ ","theorem sum_equals_25
+    {a b c : ℤ}
+    (h1 : 2*a + 3*b = 52)
+    (h2 : 3*b + c = 41)
+    (h3 : b*c = 60)
+    : a + b + c = 25 := by sorry"
+341,Goedel-Pset-202912,val,the length of a rectangle is increased by 20 % and its breadth is decreased by 20 % . what is the effect on its area ?,"theorem rectangle_area_change (l w : ℝ) (hl : l > 0) (hw : w > 0) :
+  let new_length := l * (1 + 0.2)
+  let new_width := w * (1 - 0.2)
+  let original_area := l * w
+  let new_area := new_length * new_width
+  new_area = original_area * 0.96 := by sorry"
+342,Goedel-Pset-202962,test,Find all solutions to the equation \( \sqrt{9 + 3z} = 12 \).,"theorem sqrt_equation_unique_solution :
+    ∀ z : ℝ, (Real.sqrt (9 + 3 * z) = 12) ↔ z = 45 := by sorry"
+344,Goedel-Pset-204036,train,"The negation of the universal proposition: $\forall x \in \mathbb{R}$, $x^{2} > 1$ is _______.","theorem negation_forall_square_gt_one :
+  ¬(∀ x : ℝ, x^2 > 1) ↔ ∃ x : ℝ, x^2 ≤ 1 := by sorry"
+346,Goedel-Pset-205338,val,What is the product of the solutions of the equation $3x^2 + 6x - 81 = 0$?,"theorem quadratic_roots_product
+    (r₁ r₂ : ℝ)
+    (h₁ : 3 * r₁^2 + 6 * r₁ - 81 = 0)
+    (h₂ : 3 * r₂^2 + 6 * r₂ - 81 = 0)
+    (h_dist : r₁ ≠ r₂)
+    : r₁ * r₂ = -27 := by sorry"
+347,Goedel-Pset-20917,train," Suppose \( p \) and \( q \) are inversely proportional. If \( p = 30 \) when \( q = 4 \), find the value of \( p \) when \( q = 5.5 \). ","theorem lean_workbook_14206  (p q : ℝ)
+  (h₀ : 0 < p ∧ 0 < q)
+  (h₁ : p * q = 120)
+  (h₂ : q = 5.5) :
+  p = 240 / 11 := by sorry"
+350,Goedel-Pset-214020,test,evaluate : 1234562 - 12 * 3 * 2 = ?,theorem arithmetic_eval : 1234562 - 12 * 3 * 2 = 1234490 := by sorry
+352,Goedel-Pset-215147,val,"Given $2^{a}=5$, then $\lg 0.8=\_\_\_\_\_\_$ (expressed as an algebraic expression containing $a$).",theorem lean_workbook_plus_60978 (a : ℝ) (h : a = Real.logb 2 5) : Real.logb 10 0.8 = (2 - a) / (1 + a) := by sorry
+353,Goedel-Pset-215477,test,"John bought three dozen oranges for $\$$28.20. At the same rate, how much would five dozen of these oranges cost?","theorem lean_workbook_21200  (h₀ : 3 * 9.40 = 28.20) :
+  5 * 9.40 = 47.00 := by sorry"
+356,Goedel-Pset-217322,test,"Given $2x+5y-3=0$, find $4^{x} \cdot 32^{y} = \_\_\_\_\_\_$.","theorem four_times_thirtytwo_eq_eight {x y : ℝ} (h : 2*x + 5*y = 3) :
+  (4:ℝ)^x * (32:ℝ)^y = 8 := by sorry"
+359,Goedel-Pset-220157,val,Calculate: $(-1)^{10} \times 2 + (-2)^{3} \div 4$.,theorem power_calculation : (-1)^10 * 2 + (-2)^3 / 4 = 0 := by sorry
+361,Goedel-Pset-221605,train,What is the greatest common divisor of 1729 and 587?,"theorem lean_workbook_24305 :
+  Nat.gcd 1729 587 = 1 := by sorry"
+365,Goedel-Pset-243476,val,"How many integers between 1 and 300 are multiples of both 2 and 5 but not of either 6, 8, or 9?","theorem lean_workbook_3564  (S : Finset ℕ)
+  (h₀ : ∀ (n : ℕ), n ∈ S ↔ 1 ≤ n ∧ n ≤ 300 ∧ 2∣n ∧ 5∣n ∧ ¬(6∣n ∨ 8∣n ∨ 9∣n)) :
+  S.card = 15 := by sorry"
+366,Goedel-Pset-243718,train,"Define $f(x) = 4x - 5$. If $f^{-1}$ is the inverse of $f$, find the value(s) of $x$ for which $f(x) = f^{-1}(x)$.","theorem f_equals_inverse :
+  let f (x : ℝ) := 4 * x - 5
+  let f_inv (x : ℝ) := (x + 5) / 4
+  f (5/3) = f_inv (5/3) := by sorry
+theorem f_equals_inverse_unique (x : ℝ) :
+  let f (x : ℝ) := 4 * x - 5
+  let f_inv (x : ℝ) := (x + 5) / 4
+  f x = f_inv x → x = 5/3 := by sorry"
+372,Goedel-Pset-250865,test,"Let $f(x) = Ax^2 - 3B^3$ and $g(x) = Bx^2$, where $B \neq 0$. If $f(g(2)) = 0$, what is $A$ in terms of $B$?","theorem lean_workbook_plus_1620  (a b : ℝ)
+  (f g : ℝ → ℝ)
+  (h₀ : ∀ x, f x = a * x^2 - 3 * b^3)
+  (h₁ : ∀ x, g x = b * x^2)
+  (h₂ : b ≠ 0)
+  (h₃ : f (g 2) = 0) :
+  a = 3 * b / 16 := by sorry"
+373,Goedel-Pset-251577,val,Cory has $20.00 and she wants to buy a certain number of packs of candies that cost $49.00 each. She needs $78 more to buy the packs of candies. How many packs of candies does Cory want to buy?,"theorem candy_packs_count
+    (current_money : ℚ) (needed_money : ℚ) (price_per_pack : ℚ)
+    (h_current : current_money = 20)
+    (h_needed : needed_money = 78)
+    (h_price : price_per_pack = 49)
+    : (current_money + needed_money) / price_per_pack = 2 := by sorry"
+376,Goedel-Pset-258676,test," Find all values of $z$ such that $z^4 - 6z^2 + 8 = 0$. Enter all the solutions, separated by commas. ","theorem lean_workbook_plus_69016  (z : ℂ)
+  (h₀ : z^4 - 6 * z^2 + 8 = 0) :
+  z = -2 ∨ z = -Real.sqrt 2 ∨ z = Real.sqrt 2 ∨ z = 2 := by sorry"
+380,Goedel-Pset-268042,val,"Find $x$, where $x$ is a square number divisible by three, and between 60 and 130.","theorem square_number_div_three : ∃! x : ℕ,
+  (∃ n : ℕ, x = n^2) ∧
+  60 < x ∧ x < 130 ∧
+  x % 3 = 0 := by sorry"
+381,Goedel-Pset-268392,test,"Carrie's mom gave her $91 to go shopping. She bought a sweater for $24, a T-shirt, and a pair of shoes for $11. Carrie is left with $50. How much did the T-shirt cost?","theorem shopping_cost_proof
+    (initial_money : ℚ)
+    (sweater_cost : ℚ)
+    (shoes_cost : ℚ)
+    (remaining_money : ℚ)
+    (h1 : initial_money = 91)
+    (h2 : sweater_cost = 24)
+    (h3 : shoes_cost = 11)
+    (h4 : remaining_money = 50) :
+    let tshirt_cost := initial_money - remaining_money - sweater_cost - shoes_cost
+    tshirt_cost = 6 := by sorry"
+382,Goedel-Pset-27168,test,The value range of the function $y=\cos 2x - 8\cos x$ is.,"theorem cosine_range_theorem :
+  Set.range (fun x ↦ cos (2 * x) - 8 * cos x) = Set.Icc (-7) 9 := by sorry"
+383,Goedel-Pset-27260,train,What is the molecular weight of Ammonium iodide?,theorem lean_workbook_plus_27048 : 14.01 + 4 * 1.01 + 126.90 = 144.95 := by sorry
+388,Goedel-Pset-283595,train,"In Figure 1, \(BD\), \(FC\), \(GC\), and \(FE\) are straight lines. If \(z = a + b + c + d + e + f + g\), find the value of \(z\).","theorem angle_sum_in_configuration
+    (a b c d e f g : ℝ)
+    (quad_ABHG : a + b + g + angle_BHG = 360)
+    (ext_angle_CFJ : c + f = angle_CJE)
+    (quad_JHDE : c + f + e + d + angle_JHD = 360)
+    (straight_line : angle_BHG + angle_JHD = 180)
+    (angle_CJE : ℝ) (angle_BHG : ℝ) (angle_JHD : ℝ)
+    : a + b + c + d + e + f + g = 540 := by sorry"
+389,Goedel-Pset-284329,test,Find the number if the product of its divisors equals \(3^{30} \cdot 5^{40}\).,"theorem lean_workbook_plus_62113  (n : ℕ)
+  (h₀ : 0 < n)
+  (h₁ : ∏ x in (Nat.divisors n), x = 3^30 * 5^40) :
+  n = 3^3 * 5^4 := by sorry"
+390,Goedel-Pset-284985,test,"Given that $\tan{a} = -2$, find $\tan{2a} = \_\_\_\_\_\_.$",theorem tan_double_angle_special (a : ℝ) (h : tan a = -2) : tan (2 * a) = 4/3 := by sorry
+393,Goedel-Pset-290776,train,Compute $\cos 225^\circ$.,theorem cos_225_degrees : cos (225 * Real.pi / 180) = -Real.sqrt 2 / 2 := by sorry
+394,Goedel-Pset-297719,val,"Given that the terminal side of angle $α$ lies on the line $y=-2x$, find $\tan α=$ \_\_\_\_\_\_ and $\cos (2α+ \frac{3}{2}π)=$ \_\_\_\_\_\_.","theorem angle_terminal_side_properties
+    (α : ℝ)
+    (h_point : ∃ (k : ℝ), k > 0 ∧ k * cos α = 1 ∧ k * sin α = -2) :
+    tan α = -2 ∧ cos (2 * α + 3 * Real.pi / 2) = -4/5 := by sorry"
+396,Goedel-Pset-298866,train,"Let \( g(x) = \left\lceil \frac{1}{x+3} \right\rceil \) for \( x > -3 \), and \( g(x) = \left\lfloor \frac{1}{x+3} \right\rfloor \) for \( x < -3 \). Which integer is not in the range of \( g(x) \)?","theorem lean_workbook_12687  (g : ℝ → ℤ)
+  (h₀ : ∀ x, 0 < x + 3 → g x = ⌈1 / (x + 3)⌉)
+  (h₁ : ∀ x, x + 3 < 0 → g x = ⌊1 / (x + 3)⌋) :
+  ¬ 0 ∈ Set.range g := by sorry"
+399,Goedel-Pset-305077,test,"A group was sitting at a lunch table. After finishing, six people left and there were five left at the table. How many people were at the table to start with?","theorem lean_workbook_plus_32552  (x : ℕ)
+  (h₀ : x - 6 = 5) :
+  x = 11 := by sorry"
+400,Goedel-Pset-305462,train,"If starting from a vertex of a certain polygon, at most $6$ diagonals can be drawn, then the sum of the interior angles of this polygon is ______.","theorem lean_workbook_plus_36201  (n : ℕ)
+  (h₀ : 0 < n)
+  (h₁ : n - 3 = 6) :
+  180 * (n - 2) = 1260 := by sorry"
+401,Goedel-Pset-305579,val,"If $5x + 9 \equiv 3 \pmod{19}$, then what integer between $0$ and $18$, inclusive, is $3x + 15$ congruent to modulo $19$?","theorem lean_workbook_plus_46441  (x : ℕ)
+  (h₀ : 5 * x + 9 ≡ 3 [MOD 19]) :
+  3 * x + 15 ≡ 0 [MOD 19] := by sorry"
+402,Goedel-Pset-308204,train,"Given that \(a, b, c\) are all positive numbers, prove that:
+$$
+\frac{a^{2}}{b+c}+\frac{b^{2}}{c+a}+\frac{c^{2}}{a+b} \geqslant \frac{1}{2}(a+b+c).
+$$","theorem inequality_sum_squares_div (a b c : ℝ) (ha : 0 < a) (hb : 0 < b) (hc : 0 < c) :
+    a^2/(b+c) + b^2/(c+a) + c^2/(a+b) ≥ (a+b+c)/2 := by sorry"
+404,Goedel-Pset-31187,test,How many positive 3-digit numbers are divisible by 9?,"theorem lean_workbook_plus_35284  (S : Finset ℕ)
+  (h₀ : ∀ (n : ℕ), n ∈ S ↔ 100 ≤ n ∧ n ≤ 999 ∧ n % 9 = 0) :
+  S.card = 100 := by sorry"
+406,Goedel-Pset-312235,train,"Given $x-2y=-4$, the value of the algebraic expression $(2y-x)^2-2x+4y-1$ is.","theorem algebra_expression_value {x y : ℝ} (h : x - 2*y = -4) :
+  (2*y - x)^2 - 2*x + 4*y - 1 = 23 := by sorry"
+408,Goedel-Pset-316341,val,Calculate $3^6 - 1$ and check how many prime numbers it is divisible by. What is the sum of these prime numbers?,"theorem prime_divisors_sum_3_6_minus_1 :
+  (Finset.filter Nat.Prime (Nat.divisors (3^6 - 1))).sum id = 22 := by sorry"
+410,Goedel-Pset-321485,train,What are the prime numbers \( p \) such that \( p + 2 \) and \( p + 4 \) are also prime?,"theorem unique_triple_prime : ∀ p : ℕ, Nat.Prime p → Nat.Prime (p + 2) → Nat.Prime (p + 4) → p = 3 := by sorry"
+411,Goedel-Pset-321976,test,Determine the value of $\sin \left( -\frac{31\pi}{6} \right)$.,theorem sin_neg_31pi_div_6 : sin (-31 * Real.pi / 6) = 1/2 := by sorry
+413,Goedel-Pset-32473,train," In Kaya's teacher's desk, there are 10 pink highlighters, 15 yellow highlighters, and 8 blue highlighters. How many highlighters are there in all? ","theorem lean_workbook_29317  (p y b : ℕ)
+  (h₀ : p = 10)
+  (h₁ : y = 15)
+  (h₂ : b = 8) :
+  p + y + b = 33 := by sorry"
+414,Goedel-Pset-326307,test,The solution set of the quadratic inequality $2x^2-3x-2\geq0$ is ______.,"theorem lean_workbook_2346  (S : Set ℝ)
+  (h₀ : ∀ x, x ∈ S ↔ 2 * x^2 - 3 * x - 2 ≥ 0) :
+  S = Set.Iic (-1 / 2) ∪ Set.Ici 2 := by sorry"
+415,Goedel-Pset-326320,test,"Let $(b_1,b_2,b_3,\ldots,b_{10})$ be a permutation of $(1,2,3,\ldots,10)$ for which
+$b_1>b_2>b_3>b_4 \mathrm{\ and \ } b_4<b_5<b_6<b_7<b_8<b_9<b_{10}.$
+Find the number of such permutations.","theorem permutation_count :
+  (Finset.filter (fun p : Fin 10 → Fin 10 =>
+    Function.Injective p ∧
+    (∀ i j : Fin 10, i < j → j < 4 → p i > p j) ∧
+    (∀ i j : Fin 10, 4 ≤ i → i < j → p i < p j) ∧
+    p 3 = 0)
+    (Finset.univ)).card = 84 := by sorry"
+416,Goedel-Pset-327937,test,186. Perfect squares. Find four numbers such that the sum of each pair of these numbers and their total sum are perfect squares.,theorem lean_workbook_plus_50940 (a b c d : ℤ) (ha : a = 10430) (hb : b = 3970) (hc : c = 2114) (hd : d = 386) : (a + b) = 14400 ∧ (a + c) = 12544 ∧ (a + d) = 10816 ∧ (b + c) = 6084 ∧ (b + d) = 4356 ∧ (c + d) = 2500 ∧ (a + b + c + d) = 16900 := by sorry
+418,Goedel-Pset-33351,train,"What is the slope of the line containing the midpoint of the segment with endpoints at (0, 0) and (8, 6) and the midpoint of the segment with endpoints at (5, 0) and (5, 9)?","theorem midpoint_slope : let p₁ : ℝ × ℝ := (0, 0)
+                        let p₂ : ℝ × ℝ := (8, 6)
+                        let p₃ : ℝ × ℝ := (5, 0)
+                        let p₄ : ℝ × ℝ := (5, 9)
+                        let m₁ : ℝ × ℝ := ((p₁.1 + p₂.1)/2, (p₁.2 + p₂.2)/2)
+                        let m₂ : ℝ × ℝ := ((p₃.1 + p₄.1)/2, (p₃.2 + p₄.2)/2)
+                        (m₂.2 - m₁.2)/(m₂.1 - m₁.1) = (3/2) := by sorry"
+422,Goedel-Pset-338402,test,Find the value of $\frac{{\tan 20° + 4\sin 20°}}{{\tan 30°}}$.,"theorem tan_plus_sin_equals_three :
+  let a₁ := Real.pi / 9
+  let a₂ := Real.pi / 6
+  let a₃ := Real.pi / 3
+  (Real.tan a₁ + 4 * Real.sin a₁) / Real.tan a₂ = 3 := by sorry"
+423,Goedel-Pset-338887,train,A housewife can obtain 4 kgs more oil for Rs. 600 due to a reduction in the price of oil. The reduced price per kg is Rs. 30. What is the percentage reduction in the price of oil?,"theorem oil_price_reduction
+    (original_price reduced_price fixed_amount quantity_diff : ℚ)
+    (h1 : reduced_price = 30)
+    (h2 : fixed_amount = 600)
+    (h3 : quantity_diff = 4)
+    (h4 : fixed_amount / reduced_price - fixed_amount / original_price = quantity_diff)
+    : (original_price - reduced_price) / original_price * 100 = 20 := by sorry"
+424,Goedel-Pset-340172,train,"Given the equations a + 2b = some number, ab = 4, and 2/a + 1/b = 1.5, find the value of the number.","theorem number_value_is_six {a b : ℝ} (h1 : a * b = 4) (h2 : 2/a + 1/b = (3/2))
+  (h3 : a ≠ 0) (h4 : b ≠ 0) : a + 2*b = 6 := by sorry"
+425,Goedel-Pset-340466,test,"If $a$, $b$, $c$, and $d$ are real numbers satisfying:
+\begin{align*}
+a+b+c &= 3, \\
+a+b+d &= -1, \\
+a+c+d &= 8, \text{ and} \\
+b+c+d &= 0,
+\end{align*}
+what is $ab + cd$?","theorem system_solution
+    (a b c d : ℝ)
+    (h1 : a + b + c = 3)
+    (h2 : a + b + d = -1)
+    (h3 : a + c + d = 8)
+    (h4 : b + c + d = 0) :
+    a * b + c * d = -127/9 := by sorry"
+426,Goedel-Pset-347603,train,The length of a rectangle is increased by $30\%$ and the width is increased by $20\%$. Calculate the percentage increase in the area of the rectangle.,"theorem rectangle_area_increase
+    (l w : ℝ)
+    (h1 : l > 0)
+    (h2 : w > 0)
+    : let new_l := l * (1 + 0.3)
+      let new_w := w * (1 + 0.2)
+      let old_area := l * w
+      let new_area := new_l * new_w
+      (new_area - old_area) / old_area = 0.56 := by sorry"
+427,Goedel-Pset-348829,test,The coefficient of the $x^2$ term in the expansion of $\left(1- \frac{1}{x}\right)(1+x)^4$ is ______.,theorem lean_workbook_plus_28914 (f : ℕ → ℕ) : (Nat.choose 4 2 - Nat.choose 4 3) = 2 := by sorry
+428,Goedel-Pset-350739,train,"If $\tan \left(\alpha- \frac {\pi}{4}\right)= \frac {1}{6}$, then $\tan \alpha=$ ______.",theorem tan_value_problem (α : ℝ) (h : tan (α - Real.pi/4) = 1/6) : tan α = 7/5 := by sorry
+430,Goedel-Pset-353120,train,"Prove the inequality $\left(1+x_{1}\right) \ldots\left(1+x_{n}\right) \geq 2^{n}$, where $x_{1} \ldots x_{n}=1$.
+
+The values of the variables are considered to be positive.","theorem lean_workbook_plus_33641  (x : ℕ → ℝ)
+  (n : ℕ)
+  (h₀ : 0 < n)
+  (h₁ : ∏ i in Finset.range n, x i = 1)
+  (h₂ : ∀ i, 0 < x i) :
+  ∏ i in Finset.range n, (1 + x i) ≥ 2^n := by sorry"
+431,Goedel-Pset-35477,train,"The negation of the proposition ""$\exists x \in \mathbb{R}, x^2 - 2 \leq 0$"" is.","theorem exists_neg_equiv_forall :
+    ¬(∃ x : ℝ, x^2 - 2 ≤ 0) ↔ (∀ x : ℝ, x^2 - 2 > 0) := by sorry"
+432,Goedel-Pset-357758,train,There were 73 bales of hay in the barn. Jason stacked some bales in the barn today. Now there are 96 bales of hay in the barn. How many bales did he store in the barn?,"theorem bales_added
+    (initial_bales : ℕ)
+    (final_bales : ℕ)
+    (h1 : initial_bales = 73)
+    (h2 : final_bales = 96)
+    : final_bales - initial_bales = 23 := by sorry
+example : 23 = 23 := by sorry"
+434,Goedel-Pset-362001,test,"If $P = 4014 \div 2$, $Q = P \div 4$, and $R = P - Q$, then what is the value of $R$?","theorem value_of_R :
+  let P := 4014/2
+  let Q := P/4
+  let R := P - Q
+  R = 1505.25 := by sorry"
+436,Goedel-Pset-36346,test," Two positive integers  $m, n$  satisfy the two equations  $m^2 + n^2 = 3789$  and  $gcd (m, n) + lcm (m, n) = 633$ . Compute  $m + n$ .","theorem lean_workbook_42564  (m n : ℕ)
+  (h₀ : 0 < m ∧ 0 < n)
+  (h₁ : m^2 + n^2 = 3789)
+  (h₂ : Nat.gcd m n + Nat.lcm m n = 633) :
+  m + n = 87 := by sorry"
+437,Goedel-Pset-368952,test,Find $4 \cdot 6 \cdot 8 + 18 \div 3^2.$,"theorem lean_workbook_plus_55908 :
+  4 * 6 * 8 + 18 / 3^2 = 194 := by sorry"
+438,Goedel-Pset-370622,test,"Let $x_1$, $x_2$, $x_3$, $x_4$, $x_5$, $x_6$ be the roots of the polynomial $f(x) = x^6 + x^3 + 1,$ and let $g(x) = x^2 - 3.$  Find
+\[
+g(x_1) g(x_2) g(x_3) g(x_4) g(x_5) g(x_6).
+\]","theorem lean_workbook_plus_56590  (x₁ x₂ x₃ x₄ x₅ x₆ : ℂ)
+  (f g : ℂ → ℂ)
+  (h₀ : ∀ x, f x = x^6 + x^3 + 1)
+  (h₁ : ∀ x, g x = x^2 - 3)
+  (h₂ : f x₁ = 0 ∧ f x₂ = 0 ∧ f x₃ = 0 ∧ f x₄ = 0 ∧ f x₅ = 0 ∧ f x₆ = 0)
+  : g x₁ * g x₂ * g x₃ * g x₄ * g x₅ * g x₆ = 757 := by sorry"
+439,Goedel-Pset-376487,train,"In a dance class, there are 3 girls for every 4 boys. If there are 35 students in total in the class, how many boys are there?","theorem dance_class_boys
+    (k : ℕ)
+    (h1 : 4 * k + 3 * k = 35)
+    : 4 * k = 20 := by sorry"
+442,Goedel-Pset-379464,val,Let $n>1$ be an integer and $k$ be the number of distinct prime factors of $n$. Prove that there exists an integer $a$ such that $1<a<\frac{n}{k}+1$ and $n$ divides $(a^2 - a)$.,"theorem lean_workbook_32731  (n : ℕ)
+  (h₀ : 1 < n)
+  (h₁ : 0 < n.factorization.support.card) :
+  ∃ a, 1 < a ∧ a < (n / n.factorization.support.card) + 1 ∧ n ∣ (a^2 - a) := by sorry"
+443,Goedel-Pset-37988,train,Evaluate $|7-24i|$.,theorem abs_seven_minus_24i : abs (Complex.mk 7 (-24)) = 25 := by sorry
+444,Goedel-Pset-381170,val,"doughnuts , cookies and muffins in a pastry shop are in the ratio of 5 : 3 : 1 . if there are 50 doughnuts , the number of muffins in the shop is : .","theorem pastry_ratio (d c m : ℕ)
+    (ratio_d : d = 50)
+    (ratio : d / 5 = c / 3)
+    (ratio2 : c / 3 = m / 1)
+    : m = 10 := by sorry"
+446,Goedel-Pset-387912,train,"Find all solutions \(x\) (real and otherwise) to the equation
+\[x^4 - 64 = 0.\]","theorem quartic_equation_solutions :
+  let x₁ := 2 * Real.sqrt 2
+  let x₂ := -(2 * Real.sqrt 2)
+  let x₃ := Complex.I * (2 * Real.sqrt 2)
+  let x₄ := -Complex.I * (2 * Real.sqrt 2)
+
+  (x₁ ^ 4 = 64) ∧
+  (x₂ ^ 4 = 64) ∧
+  (x₃ ^ 4 = 64) ∧
+  (x₄ ^ 4 = 64) := by sorry"
+449,Goedel-Pset-393728,val,What is the remainder of $3^{2040}$ when it is divided by 5?,theorem three_pow_2040_mod_5 : 3^2040 ≡ 1 [MOD 5] := by sorry
+451,Goedel-Pset-399196,test,"Use 240 cm of wire to make a rectangular frame. The ratio of the length, width, and height is 3:2:1. What are the length, width, and height of this rectangle?","theorem rectangular_frame_dimensions
+  (total_wire : ℝ)
+  (h_total : total_wire = 240)
+  (h_pos : total_wire > 0) :
+  let perimeter := total_wire / 4
+  let ratio_sum := 3 + 2 + 1
+  let length := perimeter * (3 / ratio_sum)
+  let width := perimeter * (2 / ratio_sum)
+  let height := perimeter * (1 / ratio_sum)
+  length = 30 ∧ width = 20 ∧ height = 10 := by sorry"
+454,Goedel-Pset-412681,train,"Let \(g(x)\) be an even function. Is \(g(g(x))\) even, odd, or neither?","theorem lean_workbook_plus_41377 (g : ℝ → ℝ) (hg : ∀ x, g (-x) = g x) : ∀ x, g (g (-x)) = g (g x) := by sorry"
+456,Goedel-Pset-415374,val,"Given $a > 0$, let the function $$f(x)= \frac {2009^{x+1}+2007}{2009^{x}+1}+\sin x \quad (x\in[-a，a])$$ have a maximum value of $M$ and a minimum value of $N$. Then, $M+N= \_\_\_\_\_\_$.","theorem max_min_sum_equals_4016 (a : ℝ) (ha : a > 0) :
+  let f := fun x => (2009^(x + 1) + 2007)/(2009^x + 1) + Real.sin x
+  let M := ⨆ (x ∈ Set.Icc (-a) a), f x
+  let N := ⨅ (x ∈ Set.Icc (-a) a), f x
+  M + N = 4016 := by sorry"
+457,Goedel-Pset-415825,train,"How many integer values of $y$ satisfy $|y| < 5\pi$?
+$\textbf{(A)} ~30 \qquad\textbf{(B)} ~31 \qquad\textbf{(C)} ~32 \qquad\textbf{(D)} ~33 \qquad\textbf{(E)} ~34$","theorem count_integers_in_5pi : (Finset.filter (fun y : ℤ => |y| < 5 * Real.pi)
+  (Finset.Icc (-15 : ℤ) 15)).card = 31 := by sorry"
+458,Goedel-Pset-417111,test,"A line containing the points $(3, 20)$ and $(-9, -6)$ intersects the $y$-axis at what point?","theorem line_intersection_y_axis :
+  let p₁ : ℝ × ℝ := (3, 20)
+  let p₂ : ℝ × ℝ := (-9, -6)
+  let m : ℝ := (20 - (-6))/(3 - (-9))
+  let b : ℝ := 20 - m * 3
+  b = 27/2 := by sorry"
+460,Goedel-Pset-421328,train,A fellow borrowed a certain sum of money at 4% per annum at simple interest and in 4 years the interest amounted to Rs. 1260 less than the sum lent. What was the sum lent?,"theorem loan_principal_determination
+    (P : ℝ)
+    (h_positive : P > 0)
+    (h_interest : P * (4/100) * 4 = P - 1260)
+    : P = 1500 := by sorry"
+462,Goedel-Pset-42714,train,"a is two years older than b who is some times as old as c. The total of the ages of a, b, and c is 27. b is 10 years old. What is the ratio of b's age to c's age?","theorem lean_workbook_plus_6948  (a b c : ℕ)
+  (h₀ : 0 < a ∧ 0 < b ∧ 0 < c)
+  (h₁ : a = b + 2)
+  (h₂ : b = 10)
+  (h₃ : a + b + c = 27) :
+  b / c = 2 / 1 := by sorry"
+464,Goedel-Pset-433591,val,Bob has $3$ different fountain pens and $11$ different ink colors. How many ways can he fill his fountain pens with ink if he can only put one ink in each pen?,theorem pen_filling_count : (11 : ℕ)^3 = 1331 := by sorry
+465,Goedel-Pset-436545,train,It is known that the quadratic equations \(x^{2}+ax+b=0\) and \(x^{2}+cx+d=0\) have no real roots. Prove that the equation \(x^{2}+\frac{a+c}{2}x+\frac{b+d}{2}=0\) also has no real roots.,"theorem quadratic_mean_no_roots {a b c d : ℝ}
+    (h1 : a^2 - 4*b < 0)
+    (h2 : c^2 - 4*d < 0) :
+    ((a + c)/2)^2 - 4*((b + d)/2) < 0 := by sorry"
+466,Goedel-Pset-443096,test,"The equation of the line that passes through point A ($\sqrt{3}, 1$) and has an inclination angle of 60° is \_\_\_\_\_\_.","theorem line_equation_through_point_with_slope :
+  let point : ℝ × ℝ := (Real.sqrt 3, 1)
+  let slope : ℝ := Real.sqrt 3
+  let line_eq (x y : ℝ) := Real.sqrt 3 * x - y - 2
+  ∀ x y : ℝ, (y - point.2 = slope * (x - point.1)) ↔ line_eq x y = 0 := by sorry"
+467,Goedel-Pset-44694,train,"Given vectors $\overrightarrow{a}=(-1,2)$ and $\overrightarrow{b}=(m,1)$, if the vector $\overrightarrow{a}+ \overrightarrow{b}$ is perpendicular to $\overrightarrow{a}$, then $m=$ ______.","theorem vector_perpendicular_value (m : ℝ) :
+  let a : Fin 2 → ℝ := ![(-1), 2]
+  let b : Fin 2 → ℝ := ![m, 1]
+  (∑ i : Fin 2, (a i + b i) * a i = 0) → m = 7 := by sorry"
+468,Goedel-Pset-44741,train,"List the fractions between \(7 \frac{1}{3}\) and \(7 \frac{1}{2}\) that, in their simplest form, have both the numerator and the denominator as two-digit integers.","theorem fraction_between_seven_thirds_and_seven_half :
+  let fractions := [(81, 11), (82, 11), (89, 12), (96, 13), (97, 13)]
+  ∀ (n d : ℕ),
+
+    10 ≤ n ∧ n < 100 ∧ 10 ≤ d ∧ d < 100 →
+
+    (22 : ℚ)/3 < (n : ℚ)/d ∧ (n : ℚ)/d < 15/2 →
+
+    (n, d) ∈ fractions := by sorry"
+472,Goedel-Pset-460183,val,Find the solution set of the inequality $|x+3|-|2x-1| < \frac{x}{2}+1$.,"theorem inequality_solution_set (x : ℝ) :
+  |x + 3| - |2*x - 1| < x/2 + 1 ↔ x < -2/5 ∨ x > 2 := by sorry"
+473,Goedel-Pset-462363,test,"If the value of the 5th term in the expansion of $\left(x \sqrt{x}-\frac{1}{x}\right)^{6}$ is $\frac{15}{2}$, then $\lim _{n \rightarrow \infty}\left(x^{-1}+x^{-2}+\cdots+x^{-n}\right)=$","theorem fifth_term_expansion_sum_series
+    (x : ℝ)
+    (hx : x > 0)
+    (h_fifth : 15/x = 15/2) :
+    (∑' n : ℕ, (1/x)^(n + 1)) = 1 := by sorry"
+474,Goedel-Pset-463462,train,"Determine the area of a circle where the center is at $R(5, -2)$ and it passes through the point $S(-4, 7)$. Express your answer in terms of $\pi$.","theorem circle_area_through_points :
+  let R : ℝ × ℝ := (5, -2)
+  let S : ℝ × ℝ := (-4, 7)
+  let radius := Real.sqrt ((R.1 - S.1)^2 + (R.2 - S.2)^2)
+  let area := Real.pi * radius^2
+  area = 162 * Real.pi := by sorry"
+476,Goedel-Pset-465515,train,"Given the power function $y=(m^{2}-4m+1)x^{m^{2}-2m-3}$, find the value of the real number $m$ that makes this function an increasing function on the interval $(0,+\infty)$.","theorem lean_workbook_plus_46133  (x : ℝ)
+  (m : ℝ)
+  (h₀ : 0 < x)
+  (h₁ : 0 < m)
+  (h₂ : (m^2 - 4*m + 1)*x^(m^2 - 2*m - 3) = x^(m^2 - 2*m - 3)) :
+  m = 4 := by sorry"
+479,Goedel-Pset-466985,train, The solution set of the inequality $|x^{2}-5x+6| < x^{2}-4$ is __________. ,theorem lean_workbook_35369 (x : ℝ) : |x^2 - 5*x + 6| < x^2 - 4 ↔ x > 2 := by sorry
+483,Goedel-Pset-488516,test,What is the average of all the integer values of \( N \) such that \( \frac{N}{77} \) is strictly between \( \frac{5}{11} \) and \( \frac{2}{7} \)?,"theorem integer_average : (∑ n in Finset.range 12, (n + 23)) / 12 = (57 : ℚ) / 2 := by sorry"
+484,Goedel-Pset-494595,test, Calculate $5 \cdot 7 + 9 \cdot 4 - 36 \div 3$. ,"theorem lean_workbook_57076 :
+  5 * 7 + 9 * 4 - 36 / 3 = 59 := by sorry"
+486,Goedel-Pset-49725,train, How many ways can you choose 2 objects from a set of $n$ objects where $n$ is an even positive integer? ,theorem lean_workbook_plus_23325 (n : ℕ) (h : Even n) : (n.choose 2) = (n / 2) * (n - 1) := by sorry
+487,Goedel-Pset-497779,test,The sum of the maximum and minimum values of the function $\frac{\sin x}{\sin x+3}$ is ____.,"theorem sin_div_plus_three_max_min_sum :
+  let f := fun (x : ℝ) ↦ (sin x)/(sin x + 3)
+  (⨆ x, f x) + (⨅ x, f x) = -1/4 := by sorry"
+490,Goedel-Pset-500543,train,"What is GCF(LCM(18, 30), LCM(21, 28))?",theorem gcd_lcm_specific : Nat.gcd (Nat.lcm 18 30) (Nat.lcm 21 28) = 6 := by sorry
+493,Goedel-Pset-508384,train,"Given that $f(x-1)=x^{2}$, find $f(x)$.","theorem lean_workbook_plus_44251  (x : ℝ)
+  (f : ℝ → ℝ)
+  (h₀ : ∀ x, f (x - 1) = x^2) :
+  f x = (x + 1)^2 := by sorry"
+495,Goedel-Pset-509447,train,"If x + y = 20 and x - y = 36 for integers of x and y, what is the value of x?",theorem solve_system (x y : ℤ) (h1 : x + y = 20) (h2 : x - y = 36) : x = 28 := by sorry
+496,Goedel-Pset-509459,test,there are 4 red shoes & 4 green shoes . if two of red shoes are drawn what is the probability of getting red shoes,"theorem red_shoes_probability :
+  let total_shoes : ℕ := 8
+  let red_shoes : ℕ := 4
+  let draws : ℕ := 2
+  let prob_first : ℚ := red_shoes / total_shoes
+  let prob_second : ℚ := (red_shoes - 1) / (total_shoes - 1)
+  let final_prob : ℚ := prob_first * prob_second
+  final_prob = 3/14 := by sorry"
+497,Goedel-Pset-512653,train,"Find the common projection $\mathbf{p}$, when the vectors $\begin{pmatrix} 4 \\ 2 \end{pmatrix}$ and $\begin{pmatrix} 1 \\ 5 \end{pmatrix}$ are both projected onto the same vector $\mathbf{v}$.","theorem projection_point_exists :
+  ∃ (v : ℝ × ℝ), v ≠ (0, 0) ∧
+  let p := ((4 * v.1 + 2 * v.2)/(v.1^2 + v.2^2)) • v
+  let p1 := ((1 * v.1 + 5 * v.2)/(v.1^2 + v.2^2)) • v
+  p = p1 ∧ p = (3, 3) := by sorry"
+498,Goedel-Pset-513453,train,"There were 8 friends playing a video game online when 3 players quit. Each player left had a certain number of lives, and they had a total of 15 lives. How many lives did each player left have?",theorem lean_workbook_plus_68148 (L : ℕ) (N : ℕ) : L = 15 ∧ N = 8 - 3 → L / N = 3 := by sorry
+499,Goedel-Pset-520115,train,Find the distance between the planes \(2x - 4y + 2z = 10\) and \(x - 2y + z = 5.\),"theorem planes_are_coincident :
+  ∀ (x y z : ℝ), (2 * x - 4 * y + 2 * z = 10) ↔ (x - 2 * y + z = 5) := by sorry"
+500,Goedel-Pset-520895,train,Factorize: $3x^2 - 7x - 6 = \_\_\_\_\_\_$; $6x^2 - 7x - 5 = \_\_\_\_\_\_$.,theorem lean_workbook_53719 (x : ℝ) : 3 * x^2 - 7 * x - 6 = (x - 3) * (3 * x + 2) ∧ 6 * x^2 - 7 * x - 5 = (2 * x + 1) * (3 * x - 5) := by sorry
+502,Goedel-Pset-536881,train,The function $f(x) = ax^3 + x$ has exactly three monotonic intervals. The range of values for $a$ is \_\_\_\_\_\_\_\_.,"theorem lean_workbook_plus_56878  (a : ℝ)
+  (f : ℝ → ℝ)
+  (h₀ : ∀ x, f x = a * x^3 + x)
+  (h₁ : ∃ x₁ x₂, x₁ < x₂ ∧ f x₁ = f x₂)
+  (h₂ : ∃ x₁ x₂, x₁ < x₂ ∧ f x₁ = f x₂) :
+  a < 0 := by sorry"
+503,Goedel-Pset-546099,train,The operation $\#$ is defined as $a \# b = a + \frac{a}{b}$. What is the value of $8 \# 4$?,"def hash (a b : ℚ) : ℚ := a + a/b
+
+theorem hash_eight_four : hash 8 4 = 10 := by sorry"
+505,Goedel-Pset-547756,train," Let $A,B \in \mathbb{R}^{n\times n}$ such that $AB+B+A=0$. Prove that $AB=BA$. ",theorem lean_workbook_plus_82246 (n : ℕ) (A B : Matrix (Fin n) (Fin n) ℝ) (h : A * B + B + A = 0) : A * B = B * A := by sorry
+508,Goedel-Pset-552855,train,"Roll three dice once each, let event A = ""All three outcomes show different numbers"", and event B = ""At least one 6 is rolled"". Calculate the probability P(A).","theorem three_dice_different_prob :
+  (120 : ℚ) / (216 : ℚ) = 5 / 9 := by sorry"
+513,Goedel-Pset-56693,train," If the seven-digit number \( 742m834 \) is divisible by \( 11 \), what is \( m \)? ","theorem lean_workbook_49515  (m : ℕ)
+  (h₀ : 0 < m)
+  (h₁ : m ≤ 9)
+  (h₂ : 11 ∣ (742 * 10^4 + m * 10^3 + 834)) :
+  m = 3 := by sorry"
+515,Goedel-Pset-572548,test,"What is the $21^{\text{st}}$ term of the sequence
+
+$$
+1 ; 2+3 ; 4+5+6 ; 7+8+9+10 ; 11+12+13+14+15 ; \ldots ?
+$$","def consecutiveSum (a b : ℕ) : ℕ := ((b - a + 1) * (a + b)) / 2
+
+def firstNumber (n : ℕ) : ℕ := 1 + (n - 1) * n / 2
+
+theorem sequence_21st_term : consecutiveSum (firstNumber 21) (firstNumber 21 + 20) = 4641 := by sorry"
+518,Goedel-Pset-577978,test,"Given $a= \int_{0}^{\pi} \sin x \,dx$, find the coefficient of $x^{-3}$ in the expansion of the binomial $(1- \frac{a}{x})^{5}$.","theorem coeff_binomial_expansion :
+    let a : ℝ := 2
+    let binomial_exp := (1 - a/x)^5
+    let coeff := (Nat.choose 5 3) * (-a)^3
+    coeff = -80 := by sorry"
+519,Goedel-Pset-580301,test,What is the molecular weight of 10 moles of Iron oxide,"theorem lean_workbook_plus_28798 :
+  (10 : ℝ) * (2 * 55.845 + 3 * 15.999) = 1596.87 := by sorry"
+520,Goedel-Pset-580858,train,"Define $f(x)=3x-8$. If $f^{-1}$ is the inverse of $f$, find the value(s) of $x$ for which $f(x)=f^{-1}(x)$.","theorem inverse_function_intersection (f : ℝ → ℝ) (hf : ∀ x, f x = 3 * x - 8) :
+    let f_inv := λ x => (x + 8) / 3
+    ∀ x, f x = f_inv x → x = 4 := by sorry"
+521,Goedel-Pset-581534,train,The average weight of 5 persons increases by 1.5 kg when a person is replaced by a new person weighing 72.5 kg. What was the weight of the person who was replaced?,"theorem weight_replacement_problem
+    (original_weights : Fin 5 → ℝ)
+    (replaced_index : Fin 5)
+    (h_avg_increase :
+      (∑ i, if i = replaced_index then 72.5 else original_weights i) / 5 =
+      (∑ i, original_weights i) / 5 + 1.5) :
+    original_weights replaced_index = 65 := by sorry"
+524,Goedel-Pset-588168,train,Roadster's Paving Company used 10 tons of cement to pave Lexi's street and 5.1 tons of cement to pave Tess's street. How much cement did Roadster's Paving Company use in all?,"theorem cement_total_calculation (lexi_cement : ℝ) (tess_cement : ℝ)
+    (h1 : lexi_cement = 10)
+    (h2 : tess_cement = 5.1) :
+    lexi_cement + tess_cement = 15.1 := by sorry"
+525,Goedel-Pset-588757,test,"If $f(a) = a^2 - 2$ and $F(a, b) = b^3 - a$, then $F(2, f(3))$ is:
+$\textbf{(A)}\ 339 \qquad \textbf{(B)}\ 340 \qquad \textbf{(C)}\ 341 \qquad \textbf{(D)}\ 342 \qquad \textbf{(E)}\ 343$","theorem lean_workbook_plus_22578  (f : ℤ → ℤ)
+  (F : ℤ → ℤ → ℤ)
+  (h₀ : ∀ a, f a = a^2 - 2)
+  (h₁ : ∀ a b, F a b = b^3 - a) :
+  F 2 (f 3) = 341 := by sorry"
+526,Goedel-Pset-594155,test,"Let the plane vectors $\overrightarrow{a}=(1,2)$ and $\overrightarrow{b}=(-2,y)$. If $\overrightarrow{a} \parallel \overrightarrow{b}$, then $y=$ ______.","theorem parallel_vectors_y_value (y : ℝ) :
+  let a : ℝ × ℝ := (1, 2)
+  let b : ℝ × ℝ := (-2, y)
+  (a.1 * b.2 = a.2 * b.1) → y = -4 := by sorry"
+527,Goedel-Pset-595221,train,"Given $\vec{a}=(3,-2,1)$, $\vec{b}=(-2,4,0)$, $\vec{c}=(3,0,2)$, then $\vec{a}-2\vec{b}+4\vec{c}=$ __________.","theorem vector_calculation
+  (a b c : Fin 3 → ℝ)
+  (ha : a = ![3, -2, 1])
+  (hb : b = ![-2, 4, 0])
+  (hc : c = ![3, 0, 2]) :
+  a - 2 • b + 4 • c = ![19, -10, 9] := by sorry"
+528,Goedel-Pset-595523,test,"Integers \( n \) and \( m \) satisfy the inequalities \( 3n - m < 5 \), \( n + m > 26 \), and \( 3m - 2n < 46 \). What values can \( 2n + m \) take? List all possible options.","theorem lean_workbook_plus_39326  (n m : ℤ)
+  (h₀ : 3 * n - m < 5)
+  (h₁ : n + m > 26)
+  (h₂ : 3 * m - 2 * n < 46) :
+  2 * n + m = 36 := by sorry"
+531,Goedel-Pset-599575,test,"John runs a website that gets some visits a month, for a normal 30 day month. He gets $.01 per visit. He makes $10 per day. How many visits does his website get in a month?","theorem website_visits
+    (earnings_per_visit : ℚ)
+    (daily_earnings : ℚ)
+    (h_epv : earnings_per_visit = 1/100)
+    (h_de : daily_earnings = 10)
+    : (daily_earnings / earnings_per_visit) * 30 = 30000 := by sorry"
+532,Goedel-Pset-599640,val,"Let $x$ be a real number such that $0<x<\frac{\pi}{2}$. Prove that
+\[\cos^2(x)\cot (x)+\sin^2(x)\tan (x)\ge 1\]",theorem lean_workbook_9900 (x : ℝ) (hx : 0 < x ∧ x < Real.pi / 2) : (cos x)^2 * (1 / tan x) + (sin x)^2 * tan x >= 1 := by sorry
+536,Goedel-Pset-609273,test,What is the range of the function $$s(x) = \frac{1}{(2-x)^2}~?$$ Express your answer in interval notation.,"theorem range_of_square_reciprocal :
+  ∀ y : ℝ, y > 0 → ∃ x : ℝ, x ≠ 2 ∧ 1/((2-x)^2) = y := by sorry"
+537,Goedel-Pset-611707,val, How many different 8-digit positive integers exist where all digits are even numbers? ,"theorem lean_workbook_plus_80014 :
+  ∑ k in Finset.Ico 10000000 100000000, (Nat.digits 10 k).all (· % 2 = 0) = 312500 := by sorry"
+539,Goedel-Pset-629707,train,"Let the sequence of positive integers $\left\{a_{n}\right\}$ satisfy $a_{n+3}=a_{n+2}\left(a_{n+1}+2a_{n}\right)$ for $n=1,2, \cdots$, and given $a_{6}=2288$. Find $a_{1}, a_{2}, a_{3}$.","theorem lean_workbook_plus_29031  (a : ℕ → ℕ)
+  (h₀ : 0 < a 6)
+  (h₁ : a 6 = 2288)
+  (h₂ : ∀ n, a (n + 3) = a (n + 2) * (a (n + 1) + 2 * a n)) :
+  a 1 = 5 ∧ a 2 = 1 ∧ a 3 = 2 := by sorry"
+540,Goedel-Pset-630816,test,The length of a room is 5.5 m and width is some meters. The cost of paving the floor by slabs at the rate of $300 per sq. metre is $6187.5. What is the width of the room?,theorem lean_workbook_plus_15219 (length width area : ℝ) (h₁ : area = 6187.5 / 300) (h₂ : area = length * width) (h₃ : length = 5.5) : width = 3.75 := by sorry
+542,Goedel-Pset-633858,test,The two lines y = x and x = -8 intersect on the coordinate plane. What is the value of the area of the figure formed by the intersecting lines and the x-axis?,"theorem intersecting_lines_area :
+  let line1 := (fun x : ℝ => x)
+  let line2 := (fun _ : ℝ => -8)
+  let intersection_point := (-8, -8)
+  let x_intercepts := (-8, 0)
+  let y_intercepts := (0, -8)
+  let base := |x_intercepts.1 - x_intercepts.2|
+  let height := |y_intercepts.1 - y_intercepts.2|
+  (1/2 : ℝ) * base * height = 32 := by sorry"
+544,Goedel-Pset-640957,test,Todd had 38 pieces of gum. Steve gave him 16 more pieces of gum. How many pieces of gum does Todd have now?,theorem todd_gum_count : 38 + 16 = 54 := by sorry
+545,Goedel-Pset-640995,train,Find the coefficient of the term containing \( x \) to the power of one in the expansion of the binomial \( (x^2 - \frac{2}{x})^5 \).,"theorem binomial_expansion_coefficient :
+  let n : ℕ := 5
+  let a : ℚ := 1
+  let b : ℚ := -2
+
+  let r : ℕ := 3
+
+  (choose n r) * b^r = -80 := by sorry"
+546,Goedel-Pset-641620,train,"Given a geometric sequence with positive terms $\{a_n\}$, where $a_3=2$ and $a_4\cdot a_6=64$, find the value of $\frac{a_5+a_6}{a_1+a_2}$.
+(A) $4$
+(B) $8$
+(C) $16$
+(D) $64$","theorem geometric_sequence_ratio (a : ℕ → ℝ) (q : ℝ)
+    (h_pos : ∀ n, a n > 0)
+    (h_geom : ∀ n, a (n + 1) = a n * q)
+    (h_a3 : a 3 = 2)
+    (h_a4a6 : a 4 * a 6 = 64)
+    : (a 5 + a 6)/(a 1 + a 2) = 16 := by sorry"
+549,Goedel-Pset-652495,train,What is the units digit of $7^{1023}$?,theorem units_digit_seven_1023 : 7^1023 % 10 = 3 := by sorry
+555,Goedel-Pset-662514,train,Find all $x$ such that $x^2 - x - 12 < 0$. Express your answer in interval notation.,"theorem lean_workbook_plus_56639  (x : ℝ)
+  (h₀ : x^2 - x - 12 < 0) :
+  x ∈ Set.Ioo (-3) 4 := by sorry"
+556,Goedel-Pset-664550,train,I see 23 boys. How many eyes do I see?,"theorem lean_workbook_plus_52774  (n : ℕ)
+  (h₀ : n = 23) :
+  n * 2 = 46 := by sorry"
+557,Goedel-Pset-665690,train,Find the remainder when the sum $1! + 2! + 3! + 4! + 5! + \cdots + 10!$ is divided by $7$.,"theorem lean_workbook_50793 :
+  (∑ k in Finset.Icc 1 10, k!) % 7 = 5 := by sorry"
+558,Goedel-Pset-6661,test,The diagonal of a square is $2\sqrt{2}$ inches long. How many inches long is each side of the square?,"theorem square_diagonal_to_side (d : ℝ) (h_d : d = 2 * Real.sqrt 2) :
+  let s := d / Real.sqrt 2
+  s = 2 := by sorry"
+559,Goedel-Pset-67813,train,The sequence $\{a\_n\}$ is defined as $a\_1=1$ and $a\_n=\frac{1}{a\_{n-1}}+1$. Find the value of $a\_4$.,"theorem sequence_fourth_term :
+  ∀ (a : ℕ → ℚ),
+  a 1 = 1 →
+  (∀ n > 1, a n = 1/(a (n-1)) + 1) →
+  a 4 = 5/3 := by sorry"
+560,Goedel-Pset-682860,test,"Given that the graph of the quadratic function $y=f(x)$ is symmetric about the line $x=1$, and the slope of the tangent line at the point $(0, f(0))$ is $k=-2$, find $f'(2)$.","theorem quadratic_symmetric_derivative (f : ℝ → ℝ)
+    (h_quad : ∃ a b c : ℝ, ∀ x, f x = a*x^2 + b*x + c)
+    (h_sym : ∀ x, f (2 - x) = f x)
+    (h_deriv : deriv f 0 = -2)
+    : deriv f 2 = 2 := by sorry"
+563,Goedel-Pset-68451,test,"Given the vertex of the parabola of a quadratic function is (2, -1), and it passes through the point (-1, 8), find the equation of this quadratic function.","theorem quadratic_unique_form {f : ℝ → ℝ} (h_quad : ∃ a : ℝ, ∀ x, f x = a * (x - 2)^2 - 1)
+    (h_point : f (-1) = 8) : ∀ x, f x = x^2 - 4*x + 3 := by sorry"
+565,Goedel-Pset-687255,test,Tessa has 4 apples. Anita gave her some more apples. She needs 10 apples to make a pie and now needs 1 more apple to make a pie. How many apples did Anita give her?,"theorem tessa_apples
+    (initial : ℕ) (target : ℕ) (current : ℕ)
+    (h_initial : initial = 4)
+    (h_target : target = 10)
+    (h_remaining : target - current = 1)
+    (h_current : current > initial)
+    : current - initial = 5 := by sorry"
+567,Goedel-Pset-689834,train,"Calculate $\sqrt{42q} \cdot \sqrt{7q} \cdot \sqrt{3q}$, where $q$ is a positive real number. Express your answer in simplest radical form in terms of $q$.","theorem lean_workbook_plus_16966  (q : ℝ)
+  (h₀ : 0 < q) :
+  Real.sqrt (42 * q) * Real.sqrt (7 * q) * Real.sqrt (3 * q) = 21 * q * Real.sqrt (2 * q) := by sorry"
+568,Goedel-Pset-691752,train,"If 5x = 3y and xy ≠ 0, what is the ratio of 1/5 * x to 1/6 * y?","theorem ratio_problem {x y : ℝ} (h1 : 5 * x = 3 * y) (h2 : x * y ≠ 0) :
+  (1/5 * x)/(1/6 * y) = 18/25 := by sorry"
+569,Goedel-Pset-692570,train,The closest approximation of f ( 69.28 × a number ) / 0.03 is 9.237333333333334. What is the number?,"theorem lean_workbook_11233  (x : ℝ)
+  (h₀ : 69.28 * x / 0.03 = 9.237333333333334) :
+  x = 0.004 := by sorry"
+571,Goedel-Pset-698931,test, James has 28 marbles. He puts them into some bags. He puts the same number in each bag. He then gives one bag away. James has 21 marbles left. How many bags did James use to distribute his marbles? ,"theorem lean_workbook_plus_40831  (b m : ℕ)
+  (h₀ : 0 < b ∧ 0 < m)
+  (h₁ : b * m = 28)
+  (h₂ : (b - 1) * m = 21) :
+  b = 4 := by sorry"
+572,Goedel-Pset-705742,train,Prove that numbers of the form \(2^n\) for different positive integers \(n\) can start with any given sequence of digits.,"theorem power_two_prefix_exists (A : ℕ) (hA : A > 0) :
+    ∃ (n m : ℕ), n > 0 ∧ 10^m * A < 2^n ∧ 2^n < 10^m * (A + 1) := by sorry"
+575,Goedel-Pset-707337,train,A group of boys decided to play a game of poker. They kept some cards away and played with 50 cards. How many cards did they keep away?,theorem poker_cards_kept : 52 - 50 = 2 := by sorry
+576,Goedel-Pset-707847,test,A library cabinet houses five ancient scrolls. The first scroll is 4080 years old. Each scroll is older than the last by half as many years as the last scroll's age. How old is the fifth scroll?,"theorem scroll_age_calculation (scroll₁ : ℕ) (h1 : scroll₁ = 4080) :
+  let scroll₂ := scroll₁ + scroll₁ / 2
+  let scroll₃ := scroll₂ + scroll₂ / 2
+  let scroll₄ := scroll₃ + scroll₃ / 2
+  let scroll₅ := scroll₄ + scroll₄ / 2
+  scroll₅ = 20655 := by sorry"
+578,Goedel-Pset-720350,train,"Find the value of $k$ if $3 \cdot 2^{2001} - 3 \cdot 2^{2000} - 2^{1999} + 2^{1998} = k \cdot 2^{1998}$.
+A) 9  
+B) 10  
+C) 11  
+D) 13  
+E) 14","theorem power_two_equation_k :
+  3 * 2^2001 - 3 * 2^2000 - 2^1999 + 2^1998 = 11 * 2^1998 := by sorry"
+579,Goedel-Pset-722118,train,"If \( a, b, c \) are positive integers and satisfy \( c=(a+b i)^{3}-107 i \), where \( i^{2}=-1 \), find \( c \).","theorem complex_cube_minus_107i :
+  ∀ (a b : ℕ), a > 0 → b > 0 →
+  (3 * a^2 * b - b^3 - 107 = 0) →
+  (a^3 - 3 * a * b^2 = 198) := by sorry"
+580,Goedel-Pset-723112,val,Aiden takes a power nap of one fourth of an hour to freshen up. For how many minutes does he sleep?,"theorem lean_workbook_plus_7253  (h₀ : 1 / 4 = 0.25) :
+  1 / 4 * 60 = 15 := by sorry"
+585,Goedel-Pset-72834,train,"When you wrongly multiplied a number that should have been divided by 2.4, you got 288. What is the correctly calculated value divided by 5?","theorem lean_workbook_plus_14200  (n : ℝ)
+  (h₀ : n * 2.4 = 288) :
+  n / 2.4 / 5 = 10 := by sorry"
+586,Goedel-Pset-728820,val,Let \(y\) be a real number such that \(y + \frac{1}{y} = 5\). Let \(T_m = y^m + \frac{1}{y^m}\). Calculate \(T_6\).,theorem power_sum_calc (y : ℝ) (h : y + 1/y = 5) : y^6 + 1/y^6 = 12098 := by sorry
+587,Goedel-Pset-735823,train,"Given the function $f(x)=x^{2}+x$, find the range of $x$ that satisfies the inequality $f(x-2)+f(x) < 0$.","theorem no_solutions_quadratic_inequality :
+  ∀ x : ℝ, (x - 2)^2 + (x - 2) + x^2 + x ≥ 0 := by sorry"
+588,Goedel-Pset-736707,train,"Jason joined his school's band. He bought a flute for $142.46, a music stand, and a song book for $7. Jason spent $158.35 at the music store. How much did the music stand cost?","theorem lean_workbook_plus_81259  (fluteCost songBookCost totalSpent : ℝ)
+  (h₀ : fluteCost = 142.46)
+  (h₁ : songBookCost = 7)
+  (h₂ : totalSpent = 158.35) :
+  totalSpent - (fluteCost + songBookCost) = 8.89 := by sorry"
+590,Goedel-Pset-741655,train," For which of the following values of $p$ does the equation $\frac{x-3}{x-4} = \frac{x-p}{x-8}$ have no solution for $x$?
+A) 3
+B) 5
+C) 6
+D) 7
+E) 9 ","theorem lean_workbook_plus_78584  (p x : ℝ)
+  (h₀ : 0 < x)
+  (h₁ : x ≠ 4)
+  (h₂ : x ≠ 8)
+  (h₃ : (x - 3) / (x - 4) = (x - p) / (x - 8))
+  (h₄ : p = 7) :
+  False := by sorry"
+592,Goedel-Pset-753429,test,The length of a room is 5.5 m and the width is 3.75 m. The cost of paving the floor by slabs at a certain rate per sq. meter is Rs. 16500. What is the rate of paving the floor per sq. meter?,"theorem paving_rate_calculation
+    (length : ℝ) (width : ℝ) (total_cost : ℝ)
+    (h_length : length = 5.5)
+    (h_width : width = 3.75)
+    (h_total_cost : total_cost = 16500) :
+    total_cost / (length * width) = 800 := by sorry"
+594,Goedel-Pset-763410,test,Compute $\cos 60^\circ$.,theorem cos_sixty_degrees : cos (pi / 3) = (1 : ℝ) / 2 := by sorry
+595,Goedel-Pset-763605,test," Find the total volume if you stack 7 rows, 5 columns, and 3 layers of Legos, each measuring 1 centimeter (cm) in length, width, and height. ","theorem lean_workbook_19514  (l w h : ℕ)
+  (h₀ : l = 7)
+  (h₁ : w = 5)
+  (h₂ : h = 3)
+  (h₃ : 0 < l ∧ 0 < w ∧ 0 < h) :
+  (l * w * h) * (1 : ℝ) = 105 := by sorry"
+597,Goedel-Pset-765618,train,Express $4.\overline{9}$ as a common fraction.,"theorem recurring_decimal_four_nine_equals_five :
+  (4 : ℝ) + ∑' n, 9 * (1/10)^(n + 1) = 5 := by sorry"
+599,Goedel-Pset-770838,test,"Evaluate the sum 
+\[\binom{50}{0} - \binom{50}{1} + \binom{50}{2} - \dots + \binom{50}{50}.\]","theorem lean_workbook_plus_49049 :
+  ∑ k in Finset.range 51, ((-1:ℤ)^(k) * (Nat.choose 50 k)) = 0 := by sorry"
+600,Goedel-Pset-772279,test,"Given two distinct complex numbers $a$ and $b$ such that $ab \neq 0$, if the set $\{a, b\}$ equals $\{a^2, b^2\}$, then find the value of $a+b$.","theorem complex_square_set_sum {a b : ℂ} (hab : a ≠ b) (hab_nz : a * b ≠ 0)
+    (hset : ({a, b} : Set ℂ) = {a^2, b^2}) : a + b = -1 := by sorry"
+601,Goedel-Pset-776201,val,"Prove that there do not exist pairwise distinct natural numbers \( x, y, z, t \) such that the equation \( x^{x} + y^{y} = z^{z} + t^{t} \) holds true.","theorem lean_workbook_30405    (x y z t : ℕ)
+    (h₀ : x ≠ y)
+    (h₁ : x ≠ z)
+    (h₂ : x ≠ t)
+    (h₃ : y ≠ z)
+    (h₄ : y ≠ t)
+    (h₅ : z ≠ t)
+    (h₆ : x^x + y^y = z^z + t^t) :
+    False := by sorry"
+603,Goedel-Pset-779842,train,"A burger at Joe's Diner weighs 180 grams, of which 45 grams are filler. What percent of the burger is not filler?","theorem burger_filler_percentage
+    (total_weight : ℝ) (filler_weight : ℝ)
+    (h1 : total_weight = 180)
+    (h2 : filler_weight = 45)
+    : (total_weight - filler_weight) / total_weight * 100 = 75 := by sorry"
+604,Goedel-Pset-782333,test,"Let  $A$  be the set of positive integers of the form  $a^2 +2b^2$ , where  $a$  and  $b$  are integers and  $b \neq 0$ . Show that if  $p$  is a prime number and  $p^2 \in A$ , then  $p \in A$ .","theorem prime_square_in_set_implies_in_set
+    {p : ℕ} (hp : Nat.Prime p)
+    {u v : ℕ} (hv : v ≠ 0) (huv : p^2 = u^2 + 2*v^2) :
+    ∃ (a b : ℕ), b ≠ 0 ∧ p = a^2 + 2*b^2 := by sorry"
+608,Goedel-Pset-790387,train,"Find all polynomials with complex coefficients \( P \) such that for every rational number \( q \), \( P(q) \) is a rational number.","theorem polynomial_rational_coef_equiv {n : ℕ} (P : Polynomial ℂ)
+  (hdeg : P.degree ≤ n) :
+  (∀ q : ℚ, ∃ r : ℚ, (P.eval (q : ℂ)) = r) ↔
+  (∃ Q : Polynomial ℚ, Q.map (algebraMap ℚ ℂ) = P) := by sorry"
+609,Goedel-Pset-796252,test,"Given the curve $y = x^3 + 1$, find the equation of the tangent line to the curve at point $P(1,2)$.","theorem tangent_line_at_point_one :
+  let f (x : ℝ) := x^3 + 1
+  let f' (x : ℝ) := 3 * x^2
+  let P : ℝ × ℝ := (1, 2)
+  let m : ℝ := f' P.1
+  ∀ x y : ℝ, y - P.2 = m * (x - P.1) ↔ 3*x - y - 1 = 0 := by sorry"
+610,Goedel-Pset-797036,train,"If $e^{i \gamma} + e^{i \delta} = -\frac{1}{2} + \frac{5}{4} i,$ then find $e^{-i \gamma} + e^{-i \delta}.$","theorem complex_sum_inverse (γ δ : ℝ)
+    (h : Complex.exp (γ * I) + Complex.exp (δ * I) = (-1/2 : ℂ) + (5/4 : ℂ) * I) :
+    Complex.exp (-γ * I) + Complex.exp (-δ * I) = (-1/2 : ℂ) - (5/4 : ℂ) * I := by sorry"
+614,Goedel-Pset-812136,train,Calculate $\cos \frac{7\pi}{6}$.,"theorem lean_workbook_24110 :
+  Real.cos (7 * Real.pi / 6) = -Real.sqrt 3 / 2 := by sorry"
+616,Goedel-Pset-822082,train, The average weight of some students decreases by 4 kg when one of them weighing 92 kg is replaced by a new student weighing 72 kg. How many students are there in total? ,"theorem lean_workbook_plus_3198  (n : ℕ)
+  (h₀ : 20 = 4 * n) :
+  n = 5 := by sorry"
+619,Goedel-Pset-8311,train,"Choose terms of the harmonic series so that the sum of the chosen terms be finite. Prove that the sequence of these terms is of density zero in the sequence
+$ 1,\frac12,\frac13,\dots,\frac1n,\dots$","def HasDensityZero (S : ℕ → Bool) : Prop :=
+  ∀ ε > 0, ∃ N, ∀ n ≥ N, (∑ k in Finset.range n, ite (S k) 1 0) / n < ε
+
+theorem harmonic_density_zero
+    (S : ℕ → Bool)
+    (sum_convergent : Summable (fun n ↦ ite (S n) (1 / (n + 1 : ℝ)) 0)) :
+    HasDensityZero S := by sorry"
+620,Goedel-Pset-831982,train,"Let \[f(x) =
+\begin{cases}
+3x^2 + 5&\text{if } x\le 3, \\
+bx - 6 &\text{if } x>3.
+\end{cases}
+\]Find \( b \) if the graph of \( y=f(x) \) is continuous.","theorem piecewise_continuity_value :
+  let f (x : ℝ) (b : ℝ) := if x ≤ 3 then 3 * x^2 + 5 else b * x - 6
+  ∀ b : ℝ, Continuous (f · b) → b = 38/3 := by sorry"
+621,Goedel-Pset-836166,train,Calculate: $20062006 \times 2007 + 20072007 \times 2008 - 2006 \times 20072007 - 2007 \times 20082008 = \quad .$,"theorem lean_workbook_plus_17102 :
+  (20062006 * 2007 + 20072007 * 2008 - 2006 * 20072007 - 2007 * 20082008) = 0 := by sorry"
+623,Goedel-Pset-842684,val,Determine the properties of the function $f(x) = \sin\left(\frac{\pi}{4} + x\right)\sin\left(\frac{\pi}{4} - x\right)$.,"theorem sin_cos_periodic_even :
+  let f := fun (x : ℝ) => sin (Real.pi/4 + x) * sin (Real.pi/4 - x)
+  ∀ x : ℝ,
+
+    f x = f (-x) ∧
+
+    f (x + Real.pi) = f x := by sorry"
+624,Goedel-Pset-843066,val,"in a box of 7 pencils , a total of 2 are defective . if a customer buys 3 pencils selected at random from the box , what is the probability that neither pencils will be defective ?","theorem defective_pencils_probability :
+  let total_pencils : ℕ := 7
+  let defective_pencils : ℕ := 2
+  let selection_size : ℕ := 3
+  let non_defective_pencils : ℕ := total_pencils - defective_pencils
+  (choose non_defective_pencils selection_size : ℚ) /
+  (choose total_pencils selection_size) = 2/7 := by sorry"
+625,Goedel-Pset-844646,test,Compute $\left( \frac{1}{2} \right)^{-2} + \log_{2} \frac{1}{4} + (-2)^{0} =$ _______ .,"theorem lean_workbook_plus_37528 :
+  (1 / 2)^(-2:ℤ) + Real.logb 2 (1 / 4) + (-2)^0 = 3 := by sorry"
+628,Goedel-Pset-852204,train,"Rewrite the expression \(9j^2 - 12j + 27\) in the form \(c(j + p)^2 + q\), where \(c\), \(p\), and \(q\) are constants. What is \(\frac{q}{p}\)?","theorem quadratic_completion (j : ℝ) :
+  let expr := 9 * j^2 - 12 * j + 27
+  let c := 9
+  let p := -2/3
+  let q := 23
+  let completed_square := c * (j + p)^2 + q
+  (expr = completed_square) ∧ (q/p = -69/2) := by sorry"
+632,Goedel-Pset-855027,train,"There are 46 rulers in the drawer. Tim took some rulers from the drawer, and now there are 21 rulers left. How many rulers did Tim take from the drawer?","theorem rulers_taken
+    (initial : ℕ)
+    (remaining : ℕ)
+    (h_initial : initial = 46)
+    (h_remaining : remaining = 21)
+    (h_valid : remaining ≤ initial) :
+    initial - remaining = 25 := by sorry"
+633,Goedel-Pset-856240,val,"In a set of six consecutive integers, the second largest integer is less than three times the average of the six integers. What is the smallest integer that could be in the set?","theorem min_integer_with_second_largest_bound (n : ℤ) :
+  (n + 4 : ℚ) < 3 * ((6*n + 15) / 6) → n ≥ -1 := by sorry
+theorem smallest_value : ∃ n : ℤ, n = -1 ∧
+  (n + 4 : ℚ) < 3 * ((6*n + 15) / 6) := by sorry"
+634,Goedel-Pset-856258,train,"Let \( x, y, z \) be positive numbers such that \( xy + yz + zx = 1 \). Prove that:
+\[ x y z (x + y)(y + z)(x + z) \geq (1 - x^2)(1 - y^2)(1 - z^2) \]","theorem product_inequality {x y z : ℝ} (hx : 0 < x) (hy : 0 < y) (hz : 0 < z)
+    (h_sum : x*y + y*z + z*x = 1) :
+    x*y*z*(x+y)*(y+z)*(x+z) ≥ (1-x^2)*(1-y^2)*(1-z^2) := by sorry"
+635,Goedel-Pset-858482,train,"What is the sum of the prime numbers less than 20, each multiplied by 2?","theorem lean_workbook_plus_46218 :
+  ∑ k in (Finset.filter (λ p => Nat.Prime p) (Finset.range 20)), (k * 2) = 154 := by sorry"
+636,Goedel-Pset-859588,val,"Let $a_1, a_2, ...,a_n$ be positive real numbers such that $$a_1 + a_2 + ... + a_n = a_1^2 + a_2^2 + ... + a_n^2$$ Prove that $$\sum_{1\le i<j\le n} a_ia_j(1 - a_ia_j) \ge  0$$
+Võ Quốc Bá Cẩn.","theorem sum_product_nonneg {n : ℕ} (a : Fin n → ℝ) (h_pos : ∀ i, 0 < a i)
+    (h_sum : ∑ i, a i = ∑ i, (a i)^2) :
+    ∑ i in Finset.univ.filter (λ i : Fin n × Fin n => i.1 < i.2),
+      (a i.1) * (a i.2) * (1 - (a i.1) * (a i.2)) ≥ 0 := by sorry"
+637,Goedel-Pset-859952,train,The least common multiple of two numbers is 19 more than their greatest common divisor. What could these two numbers be?,"theorem lcm_gcd_diff_nineteen {a b : ℕ} (ha : a > 0) (hb : b > 0)
+    (h_diff : Nat.lcm a b - Nat.gcd a b = 19) :
+    ((a = 1 ∧ b = 20) ∨ (a = 4 ∧ b = 5) ∨ (a = 19 ∧ b = 38)) ∨
+    ((a = 20 ∧ b = 1) ∨ (a = 5 ∧ b = 4) ∨ (a = 38 ∧ b = 19)) := by sorry"
+641,Goedel-Pset-870726,test,Find the principal on a certain sum of money at 5% per annum for 2 2/5 years if the amount being Rs. 896?,"theorem lean_workbook_41707  (p i r t a : ℝ)
+  (h₀ : 0 < r ∧ 0 < t ∧ 0 < a)
+  (h₁ : r = 5 / 100)
+  (h₂ : t = 2 + 2 / 5)
+  (h₃ : a = 896)
+  (h₄ : a = p + p * r * t) :
+  p = 800 := by sorry"
+643,Goedel-Pset-870825,train,"What is the area, in square units, of a triangle with sides of lengths 5, 6, and 7 units? Express your answer in simplest radical form.","theorem triangle_area_five_six_seven :
+  let a := 5
+  let b := 6
+  let c := 7
+  let s := (a + b + c) / 2
+  let area := Real.sqrt (s * (s - a) * (s - b) * (s - c))
+  area = 6 * Real.sqrt 6 := by sorry"
+644,Goedel-Pset-877875,test,Evaluate $\log_9 3$.,theorem log_nine_three : log 9 3 = 1/2 := by sorry
+648,Goedel-Pset-884575,train,"What is the remainder when $5^0 + 5^1 + 5^2 + \cdots + 5^{999}$ is divided by 7?
+A) 1
+B) 2
+C) 3
+D) 4","theorem power_five_sum_mod_seven : (∑ k in Finset.range 1000, 5^k) % 7 = 2 := by sorry"
+649,Goedel-Pset-885562,train,The speed of a car is some km in the first hour and 60 km in the second hour. The average speed of the car is 77.5 km/h. What is the speed of the car in the first hour?,"theorem car_speed_calculation (x : ℝ)
+    (h_avg : (x + 60) / 2 = 77.5) : x = 95 := by sorry"
+650,Goedel-Pset-886024,train,Let $f(x) = 2\sqrt{x} + \frac{12}{\sqrt{x}}$ and $$g(x) = 2x^2 - 2x - 3$$. What is $f(g(4))$?,"theorem lean_workbook_plus_70589  (f g : ℝ → ℝ)
+  (h₀ : ∀ x, f x = 2 * Real.sqrt x + 12 / Real.sqrt x)
+  (h₁ : ∀ x, g x = 2 * x^2 - 2 * x - 3) :
+  f (g 4) = 2 * Real.sqrt 21 + 12 / Real.sqrt 21 := by sorry"
+651,Goedel-Pset-886072,test,"If $x \lt y \lt 0$, then the simplified result of $\frac{|x|}{x}+\frac{|xy|}{xy}$ is ______.",theorem lean_workbook_plus_34659 (x y : ℝ) (h₁ : x < y) (h₂ : y < 0) : (|x| / x) + (|x * y| / (x * y)) = 0 := by sorry
+653,Goedel-Pset-889584,train,"Given that $x$ is a positive integer less than 150, how many solutions does the congruence $x + 15 \equiv 75 \pmod{45}$ have?","theorem congruence_solution_count :
+  (Finset.filter (fun x => x > 0 ∧ x < 150 ∧ (x + 15) % 45 = 75 % 45)
+    (Finset.range 150)).card = 3 := by sorry"
+654,Goedel-Pset-892594,test,"The function $f(x) = 3x + \sin x + 1$ ($x \in \mathbb{R}$), if $f(t) = 2$, then the value of $f(-t)$ is.","theorem f_symmetric_property (t : ℝ) (h : 3 * t + Real.sin t + 1 = 2) :
+  3 * (-t) + Real.sin (-t) + 1 = 0 := by sorry"
+656,Goedel-Pset-894165,train,"Let $r$ and $s$ be the two distinct solutions to the equation $$(x-5)(x+5) = 24x - 120.$$ If $r > s$, what is the value of $r - s$?","theorem lean_workbook_plus_33906  (r s : ℝ)
+  (h₀ : r ≠ s)
+  (h₁ : (r - 5) * (r + 5) = 24 * r - 120)
+  (h₂ : (s - 5) * (s + 5) = 24 * s - 120)
+  (h₃ : r > s) :
+  r - s = 14 := by sorry"
+660,Goedel-Pset-897375,train," Find constants \(P\), \(Q\), and \(R\) so that
+\[
+\frac{x^2 + 2}{(x - 1)(x - 4)(x - 6)} = \frac{P}{x - 1} + \frac{Q}{x - 4} + \frac{R}{x - 6}.
+\] ","theorem lean_workbook_plus_75549  (p q r : ℝ)
+  (f : ℝ → ℝ)
+  (h₀ : ∀ x, x ≠ 1 ∧ x ≠ 4 ∧ x ≠ 6 → f x = (x^2 + 2) / (x - 1) / (x - 4) / (x - 6))
+  (h₁ : ∀ x, x ≠ 1 ∧ x ≠ 4 ∧ x ≠ 6 → f x = p / (x - 1) + q / (x - 4) + r / (x - 6))
+  (h₂ : f 1 = 3)
+  (h₃ : f 4 = 18)
+  (h₄ : f 6 = 38) :
+  p = 1 / 5 ∧ q = -3 ∧ r = 19 / 5 := by sorry"
+661,Goedel-Pset-904177,val," John drinks 1.5 gallons of water, 3 pints of milk, and 20 fluid ounces of juice every day. How many quarts of all these beverages combined does he consume in a week? ","theorem lean_workbook_plus_14697  (gallons_pint_ounce_week : ℝ)
+  (h₀ : gallons_pint_ounce_week = 1.5 * 4 + 3 * 0.5 + 20 * 0.03125) :
+  gallons_pint_ounce_week * 7 = 56.875 := by sorry"
+664,Goedel-Pset-906763,train,"Given a function $f(x) = 2x^3 + 3ax^2 + 3bx$ has extreme values at $x=1$ and $x=2$, find the value of $b$.","theorem extreme_value_cubic_function
+  (a b : ℝ)
+  (f : ℝ → ℝ)
+  (h_def : ∀ x, f x = 2*x^3 + 3*a*x^2 + 3*b*x)
+  (h_ext1 : (deriv f) 1 = 0)
+  (h_ext2 : (deriv f) 2 = 0)
+  : b = 4 := by sorry"
+666,Goedel-Pset-909605,train,"Given the system of equations:
+
+\[
+\begin{cases}
+\log_{2} x + \log_{4} y = 4 \\
+\log_{4} x + \log_{2} y = 5
+\end{cases}
+\]  
+
+find the values of \( x \) and \( y \).","theorem log_system_solution :
+  let x := (4 : ℝ)
+  let y := (16 : ℝ)
+  let log2x := Real.log x / Real.log 2
+  let log4x := Real.log x / Real.log 4
+  let log2y := Real.log y / Real.log 2
+  let log4y := Real.log y / Real.log 4
+
+  (log2x + log4y = 4) ∧
+
+  (log4x + log2y = 5) := by sorry"
+670,Goedel-Pset-917250,test,Compute $(1 + 2i)^6.$,theorem complex_power_six : (1 + 2 * I : ℂ)^6 = 117 + 44 * I := by sorry
+677,Goedel-Pset-937608,train,"If the function $f(x)=|3x-1|+ax+2$ ($x\in\mathbb{R}$) has a minimum value, then the range of the real number $a$ is \_\_\_\_\_\_.","theorem lean_workbook_plus_17654  (a : ℝ) :
+  (∃ x, ∀ y, |3 * y - 1| + a * y + 2 ≥ |3 * x - 1| + a * x + 2) ↔ -3 ≤ a ∧ a ≤ 3 := by sorry"
+680,Goedel-Pset-944870,train,Sally has 9.0 orange balloons and 4.0 blue balloons. She found 2.0 more of the orange balloons. How many orange balloons does Sally have now?,theorem sallys_orange_balloons : 9.0 + 2.0 = 11.0 := by sorry
+681,Goedel-Pset-948406,train,Convert a real fraction to a repeating decimal where the repeating part has three digits. Determine this repeating segment!,"theorem three_digit_repeating_decimal :
+  ∃ (q₁ q₂ : ℚ), q₁ = 1/27 ∧ q₂ = 8/27 ∧
+  (q₁ * 999 = 37) ∧ (q₂ * 999 = 296) := by sorry"
+683,Goedel-Pset-956972,val,The sum of two numbers is $18$ and their difference is $24$. What are the numbers?,"theorem numbers_from_sum_and_diff
+    (x y : ℝ)
+    (sum_eq : x + y = 18)
+    (diff_eq : x - y = 24)
+    : x = 21 ∧ y = -3 := by sorry"
+684,Goedel-Pset-957122,test,"The operation is defined for all integers a and b by the equation ab = (a - 1)(b - 1). If y 10 = a certain number, what is the result of the operation, given that the value of y is 11?",theorem lean_workbook_plus_47540 (y : ℤ) (h₁ : y = 11) : (y - 1) * (10 - 1) = 90 := by sorry
+685,Goedel-Pset-965949,test,"Given three points $A(1,0)$, $B(0, \sqrt {3})$, $C(2, \sqrt {3})$, find the equation of the circumcircle of $\triangle ABC$.","theorem circle_equation_proof : let A : ℝ × ℝ := (1, 0)
+                               let B : ℝ × ℝ := (0, Real.sqrt 3)
+                               let C : ℝ × ℝ := (2, Real.sqrt 3)
+                               let circle_eq (p : ℝ × ℝ) := p.1^2 + p.2^2 - 2*p.1 - (4*Real.sqrt 3/3)*p.2 + 1
+                               ∀ p : ℝ × ℝ, p = A ∨ p = B ∨ p = C → circle_eq p = 0 := by sorry"
+689,Goedel-Pset-97685,val,"If 4xz + yw = some number and xw + yz = 6, the value of the expression ( 2x + y ) ( 2z + w ) is 15. What is the result of the first equation?",theorem lean_workbook_plus_47771 (x y z w : ℝ) (N : ℝ) : (4*x*z + y*w = N ∧ x*w + y*z = 6 ∧ (2*x + y)*(2*z + w) = 15) → N = 3 := by sorry
+691,Goedel-Pset-982974,train,"A pet shop has 2 puppies and 4 kittens. A puppy costs a certain amount, and a kitten costs $15. The stock is worth $100. How much does a puppy cost?","theorem puppy_cost
+  (num_puppies : ℚ) (num_kittens : ℚ) (kitten_cost : ℚ) (total_value : ℚ)
+  (h1 : num_puppies = 2)
+  (h2 : num_kittens = 4)
+  (h3 : kitten_cost = 15)
+  (h4 : total_value = 100)
+  : (total_value - num_kittens * kitten_cost) / num_puppies = 20 := by sorry"
+693,Goedel-Pset-984282,train,The number $500!$ has a series of zeroes at its end. Determine the exact number of these trailing zeroes.,"theorem trailing_zeros_500_factorial :
+  (500 / 5 + 500 / 25 + 500 / 125 : ℕ) = 124 := by sorry"
+695,Goedel-Pset-987343,val,Compute the sum of all roots of $(3x+4)(x-5)+(3x+4)(x-7)=0$.,"theorem roots_sum_equation : ∃ (x₁ x₂ : ℚ),
+  (3*x₁ + 4)*(x₁ - 5) + (3*x₁ + 4)*(x₁ - 7) = 0 ∧
+  (3*x₂ + 4)*(x₂ - 5) + (3*x₂ + 4)*(x₂ - 7) = 0 ∧
+  x₁ ≠ x₂ ∧
+  x₁ + x₂ = 14/3 := by sorry"
+696,Goedel-Pset-987778,test,Compute $(5+9)^2 + (5^2 + 9^2)$.,"theorem lean_workbook_3771 :
+  (5 + 9) ^ 2 + (5 ^ 2 + 9 ^ 2) = 302 := by sorry"
+697,Goedel-Pset-989922,test,"What is the greatest common factor of 36, 54, and 81?",theorem gcd_36_54_81 : Nat.gcd 36 (Nat.gcd 54 81) = 9 := by sorry
+699,Goedel-Pset-997106,test,"In a mixture of some litres, the ratio of milk and water is 2 : 1. If the ratio is to be 1 : 2, then the quantity of water to be further added is 60 litres. What is the initial volume of the mixture?","theorem lean_workbook_plus_55754  (x : ℝ)
+  (h₀ : 4 * x = x + 60) :
+  3 * x = 60 := by sorry"
+700,Goedel-Pset-997761,train,"A square region has quarter-circular arcs constructed at each of its corners. If the side of the square measures $4/\pi$, what is the perimeter of this region?","theorem quarter_circle_perimeter
+    (side : ℝ)
+    (h_side : side = 4/Real.pi)
+    (r : ℝ)
+    (h_r : r = side/2) :
+    4 * (1/4 * 2 * Real.pi * r) = 4 := by sorry"

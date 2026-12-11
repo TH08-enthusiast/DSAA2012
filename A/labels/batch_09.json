@@ -1,0 +1,426 @@
+{
+ "batch": 9,
+ "n": 70,
+ "rows": [
+  {
+   "index": 398,
+   "problem_id": "Goedel-Pset-304832",
+   "informal_statement": "In space, two parallel lines and two planes intersecting these lines are given. Prove that the four points of intersection of the lines and planes are the vertices of a parallelogram.",
+   "formal_statement_clean": "theorem intersection_points_form_parallelogram\n  (a b : ℝ × ℝ × ℝ)\n  (α α₁ : ℝ × ℝ × ℝ → Prop)\n  (ha : a ≠ 0)\n  (hb : b ≠ 0)\n  (hpar : ∃ k : ℝ, b = k • a)\n  (A A₁ B B₁ : ℝ × ℝ × ℝ)\n  (hA : α A)\n  (hA₁ : α₁ A₁)\n  (hB : α B)\n  (hB₁ : α₁ B₁)\n  (haB : ∃ t : ℝ, B = A + t • a)\n  (hbA₁ : ∃ t : ℝ, A₁ = B + t • b)\n  (hbB₁ : ∃ t : ℝ, B₁ = A₁ + t • b)\n  : (B - A) = (B₁ - A₁) := by sorry"
+  },
+  {
+   "index": 2,
+   "problem_id": "Goedel-Pset-1007882",
+   "informal_statement": "Given a line with a slope of 1 that passes through the right focus of the ellipse $\\frac{x^2}{4} + y^2 = 1$ and intersects the ellipse at points A and B, find the length of AB.",
+   "formal_statement_clean": "theorem lean_workbook_plus_26076 (A B : ℝ × ℝ) (hA : A ∈ {x | x.1^2 / 4 + x.2^2 = 1}) (hB : B ∈ {x | x.1^2 / 4 + x.2^2 = 1}) (hAB : A.1 + B.1 = 4 * Real.sqrt 3 / 5) (hAB' : A.2 + B.2 = 8 / 5) : ‖A - B‖ = 8 / 5 := by sorry"
+  },
+  {
+   "index": 57,
+   "problem_id": "Goedel-Pset-1117414",
+   "informal_statement": "find the least number which when divided by 35 and 11 leaves a remainder of 1 in each case .",
+   "formal_statement_clean": "theorem remainder_problem :\n  ∀ n : ℕ, n > 0 ∧ n % 35 = 1 ∧ n % 11 = 1 → n ≥ 386 := by sorry"
+  },
+  {
+   "index": 130,
+   "problem_id": "Goedel-Pset-1287571",
+   "informal_statement": "What is the 300th term of the increasing sequence of positive integers formed by omitting the primes?",
+   "formal_statement_clean": "def numPrimesUpTo (n : ℕ) : ℕ := (Finset.filter Nat.Prime (Finset.range (n + 1))).card\n\ntheorem three_hundredth_nonprime :\n  let n := 300\n  let target := 609\n  let numPrimes := numPrimesUpTo target\n  (n + numPrimes = target) ∧ ¬(Nat.Prime target) := by sorry"
+  },
+  {
+   "index": 563,
+   "problem_id": "Goedel-Pset-68451",
+   "informal_statement": "Given the vertex of the parabola of a quadratic function is (2, -1), and it passes through the point (-1, 8), find the equation of this quadratic function.",
+   "formal_statement_clean": "theorem quadratic_unique_form {f : ℝ → ℝ} (h_quad : ∃ a : ℝ, ∀ x, f x = a * (x - 2)^2 - 1)\n    (h_point : f (-1) = 8) : ∀ x, f x = x^2 - 4*x + 3 := by sorry"
+  },
+  {
+   "index": 221,
+   "problem_id": "Goedel-Pset-148151",
+   "informal_statement": "The function f ( x ) = x + 4 is given. The solution to the equation [ 3 . f ( x - some constant ) ] / f ( 0 ) + 4 = f ( 2 x + 1 ) is x = 0.4. What is the constant in the equation?",
+   "formal_statement_clean": "theorem lean_workbook_plus_73789  (x : ℝ)\n  (f : ℝ → ℝ)\n  (h₀ : ∀ x, f x = x + 4)\n  (h₁ : 3 * f (x - 2) / f 0 + 4 = f (2 * x + 1))\n  : x = 0.4 := by sorry"
+  },
+  {
+   "index": 17,
+   "problem_id": "Goedel-Pset-1043258",
+   "informal_statement": "In 2020, the sum of the year's digits is $4$. What is the first year after 2020 in which the sum of the digits is 7 again?",
+   "formal_statement_clean": "def sumOfDigits (n : ℕ) : ℕ :=\n  if n = 0 then 0 else\n  (n % 10 + sumOfDigits (n / 10))\n\ntheorem year_2021_first_seven :\n  (∀ y : ℕ, 2020 < y ∧ y < 2021 → sumOfDigits y ≠ 7) ∧\n  sumOfDigits 2021 = 7 := by sorry"
+  },
+  {
+   "index": 366,
+   "problem_id": "Goedel-Pset-243718",
+   "informal_statement": "Define $f(x) = 4x - 5$. If $f^{-1}$ is the inverse of $f$, find the value(s) of $x$ for which $f(x) = f^{-1}(x)$.",
+   "formal_statement_clean": "theorem f_equals_inverse :\n  let f (x : ℝ) := 4 * x - 5\n  let f_inv (x : ℝ) := (x + 5) / 4\n  f (5/3) = f_inv (5/3) := by sorry\ntheorem f_equals_inverse_unique (x : ℝ) :\n  let f (x : ℝ) := 4 * x - 5\n  let f_inv (x : ℝ) := (x + 5) / 4\n  f x = f_inv x → x = 5/3 := by sorry"
+  },
+  {
+   "index": 165,
+   "problem_id": "Goedel-Pset-1363326",
+   "informal_statement": "Find the remainder when $5^{2023}$ is divided by $17$.",
+   "formal_statement_clean": "theorem five_power_2023_mod_17 : 5^2023 ≡ 2 [ZMOD 17] := by sorry"
+  },
+  {
+   "index": 160,
+   "problem_id": "Goedel-Pset-1353351",
+   "informal_statement": "Evaluate $\\log_{32}4$.",
+   "formal_statement_clean": "theorem log_32_4 : logb 32 4 = 2/5 := by sorry"
+  },
+  {
+   "index": 586,
+   "problem_id": "Goedel-Pset-728820",
+   "informal_statement": "Let \\(y\\) be a real number such that \\(y + \\frac{1}{y} = 5\\). Let \\(T_m = y^m + \\frac{1}{y^m}\\). Calculate \\(T_6\\).",
+   "formal_statement_clean": "theorem power_sum_calc (y : ℝ) (h : y + 1/y = 5) : y^6 + 1/y^6 = 12098 := by sorry"
+  },
+  {
+   "index": 271,
+   "problem_id": "Goedel-Pset-1621589",
+   "informal_statement": "A group of children riding on bicycles, tricycles, and scooters passed by Samantha's house. Samantha counted 10 children and 25 wheels. How many tricycles were there?\nA) 3 \nB) 4 \nC) 5 \nD) 6",
+   "formal_statement_clean": "theorem tricycle_count\n    (b t s : ℕ)\n    (total_children : b + t + s = 10)\n    (total_wheels : 2*b + 3*t + s = 25)\n    (nonneg : b ≥ 0 ∧ t ≥ 0 ∧ s ≥ 0)\n    : t = 5 := by sorry"
+  },
+  {
+   "index": 596,
+   "problem_id": "Goedel-Pset-765028",
+   "informal_statement": "$M$ is infinite set of natural numbers. If $a,b, a\\neq b$ are in $M$, then $a^b+2$ or $a^b-2$ ( or both) are in $M$. Prove that there is composite number in $M$",
+   "formal_statement_clean": "theorem lean_workbook_plus_56874  (M : Set ℕ)\n  (hM : ∀ a ∈ M, 0 < a)\n  (hM' : ∀ a ∈ M, a ≠ 2)\n  (hM'' : ∀ a ∈ M, ∀ b ∈ M, a ≠ b → a^b + 2 ∈ M ∨ a^b - 2 ∈ M) :\n  ∃ a ∈ M, ¬ Nat.Prime a := by sorry"
+  },
+  {
+   "index": 430,
+   "problem_id": "Goedel-Pset-353120",
+   "informal_statement": "Prove the inequality $\\left(1+x_{1}\\right) \\ldots\\left(1+x_{n}\\right) \\geq 2^{n}$, where $x_{1} \\ldots x_{n}=1$.\n\nThe values of the variables are considered to be positive.",
+   "formal_statement_clean": "theorem lean_workbook_plus_33641  (x : ℕ → ℝ)\n  (n : ℕ)\n  (h₀ : 0 < n)\n  (h₁ : ∏ i in Finset.range n, x i = 1)\n  (h₂ : ∀ i, 0 < x i) :\n  ∏ i in Finset.range n, (1 + x i) ≥ 2^n := by sorry"
+  },
+  {
+   "index": 266,
+   "problem_id": "Goedel-Pset-1606112",
+   "informal_statement": " Calculate $1010^2 - 990^2 - 1005^2 + 995^2$ without using a calculator. ",
+   "formal_statement_clean": "theorem lean_workbook_43859 :\n  1010^2 - 990^2 - 1005^2 + 995^2 = 20000 := by sorry"
+  },
+  {
+   "index": 472,
+   "problem_id": "Goedel-Pset-460183",
+   "informal_statement": "Find the solution set of the inequality $|x+3|-|2x-1| < \\frac{x}{2}+1$.",
+   "formal_statement_clean": "theorem inequality_solution_set (x : ℝ) :\n  |x + 3| - |2*x - 1| < x/2 + 1 ↔ x < -2/5 ∨ x > 2 := by sorry"
+  },
+  {
+   "index": 372,
+   "problem_id": "Goedel-Pset-250865",
+   "informal_statement": "Let $f(x) = Ax^2 - 3B^3$ and $g(x) = Bx^2$, where $B \\neq 0$. If $f(g(2)) = 0$, what is $A$ in terms of $B$?",
+   "formal_statement_clean": "theorem lean_workbook_plus_1620  (a b : ℝ)\n  (f g : ℝ → ℝ)\n  (h₀ : ∀ x, f x = a * x^2 - 3 * b^3)\n  (h₁ : ∀ x, g x = b * x^2)\n  (h₂ : b ≠ 0)\n  (h₃ : f (g 2) = 0) :\n  a = 3 * b / 16 := by sorry"
+  },
+  {
+   "index": 425,
+   "problem_id": "Goedel-Pset-340466",
+   "informal_statement": "If $a$, $b$, $c$, and $d$ are real numbers satisfying:\n\\begin{align*}\na+b+c &= 3, \\\\\na+b+d &= -1, \\\\\na+c+d &= 8, \\text{ and} \\\\\nb+c+d &= 0,\n\\end{align*}\nwhat is $ab + cd$?",
+   "formal_statement_clean": "theorem system_solution\n    (a b c d : ℝ)\n    (h1 : a + b + c = 3)\n    (h2 : a + b + d = -1)\n    (h3 : a + c + d = 8)\n    (h4 : b + c + d = 0) :\n    a * b + c * d = -127/9 := by sorry"
+  },
+  {
+   "index": 22,
+   "problem_id": "Goedel-Pset-1047126",
+   "informal_statement": "Given an odd function $f\\left(x\\right)$ such that when $x \\lt 0$, $f\\left(x\\right)=x^{2}-1$, then $f\\left(2\\right)=\\_\\_\\_\\_\\_\\_$.",
+   "formal_statement_clean": "theorem lean_workbook_plus_3484  (f : ℝ → ℝ)\n  (h₀ : ∀ x, f (-x) = -f x)\n  (h₁ : ∀ x < 0, f x = x^2 - 1) :\n  f 2 = -3 := by sorry"
+  },
+  {
+   "index": 680,
+   "problem_id": "Goedel-Pset-944870",
+   "informal_statement": "Sally has 9.0 orange balloons and 4.0 blue balloons. She found 2.0 more of the orange balloons. How many orange balloons does Sally have now?",
+   "formal_statement_clean": "theorem sallys_orange_balloons : 9.0 + 2.0 = 11.0 := by sorry"
+  },
+  {
+   "index": 698,
+   "problem_id": "Goedel-Pset-993770",
+   "informal_statement": "For how many three-digit numbers does the sum of the digits equal $20$ where each digit is non-zero?\nA) 2  \nB) 4  \nC) 6  \nD) 8  \nE) 10",
+   "formal_statement_clean": "theorem digit_sum_twenty_count :\n  (Finset.filter (fun (t : ℕ × ℕ × ℕ) =>\n    let (a,b,c) := t\n    1 ≤ a ∧ a ≤ 9 ∧\n    1 ≤ b ∧ b ≤ 9 ∧\n    1 ≤ c ∧ c ≤ 9 ∧\n    a + b + c = 20\n  ) (Finset.product (Finset.range 10)\n    (Finset.product (Finset.range 10) (Finset.range 10)))).card = 4 := by sorry"
+  },
+  {
+   "index": 625,
+   "problem_id": "Goedel-Pset-844646",
+   "informal_statement": "Compute $\\left( \\frac{1}{2} \\right)^{-2} + \\log_{2} \\frac{1}{4} + (-2)^{0} =$ _______ .",
+   "formal_statement_clean": "theorem lean_workbook_plus_37528 :\n  (1 / 2)^(-2:ℤ) + Real.logb 2 (1 / 4) + (-2)^0 = 3 := by sorry"
+  },
+  {
+   "index": 534,
+   "problem_id": "Goedel-Pset-606736",
+   "informal_statement": "Prove that when a positive integer \\( n \\) is sufficiently large, at least one of the numbers\n\\[ \nn, n+1, n+2, \\ldots, n+9 \n\\]\nhas at least 3 distinct prime factors.",
+   "formal_statement_clean": "theorem lean_workbook_plus_66796  (n : ℕ)\n  (h₀ : 0 < n)\n  (h₁ : n > 10) :\n  ∃ k ∈ Set.Icc 0 9, (n + k).factors.length ≥ 3 := by sorry"
+  },
+  {
+   "index": 523,
+   "problem_id": "Goedel-Pset-58568",
+   "informal_statement": "a certain bag contains 60 balls — 22 white , 18 green , 5 yellow , 6 red , and 9 purple . if a ball is to be chosen at random , what is the probability that the ball will be neither red nor purple ?",
+   "formal_statement_clean": "theorem lean_workbook_plus_5729 :\n  (60 - (6 + 9)) / 60 = 3 / 4 := by sorry"
+  },
+  {
+   "index": 48,
+   "problem_id": "Goedel-Pset-1093285",
+   "informal_statement": "The effective annual rate of interest corresponding to a nominal rate of 8 % per annum payable at a certain frequency is 8.16%. What is the frequency of payment per annum?",
+   "formal_statement_clean": "theorem interest_rate_compound_frequency\n    (nominal_rate : ℝ) (effective_rate : ℝ) (n : ℝ)\n    (h_nom : nominal_rate = 0.08)\n    (h_eff : effective_rate = 0.0816)\n    (h_eq : (1 + nominal_rate/n)^n = 1 + effective_rate) :\n    n = 2 := by sorry"
+  },
+  {
+   "index": 259,
+   "problem_id": "Goedel-Pset-1588333",
+   "informal_statement": "Find all values of $p$ for which the positive difference between the solutions of\n\\[3x^2 + 6x + p = 0\\]\nequals the sum of the first solution squared and twice the square of the second solution.",
+   "formal_statement_clean": "theorem quadratic_root_property (a b p : ℝ)\n  (h1 : 3 * a^2 + 6 * a + p = 0)\n  (h2 : 3 * b^2 + 6 * b + p = 0)\n  (h3 : |a - b| = a^2 + 2 * b^2)\n  : p = 6 ∨ p = 18 := by sorry"
+  },
+  {
+   "index": 128,
+   "problem_id": "Goedel-Pset-1280255",
+   "informal_statement": "Find the maximum value that the expression \\(a e k - a f h + b f g - b d k + c d h - c e g\\) can take, given that each of the numbers \\(a, b, c, d, e, f, g, h, k\\) equals \\(\\pm 1\\).",
+   "formal_statement_clean": "theorem max_value_expr {a b c d e f g h k : ℤ}\n    (ha : a = 1 ∨ a = -1) (hb : b = 1 ∨ b = -1) (hc : c = 1 ∨ c = -1)\n    (hd : d = 1 ∨ d = -1) (he : e = 1 ∨ e = -1) (hf : f = 1 ∨ f = -1)\n    (hg : g = 1 ∨ g = -1) (hh : h = 1 ∨ h = -1) (hk : k = 1 ∨ k = -1) :\n    a * e * k - a * f * h + b * f * g - b * d * k + c * d * h - c * e * g ≤ 4 := by sorry"
+  },
+  {
+   "index": 302,
+   "problem_id": "Goedel-Pset-1682197",
+   "informal_statement": " Prove that if the numbers $a, b, c$ are the lengths of the sides of some nondegenerate triangle, then the equation $b^2x^2 + (b^2 + c^2 - a^2) x + c^2 = 0$ has imaginary roots. ",
+   "formal_statement_clean": "theorem lean_workbook_plus_12236 (a b c : ℝ) (hx: a > 0 ∧ b > 0 ∧ c > 0) (hab : a + b > c) (hbc : b + c > a) (hca : a + c > b) : ¬ (∃ x : ℝ, (b^2 * x^2 + (b^2 + c^2 - a^2) * x + c^2 = 0)) := by sorry"
+  },
+  {
+   "index": 11,
+   "problem_id": "Goedel-Pset-1029991",
+   "informal_statement": "two employees x and y are paid a total of rs . 770 per week by their employer . if x is paid 120 percent of the sum paid to y , how much is y paid per week ?",
+   "formal_statement_clean": "theorem lean_workbook_25468  (x y : ℝ)\n  (h₀ : 0 < x ∧ 0 < y)\n  (h₁ : x + y = 770)\n  (h₂ : x = 1.2 * y) :\n  y = 350 := by sorry"
+  },
+  {
+   "index": 448,
+   "problem_id": "Goedel-Pset-391673",
+   "informal_statement": "if a / b = 1 / 3, b / c = 2, c / d = 1 / 2, d / e = 3, e / f = 1 / 10, f / g = 3 / 4, g / h = 1/5, and h / i = 5, then what is the value of abcd / hife?",
+   "formal_statement_clean": "theorem lean_workbook_25663  (a b c d e f g h i : ℝ)\n  (h₀ : a / b = 1 / 3)\n  (h₁ : b / c = 2)\n  (h₂ : c / d = 1 / 2)\n  (h₃ : d / e = 3)\n  (h₄ : e / f = 1 / 10)\n  (h₅ : f / g = 3 / 4)\n  (h₆ : g / h = 1 / 5)\n  (h₇ : h / i = 5) :\n  a * b * c * d / (h * i * f * e) = 17.28 := by sorry"
+  },
+  {
+   "index": 469,
+   "problem_id": "Goedel-Pset-452193",
+   "informal_statement": "For a certain hyperbola\n\\[\n\\frac{x^2}{a^2} - \\frac{y^2}{b^2} = 1,\n\\]\nwhere \\(a > b\\), the angle between the asymptotes is \\(45^\\circ\\). Find \\(\\frac{a}{b}\\).",
+   "formal_statement_clean": "theorem lean_workbook_plus_14370  (a b : ℝ)\n  (h₀ : 0 < a ∧ 0 < b)\n  (h₁ : a > b)\n  (h₂ : Real.tan (45 : ℝ) = |(b / a - (-b / a)) / (1 + (b / a) * (-b / a))|) :\n  a / b = Real.sqrt 2 + 1 := by sorry"
+  },
+  {
+   "index": 481,
+   "problem_id": "Goedel-Pset-476091",
+   "informal_statement": "Let $f(x) = 2x^2 - 4x + 5$ and $g(f(2)) = 25$. What is $g(f(-2))$?",
+   "formal_statement_clean": "theorem const_function_value (g : ℝ → ℝ) (h1 : g 5 = 25) (h2 : ∀ x y : ℝ, g x = g y) : g 21 = 25 := by sorry\ntheorem main_theorem (g : ℝ → ℝ)\n    (h1 : ∀ x : ℝ, g x = g (5 : ℝ))\n    (h2 : g (5 : ℝ) = 25) :\n    g ((2 : ℝ) * (-2 : ℝ)^2 - 4 * (-2 : ℝ) + 5) = 25 := by sorry"
+  },
+  {
+   "index": 332,
+   "problem_id": "Goedel-Pset-183121",
+   "informal_statement": "Find the matrix that corresponds to reflecting over the line y = x.",
+   "formal_statement_clean": "theorem reflection_matrix_over_y_equals_x :\n  let R : Matrix (Fin 2) (Fin 2) ℝ := !![0, 1; 1, 0]\n  let v₁ : Matrix (Fin 2) (Fin 1) ℝ := !![1; 0]\n  let v₂ : Matrix (Fin 2) (Fin 1) ℝ := !![0; 1]\n  R * v₁ = !![0; 1] ∧ R * v₂ = !![1; 0] := by sorry"
+  },
+  {
+   "index": 564,
+   "problem_id": "Goedel-Pset-686329",
+   "informal_statement": "A triangle \\(ABC\\) is drawn on graph paper. Find the measure of angle \\(\\angle A\\).",
+   "formal_statement_clean": "theorem lean_workbook_plus_4534 (A B C : ℝ) (hx: A > 0 ∧ B > 0 ∧ C > 0) (hab : A + B + C = 180) (hA: A = 90) (hB: B = 45) (hC: C = 45) : A = 45 := by sorry"
+  },
+  {
+   "index": 473,
+   "problem_id": "Goedel-Pset-462363",
+   "informal_statement": "If the value of the 5th term in the expansion of $\\left(x \\sqrt{x}-\\frac{1}{x}\\right)^{6}$ is $\\frac{15}{2}$, then $\\lim _{n \\rightarrow \\infty}\\left(x^{-1}+x^{-2}+\\cdots+x^{-n}\\right)=$",
+   "formal_statement_clean": "theorem fifth_term_expansion_sum_series\n    (x : ℝ)\n    (hx : x > 0)\n    (h_fifth : 15/x = 15/2) :\n    (∑' n : ℕ, (1/x)^(n + 1)) = 1 := by sorry"
+  },
+  {
+   "index": 428,
+   "problem_id": "Goedel-Pset-350739",
+   "informal_statement": "If $\\tan \\left(\\alpha- \\frac {\\pi}{4}\\right)= \\frac {1}{6}$, then $\\tan \\alpha=$ ______.",
+   "formal_statement_clean": "theorem tan_value_problem (α : ℝ) (h : tan (α - Real.pi/4) = 1/6) : tan α = 7/5 := by sorry"
+  },
+  {
+   "index": 139,
+   "problem_id": "Goedel-Pset-1311050",
+   "informal_statement": "A 400-meter long train crosses a platform in 45 seconds while it crosses a signal pole in 30 seconds. What is the length of the platform?",
+   "formal_statement_clean": "theorem platform_length_calculation\n    (train_length : ℝ)\n    (crossing_time_platform : ℝ)\n    (crossing_time_pole : ℝ)\n    (h_train : train_length = 400)\n    (h_platform_time : crossing_time_platform = 45)\n    (h_pole_time : crossing_time_pole = 30)\n    (h_positive_train : train_length > 0)\n    (h_positive_platform_time : crossing_time_platform > 0)\n    (h_positive_pole_time : crossing_time_pole > 0) :\n    ∃ platform_length : ℝ,\n    abs (platform_length - 199.85) < 0.01 := by sorry"
+  },
+  {
+   "index": 401,
+   "problem_id": "Goedel-Pset-305579",
+   "informal_statement": "If $5x + 9 \\equiv 3 \\pmod{19}$, then what integer between $0$ and $18$, inclusive, is $3x + 15$ congruent to modulo $19$?",
+   "formal_statement_clean": "theorem lean_workbook_plus_46441  (x : ℕ)\n  (h₀ : 5 * x + 9 ≡ 3 [MOD 19]) :\n  3 * x + 15 ≡ 0 [MOD 19] := by sorry"
+  },
+  {
+   "index": 461,
+   "problem_id": "Goedel-Pset-423606",
+   "informal_statement": "Building one birdhouse requires 7 planks and some nails. If 1 nail costs $0.05, and one plank costs $3, the cost to build 4 birdhouses is $88. How many nails are required to build one birdhouse?",
+   "formal_statement_clean": "theorem lean_workbook_plus_26957  (nail_cost plank_cost : ℝ)\n  (h₀ : nail_cost = 0.05)\n  (h₁ : plank_cost = 3)\n  (h₂ : 4 * (7 * plank_cost + nail_cost) = 88) :\n  4 * (7 * 3 + 0.05) = 88 := by sorry"
+  },
+  {
+   "index": 345,
+   "problem_id": "Goedel-Pset-204620",
+   "informal_statement": "You buy a piece of land with a certain area. One side of the land plot is 20 units long, and the plot is a square. What is the area of the land plot?",
+   "formal_statement_clean": "theorem lean_workbook_plus_59881 (x : ℝ) (hx : x = 20) (h : x^2 = 400) : x^2 = 400 := by sorry"
+  },
+  {
+   "index": 685,
+   "problem_id": "Goedel-Pset-965949",
+   "informal_statement": "Given three points $A(1,0)$, $B(0, \\sqrt {3})$, $C(2, \\sqrt {3})$, find the equation of the circumcircle of $\\triangle ABC$.",
+   "formal_statement_clean": "theorem circle_equation_proof : let A : ℝ × ℝ := (1, 0)\n                               let B : ℝ × ℝ := (0, Real.sqrt 3)\n                               let C : ℝ × ℝ := (2, Real.sqrt 3)\n                               let circle_eq (p : ℝ × ℝ) := p.1^2 + p.2^2 - 2*p.1 - (4*Real.sqrt 3/3)*p.2 + 1\n                               ∀ p : ℝ × ℝ, p = A ∨ p = B ∨ p = C → circle_eq p = 0 := by sorry"
+  },
+  {
+   "index": 561,
+   "problem_id": "Goedel-Pset-683980",
+   "informal_statement": "Given that the range of the function f(x) is [$\\frac{3}{8}$, $\\frac{4}{9}$], find the maximum and minimum values of g(x) = f(x) + $\\sqrt{1 - 2f(x)}$.",
+   "formal_statement_clean": "theorem range_of_g (f : ℝ → ℝ) (h_range : ∀ x, 3/8 ≤ f x ∧ f x ≤ 4/9) :\n  ∀ x, 7/9 ≤ f x + Real.sqrt (1 - 2 * f x) ∧ f x + Real.sqrt (1 - 2 * f x) ≤ 7/8 := by sorry"
+  },
+  {
+   "index": 600,
+   "problem_id": "Goedel-Pset-772279",
+   "informal_statement": "Given two distinct complex numbers $a$ and $b$ such that $ab \\neq 0$, if the set $\\{a, b\\}$ equals $\\{a^2, b^2\\}$, then find the value of $a+b$.",
+   "formal_statement_clean": "theorem complex_square_set_sum {a b : ℂ} (hab : a ≠ b) (hab_nz : a * b ≠ 0)\n    (hset : ({a, b} : Set ℂ) = {a^2, b^2}) : a + b = -1 := by sorry"
+  },
+  {
+   "index": 312,
+   "problem_id": "Goedel-Pset-1696475",
+   "informal_statement": "Let the function $f(x) = x|x-a| + b$. Prove that: $f(x)$ is an odd function if and only if $a^2 + b^2 = 0$.",
+   "formal_statement_clean": "theorem function_odd_iff_params_zero {a b : ℝ} :\n  let f := fun (x : ℝ) => x * |x - a| + b\n  (∀ x, f (-x) = -f x) ↔ (a^2 + b^2 = 0) := by sorry"
+  },
+  {
+   "index": 498,
+   "problem_id": "Goedel-Pset-513453",
+   "informal_statement": "There were 8 friends playing a video game online when 3 players quit. Each player left had a certain number of lives, and they had a total of 15 lives. How many lives did each player left have?",
+   "formal_statement_clean": "theorem lean_workbook_plus_68148 (L : ℕ) (N : ℕ) : L = 15 ∧ N = 8 - 3 → L / N = 3 := by sorry"
+  },
+  {
+   "index": 645,
+   "problem_id": "Goedel-Pset-878936",
+   "informal_statement": "When $m \\in \\mathbb{R}$, the points $(1, 2)$ and $(1, 1)$ are on opposite sides of the line $y - 3x - m = 0$.",
+   "formal_statement_clean": "theorem points_opposite_sides_line :\n  ∃ m : ℝ, (-2 < m) ∧ (m < -1) ∧ ((2 - 3 * 1 - m) * (1 - 3 * 1 - m) < 0) := by sorry"
+  },
+  {
+   "index": 509,
+   "problem_id": "Goedel-Pset-556580",
+   "informal_statement": " Line m lies in the xy-plane. The slope of line m is 1, and line m passes through the midpoint of the line segment whose endpoints are (2, 8) and (8, -2). What is the y-intercept of line m? ",
+   "formal_statement_clean": "theorem lean_workbook_plus_17397  (x y : ℝ)\n  (h₀ : x = 5)\n  (h₁ : y = 3)\n  (h₂ : 1 = (y - 3) / (x - 5)) :\n  y = -2 := by sorry"
+  },
+  {
+   "index": 39,
+   "problem_id": "Goedel-Pset-1082184",
+   "informal_statement": "How many distinct four letter arrangements can be formed by rearranging the letters found in the word [b]FLUFFY[/b]? For example, FLYF and ULFY are two possible arrangements.",
+   "formal_statement_clean": "theorem fluffy_arrangements :\n\n  24 + (3 * (24/2)) + (3 * (24/6)) = 72 := by sorry"
+  },
+  {
+   "index": 696,
+   "problem_id": "Goedel-Pset-987778",
+   "informal_statement": "Compute $(5+9)^2 + (5^2 + 9^2)$.",
+   "formal_statement_clean": "theorem lean_workbook_3771 :\n  (5 + 9) ^ 2 + (5 ^ 2 + 9 ^ 2) = 302 := by sorry"
+  },
+  {
+   "index": 103,
+   "problem_id": "Goedel-Pset-1238180",
+   "informal_statement": "If \\(3^{2y} = 5\\), evaluate \\(9^{y+1}\\).",
+   "formal_statement_clean": "theorem power_three_equation (y : ℝ) (h : (3 : ℝ)^(2*y) = 5) : (9 : ℝ)^(y+1) = 45 := by sorry"
+  },
+  {
+   "index": 318,
+   "problem_id": "Goedel-Pset-1708052",
+   "informal_statement": "in a division , a student took 63 as divisor instead of 36 . his answer was 24 . the correct answer is -",
+   "formal_statement_clean": "theorem division_mistake_correction\n    (dividend : ℕ)\n    (h1 : dividend = 63 * 24)\n    : dividend / 36 = 42 := by sorry"
+  },
+  {
+   "index": 35,
+   "problem_id": "Goedel-Pset-1076379",
+   "informal_statement": "Laura bought 2 pairs of pants for $54 each and some shirts for $33 each. She gave $250 to the cashier and took $10 in change. How many shirts did she buy?",
+   "formal_statement_clean": "theorem lauras_shirts\n    (pants_cost : ℕ := 54)\n    (shirt_cost : ℕ := 33)\n    (num_pants : ℕ := 2)\n    (payment : ℕ := 250)\n    (change : ℕ := 10)\n    : ∃ (num_shirts : ℕ),\n      num_pants * pants_cost + num_shirts * shirt_cost = payment - change ∧\n      num_shirts = 4 := by sorry"
+  },
+  {
+   "index": 521,
+   "problem_id": "Goedel-Pset-581534",
+   "informal_statement": "The average weight of 5 persons increases by 1.5 kg when a person is replaced by a new person weighing 72.5 kg. What was the weight of the person who was replaced?",
+   "formal_statement_clean": "theorem weight_replacement_problem\n    (original_weights : Fin 5 → ℝ)\n    (replaced_index : Fin 5)\n    (h_avg_increase :\n      (∑ i, if i = replaced_index then 72.5 else original_weights i) / 5 =\n      (∑ i, original_weights i) / 5 + 1.5) :\n    original_weights replaced_index = 65 := by sorry"
+  },
+  {
+   "index": 691,
+   "problem_id": "Goedel-Pset-982974",
+   "informal_statement": "A pet shop has 2 puppies and 4 kittens. A puppy costs a certain amount, and a kitten costs $15. The stock is worth $100. How much does a puppy cost?",
+   "formal_statement_clean": "theorem puppy_cost\n  (num_puppies : ℚ) (num_kittens : ℚ) (kitten_cost : ℚ) (total_value : ℚ)\n  (h1 : num_puppies = 2)\n  (h2 : num_kittens = 4)\n  (h3 : kitten_cost = 15)\n  (h4 : total_value = 100)\n  : (total_value - num_kittens * kitten_cost) / num_puppies = 20 := by sorry"
+  },
+  {
+   "index": 655,
+   "problem_id": "Goedel-Pset-893942",
+   "informal_statement": "In the sequence $$\\frac { \\sqrt {5}}{3}, \\frac { \\sqrt {10}}{8}, \\frac { \\sqrt {17}}{a+b}, \\frac { \\sqrt {a-b}}{24}, \\frac { \\sqrt {37}}{35}, \\ldots$$, find the real numbers $a$ and $b$.",
+   "formal_statement_clean": "theorem sequence_values (a b : ℝ)\n    (h1 : a - b = 26)\n    (h2 : a + b = 15)\n    : a = 41/2 ∧ b = 11/2 := by sorry"
+  },
+  {
+   "index": 376,
+   "problem_id": "Goedel-Pset-258676",
+   "informal_statement": " Find all values of $z$ such that $z^4 - 6z^2 + 8 = 0$. Enter all the solutions, separated by commas. ",
+   "formal_statement_clean": "theorem lean_workbook_plus_69016  (z : ℂ)\n  (h₀ : z^4 - 6 * z^2 + 8 = 0) :\n  z = -2 ∨ z = -Real.sqrt 2 ∨ z = Real.sqrt 2 ∨ z = 2 := by sorry"
+  },
+  {
+   "index": 156,
+   "problem_id": "Goedel-Pset-1349784",
+   "informal_statement": "The quotient of two positive integers is $\\frac{7}{3}$ and their product is 441. What is the value of the larger of the two integers?",
+   "formal_statement_clean": "theorem quotient_product_problem (a b : ℝ) (ha : 0 < a) (hb : 0 < b)\n    (h_quot : b/a = 7/3) (h_prod : a * b = 441) :\n    b = 7 * Real.sqrt 21 := by sorry"
+  },
+  {
+   "index": 415,
+   "problem_id": "Goedel-Pset-326320",
+   "informal_statement": "Let $(b_1,b_2,b_3,\\ldots,b_{10})$ be a permutation of $(1,2,3,\\ldots,10)$ for which\n$b_1>b_2>b_3>b_4 \\mathrm{\\ and \\ } b_4<b_5<b_6<b_7<b_8<b_9<b_{10}.$\nFind the number of such permutations.",
+   "formal_statement_clean": "theorem permutation_count :\n  (Finset.filter (fun p : Fin 10 → Fin 10 =>\n    Function.Injective p ∧\n    (∀ i j : Fin 10, i < j → j < 4 → p i > p j) ∧\n    (∀ i j : Fin 10, 4 ≤ i → i < j → p i < p j) ∧\n    p 3 = 0)\n    (Finset.univ)).card = 84 := by sorry"
+  },
+  {
+   "index": 114,
+   "problem_id": "Goedel-Pset-125741",
+   "informal_statement": "Simplify $(2r^2 + 5r - 3) + (3r^2 - 4r + 2)$.",
+   "formal_statement_clean": "theorem lean_workbook_2738  (r : ℝ)\n  (h₀ : (2 * r^2 + 5 * r - 3) + (3 * r^2 - 4 * r + 2) = 5 * r^2 + r - 1) :\n  (2 * r^2 + 5 * r - 3) + (3 * r^2 - 4 * r + 2) = 5 * r^2 + r - 1 := by sorry"
+  },
+  {
+   "index": 541,
+   "problem_id": "Goedel-Pset-631956",
+   "informal_statement": " The maximum value of the quadratic function $y=-2x^{2}+4x-6$ is ______. ",
+   "formal_statement_clean": "theorem lean_workbook_plus_26073  (x : ℝ)\n  (y : ℝ)\n  (h₀ : y = -2 * x^2 + 4 * x - 6) :\n  y ≤ -4 := by sorry"
+  },
+  {
+   "index": 530,
+   "problem_id": "Goedel-Pset-597805",
+   "informal_statement": "Find the value of $\\frac{18}{42} - \\frac{3}{8}$.",
+   "formal_statement_clean": "theorem fraction_subtraction : 18/42 - 3/8 = 3/56 := by sorry"
+  },
+  {
+   "index": 157,
+   "problem_id": "Goedel-Pset-1350226",
+   "informal_statement": "Find the value of $\\sin 17^{\\circ}\\cos 47^{\\circ}-\\sin 73^{\\circ}\\cos 43^{\\circ}=\\_\\_\\_\\_\\_\\_ \\text{.}$",
+   "formal_statement_clean": "theorem trig_difference_eq_neg_half :\n  sin (17 * Real.pi / 180) * cos (47 * Real.pi / 180) -\n  sin (73 * Real.pi / 180) * cos (43 * Real.pi / 180) = -1/2 := by sorry"
+  },
+  {
+   "index": 75,
+   "problem_id": "Goedel-Pset-1179666",
+   "informal_statement": " Consider the sets $A=\\{x \\mid |x-1| > 2\\}$ and $B=\\{x \\mid x(x-5) < 0\\}$. Find the intersection $A \\cap B$. ",
+   "formal_statement_clean": "theorem lean_workbook_plus_44033  (a b : Set ℝ)\n  (h₀ : a = {x | abs (x - 1) > 2})\n  (h₁ : b = {x | x * (x - 5) < 0}) :\n  a ∩ b = {x | 3 < x ∧ x < 5} := by sorry"
+  },
+  {
+   "index": 121,
+   "problem_id": "Goedel-Pset-1266658",
+   "informal_statement": "a man buys an article for $ 10 . and sells it for $ 25 . find the gain percent ?",
+   "formal_statement_clean": "theorem lean_workbook_plus_44549 (cost_price : ℝ) (selling_price : ℝ) (gain : ℝ) (gain_percent : ℝ) : cost_price = 10 ∧ selling_price = 25 → gain = selling_price - cost_price ∧ gain_percent = (gain / cost_price) * 100 → gain = 15 ∧ gain_percent = 150 := by sorry"
+  },
+  {
+   "index": 614,
+   "problem_id": "Goedel-Pset-812136",
+   "informal_statement": "Calculate $\\cos \\frac{7\\pi}{6}$.",
+   "formal_statement_clean": "theorem lean_workbook_24110 :\n  Real.cos (7 * Real.pi / 6) = -Real.sqrt 3 / 2 := by sorry"
+  },
+  {
+   "index": 635,
+   "problem_id": "Goedel-Pset-858482",
+   "informal_statement": "What is the sum of the prime numbers less than 20, each multiplied by 2?",
+   "formal_statement_clean": "theorem lean_workbook_plus_46218 :\n  ∑ k in (Finset.filter (λ p => Nat.Prime p) (Finset.range 20)), (k * 2) = 154 := by sorry"
+  },
+  {
+   "index": 468,
+   "problem_id": "Goedel-Pset-44741",
+   "informal_statement": "List the fractions between \\(7 \\frac{1}{3}\\) and \\(7 \\frac{1}{2}\\) that, in their simplest form, have both the numerator and the denominator as two-digit integers.",
+   "formal_statement_clean": "theorem fraction_between_seven_thirds_and_seven_half :\n  let fractions := [(81, 11), (82, 11), (89, 12), (96, 13), (97, 13)]\n  ∀ (n d : ℕ),\n\n    10 ≤ n ∧ n < 100 ∧ 10 ≤ d ∧ d < 100 →\n\n    (22 : ℚ)/3 < (n : ℚ)/d ∧ (n : ℚ)/d < 15/2 →\n\n    (n, d) ∈ fractions := by sorry"
+  },
+  {
+   "index": 258,
+   "problem_id": "Goedel-Pset-1587108",
+   "informal_statement": "Compute $(3 \\cos 30^\\circ + 3i \\sin 30^\\circ)^8$. Enter your answer in rectangular form.",
+   "formal_statement_clean": "theorem complex_power_30_degrees :\n  let z : ℂ := 3 * Complex.exp (Real.pi * Complex.I * (30/180))\n  (z^8 : ℂ) = -3280.5 - 3280.5 * Real.sqrt 3 * Complex.I := by sorry"
+  },
+  {
+   "index": 354,
+   "problem_id": "Goedel-Pset-216043",
+   "informal_statement": " Show that the product of five consecutive numbers cannot be a square. ",
+   "formal_statement_clean": "theorem lean_workbook_plus_74521 : ¬ (∃ a b c d e : ℕ, a < b ∧ b < c ∧ c < d ∧ d < e ∧ a * b * c * d * e = a * b * c * d * e ^ 2) := by sorry"
+  },
+  {
+   "index": 496,
+   "problem_id": "Goedel-Pset-509459",
+   "informal_statement": "there are 4 red shoes & 4 green shoes . if two of red shoes are drawn what is the probability of getting red shoes",
+   "formal_statement_clean": "theorem red_shoes_probability :\n  let total_shoes : ℕ := 8\n  let red_shoes : ℕ := 4\n  let draws : ℕ := 2\n  let prob_first : ℚ := red_shoes / total_shoes\n  let prob_second : ℚ := (red_shoes - 1) / (total_shoes - 1)\n  let final_prob : ℚ := prob_first * prob_second\n  final_prob = 3/14 := by sorry"
+  }
+ ]
+}

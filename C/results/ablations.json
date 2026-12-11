@@ -1,0 +1,62 @@
+{
+ "config": {
+  "hidden": 128,
+  "dropout": 0.5,
+  "lr": 0.001,
+  "weight_decay": 0.01,
+  "batch_size": 32,
+  "epochs": 300,
+  "patience": 40,
+  "seeds": 5,
+  "input_dim": 3072
+ },
+ "learning_curve": [
+  {
+   "fraction": 0.25,
+   "n_positives": 47,
+   "random_accuracy": 0.8373,
+   "random_std": 0.0036,
+   "perturbed_accuracy": 0.4999,
+   "perturbed_std": 0.0012,
+   "gap": 0.3374
+  },
+  {
+   "fraction": 0.5,
+   "n_positives": 94,
+   "random_accuracy": 0.881,
+   "random_std": 0.0091,
+   "perturbed_accuracy": 0.5017,
+   "perturbed_std": 0.0034,
+   "gap": 0.3793
+  },
+  {
+   "fraction": 0.75,
+   "n_positives": 141,
+   "random_accuracy": 0.8904,
+   "random_std": 0.0036,
+   "perturbed_accuracy": 0.5018,
+   "perturbed_std": 0.0023,
+   "gap": 0.3885
+  },
+  {
+   "fraction": 1.0,
+   "n_positives": 188,
+   "random_accuracy": 0.898,
+   "random_std": 0.0094,
+   "perturbed_accuracy": 0.5016,
+   "perturbed_std": 0.0041,
+   "gap": 0.3964
+  }
+ ],
+ "a1_augmented": {
+  "random_accuracy": 0.9044,
+  "random_std": 0.0094,
+  "perturbed_accuracy": 0.501,
+  "perturbed_std": 0.0026,
+  "gap": 0.4034,
+  "n_positives": 265,
+  "n_negative": 265,
+  "a1_used": 77,
+  "a1_overlap_removed": 1
+ }
+}

@@ -1,0 +1,1401 @@
+﻿index,wave,problem_id,verdict,error_type,evidence,confidence,source,batch
+1,wave1,Goedel-Pset-1003219,aligned,,速度 30、时间 38 作前提，结论距离 1140 正确,human,human_purity,10
+2,wave1,Goedel-Pset-1007882,misaligned,false_claim;encoding_bug,"前提与题目不符：正确交点的 x 和为 8√3/5、y 和为 −2√3/5（此时 |AB|=8/5）；按 Lean 的 hAB=4√3/5、hAB'=8/5 仍可找到椭圆上 A≈(−0.206,0.995)、B≈(1.592,0.605)，其差向量范数约 1.80–1.84，不等于 8/5。",high,ai_draft,9
+3,wave1,Goedel-Pset-1012084,misaligned,false_claim,"ab=40, ac=90, bc=360 ⟹ a=√10, b=4√10, c=9√10，A+B+C = 14√10 ≈ 44.27 ≠ 45（选项 C 与题面数值不符）",high,ai_draft,4
+4,wave1,Goedel-Pset-1012193,partial,weak_claim,只给出 10-4√3 ≤ x²+4y² ≤ 10+4√3 的界，未断言端点可达（真实值域恰为该闭区间，端点由特征向量取到），缺存在性。,medium,ai_draft,10
+5,wave1,Goedel-Pset-1020418,aligned,,"导数 ≤0 on (0,1) 蕴含 a≤-4，与题目答案一致",human,human_purity,10
+6,wave1,Goedel-Pset-102049,misaligned,false_claim,"最小 k = 9，由 (a,b,c)=(2,4,1)：a²=4=bc、三者互异、k=2·4+3·1-2=9，故 k≥10 为假",high,ai_draft,4
+7,wave1,Goedel-Pset-1026346,weak,vacuous,"前提 m=120,p=120,l=60 与 m+l+p=180、m+p+l=360 矛盾，命题空转；且未建模正六边形",human,human_purity,1
+8,wave1,Goedel-Pset-1026723,aligned,,f 4 = log4/log(1/2) = -2，f(-2) = 2^(-2) = 1/4,high,ai_draft,4
+9,wave1,Goedel-Pset-1027805,aligned,,,high,ai_draft,2
+10,wave1,Goedel-Pset-1028782,aligned,,,high,ai_draft,6
+11,wave1,Goedel-Pset-1029991,aligned,,,high,ai_draft,9
+12,wave1,Goedel-Pset-1033703,misaligned,false_claim; encoding_bug,正确展开为 6w⁶-w⁵-12w⁴-11w³+25w²-7，Lean 写成 6w⁶-6w⁵+9w³+12w²-3；另 w 未绑定。,high,ai_draft,10
+13,wave1,Goedel-Pset-103535,aligned,,178/2 = 89 ✓。,high,ai_draft,7
+14,wave1,Goedel-Pset-1040297,aligned,,,medium,ai_draft,5
+15,wave1,Goedel-Pset-1040519,aligned,,7·70+9·55=490+495=985，与结论一致。,high,ai_draft,8
+16,wave1,Goedel-Pset-1043188,aligned,,f(-4) = 0，f(0) = 1，f(4) = 14，和 15,high,ai_draft,4
+17,wave1,Goedel-Pset-1043258,misaligned,false_claim,2021 的数字和是 5，不是 7；2020 之后数字和为 7 的第一年是 2023（2+0+2+3=7）。,high,ai_draft,9
+18,wave1,Goedel-Pset-104450,misaligned,false_claim;encoding_bug,把角度当弧度用（cos(90-3x) 在 Lean 中是弧度），另有 0<x<90、0<3x<90 时存在多个解；x=45 甚至使 sin5x<0，不是答案,human,human_purity,5
+19,wave1,Goedel-Pset-1044599,aligned,,20-8-3 = 9 ✓。,high,ai_draft,7
+20,wave1,Goedel-Pset-1044681,misaligned,false_claim,"前提只对单个 x 成立而非 ∀x，推不出 a=2∧b=5：取 x=0,a=4,b=10 时两边同为 -20，前提成立而结论 a=2 为假。正确解确为 a=2,b=5，但需 ∀x 量化。",high,ai_draft,10
+21,wave1,Goedel-Pset-104644,misaligned,encoding_bug;false_claim,"lcm(8,12,22,24)=264，应是 n−12 为 264 的倍数（最小 276），Lean 写成 n+12 得 252，符号反了",medium,ai_draft,1
+22,wave1,Goedel-Pset-1047126,aligned,,,high,ai_draft,9
+23,wave1,Goedel-Pset-1047347,weak,weak_claim;encoding_bug,答案是 6 但结论 36-30=6 是与变量无关的常量恒真式；且 pens/pencils 在 ℕ 下取整（30/36=0=5/6），前提 h₁ 空转,high,ai_draft,1
+24,wave1,Goedel-Pset-1048962,partial,partial_formalization,只验算前 12 项，未断言第 614 项（应为 89）,human,human_purity,8
+25,wave1,Goedel-Pset-1055401,misaligned,encoding_bug;false_claim,无类型标注时按 ℕ：1000/3600=0，左边 45*0*30=0≠375，第一个合取项为假；按 ℚ 则为 12.5 m/s，桥长 375-140=235,medium,ai_draft,1
+26,wave1,Goedel-Pset-1064985,aligned,,aₙ = 1/n，a₆ = 1/6 ✓。,high,ai_draft,7
+27,wave1,Goedel-Pset-1066531,aligned,,化简得 (x+2)/x，x=4 时 6/4=3/2，两条定理与题面一致。,high,ai_draft,8
+28,wave1,Goedel-Pset-1070011,aligned,,面积 2∫₀ᵃ x√((a-x)/(a+x))dx = (a²/2)(4-π)，计算正确,human,human_purity,2
+29,wave1,Goedel-Pset-1071004,aligned,,(100+80)/(1+1) = 90 km/h,high,ai_draft,4
+30,wave1,Goedel-Pset-1071595,misaligned,false_claim;encoding_bug,ℕ 中 3/4=0，h₁ 退化为 24-g=0 得 g=24，于是 13+24=37≠31；按 ℚ 则 g=96/7 亦非整数，正确答案 13+18=31。,high,ai_draft,8
+31,wave1,Goedel-Pset-107344,misaligned,false_claim;encoding_bug,正确解是最大整数 x=8（1/4+x/5<2）；Lean 断言的 1/4+23/5<2 为假，且 ℤ 中 1/4=0、23/5=4 更不满足,high,ai_draft,1
+32,wave1,Goedel-Pset-1074483,aligned,,v₃(15!) = 5+1 = 6，基数 81=3⁴ 的尾零数 = ⌊6/4⌋ = 1；81 | 15! 而 81² ∤ 15! 正确,high,ai_draft,4
+33,wave1,Goedel-Pset-1074772,weak,vacuous;premise_mismatch,"答案 0.3 = 0.5·(1-0.4) 正确，但 h₁ a+b=1 与 a=0.5,b=0.4 矛盾（和为 0.9），前提不可满足。",high,ai_draft,7
+34,wave1,Goedel-Pset-1076346,aligned,,x²-ln x 的最小值 = ½+½ln2>0，故无零点，答案 0 个 ✓,high,ai_draft,3
+35,wave1,Goedel-Pset-1076379,aligned,,,high,ai_draft,9
+36,wave1,Goedel-Pset-1077893,misaligned,false_claim,精确计算：55.99999999999999 · 45 - 400 = 2119.9999999999995 ≠ 2120（题面这个数是 56 的浮点残差，按 56 才得 2120）。,medium,ai_draft,6
+37,wave1,Goedel-Pset-108074,misaligned,false_claim;off_by_one,Lean 的 s n = Σ_{k<n} (-1)^{k+1}k 比题面少最后一项：s19 = -9，s37 = -18，s52 = 26，和为 -1，不是 3（题面 S19+S37+S52 = 3）,high,ai_draft,4
+38,wave1,Goedel-Pset-1081360,misaligned,false_claim;encoding_bug,"x,y 声明为 ℚ，而 ℚ 中每个元素都有 x=num/den（den≠0），故 ¬∃p q, q≠0∧x=p/q 恒假，整个 ∃ 命题为假；且完全没用到 √69、√96，应把 x,y 设为无理实数。",high,ai_draft,8
+39,wave1,Goedel-Pset-1082184,aligned,,,high,ai_draft,9
+40,wave1,Goedel-Pset-1083763,aligned,,g(-3) = -18+27 = 9，f(9) = 3-3 = 0 ✓。,high,ai_draft,7
+41,wave1,Goedel-Pset-108469,misaligned,false_claim,3200·(2/5)^n 为整数当且仅当 -7≤n≤2，共 10 个整数 n；Lean 断言 -2≤n≤6（9 个），错误。,high,ai_draft,10
+42,wave1,Goedel-Pset-108569,aligned,,"√3-√2≈0.3178，(√3-√2)^2009∈(0,1)，故 floor=0，a=16，与结论一致。",high,ai_draft,8
+43,wave1,Goedel-Pset-1086737,aligned,,"由 x-y=9 与 3^x4^y=3^9 得 y=0,x=9，答案正确",human,human_purity,8
+44,wave1,Goedel-Pset-1087104,misaligned,encoding_bug;false_claim,公式被写成 −(t^3/3+2t^2−5)，t=3 时 s 3=−22≠3；且题目要的是速度 v(3)=s'(3)=3，Lean 断言的是位置值,high,ai_draft,1
+45,wave1,Goedel-Pset-1089285,aligned,,,high,ai_draft,1
+46,wave1,Goedel-Pset-1090310,misaligned,false_claim,恰有一对重复数字的五位数共 45360 个，占 45360/90000=50.4%，非 56%；50400 未扣除首位为 0 的情形。,high,ai_draft,10
+47,wave1,Goedel-Pset-1092311,aligned,,双曲线需分母异号：m+2>0 且 m-2<0，即 -2<m<2,human,human_purity,5
+48,wave1,Goedel-Pset-1093285,aligned,,,medium,ai_draft,9
+49,wave1,Goedel-Pset-1096906,aligned,,,high,ai_draft,5
+50,wave1,Goedel-Pset-1100426,aligned,,x=5/2 满足等距条件：(-4-5/2)^2=169/4，且 (0-5/2)^2+36=169/4；x 轴上的等距点唯一，故 5/2 就是答案,medium,ai_draft,4
+51,wave1,Goedel-Pset-1100799,misaligned,false_claim,正确解 j = 181/91（= 543/273）、k = 44/91；Lean 的 j = 547/273 代入 3j-2k = 459/91 ≈ 5.04 ≠ 5。,high,ai_draft,6
+52,wave1,Goedel-Pset-1101836,aligned,,,high,ai_draft,5
+53,wave1,Goedel-Pset-1104702,aligned,,8⁵·3⁵·8³·3⁷ = 8⁸·3¹² ✓（选项 A）。,high,ai_draft,7
+54,wave1,Goedel-Pset-1105134,weak,vacuous,h₄ : a+b+c = 2*(a+b+c) 迫使 a+b+c=0，与 h₀ : 0<a∧0<b∧0<c 矛盾，前提不可满足，命题空转。,high,ai_draft,8
+55,wave1,Goedel-Pset-1110845,aligned,,∀x 不等式 <0 的充要范围为 m≤-1 或 m>5/3，与结论一致,human,human_purity,4
+56,wave1,Goedel-Pset-1111949,weak,weak_claim,"只把中点定义展开成恒等式，未涉及 (10,−3,5)、(−2,7,−4)，也未断言答案 (4,2,1/2)。",high,ai_draft,2
+57,wave1,Goedel-Pset-1117414,partial,weak_claim,只断言所有满足 n%35=n%11=1 的 n ≥ 386，未断言 386 本身满足同余条件（最小性/可达性），只是下界。,high,ai_draft,9
+58,wave1,Goedel-Pset-1121766,misaligned,encoding_bug;false_claim,"无类型标注时 Lean 默认 ℕ：1/2=0 且 1-2=0，故 (1/2)^(1-2+1)=0^1=0≠1；a=2,b=1 时正确值为 1",medium,ai_draft,1
+59,wave1,Goedel-Pset-1123012,misaligned,false_claim,n=8 满足全部前提但 8≤7 不成立；结论的上界 7 无依据,human,human_purity,7
+60,wave1,Goedel-Pset-1132365,misaligned,false_claim;encoding_bug,"f 在 [-2,1] 上递减，故 x≤1 时应 f x ≥ f 1（如 f(-2)=8 > f(1)=-1），不等式方向写反；另外 x 未绑定",high,ai_draft,4
+61,wave1,Goedel-Pset-1132866,aligned,,"p=3,5,7,11,13 均验证 Σ_{k=1}^{p-1} k^{2p-1} ≡ p(p+1)/2 (mod p²)；ℕ 除法 p(p+1)/2 对奇素数精确",medium,ai_draft,4
+62,wave1,Goedel-Pset-1135839,aligned,,,high,ai_draft,10
+63,wave1,Goedel-Pset-1136208,aligned,,,high,ai_draft,2
+64,wave1,Goedel-Pset-1145246,weak,encoding_bug;vacuous,ℕ 语义下 (3·6-2)/2⁵ = 16/32 = 0 且 1/2 = 0，命题退化成 0=0，真正的答案 1/2 没被表达。,medium,ai_draft,7
+65,wave1,Goedel-Pset-1145253,aligned,,和为 5((n+2)²+2)，模 5 迫使 (n+2)²≡3，平方剩余不可能 ✓。,high,ai_draft,7
+66,wave1,Goedel-Pset-1148360,partial,weak_claim,"两不同实根需 Δ=-3k²-16k-16>0 即 k∈(-4,-4/3)，此时 x²+y²=-k²-10k-6 单调递减，上确界 18（k→-4）不可达，故最大值不存在（选 D）；Lean 只给 x²+y²≤19，既非答案也非紧界。",medium,ai_draft,8
+67,wave1,Goedel-Pset-1152955,aligned,,"a=2t,b=3t,c=5t，lcm = 30t = 180 → t=6，和 = 10t = 60 ✓。",high,ai_draft,7
+68,wave1,Goedel-Pset-1156411,aligned,,,high,ai_draft,1
+69,wave1,Goedel-Pset-1156756,weak,circular,结论 144∣n² 由前提 12∣n 直接得到（n=12k ⇒ n²=144k²），题目要的「由 w=12 反推 n² 的除数 144」的推理被当前提，属结论在前提,medium,ai_draft,1
+70,wave1,Goedel-Pset-1157505,malformed,encoding_bug,hf 中的 x 未绑定（自由变量），定理无法按题意 elaboration；且结论断言 f 在 ℝ 上全域单调的三选一，题目问的是依赖 a 的单调区间，与题面无关。,high,ai_draft,10
+71,wave1,Goedel-Pset-1157871,aligned,,,high,ai_draft,6
+72,wave1,Goedel-Pset-1158834,misaligned,false_claim;encoding_bug,题目答案是 20! 的正因子数 19·9·5·3·2⁴ = 41040，但 Lean 把 f 定义为 ∏_{k=1}^{n} k!，f 20 远大于 41040，等式为假,high,ai_draft,4
+73,wave1,Goedel-Pset-1163339,misaligned,false_claim;encoding_bug,Lean 的级数从 n=0 开始，比题目多出首项 2/25 = 0.08（和 ≈ 0.0844）；题目级数（n ≥ 1）真值 = 111/800 - π²/128 - Catalan/16 ≈ 0.004396，两者都不等于 1/400 = 0.0025。,high,ai_draft,6
+74,wave1,Goedel-Pset-1168121,misaligned,false_claim; encoding_bug,"左侧 ∃P 恒真，命题等价于 ∀z, poly(z)=0↔∃i<n, z=a i；取 n=1,a₀=5 时 P=x+5 的根为 −5≠5，为假；且未给出“所有多项式”的答案。",high,ai_draft,5
+75,wave1,Goedel-Pset-1179666,aligned,,,high,ai_draft,9
+76,wave1,Goedel-Pset-1181241,aligned,,,high,ai_draft,1
+77,wave1,Goedel-Pset-118158,aligned,,,high,ai_draft,2
+78,wave1,Goedel-Pset-1185347,aligned,,按 ℤ/ℝ 解释表达式为 -1+16/(-8)*4=-9，正确；注意无类型标注时 Lean 默认 ℕ 会退化成 0=0,low,ai_draft,1
+79,wave1,Goedel-Pset-1185853,misaligned,false_claim,"命题对任意 d₁,d₂,s,A 全称：取 d₁=d₂=2、s=√2、A=2 满足前提但 A=2≠360；且题给 40、18 与边长 25 本身矛盾（40²+18²=1924≠2500），正确面积 360 未被推出。",high,ai_draft,8
+80,wave1,Goedel-Pset-1185934,aligned,,,high,ai_draft,5
+81,wave1,Goedel-Pset-1192466,aligned,,平均数等式解出 x=16，正确,human,human_purity,6
+82,wave1,Goedel-Pset-1196384,aligned,,10^2008−2008 为 2004 个 9 后接 7992，数位和 2004*9+27=18063 正确,high,ai_draft,1
+83,wave1,Goedel-Pset-1199223,aligned,,,high,ai_draft,5
+84,wave1,Goedel-Pset-120023,misaligned,false_claim;weak_claim,最大应为 9920（9+9+2+0=20 且 9920%4=0），它满足全部前提却 >9830，故 n≤9830 为假；且只给上界、未断言可取到。,high,ai_draft,3
+85,wave1,Goedel-Pset-1200616,misaligned,false_claim,2²(3²+6²)=180，√180≈13.42 > √52≈7.21，第一合取项为假；最长边应为 √52=2√13。,high,ai_draft,2
+86,wave1,Goedel-Pset-1201749,aligned,,加成额 = 0.35*48+18 = 16.80+18 = 34.80；若题目要求百分比则为 34.80/48=72.5%，故存歧义。,low,ai_draft,3
+87,wave1,Goedel-Pset-1211589,misaligned,false_claim,"-6√3 ≈ -10.392、12√3 ≈ 20.785，整数 -10,…,20 共 31 个，不是 32",high,ai_draft,4
+88,wave1,Goedel-Pset-1212788,partial,only_sufficient,只证 k>1 ⟹ 无实根（充分性），未证 k≤1 时必有实根（Δ=4-4k ≥ 0），只给出单方向，未给出完整范围 k>1,high,ai_draft,4
+89,wave1,Goedel-Pset-1214791,misaligned,false_claim; encoding_bug,"取 m=5,n=2：⌊7/2⌋²−⌊3/2⌋²=9−1=8≠10=mn（该式仅 m,n 同奇偶时成立）；且未形式化 f(n)。",high,ai_draft,5
+90,wave1,Goedel-Pset-1215014,weak,vacuous,只断言 1/7*(7/2)=1/2 的常数算术，未形式化混合物的比例关系,human,human_purity,8
+91,wave1,Goedel-Pset-1215528,aligned,,"异号且 |a|=4,|b|=2 ⇒ |a-b|=6 ✓",high,ai_draft,3
+92,wave1,Goedel-Pset-1217730,aligned,,,high,ai_draft,2
+93,wave1,Goedel-Pset-1218196,aligned,,,high,ai_draft,1
+94,wave1,Goedel-Pset-1218748,misaligned,false_claim;premise_mismatch,"(d₁ : ℝ := 40) 只是 optParam 默认值，d₁ 仍是任意参数，命题实为 ∀d₁d₂v₁v₂；如 d₁=d₂=v₁=v₂=1 时得 1≠44，只有固定成 40,180,20,60 才是 44。",medium,ai_draft,7
+95,wave1,Goedel-Pset-1220952,aligned,,π²-6π+9=(π-3)²，π>3 故 √=π-3，与结论一致。,high,ai_draft,8
+96,wave1,Goedel-Pset-1222362,aligned,,52..300 中 4 的倍数共 (300-52)/4+1=63 个，与结论一致。,high,ai_draft,8
+97,wave1,Goedel-Pset-1222882,aligned,,"两数 190763 与 190744，差 19；190744 mod 19 = 3，故 gcd = gcd(19,3) = 1",high,ai_draft,4
+98,wave1,Goedel-Pset-1224672,aligned,,,high,ai_draft,5
+99,wave1,Goedel-Pset-122580,misaligned,false_claim,x=1 与圆交于 y=2±√3，两点都满足前提；取 y=2+√3 时 |y-(2+√3)|=0≠2√3，故命题为假（|AB|=2√3 本身没错）。,high,ai_draft,10
+100,wave1,Goedel-Pset-1228568,weak,vacuous,"h₀ 取 n=0,a=0,b=1 得 g0+g1=0，与 h₁(g1=1)、h₂(g0=0) 矛盾，前提不可满足；另正确答案应为 208 而非 210。",high,ai_draft,3
+101,wave1,Goedel-Pset-1230906,misaligned,false_claim,3/n = n/192 ⇒ n²=576 ⇒ n=24（正数），Lean 断言 n=6 为假,high,ai_draft,1
+102,wave1,Goedel-Pset-1235357,aligned,,,high,ai_draft,1
+103,wave1,Goedel-Pset-1238180,aligned,,,high,ai_draft,9
+104,wave1,Goedel-Pset-1241157,misaligned,false_claim,最小和为 592（144·144·150·154=12!），故 p+q+r+s≥1385 为假；正确答案是 592。,high,ai_draft,10
+105,wave1,Goedel-Pset-1241682,aligned,,(1/24)T=(1/16)·64=4 ⇒ T=96 ✓,high,ai_draft,3
+106,wave1,Goedel-Pset-1245008,aligned,,,high,ai_draft,6
+107,wave1,Goedel-Pset-1246483,aligned,,√((9-2)²+(6+3)²) = √(49+81) = √130 ✓。,high,ai_draft,7
+108,wave1,Goedel-Pset-1248456,aligned,,3·11 = 33，26-11 = 15，差 33-15 = 18,high,ai_draft,4
+109,wave1,Goedel-Pset-1249447,aligned,,,high,ai_draft,10
+110,wave1,Goedel-Pset-1250698,malformed,encoding_bug,m、k 未在定理绑定中声明（自由变量，只有 autoImplicit 才能 elaboration）；数值 k = 57 本身正确。,medium,ai_draft,6
+111,wave1,Goedel-Pset-1250908,partial,incomplete_solution,"只断言 (1,1,1) 与 (-1/2,-1/2,-1/2) 是解（两者确实满足），但未断言它们是全部解，缺少解集完整性",medium,ai_draft,4
+112,wave1,Goedel-Pset-125331,aligned,,令 u=(a+c)/2、d=(a-c)/2，两条件化为 sin²d(1+sin²u)=0，结合 a≤b≤c 得 a=b=c；数值搜索也未找到反例。,medium,ai_draft,10
+113,wave1,Goedel-Pset-1253472,aligned,,,high,ai_draft,5
+114,wave1,Goedel-Pset-125741,weak,conclusion_in_premise,结论与前提 h₀ 逐字相同，命题循环，未真正做化简证明。,high,ai_draft,9
+115,wave1,Goedel-Pset-1261127,weak,no_problem_content,结论只是一串常数算术（120+130=250 … 35+30=65），没有断言任何角 ∠BAC；答案 65 恰好对，但形式化空转。,medium,ai_draft,10
+116,wave1,Goedel-Pset-1262258,aligned,,36x³(2-7x⁴) = 72x³-252x⁷ ✓。,high,ai_draft,7
+117,wave1,Goedel-Pset-1262789,misaligned,false_claim,1..5000 中偶数各位数字之和 = 37505，不是 49325（且 37505 不在给定选项中，题目数据可能有误）。,low,ai_draft,6
+118,wave1,Goedel-Pset-1264786,aligned,,,high,ai_draft,6
+119,wave1,Goedel-Pset-1265544,aligned,,,high,ai_draft,5
+120,wave1,Goedel-Pset-1266246,aligned,,,high,ai_draft,2
+121,wave1,Goedel-Pset-1266658,aligned,,,high,ai_draft,9
+122,wave1,Goedel-Pset-1267252,misaligned,false_claim,方程化为 x^2+8x-40=0，p+q=-8、pq=-40，故 (p+2)(q+2)=pq+2(p+q)+4=-52，不是 -60,high,ai_draft,1
+123,wave1,Goedel-Pset-1272867,aligned,,,high,ai_draft,5
+124,wave1,Goedel-Pset-1275322,weak,encoding_bug;vacuous,"用 Finset.range 1 的有限和（只有 x=0 一项）代替 ∫₀¹，命题退化为 ∃a∀b, |a| ≤ |b|，恒真且未断言最小值点 a = √e/2 ≈ 0.824。",medium,ai_draft,6
+125,wave1,Goedel-Pset-1275961,aligned,,10000·(1+2/100) = 10200,high,ai_draft,4
+126,wave1,Goedel-Pset-1279822,aligned,,"∃x y, x+y=4 ∧ 4x²+y²=36 ∧ 0<x ∧ 0<y 为真（x≈2.95, y≈1.05），与答案「能」一致；但该式与 3×4×6 棱柱投影的几何对应无法从题面核实。",low,ai_draft,6
+127,wave1,Goedel-Pset-1279913,misaligned,false_claim;encoding_bug,"集合 {t | ∀θ, 0≤θ∧θ≤t → ∃r, r=sinθ} 恒真（t<0 也空真），实为 ℝ，故 IsLeast ℝ π 为假；该条件完全没有表达'覆盖整个圆'。",high,ai_draft,3
+128,wave1,Goedel-Pset-1280255,partial,weak_claim,"只证表达式 ≤ 4；最大值确为 4（取值 (1,1,1,1,1,−1,−1,1,1)），但未断言可达，缺最优性/存在性。",high,ai_draft,9
+129,wave1,Goedel-Pset-128104,misaligned,false_claim,"dist((-3,2),(0,2))=3≠2；到 x 轴距离确为 2，但 Lean 算的是到点 (0,2) 的距离，结论为假。",high,ai_draft,10
+130,wave1,Goedel-Pset-1287571,misaligned,false_claim,第 300 个非质数（含 1）是 374（374−π(374)=300），不是 609；609−π(609)=609−111=498，故 300+111≠609。,high,ai_draft,9
+131,wave1,Goedel-Pset-1287691,misaligned,false_claim,"由 a(n+1)=a n+2n+1, a1=1 得 a_n=n²，故 a5+a6+a7=25+36+49=110≠33（33 才是 9+11+13）。",high,ai_draft,2
+132,wave1,Goedel-Pset-1287903,aligned,,10×6 = 60 ✓。,high,ai_draft,7
+133,wave1,Goedel-Pset-1288021,weak,vacuous;encoding_bug,基础 6 展开写成 13*6^5（十进制 13），前提 105158+216m=12710 不可满足，命题空转,human,ai_draft,8
+134,wave1,Goedel-Pset-1291402,aligned,,,high,ai_draft,2
+135,wave1,Goedel-Pset-1295037,weak,vacuous;encoding_bug,"前提 a·b·c = 1 与 a=20,b=40,c=10（abc = 8000）矛盾，命题空转；数值 a-(b-c)-((a-b)-c) = 20 本身正确。",high,ai_draft,6
+136,wave1,Goedel-Pset-1300988,aligned,,,high,ai_draft,1
+137,wave1,Goedel-Pset-1306145,aligned,,,high,ai_draft,6
+138,wave1,Goedel-Pset-1310559,misaligned,premise_mismatch;vacuous;false_claim,题干是“至少一个非空”（而 B 恒非空），Lean 却假设三者都非空；h₁ 给 a≤1/4、h₃ 给 a≥3，前提不可满足，结论 5/8≤a<3 也不是答案。,medium,ai_draft,7
+139,wave1,Goedel-Pset-1311050,misaligned,wrong_value,车速 400/30 m/s，45 s 走 600 m，站台长 600−400=200 m；199.85 是 13.33 截断后的舍入，|200−199.85|=0.15>0.01。,high,ai_draft,9
+140,wave1,Goedel-Pset-1312547,misaligned,false_claim,"四数和的虚部只给出 6+2d+f+2h=8 即 2d+f+2h=2，推不出 d+f+h=3/2（反例 d=0,f=2,h=0 满足前提而和为 2）",high,ai_draft,1
+141,wave1,Goedel-Pset-1314503,aligned,,a=b=c=1/√3 取等且 ab/c+bc/a+ca/b≥√3 成立，主定理与题面一致（辅助定理无关但为真）。,high,ai_draft,8
+142,wave1,Goedel-Pset-1314939,weak,vacuous,过 n=1..4 四点的三次多项式唯一，其在 5 处取 -95/144≠1/125，故五个条件不可同时满足，前提不可满足、命题空转。,high,ai_draft,3
+143,wave1,Goedel-Pset-1317925,misaligned,false_claim; encoding_bug,p 未限制在边长 7 的方形内（S 未使用），命题变成“8 个边长 3 的方形覆盖整个平面”，为假；正确应量化 ∀p∈S。,high,ai_draft,5
+144,wave1,Goedel-Pset-1319782,weak,weak_claim;encoding_bug,"未假设两方程有公共根，只断言存在某个以 β,γ 为根集的二次式（对任意 β,γ 恒真），从未给出所求方程的系数。",medium,ai_draft,2
+145,wave1,Goedel-Pset-1330775,misaligned,false_claim,"d=12 的素数等差数列最长 5（5,17,29,41,53），答案 n=5；Lean 断言存在素数 a、k 使 a+12k=5（不可能），命题为假且未表达最大性",high,ai_draft,1
+146,wave1,Goedel-Pset-1334247,malformed,encoding_bug,定理陈述中的 x 未绑定（自由变量），无法 elaboration；展开式 (2x+6)(x+10)=2x²+26x+60 本身正确。,medium,ai_draft,8
+147,wave1,Goedel-Pset-1334832,misaligned,false_claim;encoding_bug,"ℕ 下 n/11 是取整：n = 131 时 131/11 = 11 = 1²+3²+1²，前提成立但 131 ∉ {550, 803}（按整除的正确解恰为 550, 803）。",high,ai_draft,6
+148,wave1,Goedel-Pset-1336145,weak,weak_claim;encoding_bug,"结论用 (a,b)≠(c,d) 而非两个不同双元集，取 c=b,d=a 即平凡满足，命题恒真，未表达原题。",high,ai_draft,3
+149,wave1,Goedel-Pset-1336237,weak,vacuous,只断言 5*(10-4)+2*(10-6)=38 的常数算术,human,human_purity,6
+150,wave1,Goedel-Pset-1338103,aligned,,,high,ai_draft,2
+151,wave1,Goedel-Pset-1338345,misaligned,false_claim; encoding_bug,两前提只定出 tanP=28/8=7/2，tanQ 完全自由（取 Q=60°、P=arctan3.5 时前提可满足而 tanP·tanQ≈6.06），故结论不成立。,medium,ai_draft,10
+152,wave1,Goedel-Pset-1342121,aligned,,,high,ai_draft,6
+153,wave1,Goedel-Pset-1343417,aligned,,,high,ai_draft,1
+154,wave1,Goedel-Pset-1343903,misaligned,false_claim;encoding_bug,缺 train_length = 110、bridge_length = 140 两个前提；反例 train_length = bridge_length = 1 时左边 = 2/(50/3) = 0.12 ≠ 15（正确值 250/(50/3) = 15 秒）。,high,ai_draft,6
+155,wave1,Goedel-Pset-1348476,misaligned,false_claim;encoding_bug,ℕ 截断除法：15552/431 = 36（421–432 都得 36），故 n=432 不被推出；精确解 432 需有理除法。,medium,ai_draft,7
+156,wave1,Goedel-Pset-1349784,aligned,,,medium,ai_draft,9
+157,wave1,Goedel-Pset-1350226,aligned,,,high,ai_draft,9
+158,wave1,Goedel-Pset-1350329,aligned,,23+15 = 38 ✓。,high,ai_draft,7
+159,wave1,Goedel-Pset-1350607,aligned,,n=6: (-2)⁶+6(-2)⁵ = 64-192 = -128，且 n≤60 内唯一，双向命题成立。,high,ai_draft,7
+160,wave1,Goedel-Pset-1353351,aligned,,,high,ai_draft,9
+161,wave1,Goedel-Pset-1355207,misaligned,false_claim,枚举验证满足周长 20、三角不等式的整数边四元组共 33 个（按循环排列 75 个），124 错误；三个辅助定理与计数无关,human,human_purity,7
+162,wave1,Goedel-Pset-1357710,aligned,,,high,ai_draft,5
+163,wave1,Goedel-Pset-1358114,misaligned,false_claim;condition_loss,三角形不等式被写成 m+1+m+2>m+1（即 m+2>0），m=0.5 满足前提却违反 1<m，命题为假,human,human_purity,3
+164,wave1,Goedel-Pset-1361655,misaligned,false_claim;encoding_bug,h₀ 令 bobby_ate=26，结论又断言 bobby_ate=43，26≠43 命题为假（初值与总数混用同一变量）,high,ai_draft,1
+165,wave1,Goedel-Pset-1363326,misaligned,false_claim,5^2023 mod 17 = 5^7 mod 17（2023≡7 mod 16）=10，不是 2。,high,ai_draft,9
+166,wave1,Goedel-Pset-1366034,aligned,,"p=5 时 5⁵+4·5⁴ = 5625 = 75² ✓；p=2,3,7,11,13 均非完全平方。",medium,ai_draft,6
+167,wave1,Goedel-Pset-1367516,misaligned,false_claim;encoding_bug,"集合条件写成 c<10000 而非 n<10000；a=9993,b=9994,c=9995 给 n=299640110>8750 且 7|n，故 8750 不是最大元。",high,ai_draft,2
+168,wave1,Goedel-Pset-1372887,misaligned,false_claim,"lcm(9^9,12^12)=2^24·3^18 已含 2^24，而 18^18=2^18·3^36 的 2 指数只有 18，故任何 k 都不可能，答案应为 0 而非 25",high,ai_draft,4
+169,wave1,Goedel-Pset-1377204,misaligned,false_claim;encoding_bug,rounds_to_346 没有取整（(x*10+0.5)/10 未 floor），代入 34.56 得 34.61≠34.6，第一个合取项即为假；唯一不四舍五入到 34.6 的选项是 B) 34.65,high,ai_draft,1
+170,wave1,Goedel-Pset-1377391,misaligned,false_claim;encoding_bug,系数顺序写反：题意为 2015+2014x+…+x^2014，Lean 为 1+2x+…+2014x^2013+x^2014；且 f(−1.01)≈−5.1×10^11<1008，命题假（原题最小值 1008 在 x=−1）。,high,ai_draft,2
+171,wave1,Goedel-Pset-1381681,aligned,,16-8 = 8 副，56/8 = 7 美元,high,ai_draft,4
+172,wave1,Goedel-Pset-1382316,aligned,,,high,ai_draft,5
+173,wave1,Goedel-Pset-1385267,aligned,,"C(5,2)*3=10*3=30 ✓",high,ai_draft,3
+174,wave1,Goedel-Pset-138744,aligned,,f(3)=24，f(24)=49，f(49)=99 ✓,high,ai_draft,3
+175,wave1,Goedel-Pset-1387695,aligned,,10x = x+2.7 ⟹ x = 0.3，并附 10·0.3 = 0.3+2.7 的验算,high,ai_draft,4
+176,wave1,Goedel-Pset-1389726,aligned,,,high,ai_draft,10
+177,wave1,Goedel-Pset-1390311,malformed,encoding_bug,"结论中的 x'、y'、z' 从未绑定（自由变量），无法 elaboration；答案 (-3,-5,-2) 本身正确。",high,ai_draft,8
+178,wave1,Goedel-Pset-1393316,weak,vacuous; weak_claim,n/2 = 1+n(n−1)/8 化为 n²−5n+8=0，判别式 −7<0 无解，前提不可满足；正确 AP 条件为 n = 1+n(n−1)/8，解为 n=1 或 8。,high,ai_draft,5
+179,wave1,Goedel-Pset-1393695,aligned,,排序后第 5 个（下标 4）是 15 ✓。,high,ai_draft,7
+180,wave1,Goedel-Pset-1394874,weak,conclusion_in_hypothesis,l=34-6 与 l=28 等价，结论已在前提中；没有真正建模分糖过程。,high,ai_draft,10
+181,wave1,Goedel-Pset-1398861,misaligned,false_claim;vacuous,"正确四边为 4(2√13∓1) 与 2(8∓√13) = 24.84, 8.79, 23.21, 32.84；Lean 的 side₂ = 4(8+2√13) = 60.84 不是边，且 ∃ 形式不含任何几何内容。",medium,ai_draft,7
+182,wave1,Goedel-Pset-1400236,aligned,,"2²·3²-2+2 = 36，按定义 a⋆b = a²b²-a+2 取 a=2,b=3 正确",high,ai_draft,4
+183,wave1,Goedel-Pset-1402881,misaligned,false_claim; encoding_bug,312₇=3·49+7+2=156，156/3=52；Lean 把 312 当十进制，312/3=104≠52（缺 7 进制换算）。,high,ai_draft,10
+184,wave1,Goedel-Pset-1407247,aligned,,,high,ai_draft,10
+185,wave1,Goedel-Pset-1408165,misaligned,false_claim,"由方程只得 A=π/3；取 A=π/3,B=π/2,C=π/6 满足前提但 B≠π/12，缺少“sinB·cosC 取最小值”这一条件。",high,ai_draft,2
+186,wave1,Goedel-Pset-1411886,misaligned,false_claim;encoding_bug,无类型标注，ℕ 下 105/150 = 0，左边 = 0 ≠ 70（正确值 70 需在 ℚ/ℝ 中计算）。,medium,ai_draft,6
+187,wave1,Goedel-Pset-141233,aligned,,x·1.4 = 700 → x = 500 ✓。,high,ai_draft,7
+188,wave1,Goedel-Pset-1413189,aligned,,oregano = 2·5+2 = 12，总数 5+12 = 17,high,ai_draft,4
+189,wave1,Goedel-Pset-1414786,aligned,,,high,ai_draft,10
+190,wave1,Goedel-Pset-1415320,aligned,,252×70 = 17640 正确；注意 `choose` 不是 Mathlib 标识符（应写 Nat.choose），按题意判语义,medium,ai_draft,4
+191,wave1,Goedel-Pset-1416178,aligned,,"A={2,3}，B⊆A：m=0 给 B=∅，m=-1/2 给 B={2}，m=-1/3 给 B={3}，恰为这三个值，与结论一致。",high,ai_draft,8
+192,wave1,Goedel-Pset-1417361,aligned,,,high,ai_draft,5
+193,wave1,Goedel-Pset-1417783,misaligned,false_claim,(120000+80000)/3600×9 = 500，故 l = 500-270 = 230，而不是 229.95。,high,ai_draft,7
+194,wave1,Goedel-Pset-1418753,malformed,encoding_bug,x、y 未声明绑定（自由变量），命题无法说明是哪个点；正确点取 3x=3 即 x=1、4y=2·(-2)-6=-10 得 y=-5/2，坐标和 -3/2,low,ai_draft,4
+195,wave1,Goedel-Pset-1419024,weak,weak_claim; constant_only,结论只是常数式 20/6=10/3，p、q、r 是硬写的数而非三次方程的根，未用 Vieta 把答案与 6x³−5x²+20x−10 联系起来（10/3 本身正确）。,medium,ai_draft,5
+196,wave1,Goedel-Pset-14207,aligned,,"按 C+2H₂→CH₄，min(3,6/2)=3；若“hydrogen”指 H 原子则应 1.5，故只中等把握。",medium,ai_draft,2
+197,wave1,Goedel-Pset-1423814,aligned,,,high,ai_draft,5
+198,wave1,Goedel-Pset-1429749,aligned,,两项合并得 log₃((4x+12)/(2x-3))=2 ⇒ 4x+12=18x-27 ⇒ x=39/14 ✓（唯一解）,medium,ai_draft,3
+199,wave1,Goedel-Pset-1429751,misaligned,encoding_bug;false_claim,1101 与 111 是二进制写法却按十进制解释：1101*111=122211≠1001111；正确答案 1011011₂,human,human_purity,2
+200,wave1,Goedel-Pset-143025,misaligned,encoding_bug;false_claim,"无唯一解需 k=9、d=40；Lean 第二式写成 16x+12y=30，与 12x+16y=d 联立行列式 -112≠0，只有唯一解 (0,2.5)，不存在两个不同解",high,ai_draft,1
+201,wave1,Goedel-Pset-1437447,aligned,,,high,ai_draft,1
+202,wave1,Goedel-Pset-1439022,misaligned,false_claim;encoding_bug,前提只给上界 m<1000、n<10000，缺「三位/四位」下界（h₄/h₅ 只是 k%13≠7 的最小性）；m = n = 7 满足全部前提但 n-m = 0 ≠ 897。,high,ai_draft,6
+203,wave1,Goedel-Pset-1440521,aligned,,1335/(1-11/100)=1335/0.89=1500 ✓,high,ai_draft,3
+204,wave1,Goedel-Pset-1442005,weak,vacuous;numerical_error;encoding_bug,h₀ 迫使 b=0∈S（r=s=0），与 h₁:0∉S 矛盾，前提不可满足；且 r+s 应为 b（符号反），正确 |S|=64288 而非 72324。,high,ai_draft,2
+205,wave1,Goedel-Pset-1443121,misaligned,encoding_bug;false_claim,Lean 的 S 要求 x=a² 且 1156-x=b² 且 a+b=34，即 a²+b²=1156 与 a+b=34 同时成立 → ab=0，故 S=∅、card=0；正确计数是 16 对。,high,ai_draft,7
+206,wave1,Goedel-Pset-1444673,aligned,,a_n=2^(n-1)，log₂a_n=n-1，前 10 项和 = 0+1+…+9 = 45；注意 `log` 少了 `Nat.` 前缀，按题意读作 Nat.log 时命题为真,medium,ai_draft,4
+207,wave1,Goedel-Pset-1444717,malformed,encoding_bug,hf 中的 x 未绑定（自由变量），且把导数 f'(x)=a(x+1)(x-a) 的结构写成了二次函数 f，无法按题意 elaborate,high,ai_draft,4
+208,wave1,Goedel-Pset-1451409,aligned,,|z₁-z₂|² = 2(|z₁|²+|z₂|²) - |z₁+z₂|² = 16-4 = 12，故 2√3 ✓。,high,ai_draft,7
+209,wave1,Goedel-Pset-1453732,misaligned,false_claim;encoding_bug,结论左边 15·45·π/180 = 3.75π ≠ 7.5π；圆周角 45° 对应圆心角 90°，弧长 = 15·90·π/180 = 7.5π，公式里代入的 α 应为 90。,high,ai_draft,6
+210,wave1,Goedel-Pset-1457776,misaligned,false_claim,前提只说 S 包含全部解，允许 S 更大（如 S=ℤ 时 card≠6），故 S.card=6 不成立；解确实只有 6 对。,high,ai_draft,10
+211,wave1,Goedel-Pset-1460976,misaligned,false_claim; encoding_bug,"缺数位约束 a,b≤9：b=5,a=17 满足 80+a-(10b+2)=45 但 a+b=22≠11；正确解 a=7,b=4。",high,ai_draft,10
+212,wave1,Goedel-Pset-1465246,misaligned,false_claim,正确时间 = 250/(100000/3600) = 9 秒；Lean 前提把 t 固定成 27.78（那是速度值），结论 t = 90 也错。,high,ai_draft,7
+213,wave1,Goedel-Pset-1467351,aligned,,,high,ai_draft,5
+214,wave1,Goedel-Pset-1468955,aligned,,,high,ai_draft,5
+215,wave1,Goedel-Pset-1469107,aligned,,,high,ai_draft,5
+216,wave1,Goedel-Pset-1470222,partial,weak_claim,只证必要条件 n≥26（下界），未断言 26 本身满足数字乘积 12（可达性/答案）；最小值为 26。,high,ai_draft,5
+217,wave1,Goedel-Pset-1470941,misaligned,false_claim;encoding_bug,"前提 (m−1)(n−1)=2 与 m≤n 强制 m=2、n=3，与结论 m=1 矛盾，命题为假（正确结论是 tan 值为 1,2,3，由 m+n+k=mnk 定 k）",high,ai_draft,1
+218,wave1,Goedel-Pset-1473660,aligned,,total-jessica=40-11=29 即 Joan 的胡萝卜数，正确；建模较浅（没有单独的 Joan 变量）。,medium,ai_draft,10
+219,wave1,Goedel-Pset-1478377,partial,missing_part,"只形式化了第(Ⅱ)问；第(Ⅰ)问 a≤-2 时的极值点完全缺失。第(Ⅱ)问集合 {a | ∀x>0, f x>0} = {a | a>-1} 已数值验证正确（a<-1 时 f(-a)=-½ln(-a)<0，a=-1 时 f(1)=0）。",high,ai_draft,3
+220,wave1,Goedel-Pset-1480461,weak,vacuous; weak_claim,"h₁,h₂ 给出 m≈114.99、t≈1.739，此时 1/m+1/t≈0.584≠6，前提不可满足（正确人的速度≈5 km/h≈1.39 m/s）。",high,ai_draft,5
+221,wave1,Goedel-Pset-148151,partial,missing_answer;weak_claim,题目问常数，Lean 把常数 2 直接写进前提 h₁，只推出题面已给的 x=0.4，从未断言‘常数为 2’；属于验证而非回答。,medium,ai_draft,9
+222,wave1,Goedel-Pset-1484829,partial,weak_claim,最小值确为 9（x=1/3 取到），但 Lean 只断言 9≤1/x+4/(1-x)，未断言 9 可达。,high,ai_draft,3
+223,wave1,Goedel-Pset-148785,aligned,,剩余工作 1-10/15=1/3，(1/3)/(1/18)=6，与结论一致。,high,ai_draft,8
+224,wave1,Goedel-Pset-1488178,weak,vacuous,前提要求 (x+1)%m=y 且 (y+1)%m=x，仅 m=2 可行，与 Odd m 矛盾，前提不可满足；未编码循环序列,human,human_purity,7
+225,wave1,Goedel-Pset-1489032,misaligned,false_claim,"结论要求 m/n 等于调和数和 H_k=1+1/2+…+1/k：取 m=2,n=3 时 H₁=1、H₂=3/2、H₃=11/6，无解，故命题为假；也未表达“两两不同”。",high,ai_draft,8
+226,wave1,Goedel-Pset-1489105,misaligned,false_claim,"代入得 11399·(50/11399)+151·(−11275/151)=50−11275=−11225≠11325，且 y=−11275/151<0 与前提 0<y 矛盾；11325=11399x+151y 有正解（如 y=1, x≈0.98）。",high,ai_draft,5
+227,wave1,Goedel-Pset-148932,misaligned,false_claim,"无任何前提且 v 全称量化，命题 ∀v, v=252.144 为假；正确速度 = 500/7·3.6 − 5 = 1765/7 ≈ 252.1429 km/h，252.144 也数值不符。",high,ai_draft,2
+228,wave1,Goedel-Pset-1489387,misaligned,irrelevant,题目要求三个有理函数的 Laplace 逆变换，Lean 却断言 t²e^t 的幂级数恒等式（且 exp 未限定 Real.exp），与题面无关。,high,ai_draft,10
+229,wave1,Goedel-Pset-1491771,aligned,,,high,ai_draft,10
+230,wave1,Goedel-Pset-1502582,malformed,encoding_bug,"h₂ 与结论中的 y 是自由变量（从未绑定），无法 elaboration；且结论 ∃x,(...)∧x=x 恒真，与“交点个数”无关（正确为 4 个，选 B）。",high,ai_draft,8
+231,wave1,Goedel-Pset-1504162,aligned,,"N={0,4,6,9,14,21,49}，|N|=7，子集数 2^7=128，正确。",medium,ai_draft,2
+232,wave1,Goedel-Pset-1504280,misaligned,encoding_bug;false_claim,"题中 lg 为常用对数；由条件得 log10 a=2、log10 b=1 即 a=100,b=10、a+b=110，而 Lean 的 log 是自然对数（或未定义），此时 a+b=e²+e≠110",medium,ai_draft,1
+233,wave1,Goedel-Pset-1504503,aligned,,f(1)=2，f(a)=-2 仅在 a≤0 分支得 a=-3（a>0 时 2^a>0）✓,high,ai_draft,3
+234,wave1,Goedel-Pset-1509239,weak,vacuous;encoding_bug,h₁ 把 a_{n+m}=a_n+a_m+nm 写成 a(n+m)=a n+m+n，自相矛盾：a 2=a 1+1+1=3，而 a 3 同时为 a 1+2+1=4 与 a 2+1+2=6，前提不可满足。,high,ai_draft,8
+235,wave1,Goedel-Pset-1509472,misaligned,false_claim,1/5+1/7+1/9+1/7=188/315≈0.5968≠5/14≈0.3571；虽然原题答案正是 5/14，但该等式为假。,high,ai_draft,2
+236,wave1,Goedel-Pset-1510117,aligned,,"x=13,y=5，较小者为 5，与结论一致。",high,ai_draft,8
+237,wave1,Goedel-Pset-1512634,partial,incomplete,"x=1 代入得 p+5q=97，素数解只有 p=2,q=19，故 p²-q=-15；Lean 只断言 p=2∧q=19，未断言题目所问的 p²-q。",medium,ai_draft,8
+238,wave1,Goedel-Pset-1520136,weak,vacuous,"h₀ 已断言 ∀x, x∈S ↔ 3<x（即 S={x|3<x}），结论与前提字面相同，|x+1|-|x-4|>3 从未被编码。",high,ai_draft,7
+239,wave1,Goedel-Pset-1530439,misaligned,false_claim,"h_min 只给 ∀y, |y-4|+|E|+|y-5| ≥ 11，即 |E| ≥ 10；反例 E=100 满足前提而 |E| ≠ 10。正确做法是用 min|y-4|+|y-5| = 1，得 1+|E| = 11",high,ai_draft,4
+240,wave1,Goedel-Pset-1530602,aligned,,,high,ai_draft,10
+241,wave1,Goedel-Pset-1533682,aligned,,,high,ai_draft,2
+242,wave1,Goedel-Pset-1540129,aligned,,Q=1·3·…·99=100!/(2^50·50!)，v₅=10（5 的倍数）+2（25、75）=12，正确。,high,ai_draft,10
+243,wave1,Goedel-Pset-1542512,partial,weak_claim,"最小值确为 4（x=y=1/2,z=1 取到），但 Lean 只给下界 (x+y)/(xyz)≥4，未断言 4 可达。",high,ai_draft,3
+244,wave1,Goedel-Pset-1542644,aligned,,代入 sin(x+π/3)=1/3 得 -1/3-(-7/9)=4/9，正确,human,human_purity,3
+245,wave1,Goedel-Pset-1543389,weak,vacuous;condition_loss,等比数列条件被替换为“被 3 整除”；7n+1≡3a 与 8n+1≡3b 推出 n≡0 与 n≡2 mod 3，前提矛盾，命题空转,human,human_purity,2
+246,wave1,Goedel-Pset-1545623,aligned,,"非零实解只有 (2,2,2)（a⁴+b²c² ≥ 0 迫使 a,b,c > 0，数值搜索亦只找到该解）。",medium,ai_draft,6
+247,wave1,Goedel-Pset-1546720,aligned,,,high,ai_draft,5
+248,wave1,Goedel-Pset-1555742,aligned,,36/x=12 → x=3，正确,human,human_purity,1
+249,wave1,Goedel-Pset-1558587,aligned,,"1.15²=1.3225，增减率 15% 被写成 increase=0.15 并对任意 l,w>0 验证，正确。",high,ai_draft,10
+250,wave1,Goedel-Pset-1562808,misaligned,false_claim,每片 72/36=2 美元，5 片应为 10；Lean 算 (12*3)/72*5=0.5*5=2.5≠10，分子分母写反。,high,ai_draft,3
+251,wave1,Goedel-Pset-1563250,aligned,,,high,ai_draft,6
+252,wave1,Goedel-Pset-1563511,misaligned,false_claim,全部 2^r 个元组的分量总和为 0，被排除的全 1 元组贡献 r，故余下总和应为 -r；r = 1 时即为 -1 ≠ 0。,high,ai_draft,6
+253,wave1,Goedel-Pset-1566028,misaligned,false_claim,命题对任意 n≤40! 断言 (40!/n^5).den=1；取 n=11 时 v_11(40!)=3<5，40!/11^5 非整数，命题为假；题目问的最大 m（n=14 时 m=5）也未被断言,high,ai_draft,1
+254,wave1,Goedel-Pset-1569071,aligned,,,high,ai_draft,2
+255,wave1,Goedel-Pset-1571827,weak,vacuous; encoding_bug,前提 h₄ 要求 1..n 中所有数 <10（即 n<10），与结论 n=98 矛盾，命题空转；正确答案是 743210（0+1+2+3+4+7=17 的六位数）。,high,ai_draft,10
+256,wave1,Goedel-Pset-1580047,aligned,,,high,ai_draft,1
+257,wave1,Goedel-Pset-1586446,misaligned,false_claim; wrong_premise,703.125×0.8×0.8=450 m³，占 500 m³ 的 90%（非 89.92）；且 h₂ 的 v≤0.8·10·10·5=400 与 v=449.6 矛盾。,high,ai_draft,5
+258,wave1,Goedel-Pset-1587108,aligned,,,high,ai_draft,9
+259,wave1,Goedel-Pset-1588333,misaligned,false_claim;encoding_bug,缺 a≠b（正差）条件：a=b=0、p=0 满足三个前提（0=0、0=0），但 p=0 既非 6 也非 18。,high,ai_draft,9
+260,wave1,Goedel-Pset-1590553,weak,weak_claim;circular_premise,"答案 28 正确（4,3,2,2,3 重复两遍确满足「每个数=1+邻居 gcd」），但 h₁…h₁₀ 直接把十个数全给定，结论只是把它们相加，未由题设条件推出",medium,ai_draft,4
+261,wave1,Goedel-Pset-159057,aligned,,"min(12,16,14)=12，6*12²=864 ✓",high,ai_draft,3
+262,wave1,Goedel-Pset-1591139,weak,answer_in_premise,所求答案 t=1 被直接放进前提 ht : t=1，结论由前提循环得到，并未真正解 1200·1.2^t=1440。,high,ai_draft,3
+263,wave1,Goedel-Pset-1592285,aligned,,,high,ai_draft,10
+264,wave1,Goedel-Pset-159280,misaligned,false_claim,"h_connected/h_planar 等前提全为 True，命题退化为 ∀n m l:ℕ, n-m+l=2（取 n=m=l=1 得 1），为假。",high,ai_draft,8
+265,wave1,Goedel-Pset-1605300,misaligned,false_claim;encoding_bug,mpmath 实算 (5^1001+1)^(5/3) 的小数部分为 0.11127…，前三位是 111 而非 333；且 5/3 在 ℕ 下截断为 1，x 退化成整数 5^1001+1 使 frac=0，双重错误。,medium,ai_draft,8
+266,wave1,Goedel-Pset-1606112,misaligned,false_claim;encoding_bug,默认 ℕ 下减法截断：((1010²−990²)−1005²)=40000−1010025=0，左边=995²=990025≠20000；正确值 20000 需在 ℤ/ℝ 中计算。,high,ai_draft,9
+267,wave1,Goedel-Pset-160970,misaligned,false_claim,161.96/(1+π/2)=62.99993…，应约等于 63.00，Lean 断言 63.01 数值错误。,high,ai_draft,10
+268,wave1,Goedel-Pset-1612903,partial,weak_claim; approximation,只给容差近似 |t−7.64|<0.01；精确值 137500/18000=275/36≈7.6389，未断言精确答案。,low,ai_draft,5
+269,wave1,Goedel-Pset-1616192,aligned,,,high,ai_draft,2
+270,wave1,Goedel-Pset-1617722,weak,vacuous; weak_claim,h₀ 要求 x+y+z=150，h₁ 要求 x+y+z=120，前提矛盾；h₁ 应为 (x+y+z+280)/10=50，正确答案 220/3。,high,ai_draft,5
+271,wave1,Goedel-Pset-1621589,aligned,,,high,ai_draft,9
+272,wave1,Goedel-Pset-1622104,aligned,,n·40=360 得 n=9，(9-2)·180=1260，与结论一致。,high,ai_draft,8
+273,wave1,Goedel-Pset-1626543,aligned,,,high,ai_draft,1
+274,wave1,Goedel-Pset-1628407,misaligned,false_claim,"由中线与内切圆相割条件解出 a:b:c=5:10:13，Lean 结论给 a=10k,b=5k,c=13k（a、b 互换）；且前提可满足（如 a=1,b=c=√(11/8)）而结论不成立",medium,ai_draft,1
+275,wave1,Goedel-Pset-1630710,aligned,,,high,ai_draft,10
+276,wave1,Goedel-Pset-1633995,aligned,,(a+b)³=a³+b³+3ab(a+b) ⇒ 512=152+24ab ⇒ ab=15 ✓,high,ai_draft,3
+277,wave1,Goedel-Pset-1634567,aligned,,A=47-19=28，与结论一致。,high,ai_draft,8
+278,wave1,Goedel-Pset-1639307,misaligned,false_claim;encoding_bug,"配方得 (x+2)²/(19/2)-(y+2)²/(19/3)=1，c=√(95/6)，焦点为 (-2±√(95/6),-2)，非 √(5/6)；且把'焦点'写成对双曲线上任意点的蕴含，明显假。",high,ai_draft,3
+279,wave1,Goedel-Pset-1640540,aligned,,"x=-48/23 时两边都等于 -13/10，且 x≠4,-6 ✓。",high,ai_draft,7
+280,wave1,Goedel-Pset-1644358,misaligned,false_claim;encoding_bug,序列从 a 0 起算，∑_{k<9} a k = a0+…+a8；由条件 a0=3−5d，和 = 27−9d，d=1 时和为 18≠27（题面答案 27 对应 1-index）。,high,ai_draft,2
+281,wave1,Goedel-Pset-164520,aligned,,"取 D=(0,0),F=(1,1),E=(3/2,0)：FD·DE = (-1,-1)·(3/2,0) = -3/2 ✓。",high,ai_draft,7
+282,wave1,Goedel-Pset-1646084,aligned,,(a·b)/|b|=10/5=2 ✓,high,ai_draft,3
+283,wave1,Goedel-Pset-1646277,aligned,,M*40=20*68 ⇒ M=34 ✓,high,ai_draft,3
+284,wave1,Goedel-Pset-1647564,aligned,,π(3r)²(4h) = 36πr²h = 36V ✓（题面 V = 10 → 360 未显式代入）。,medium,ai_draft,6
+285,wave1,Goedel-Pset-1650289,weak,weak_claim,r₂=r₁、h₂=2h₁ 使 v₂=2v₁ 由定义即真，属恒真验算；题面缺圆柱图形与 (A)-(D) 选项，无法核对究竟哪个圆柱（低置信）。,low,ai_draft,8
+286,wave1,Goedel-Pset-1654867,aligned,,d(24^5)=96，除数之积 = n^(d/2) = 24^(5*48) = 24^240，且由素数指数比较知 n=24^5 是唯一解,high,ai_draft,1
+287,wave1,Goedel-Pset-1655823,misaligned,false_claim,P=A/e^(rt)=5673981/e^0.84375≈2440348.82，与断言值 2438978.57 相差约 1370，远超 0.01，命题假。,high,ai_draft,3
+288,wave1,Goedel-Pset-1656183,partial,incomplete_answer,只形式化了不等式部分，题目还问「等号何时成立」（即 a=b=c），该小问未被断言,medium,ai_draft,1
+289,wave1,Goedel-Pset-1657131,malformed,encoding_bug,"b = {x | …} 是 Set 的 set-builder，不能赋给 Finset ℤ（类型不匹配），无法 elaboration；若改用 filter，B={-2,-3}、和为 -5 才对",low,ai_draft,1
+290,wave1,Goedel-Pset-165766,misaligned,false_claim;irrelevant,a=b=c=1（合法三角形）时 3 ≥ 6 为假；且与“由边 a、高 m、中线 k 作三角形”毫无关系。,high,ai_draft,7
+291,wave1,Goedel-Pset-1658898,aligned,,f(7.5)=f(1.5)=f(-0.5)=-f(0.5)=1 ✓,high,ai_draft,3
+292,wave1,Goedel-Pset-1663391,misaligned,false_claim;encoding_bug,ℕ 语义下 2/4 = 0，故 3000*(2/4) = 0 ≠ 1500，命题为假（答案 1500 需有理数除法）。,medium,ai_draft,7
+293,wave1,Goedel-Pset-16650,aligned,,(a-b+c)-(a-b-c)=2c ✓,high,ai_draft,3
+294,wave1,Goedel-Pset-1666380,misaligned,false_claim,"左端只对交点 (-2,2) 成立，右端是整个直线 4x+3y+2=0（如 (0,-2/3) 满足右端却不满足左端），双条件为假；直线方程 4x+3y+2=0 本身正确。",high,ai_draft,8
+295,wave1,Goedel-Pset-1666540,aligned,,,high,ai_draft,6
+296,wave1,Goedel-Pset-1668917,aligned,,Lean 的乘积是 x0=x_{n+1} 下长度为 n+1 的环，与题面长度为 n 的环是同一族不等式（仅重编号），命题为真,medium,ai_draft,1
+297,wave1,Goedel-Pset-1669408,aligned,,六数之和 6x+3 = 720 ⇒ x = 119.5，最大角 x+3 = 122.5 ✓（但六个连续整数之和不可能为 720，题目本身矛盾）。,medium,ai_draft,6
+298,wave1,Goedel-Pset-166976,partial,weak_claim,只断言 4<∛150<6，未给出最近的整数 5；∛150≈5.31，正确答案 5 没有被断言。,high,ai_draft,10
+299,wave1,Goedel-Pset-1677080,partial,weak_claim,"只断言 ≤(√5+2)/4，未断言可取到（极值需最优性+存在性）；且额外加入 a,b>0",human,human_purity,4
+300,wave1,Goedel-Pset-1678018,aligned,,,high,ai_draft,10
+301,wave1,Goedel-Pset-1680662,weak,weak_claim;constant_only,答案 7 正确（正方形 9 减去角上三角形 2），但 9 和 2 是手写常数，结论 9-2=7 与已定义的区域 B 毫无联系，只是验算了常数,medium,ai_draft,4
+302,wave1,Goedel-Pset-1682197,aligned,,,high,ai_draft,9
+303,wave1,Goedel-Pset-1682321,misaligned,false_claim;semantic_drift,"“交点不超过 2”应为 {1/3,3,-6}（过交点或平行），Lean 却用“三线共点”并给出 {-3,-6}；a=1/3 时等价式两边矛盾",human,human_purity,3
+304,wave1,Goedel-Pset-1682670,misaligned,false_claim,取所有 ≡1、≡2 (mod 5) 的数外加 5，共 20+20+1=41 个即满足条件（已程序验证），故 S.card ≤ 40 为假；正确答案 41。,high,ai_draft,8
+305,wave1,Goedel-Pset-1682993,aligned,,"由三式可知 x,y,z ≥ 1；在 [1,4]³ 细网格上只有 (1,1,1) 满足，与题设答案一致",medium,ai_draft,4
+306,wave1,Goedel-Pset-1687404,misaligned,false_claim,"圆 (x+3/2)²+y²=25/4 过 (−4,0),(0,±2) 而非 (4,0)，且圆上还有其他点（如 (1,0)），↔ 断言为假；标准方程 (x+3/2)²+y²=25/4。",high,ai_draft,5
+307,wave1,Goedel-Pset-1688673,aligned,,按通常读法「2 times」= 2·5 = 10；若把 2 times more 读作 3 倍则应为 15，结论取 10,medium,ai_draft,4
+308,wave1,Goedel-Pset-1692766,misaligned,wrong_model,"题中 AX、AY 是直线、距离为点到直线距离；Lean 在 ℝ 中把直线换成点 X,Y、距离换成 |p-X|，并丢掉'在圆上构造'的几何内容，与题意无关（一维下平凡成立）。",medium,ai_draft,3
+309,wave1,Goedel-Pset-1694006,misaligned,false_claim; encoding_bug,"b/g 在 ℕ 下是整除（b<g 时 b/g=0，且 3/4=0），取 b=1,g=41 满足前提但 b≠18；正确解 b=18（占 18/42=42.86%，Lean 也未断言该百分比）。",high,ai_draft,5
+310,wave1,Goedel-Pset-1694066,aligned,,cos9x=0 ⇒ x=π/18+kπ/9，最小正值 π/18=10°，且同时断言了最小性，用弧度正确表示 10°，与题目一致。,high,ai_draft,10
+311,wave1,Goedel-Pset-1695706,misaligned,false_claim;encoding_bug,应为 ∏_{k=2}^{63} log(k+1)/log k = log₂64 = 6；Lean 取倒数且算到 64，得 ln2/ln65≈0.166≠1，答案也不是 1。,high,ai_draft,2
+312,wave1,Goedel-Pset-1696475,aligned,,,high,ai_draft,9
+313,wave1,Goedel-Pset-169659,aligned,,,high,ai_draft,8
+314,wave1,Goedel-Pset-1701104,aligned,,14! 起均被 100 整除，7!≡40 mod 100，正确,human,human_purity,1
+315,wave1,Goedel-Pset-170299,aligned,,,high,ai_draft,5
+316,wave1,Goedel-Pset-170453,malformed,encoding_bug,hf 中 x 未绑定（自由变量），前提只约束 f 在一点上，无法支撑结论；题目答案 m>0 本身正确（f(x)+f(-x)=4 且 f 递减）。,medium,ai_draft,10
+317,wave1,Goedel-Pset-1705067,aligned,,2|y-22|+|y-24|=3|y-22| 化为 |y-24|=|y-22|，唯一解 y=23，结论正确。,high,ai_draft,10
+318,wave1,Goedel-Pset-1708052,aligned,,,high,ai_draft,9
+319,wave1,Goedel-Pset-1709859,partial,weak_claim,只证 n≤62 的上界，未断言 62 本身满足 6·2=12（可达性）；最大值为 62。,high,ai_draft,5
+320,wave1,Goedel-Pset-1712988,misaligned,false_claim,令 y=√(x-5)，方程化为 29y³-105y²-701y+1785=0，非负根 y≈2.2589、5.9451，即 x≈10.103 或 40.345；x=54 使分母为 0（y=7 是极点，Lean 语义下左边≈2.47），x=846/29 代入左边≈2，两个都不是解,high,ai_draft,4
+321,wave1,Goedel-Pset-1716751,weak,vacuous,不存在四个连续偶数乘积为 6720（6·8·10·12=5760，8·10·12·14=13440），前提不可满足；且 n=8 给的是 13440。,high,ai_draft,2
+322,wave1,Goedel-Pset-1719404,aligned,,"序列 2,3,6,8,8,4,2,8,6,8,8,4,… 自 a₃ 起周期 6，a₂₀₁₀ = 4 ✓。",high,ai_draft,7
+323,wave1,Goedel-Pset-1720537,partial,weak_claim,只证必要条件 a≤10/3，未证充分性（a≤10/3 时不等式恒成立），不是完整的 a 取值范围。,medium,ai_draft,2
+324,wave1,Goedel-Pset-1728412,misaligned,false_claim;encoding_bug,实算 ∠BAC=60°（B=45°、BP:PC=1:2、∠CPA=60° 定出 s=(3+√3)t/2，余弦定理得 A=60°、C=75°），非 75；且 h₃ 把长度比 BP:PC 写成角度比 b/p=1/2、h₄ 令 p=120，前提与题面不符。,high,ai_draft,8
+325,wave1,Goedel-Pset-1729487,misaligned,false_claim;encoding_bug,由 a=b=c=d 及 h₇ 得 θ = arccos(4a²/8a²) = arccos(1/2) = π/3，tan θ = √3 ≠ √2（正确值 √2 来自 tan θ = h/(a/2)）。,high,ai_draft,6
+326,wave1,Goedel-Pset-1731896,aligned,,,high,ai_draft,5
+327,wave1,Goedel-Pset-174586,aligned,,,high,ai_draft,6
+328,wave1,Goedel-Pset-174689,misaligned,false_claim;encoding_bug,ℕ 中 2/3=0，故 LHS=2019*1009%100=71≠25；正确计数 2019*1009-2*673=2035825≡25。,high,ai_draft,3
+329,wave1,Goedel-Pset-179063,malformed,encoding_bug,hf : f x = ... 中的 x 是自由变量（f : ℝ→ℝ 但 x 从未绑定），无法 elaboration；m+b=3-10=-7 数值本身正确。,medium,ai_draft,8
+330,wave1,Goedel-Pset-182909,aligned,,"C(4,1)C(5,2)+C(4,2)C(5,1) = 40+30 = 70 ✓。",high,ai_draft,7
+331,wave1,Goedel-Pset-182980,aligned,,(15+3) × (12/60) = 3.6 km,high,ai_draft,4
+332,wave1,Goedel-Pset-183121,aligned,,,medium,ai_draft,9
+333,wave1,Goedel-Pset-183139,aligned,,等价于 (a⁵-1)/(a⁴-1) > (5/8)(a+1)，数值扫描（含 a→1 极限紧情形）全成立，形式与题面一致。,medium,ai_draft,7
+334,wave1,Goedel-Pset-183495,aligned,,,high,ai_draft,2
+335,wave1,Goedel-Pset-187952,aligned,,等比且正：a3=a4+2a5 得 2r²+r-1=0，r=1/2，a1=16，五项和 16+8+4+2+1=31，与结论一致。,high,ai_draft,8
+336,wave1,Goedel-Pset-188417,weak,weak_claim,答案 b=−33 直接作为前提 hb 给出，结论只验证 Q 4=0（循环/空转），并未断言 b 的唯一确定值。,high,ai_draft,2
+337,wave1,Goedel-Pset-190181,misaligned,false_claim; encoding_bug,由 (a+1)²+|b+1|=0 得 a=b=-1，此时 a²-ab=0、a-b=0；Lean 中除零取 0，左边=1-0·0=1≠-1（正确化简值为 -1，需 a≠b）。,high,ai_draft,10
+338,wave1,Goedel-Pset-193216,misaligned,false_claim;encoding_bug,Lean 的乘积 ∏(5k+4)/(5k-1)=(5n+4)/4（ℕ 下更是整除），n 也未约束；n=1 时为 9/4≠1009/5，命题假；原式应为 1009/5。,high,ai_draft,3
+339,wave1,Goedel-Pset-193601,misaligned,false_claim;numerical_error,"解得 x=110/7,y=170/7，|y−x|=60/7=180/21≈8.571，不是 170/21≈8.095。",high,ai_draft,2
+340,wave1,Goedel-Pset-197281,aligned,,,high,ai_draft,6
+341,wave1,Goedel-Pset-202912,aligned,,1.2×0.8 = 0.96，新面积是原面积的 96%（即减少 4%），结论正确,high,ai_draft,4
+342,wave1,Goedel-Pset-202962,aligned,,,high,ai_draft,5
+343,wave1,Goedel-Pset-203076,weak,circular_premise,"hP1、hP2 已把答案 (1,-2)、(-1,-2) 作为前提给出，结论只是重复前提（答案值本身正确）",high,ai_draft,4
+344,wave1,Goedel-Pset-204036,aligned,,,high,ai_draft,1
+345,wave1,Goedel-Pset-204620,weak,conclusion_in_premise,结论 x²=400 与前提 h: x²=400 完全相同，hx: x=20 未被使用；命题循环，未真正表达‘正方形面积=20²’。,high,ai_draft,9
+346,wave1,Goedel-Pset-205338,aligned,,,high,ai_draft,2
+347,wave1,Goedel-Pset-20917,aligned,,pq=30·4=120，q=5.5 时 p=120/5.5=240/11，与结论一致。,high,ai_draft,8
+348,wave1,Goedel-Pset-210560,misaligned,false_claim; encoding_bug,"n=1 也满足 1≤n≤99∧n%4=1∧n%17=1，故 S={1,69}、card=2 而非 1；应补 10≤n 才符合两位数。",high,ai_draft,10
+349,wave1,Goedel-Pset-213402,weak,encoding_bug,两侧都是 ℕ 除法：7/16=0，命题退化为 0=0 恒真；真正的概率 7/16（选项 D）没有被表达。,high,ai_draft,10
+350,wave1,Goedel-Pset-214020,aligned,,1234562-72=1234490，与结论一致。,high,ai_draft,8
+351,wave1,Goedel-Pset-214921,malformed,encoding_bug,结论与前提里的 S_2021 未声明绑定（自由变量），无法 elaborate；若它被隐式量化，则数学上 S_2021=2042220、S_2021/2020=1011 是对的,high,ai_draft,4
+352,wave1,Goedel-Pset-215147,aligned,,,high,ai_draft,2
+353,wave1,Goedel-Pset-215477,aligned,,单价 28.20/3=9.40，5×9.40=47.00，与结论一致。,high,ai_draft,8
+354,wave1,Goedel-Pset-216043,misaligned,false_claim;encoding_bug,"结论等式写成 a*b*c*d*e = a*b*c*d*e²，并未表达‘乘积为完全平方’；且 a=0,b=1,c=2,d=3,e=4 满足全部前提（0=0），故整个否定式为假。",high,ai_draft,9
+355,wave1,Goedel-Pset-216349,partial,incomplete,x⁸+20x⁴+100=(x⁴+10)²，故原式=x⁴+10，x=3 时应为 91；Lean 只证恒等式，未代入 x=3 给出题目所求数值。,medium,ai_draft,8
+356,wave1,Goedel-Pset-217322,aligned,,2x+5y=3 → 4^x32^y=2^(2x+5y)=8，正确,human,human_purity,4
+357,wave1,Goedel-Pset-219656,misaligned,false_claim,八边形面积 = 2√2·18² = 648√2 ≈ 916.4，Lean 断言 8a²sin22.5°cos22.5° = 324√2，小了一半。,high,ai_draft,7
+358,wave1,Goedel-Pset-219877,misaligned,false_claim,题设只要求正整数 n，Lean 用 n:ℕ 允许 n=0：此时 (√2-1)^0=1，而 ∀m>1，√m-√(m-1)≤√2-1<1，无 m，命题假。,high,ai_draft,3
+359,wave1,Goedel-Pset-220157,aligned,,,high,ai_draft,2
+360,wave1,Goedel-Pset-221430,misaligned,false_claim;encoding_bug,"最小和为 10(5+6)+(7+8)=125（选 B），但 two_digit_numbers 在非法输入时返回 0，故 ∀a b c d, ·≥125 为假（如 a=b=c=d=0），且没有可达性断言。",high,ai_draft,8
+361,wave1,Goedel-Pset-221605,aligned,,587 为素数且不整除 1729（1729=7·13·19），gcd=1 正确,high,ai_draft,1
+362,wave1,Goedel-Pset-226473,misaligned,false_claim,"n=1 时 a₁=x₁+x₂=6，而 5∤6（a_n=6,34,198,1154,… 皆不被 5 整除），结论假；且未断言 a_n 为整数这一部分。",high,ai_draft,3
+363,wave1,Goedel-Pset-227527,malformed,encoding_bug,"h₃–h₆ 里的 g,h,i,j,k,l,m,n 未声明（只绑定了 a–f，Mathlib 关闭 autoImplicit），无法 elaboration；且六边形面积应为 48。",medium,ai_draft,7
+364,wave1,Goedel-Pset-237765,weak,vacuous,h₁ 令 g=4.5，h₃ 又要求 g=4.5*37.5/6.25=27，前提自相矛盾，命题空转（结论 49.5 本身正确）。,high,ai_draft,3
+365,wave1,Goedel-Pset-243476,aligned,,"1..300 中同时被 2 和 5 整除、且不被 6/8/9 整除的数共 15 个（10,20,50,70,100,110,130,140,170,190,220,230,250,260,290）",high,ai_draft,4
+366,wave1,Goedel-Pset-243718,aligned,,,high,ai_draft,9
+367,wave1,Goedel-Pset-245184,misaligned,false_claim,由 h₀、h₁ 得 f x = x³ + (1/9)x - x = x³ - 8x/9，与结论 f x = x³ - x 矛盾；题目问的切线斜率 f′(2/3) 也未被断言。,high,ai_draft,6
+368,wave1,Goedel-Pset-245907,malformed,encoding_bug,f : ℝ→ℝ 被作用于 -3*I∈ℂ，类型错误；且 hf 中 x 未绑定，无法 elaboration。题目答案 a+b+c+d=9 本身正确。,high,ai_draft,10
+369,wave1,Goedel-Pset-247170,misaligned,wrong_answer;weak_claim,正确答案是 P(B<45 | A>B)=1687.5/1800=15/16=0.9375；Lean 只断言常量等式 1012.5/1800=0.5625（=9/16），与所求概率不符,high,ai_draft,1
+370,wave1,Goedel-Pset-247388,misaligned,false_claim;encoding_bug,"ℕ 下 5/8=0，条件只变成 b<g；取 b=1,g=2,t=3 满足前提但 g≠160；总数 260 也未编码。",high,ai_draft,2
+371,wave1,Goedel-Pset-249177,misaligned,false_claim;encoding_bug,"题中 D,d 是内点 P 到周界距离的最大/最小值，Lean 换成三边 max/min；正三角形即反例（1≥2 假）。",high,ai_draft,3
+372,wave1,Goedel-Pset-250865,aligned,,,high,ai_draft,9
+373,wave1,Goedel-Pset-251577,aligned,,,high,ai_draft,6
+374,wave1,Goedel-Pset-257363,misaligned,false_claim;encoding_bug,"m 被写成 ∑(x(k+1)−x k)=x n−x 0（望远镜和），而 x n 不受约束；n=2,x0=0,x1=1,x2=1000 时 m=1000>√2，命题假；也未给最大值与存在性。",high,ai_draft,2
+375,wave1,Goedel-Pset-25792,misaligned,false_claim;encoding_bug,"比较系数得 A=−1/5、B=19/5，A+B=18/5；且函数等式在 x=4 处左为 0、右为 −4（除零），根本不存在这样的 A,B，−5/2 为假",high,ai_draft,1
+376,wave1,Goedel-Pset-258676,aligned,,,high,ai_draft,9
+377,wave1,Goedel-Pset-262136,misaligned,false_claim;encoding_bug,级数和 = 29/630 ≈ 0.046032，不是 13/288 ≈ 0.045139；且 b 0 未受约束而求和从 n=0 起（ℕ 下各项截断为 0，命题还会退化成 0=0）。,low,ai_draft,7
+378,wave1,Goedel-Pset-264548,misaligned,false_claim;encoding_bug,"ℕ 截断除法下 book/22=569 只给出 book∈[12518,12539]（如 book=12520 满足前提），故 book=12518 不被推出。",high,ai_draft,8
+379,wave1,Goedel-Pset-26792,partial,weak_claim,"只证 K≥−3；实际 K=(x−y)²(x+y)(x²+y²)+x²+4x+7≥3，最小值 3 在 (−2,2)，未给最优性与取等点。",high,ai_draft,2
+380,wave1,Goedel-Pset-268042,aligned,,"60 与 130 之间的平方数 64,81,100,121 中只有 81 被 3 整除，∃! 断言成立，答案 81",high,ai_draft,4
+381,wave1,Goedel-Pset-268392,aligned,,91-50-24-11 = 6 ✓。,high,ai_draft,7
+382,wave1,Goedel-Pset-27168,aligned,,,high,ai_draft,1
+383,wave1,Goedel-Pset-27260,aligned,,14.01+4×1.01+126.90 = 144.95 ✓（NH₄I）；小数常量未标注类型，按 ℝ 判。,low,ai_draft,7
+384,wave1,Goedel-Pset-27293,partial,weak_claim;missing_part,只断言存在 x=y<1 且 2x > 最大边（取 x=(M+1)/2 即真），完全没有形式化“等腰三角形包含原三角形”。,medium,ai_draft,7
+385,wave1,Goedel-Pset-276819,misaligned,false_claim; encoding_bug,Σ_{n≥1}(4n+2)/3^n=4；Lean 从 n=0 起求和得 6（多出 2），且断言为 3，数值与求和下界都错。,high,ai_draft,10
+386,wave1,Goedel-Pset-27912,misaligned,false_claim;missing_premise,缺少总数约束 r+b+p+o=t=50（t 给了却没用），仅由 b=10、p=3o、o=5 推不出 r=20：r 可任取正整数，命题为假,high,ai_draft,4
+387,wave1,Goedel-Pset-28167,misaligned,false_claim;encoding_bug,前提只要求存在 x>0 使 f>0、x<0 使 f<0（只覆盖两个象限）；a = 1/2 时 f(1) = 1/6 > 0、f(-10) ≈ -100.7 < 0 满足前提，但 a = 1/2 不满足 a < -1/9 ∨ a > 3/5。,high,ai_draft,6
+388,wave1,Goedel-Pset-283595,aligned,,由 a+b+g=360-BHG、c+d+e+f=360-JHD、BHG+JHD=180 得 540；依赖未给出的图形假设，代数自洽,human,human_purity,3
+389,wave1,Goedel-Pset-284329,aligned,,"乘积=3^30·5^40 ⇒ n=3^a5^b，aτ=60,bτ=80,τ=(a+1)(b+1) 唯一解 a=3,b=4 ✓",high,ai_draft,3
+390,wave1,Goedel-Pset-284985,aligned,,,high,ai_draft,1
+391,wave1,Goedel-Pset-286886,misaligned,false_claim,"化简后 f(A)=3+cos^2 A（A=0.3 时 3.9127），而 Lean 断言等于 sinA·cosA（0.2823）；题目值域 [3,4]，命题为假",high,ai_draft,1
+392,wave1,Goedel-Pset-290553,misaligned,false_claim;encoding_bug,无类型小数字面量在 Lean 中是二进制 Float：0.17+0.17+0.08=0.42000000000000004≠0.42（可用 decide 证伪），应在 ℝ 中陈述。,high,ai_draft,3
+393,wave1,Goedel-Pset-290776,aligned,,cos(225π/180)=cos(5π/4)=-√2/2 ✓,high,ai_draft,3
+394,wave1,Goedel-Pset-297719,aligned,,,high,ai_draft,2
+395,wave1,Goedel-Pset-298562,misaligned,false_claim;encoding_bug,"ℕ 除法是地板除：(∑a i)/10=10 只保证总和∈[100,109]；取 a={1,…,9,64}（和 109）时 64>55，命题假；另外只给上界、未断言 55 可达。",high,ai_draft,2
+396,wave1,Goedel-Pset-298866,aligned,,,high,ai_draft,6
+397,wave1,Goedel-Pset-299318,misaligned,wrong_interpretation;false_claim,题问 g⁻¹(x)=2，即 x = g(2) = 1/(2c+d)；Lean 解的是 g(x)=2，给出 x = (1-2d)/(2c)（实为 g⁻¹(2)）。,medium,ai_draft,7
+398,wave1,Goedel-Pset-304832,misaligned,false_claim;encoding_bug,"结论 B−A = B₁−A₁ 并不成立：取 a=b=(1,0,0)、k=1，A=0、B=a、A₁=2a、B₁=4a，α/α₁ 恒真，则 B−A=a 而 B₁−A₁=2a；且假设令 B、A₁、B₁ 共线，未编码‘两平面分别截两平行线’的构型。",high,ai_draft,9
+399,wave1,Goedel-Pset-305077,aligned,,,high,ai_draft,5
+400,wave1,Goedel-Pset-305462,aligned,,n-3=6 得 n=9，内角和 180*(9-2)=1260 正确（按「最多 6 条」取 n=9 的常规解读）,medium,ai_draft,1
+401,wave1,Goedel-Pset-305579,aligned,,x≡14 mod 19 → 3x+15≡57≡0 mod 19，正确,human,human_purity,9
+402,wave1,Goedel-Pset-308204,aligned,,,high,ai_draft,5
+403,wave1,Goedel-Pset-308787,misaligned,false_claim;encoding_bug,"a = 1, b = c = 0 满足 0 ≤ a,b,c 且 a+b+c = 1，但 Lean 中 0/0 = 0 使 S = 0，1 ≤ S 为假（本意 a,b,c > 0 时 1 ≤ S ≤ 3/2 成立）。",medium,ai_draft,6
+404,wave1,Goedel-Pset-31187,aligned,,108..999 步长 9：（999-108)/9+1=100，与结论一致。,high,ai_draft,8
+405,wave1,Goedel-Pset-312118,misaligned,encoding_bug;condition_loss,a 0 未被约束却计入 ∑_{k=0}^n a k（应为 a1..an），取 a0=1 时 n=0 即反例；和式差一项,human,human_purity,10
+406,wave1,Goedel-Pset-312235,aligned,,2y-x=4，(2y-x)²-2x+4y-1=16-2(x-2y)-1=16+8-1=23 ✓,high,ai_draft,3
+407,wave1,Goedel-Pset-314017,misaligned,false_claim,n=1 时 √1+√2≈2.41<11，共有 29 个解（n=1..29），命题断言无解是错的,high,ai_draft,1
+408,wave1,Goedel-Pset-316341,aligned,,,high,ai_draft,10
+409,wave1,Goedel-Pset-320638,misaligned,false_claim,"前提只要求共端点的差互异，未要求 10 个两两差全不同；a=5,b=4,c=3,d=2,e=1 满足全部前提但 a-e = 4 < 11；且只给下界未给可达性。",high,ai_draft,6
+410,wave1,Goedel-Pset-321485,aligned,,,high,ai_draft,6
+411,wave1,Goedel-Pset-321976,aligned,,,high,ai_draft,6
+412,wave1,Goedel-Pset-322200,misaligned,false_claim;encoding_bug,"把'有水平渐近线'编码成 p/q 恒为常数：p=1,q=3X⁶-… 时 deg p≤deg q 但非常数，等价式假；且 hq 中 x 未绑定（autoImplicit 当成任意多项式）。",high,ai_draft,3
+413,wave1,Goedel-Pset-32473,aligned,,10+15+8 = 33 ✓。,high,ai_draft,7
+414,wave1,Goedel-Pset-326307,aligned,,"2x²-3x-2=(2x+1)(x-2)≥0 的解集正是 (-∞,-1/2]∪[2,∞)。",high,ai_draft,8
+415,wave1,Goedel-Pset-326320,aligned,,,high,ai_draft,9
+416,wave1,Goedel-Pset-327937,aligned,,显式见证正确：10430+3970=120²、+2114=112²、+386=104²、3970+2114=78²、3970+386=66²、2114+386=50²，总和 16900=130²。,medium,ai_draft,8
+417,wave1,Goedel-Pset-330383,misaligned,wrong_answer;weak_claim,"穷举 1..8 全排列，最大值为 √(3.5⁸·6/2)≈259.92（a=7,b=2,c=6,d=8,e=1），Lean 只给“≤117”与写死的 √(4⁷/(6/5))≥116，既不是最大值也不含存在性/最优性；range 9 还允许 0，与题面“1..8”不符。",medium,ai_draft,8
+418,wave1,Goedel-Pset-33351,aligned,,"中点 (4,3) 与 (5,4.5)，斜率 (1.5)/1=3/2 ✓",high,ai_draft,3
+419,wave1,Goedel-Pset-33387,weak,weak_claim;constant_only,切线方程 ρcosθ=2（即 x=2）正确，但 h_point 已给 x=2、h_polar_cart 已给 x=ρcosθ，结论直接从前提得到；未验证相切（圆心到直线距离=半径 2）,medium,ai_draft,4
+420,wave1,Goedel-Pset-336201,misaligned,false_claim; encoding_bug,漏掉共轭：题干为 z̄(1+2i)=4+3i（正确 z=2+i），Lean 写成 z(1+2i)=4+3i，其解为 z=2−i，故断言 z=2+i 为假。,high,ai_draft,5
+421,wave1,Goedel-Pset-337734,weak,circular_premise,结论枚举的 11 个数字对恰是真实解集，但关键事实 x+y=1 ∨ x+y=10 已作为 h₁ 前提直接给出（循环），结论只是枚举；另外 h₂ 把数字 7 与 y 的位置写反（因数字和不变才不影响同余）,medium,ai_draft,4
+422,wave1,Goedel-Pset-338402,aligned,,,high,ai_draft,2
+423,wave1,Goedel-Pset-338887,aligned,,,high,ai_draft,2
+424,wave1,Goedel-Pset-340172,aligned,,"2/a+1/b = (a+2b)/(ab) = (a+2b)/4 = 3/2 ⟹ a+2b = 6，且 a=4,b=1 等确实满足",high,ai_draft,4
+425,wave1,Goedel-Pset-340466,aligned,,,high,ai_draft,9
+426,wave1,Goedel-Pset-347603,aligned,,1.3×1.2-1=0.56，面积增加 56%，与结论一致。,high,ai_draft,8
+427,wave1,Goedel-Pset-348829,aligned,,"x² 系数 = C(4,2)-C(4,3) = 6-4 = 2 ✓。",medium,ai_draft,7
+428,wave1,Goedel-Pset-350739,aligned,,,high,ai_draft,9
+429,wave1,Goedel-Pset-352253,malformed,encoding_bug;free_variable,r_a、r_b、r_c 未声明也未绑定（自由变量），且 R、r 是任意实数、与三边无任何关系，等式不可能成立,medium,ai_draft,1
+430,wave1,Goedel-Pset-353120,aligned,,,high,ai_draft,9
+431,wave1,Goedel-Pset-35477,aligned,,,high,ai_draft,2
+432,wave1,Goedel-Pset-357758,aligned,,,high,ai_draft,6
+433,wave1,Goedel-Pset-360651,misaligned,false_claim,6 个不同球放入 3 个不同盒子且每盒非空 = 3^6−3·2^6+3·1^6 = 540，Lean 的 3^6−3·2^6=537 少加了 3。,high,ai_draft,5
+434,wave1,Goedel-Pset-362001,aligned,,P=2007，Q=501.75，R=1505.25 ✓（let 由 1505.25 定类型为浮点/ℝ，非 ℕ 除法）,high,ai_draft,3
+435,wave1,Goedel-Pset-362579,misaligned,false_claim;degree_radian,Lean 的 sin 取弧度：sin(-600 rad) ≈ -0.0442，而 √3/2 ≈ 0.866；应为 sin(-600·π/180) = √3/2,high,ai_draft,4
+436,wave1,Goedel-Pset-36346,aligned,,"枚举验证仅 (42,45)/(45,42) 满足，m+n=87 正确",human,human_purity,2
+437,wave1,Goedel-Pset-368952,aligned,,4·6·8+18/3² = 192+2 = 194 ✓。,high,ai_draft,7
+438,wave1,Goedel-Pset-370622,aligned,,∏(x_i²-3)=(28+3√3)(28-3√3)=757，正确；未声明六个根互异属小瑕疵。,medium,ai_draft,10
+439,wave1,Goedel-Pset-376487,aligned,,,high,ai_draft,1
+440,wave1,Goedel-Pset-378165,misaligned,false_claim,x = 1 时 (x-1)/(x-2) = 0，前提 x ≠ 2 成立而结论「≠ 0」为假；题目问的是分式有意义的条件 x ≠ 2。,high,ai_draft,6
+441,wave1,Goedel-Pset-379426,weak,weak_claim; circular,"h₀ 已断言 ∀x, f x = x²−6x+25，结论与前提逐字相同，命题恒真（答案本身正确）。",high,ai_draft,5
+442,wave1,Goedel-Pset-379464,aligned,,前提与 k=ω(n) 一致；ℕ 除法把界收紧成 a≤⌊n/k⌋（略强于 a<n/k+1），n≤10^6 穷举无反例,medium,ai_draft,1
+443,wave1,Goedel-Pset-37988,aligned,,|7-24i|=√(49+576)=25 ✓,high,ai_draft,3
+444,wave1,Goedel-Pset-381170,aligned,,d=50 ⟹ d/5 = 10 ⟹ m = c/3 = 10；ℕ 除法虽截断，但结论 m=10 仍正确,medium,ai_draft,4
+445,wave1,Goedel-Pset-384676,malformed,encoding_bug,team_total 未在定理绑定中声明（仅在 h_percentage 里出现类型标注 (team_total : ℕ)），属自由变量；且按 ℕ 除法 team_total = 71 也使 35 = 71/2 成立，断言本身亦为假。,medium,ai_draft,6
+446,wave1,Goedel-Pset-387912,aligned,,四个解 ±2√2、±2√2·i 的四次方均为 64，正确答案值齐备；未额外断言没有其他解。,medium,ai_draft,10
+447,wave1,Goedel-Pset-388174,misaligned,false_claim,Finset.range 50 求和为 0+…+49=1225，不是 1275（1275 是 1+…+50）。,high,ai_draft,2
+448,wave1,Goedel-Pset-391673,misaligned,false_claim,由比例链得 abcd/hife = 243/160000 ≈ 0.00152，不是 17.28,human,human_purity,9
+449,wave1,Goedel-Pset-393728,aligned,,,high,ai_draft,6
+450,wave1,Goedel-Pset-398866,misaligned,false_claim; encoding_bug,8/16 与 1/2 在 ℕ 下均为 0，命题化为 1=0 为假；正确概率 8/16=1/2（选项 D）。,medium,ai_draft,5
+451,wave1,Goedel-Pset-399196,aligned,,"240/4 = 60 = l+w+h，按 3:2:1 得 30,20,10 ✓。",high,ai_draft,7
+452,wave1,Goedel-Pset-402589,weak,vacuous;encoding_bug,h1 得 a=4 或 0（h3 取 4）、h2 得 a=0 或 -4（h4 取 0），前提矛盾；切点条件被写成 (a±2)²=4，未编码相切,human,human_purity,4
+453,wave1,Goedel-Pset-402871,misaligned,false_claim,"令 u=arcsin x∈[-π/2,π/2]，g=u(π/2-u)，值域为 [-π²/2, π²/16]；x=-1 时 g=-π²/2<0，故 g≥0 为假，最大值也是 π²/16 而非 π²/8。",high,ai_draft,8
+454,wave1,Goedel-Pset-412681,aligned,,g(-x)=g(x) ⟹ g(g(-x)) = g(g(x))，即 g∘g 为偶函数，与答案一致,high,ai_draft,4
+455,wave1,Goedel-Pset-4137,misaligned,false_claim,"由 x+2y = xy 得 x+2y ≥ 8（x=4,y=2 取到），正确答案是 -4 < m < 2；Lean 的 -2 < m < 4 两界都错，且 m = -3.9, x = 4, y = 2 满足前提却违反 -2 < m。",high,ai_draft,6
+456,wave1,Goedel-Pset-415374,aligned,,g(x)+g(-x)=4016 且 sin 为奇函数，故 f(x)+f(-x)=4016；对称区间上 M+N=4016 ✓（iSup/iInf 在紧区间即最大/最小）。,high,ai_draft,3
+457,wave1,Goedel-Pset-415825,aligned,,,high,ai_draft,2
+458,wave1,Goedel-Pset-417111,aligned,,,high,ai_draft,10
+459,wave1,Goedel-Pset-417407,misaligned,false_claim; encoding_bug,前提未含 Heron 关系：取 a=b=c=1 时 s=3/2、4(s-b)(s-c)/(s(s-a))=4/3、cos=3/5、f=3/5，而结论要求 4/√17≈0.970，故为假（题意需由 Δ=(a-b+c)(a+b-c) 与 Heron 推出 tan(α/2)=1/4，这一步未编码）；另有 r、s、cos_alpha_half、tan_alpha_half 未在绑定中声明。,high,ai_draft,5
+460,wave1,Goedel-Pset-421328,aligned,,,high,ai_draft,1
+461,wave1,Goedel-Pset-423606,weak,vacuous;encoding_bug,h₀(nail_cost=0.05) 与 h₂: 4(21+nail_cost)=88（即 nail_cost=1）矛盾，前提不可满足；正确答案是 20 根钉子（4(21+0.05·20)=88），而结论 4(21+0.05)=84.2≠88。,high,ai_draft,9
+462,wave1,Goedel-Pset-42714,aligned,,,high,ai_draft,2
+463,wave1,Goedel-Pset-429436,partial,weak_claim,"令 u=f(x)，u²+u=20 得 u=4 或 -5，对应 x=0 与 x=9/5，故最大值 9/5；Lean 只断言 ∀x, x≤9/5，未断言 9/5 可达（x=9/5 时确实成立），缺存在性。",high,ai_draft,8
+464,wave1,Goedel-Pset-433591,aligned,,,high,ai_draft,6
+465,wave1,Goedel-Pset-436545,aligned,,由 a²<4b、c²<4d 得 (a+c)²≤2a²+2c²<8(b+d)，即判式 ((a+c)/2)²-4((b+d)/2)<0，正是结论。,high,ai_draft,8
+466,wave1,Goedel-Pset-443096,aligned,,tan60° = √3，y-1 = √3(x-√3) 即 √3x-y-2 = 0 ✓。,high,ai_draft,7
+467,wave1,Goedel-Pset-44694,aligned,,,high,ai_draft,8
+468,wave1,Goedel-Pset-44741,aligned,,,medium,ai_draft,9
+469,wave1,Goedel-Pset-452193,misaligned,false_claim;encoding_bug,Real.tan 45 是 45 弧度≈1.6198（应传 π/4）；由此解得 b/a≈0.558、a/b≈1.793≠√2+1。,high,ai_draft,9
+470,wave1,Goedel-Pset-453531,weak,vacuous; encoding_bug,h₁ 断言 7<6 为假（与 h₀ eunjeong=6 矛盾），前提不可满足；结论只是常数算术 7+1+5=13，总数 13 虽正确但未被真正建模。,high,ai_draft,10
+471,wave1,Goedel-Pset-459457,weak,vacuous,h₃ 断言 3⁴-2·10 = -4（实为 61）、h₄ 断言 4³-2·10 = -2（实为 44），前提不可满足，命题空转；最终值 -6553/52488 恰好等于 -819.125/6561,high,ai_draft,4
+472,wave1,Goedel-Pset-460183,aligned,,,high,ai_draft,9
+473,wave1,Goedel-Pset-462363,aligned,,,medium,ai_draft,9
+474,wave1,Goedel-Pset-463462,aligned,,半径² = 9²+9² = 162，面积 162π，与结论一致。,high,ai_draft,8
+475,wave1,Goedel-Pset-463715,weak,weak_claim; circular,结论 15+7=22 与前提 h₁ 完全相同，命题恒真。,high,ai_draft,5
+476,wave1,Goedel-Pset-465515,aligned,,"幂函数要求系数为 1：h₂ 给出 m²-4m+1 = 1 ⇒ m = 0 或 4；m = 4 时 y = x⁵ 在 (0,∞) 递增 ✓（m = 0 时递减）。",medium,ai_draft,6
+477,wave1,Goedel-Pset-466486,misaligned,false_claim,完整和 =(2001*1001)²≡1 (mod 10)，故 b=1；Lean 只加 1³..9³ 与 2001³：(2025+1)≡6 (mod 10)≠1。,high,ai_draft,3
+478,wave1,Goedel-Pset-466505,misaligned,false_claim; encoding_bug,Nat.factors 是带重数的素因子表，长度为 Ω=17+5+3+1=26，不是 864；864 才是因子个数 18·6·4·2。,high,ai_draft,10
+479,wave1,Goedel-Pset-466985,aligned,,,high,ai_draft,1
+480,wave1,Goedel-Pset-471776,partial,only_necessary;weak_claim,"该区间确实是值域 [-2,9/4]，但 Lean 只断言 (a+1)(b+1)∈[-2,9/4]（包含性），未证两端可达（-2 在 b=1,a=-2，9/4 在 b=1/2,a=1/2 取到），缺最优性",medium,ai_draft,4
+481,wave1,Goedel-Pset-476091,weak,extra_assumption;weak_claim,"额外假定 g 为常函数（h1: ∀x, g x = g 5），结论 g 21=25 一步即得；题面只给 g(f(2))=g(5)=25，推不出 g(f(−2))=g(21)=25。",medium,ai_draft,9
+482,wave1,Goedel-Pset-485033,partial,missing_part,只做了 (a) 小问（且多加了单调性前提 hx），(b) 的逆命题完全未回答。,high,ai_draft,7
+483,wave1,Goedel-Pset-488516,aligned,,"N/77∈(2/7,5/11) 得 N=23..34 共 12 个，平均 (23+34)/2=57/2，Lean 的 342/12 一致。",high,ai_draft,8
+484,wave1,Goedel-Pset-494595,aligned,,,high,ai_draft,2
+485,wave1,Goedel-Pset-4970,misaligned,false_claim,"前提允许 n=5（2520%5=0 且 [5,5) 内无 m），故 n=10 不唯一；lcm(5..9)=lcm(5..10)=2520。",high,ai_draft,7
+486,wave1,Goedel-Pset-49725,aligned,,"n 偶数时 C(n,2)=n(n-1)/2=(n/2)(n-1)，正确",human,human_purity,6
+487,wave1,Goedel-Pset-497779,aligned,,,high,ai_draft,1
+488,wave1,Goedel-Pset-497798,misaligned,false_claim,前提 x*102=4590 与 x*20=900 强制 x=45，结论 x=0.1961 与前提矛盾；该题收益率应为 900/4590≈19.6%（按面值 100 则 20%）,high,ai_draft,1
+489,wave1,Goedel-Pset-498555,misaligned,false_claim;encoding_bug,a_n=2^{n-1}(n+1)，a₁+…+a₂₀₁₃=2013·2²⁰¹³，比值 2015/2013；但 Lean 的 ∑_{k<2013} a k = a₀+…+a₂₀₁₂ = 1/2+2012·2²⁰¹²（h₁ 在 n=0 给出 a₀=1/2），实际比值≈2.003≠2015/2013，Finset 范围错位一位。,high,ai_draft,8
+490,wave1,Goedel-Pset-500543,aligned,,,high,ai_draft,10
+491,wave1,Goedel-Pset-505465,misaligned,false_claim,完全没有定积分，只给了一个与题无关的恒等式，且 x²+1/x=2x-1/x² 为假（x=1 时 2≠1）。正确积分 [x²+1/x]₁³=22/3。,high,ai_draft,3
+492,wave1,Goedel-Pset-50635,misaligned,false_claim,"把平面两直线距离问题写成 ℝ 上的集合等式；取 c=2,e=1,f=3 时左边={2}、右边=[1,3]，命题假。",high,ai_draft,2
+493,wave1,Goedel-Pset-508384,aligned,,,high,ai_draft,5
+494,wave1,Goedel-Pset-508955,misaligned,false_claim,"断言 ∀x, 1/(x^2008(1−x))=0，取 x=2 得 −1/2^2008≠0，为假；原题求不定积分，未给出原函数。",high,ai_draft,5
+495,wave1,Goedel-Pset-509447,aligned,,线性方程组解 x=28，正确,human,human_purity,6
+496,wave1,Goedel-Pset-509459,aligned,,,medium,ai_draft,9
+497,wave1,Goedel-Pset-512653,aligned,,"v=(1,1)：proj(4,2)=(3,3)、proj(1,5)=(3,3)，且 v≠0 ✓。",high,ai_draft,7
+498,wave1,Goedel-Pset-513453,aligned,,,medium,ai_draft,9
+499,wave1,Goedel-Pset-520115,aligned,,,medium,ai_draft,5
+500,wave1,Goedel-Pset-520895,aligned,,,high,ai_draft,2
+501,wave1,Goedel-Pset-535547,misaligned,false_claim,"存在正整数解 (14,27)：2·196+5·729=4037=11·(378-11)，故 ¬∃x y:ℤ 为假。",high,ai_draft,8
+502,wave1,Goedel-Pset-536881,aligned,,f(x)=ax³+x 不单射 ⟺ a<0（a≥0 时严格单调），与“恰三个单调区间”等价，结论 a<0 正确。,medium,ai_draft,8
+503,wave1,Goedel-Pset-546099,aligned,,,high,ai_draft,1
+504,wave1,Goedel-Pset-547735,misaligned,encoding_bug;false_claim,1.9999999999999998 在 ℝ 中是精确有理数，解出 x/y=0.6666666666666666≠2/3，命题为假,human,human_purity,5
+505,wave1,Goedel-Pset-547756,aligned,,(A+I)(B+I)=I ⇒ B+I 可逆 ⇒ (B+I)(A+I)=I ⇒ BA+B+A=0 ⇒ AB=BA ✓。,high,ai_draft,7
+506,wave1,Goedel-Pset-548048,misaligned,false_claim;encoding_bug,"取 h₁ 的 (0,-3/4) 代入结论左边得 (1/4)² = 1/16 ≠ 1/4，命题为假；题目问的旋转后顶点 (-1/4,-3/4) 未被断言。",high,ai_draft,6
+507,wave1,Goedel-Pset-552202,misaligned,false_claim,"圆心是 (2,-3)，x+y=-1 只是圆心坐标之和；h₁ 允许圆上第一象限点如 (2,√22-3)（x+y≈3.69≠-1），故命题为假。",high,ai_draft,10
+508,wave1,Goedel-Pset-552855,aligned,,120/216=6·5·4/6³=5/9，即 P(A)=5/9，答案正确（B 为干扰项）。,low,ai_draft,2
+509,wave1,Goedel-Pset-556580,weak,vacuous;encoding_bug,x=5 时 h₂ 变成 1=(3−3)/(5−5)=0/0=0（Lean 除零为 0），前提 1=0 不可满足；答案 y=−2 只是空转。,high,ai_draft,9
+510,wave1,Goedel-Pset-559209,weak,vacuous,h₀ 令 S 为全体素数（无限集）而 h₁ 要求元素皆偶，前提矛盾空转；正确答案是 1（前 15 个和中只有 2 既偶又素）。,high,ai_draft,10
+511,wave1,Goedel-Pset-559740,weak,weak_claim,前提 h₀ 与结论完全相同（27·10+3·20=330 → 同式），命题为 P→P 恒真，属空转。,high,ai_draft,2
+512,wave1,Goedel-Pset-564442,weak,no_problem_content,只有常数算术 2·24/2=24，未建模圆排列计数；答案 24 虽对，但命题空转。,high,ai_draft,10
+513,wave1,Goedel-Pset-56693,aligned,,11 的交错和 21-(7+m) = 14-m ≡ 0 → m=3，且 0<m≤9 时唯一 ✓。,high,ai_draft,7
+514,wave1,Goedel-Pset-570048,weak,vacuous,6*30*120=21600 只是常数算术，前提也是同样的常数等式,human,human_purity,8
+515,wave1,Goedel-Pset-572548,aligned,,,high,ai_draft,5
+516,wave1,Goedel-Pset-575348,misaligned,false_claim,"新页码为 62−x，要求 x≡62−x (mod 10) 即 x≡1 或 6 (mod 10)，1..61 中为 1,6,11,...,61 共 13 页，不是 12",high,ai_draft,1
+517,wave1,Goedel-Pset-577495,misaligned,irrelevant,与“用直角作 2∠AOB 与 ½∠AOB”无关，只断言了一组互不相关的非零实数存在性。,high,ai_draft,7
+518,wave1,Goedel-Pset-577978,aligned,,"a=∫₀^π sin x dx=2，(1-2/x)^5 中 x^-3 系数=C(5,3)(-2)^3=-80，正确；let 里的 x 未绑定但不影响该常数结论。",medium,ai_draft,10
+519,wave1,Goedel-Pset-580301,aligned,,2×55.845+3×15.999 = 159.687，×10 = 1596.87 ✓（按 Fe₂O₃ 计）。,medium,ai_draft,7
+520,wave1,Goedel-Pset-580858,aligned,,,high,ai_draft,6
+521,wave1,Goedel-Pset-581534,aligned,,,high,ai_draft,9
+522,wave1,Goedel-Pset-582878,misaligned,false_claim,"由题设得 7x-22y=4，x/y 并不确定：反例 (26/7,1) 满足前提但 x/y=26/7≠22/7（任何解都不等于 22/7）。",high,ai_draft,3
+523,wave1,Goedel-Pset-58568,weak,encoding_bug;vacuous,默认 ℕ 下 (60−15)/60 = 0 而 3/4 = 0，命题退化为 0=0，未表达正确答案 3/4。,high,ai_draft,9
+524,wave1,Goedel-Pset-588168,aligned,,10+5.1 = 15.1 ✓。,high,ai_draft,7
+525,wave1,Goedel-Pset-588757,aligned,,,high,ai_draft,2
+526,wave1,Goedel-Pset-594155,aligned,,,high,ai_draft,6
+527,wave1,Goedel-Pset-595221,aligned,,,high,ai_draft,5
+528,wave1,Goedel-Pset-595523,aligned,,"不等式组唯一整数解 n=8,m=20，2n+m=36，正确",human,human_purity,4
+529,wave1,Goedel-Pset-596284,partial,weak_claim,"精确答案 85/(13/100) = 8500/13 ≈ 653.85；Lean 只给 ∃x, x·(13/100)=85 ∧ |x-654|<1（近似值、无唯一性）。",medium,ai_draft,7
+530,wave1,Goedel-Pset-597805,weak,encoding_bug;vacuous,默认 ℕ 下 18/42=0、3/8=0、3/56=0，命题退化为 0=0；正确值 3/56 未被表达。,high,ai_draft,9
+531,wave1,Goedel-Pset-599575,aligned,,,high,ai_draft,2
+532,wave1,Goedel-Pset-599640,aligned,,"左边 = cos³x/sin x + sin³x/cos x ≥ 1，在 (0,π/2) 上 tan x>0 无极点，x=π/4 取等，命题为真",high,ai_draft,4
+533,wave1,Goedel-Pset-602382,partial,weak_claim,只证了必要性（有实解 ⇒ a ≤ 4），未证 a ≤ 4 时确实有实解（x = 2 ± √(4-a)）的充分性。,high,ai_draft,6
+534,wave1,Goedel-Pset-606736,partial,encoding_bug;weak_claim,Nat.factors.length 是带重数的质因子个数 Ω，不是不同质因子个数；n..n+9 中总有 8 的倍数使 Ω≥3，故结论并不蕴含题面要的 3 个不同质因子。,medium,ai_draft,9
+535,wave1,Goedel-Pset-607040,partial,weak_claim; encoding_bug,题面未给 c 的取值，编码强行取 c:=1 并断言第二级数=1；一般 c 时和为 a/(a+c−1)，而 a 不由 a/(b−1)=5 唯一确定。,low,ai_draft,5
+536,wave1,Goedel-Pset-609273,aligned,,"值域 (0,∞)：对任意 y>0 取 x=2-1/√y 即满足，结论正确。",high,ai_draft,10
+537,wave1,Goedel-Pset-611707,aligned,,4·5⁷ = 312500 ✓（首位 4 选，其余 7 位各 5 选）；注：`.all` 返回 Bool，Finset.sum 需 ℕ，能否 elaboration 存疑。,medium,ai_draft,7
+538,wave1,Goedel-Pset-626212,misaligned,false_claim;encoding_bug,`(2/3)` 被推断成 ℕ 除法即 0（已在 Lean 4.21 实测 (8:ℝ)^(2/3)=1），故左边 = 2+1 = 3 ≠ 6；若用 rpow 指数 2/3，8^(2/3)=4 左边才为 6,high,ai_draft,4
+539,wave1,Goedel-Pset-629707,aligned,,,high,ai_draft,5
+540,wave1,Goedel-Pset-630816,aligned,,6187.5/300 = 20.625，再 /5.5 = 3.75 ✓。,high,ai_draft,7
+541,wave1,Goedel-Pset-631956,partial,weak_claim,只证 y ≤ −4；最大值确为 −4（x=1 时取到），但未断言可达/等号成立，缺最优性。,high,ai_draft,9
+542,wave1,Goedel-Pset-633858,aligned,,"交点 (-8,-8)，与 x 轴围成底 8、高 8 的三角形，(1/2)·8·8 = 32",high,ai_draft,4
+543,wave1,Goedel-Pset-635581,weak,vacuous;encoding_bug,"∀x 在 x=6、-3 处因分母为 0（Lean 中 a/0=0）迫使 b=0、a=0，进而前提不可满足；未加 x≠6,x≠-3",human,human_purity,8
+544,wave1,Goedel-Pset-640957,aligned,,,high,ai_draft,5
+545,wave1,Goedel-Pset-640995,aligned,,"C(5,3)·(-2)³ = -80 ✓（r=3 由指数方程 10-3k=1 定出，此处直接写死）。",medium,ai_draft,6
+546,wave1,Goedel-Pset-641620,aligned,,a₅² = a₄a₆ = 64 ⟹ a₅ = 8，q² = a₅/a₃ = 4 ⟹ q = 2，(a₅+a₆)/(a₁+a₂) = (8+16)/(1/2+1) = 16，即选项 C,high,ai_draft,4
+547,wave1,Goedel-Pset-647039,misaligned,false_claim;encoding_bug,"x=1∈(0,3) 时 x²-2x+1=0，Lean 中 1/0=0 使 f(1)=1-2+0=-1<1，命题为假；正确最小值为 1（x=2 处取到），但必须排除极点 x=1。",high,ai_draft,8
+548,wave1,Goedel-Pset-650265,weak,circular,答案 x=-15/2 作为前提 h₃ 给出，结论只是把它代回验证方程成立，属循环验算；也未断言解的唯一性。,medium,ai_draft,8
+549,wave1,Goedel-Pset-652495,aligned,,7^k mod 10 周期为 4，1023≡3 (mod 4)，故 7^1023≡3，正确,high,ai_draft,1
+550,wave1,Goedel-Pset-653175,misaligned,false_claim,"缺「等腰」前提（只断言 6 与 7 是某两条边）；a = 6, b = 7, c = 8 满足全部前提但周长 21 ∉ {19, 20}。",high,ai_draft,6
+551,wave1,Goedel-Pset-653299,partial,weak_claim,只证 increasing→a≥5（必要性）；未断言 a≥5→increasing，未给出充要范围（应为 a≥5，顶点 a-1≥4）。,medium,ai_draft,3
+552,wave1,Goedel-Pset-655514,misaligned,false_claim,前 150 个正整数之和 = 11325，mod 5000 = 1325（若按 range 150 即 0..149 则为 11175 mod 5000 = 1175），均 ≠ 1275。,high,ai_draft,6
+553,wave1,Goedel-Pset-658681,weak,vacuous,"答案 85 本身正确（反射焦点 (9,-20) 到 (49,55) 距离 = 85），但 h₁ 已直接假设 2a = √7225，结论只是重述前提。",high,ai_draft,7
+554,wave1,Goedel-Pset-659716,partial,only_one_case,题目问「哪些 n ≥ 2」，Lean 只断言 n=3 存在合法排列，只做了单个小问，未刻画所有可行 n,medium,ai_draft,4
+555,wave1,Goedel-Pset-662514,aligned,,,high,ai_draft,2
+556,wave1,Goedel-Pset-664550,aligned,,23*2=46 ✓,high,ai_draft,3
+557,wave1,Goedel-Pset-665690,aligned,,Σ_{k=1..10} k! = 4037913，mod 7 = 5,medium,ai_draft,4
+558,wave1,Goedel-Pset-6661,aligned,,,high,ai_draft,2
+559,wave1,Goedel-Pset-67813,aligned,,,high,ai_draft,10
+560,wave1,Goedel-Pset-682860,aligned,,,high,ai_draft,5
+561,wave1,Goedel-Pset-683980,partial,weak_claim,"只证 ∀x, 7/9 ≤ g ≤ 7/8（界正确：min=7/9 于 f=4/9，max=7/8 于 f=3/8），但未断言两端可达，缺最优性/存在性。",high,ai_draft,9
+562,wave1,Goedel-Pset-684201,misaligned,false_claim;encoding_bug,19/88 = 0.21590909…，第 25 位是 0；但 Lean 的周期 7 序列给出 seq 25 = 9，故 seq 25 = 0 为假。,high,ai_draft,7
+563,wave1,Goedel-Pset-68451,aligned,,"顶点式 a(x-2)²-1 过 (-1,8) 得 a=1，f=x²-4x+3，正确",human,human_purity,9
+564,wave1,Goedel-Pset-686329,misaligned,false_claim,前提含 A=90（且 B=C=45，和为 180），结论却断言 A=45，与前提矛盾，命题为假；题面缺图形本身也无法确定角 A。,high,ai_draft,9
+565,wave1,Goedel-Pset-687255,aligned,,target-current=1 且 target=10 得 current=9，9-4=5 ✓,high,ai_draft,3
+566,wave1,Goedel-Pset-687390,malformed,encoding_bug,h₀ 中的 x 未绑定（自由变量），无法 elaboration；次数 3*5+2*4+4*3=35 本身正确（选项 C）。,medium,ai_draft,8
+567,wave1,Goedel-Pset-689834,aligned,,,high,ai_draft,10
+568,wave1,Goedel-Pset-691752,aligned,,x/y=3/5，故 (x/5)/(y/6)=(6/5)(3/5)=18/25 ✓,high,ai_draft,3
+569,wave1,Goedel-Pset-692570,aligned,,x=9.237333333333334*0.03/69.28≈0.004，答案正确；但 Lean 十进制字面量是精确有理数，严格的等式只在近似意义下成立。,low,ai_draft,10
+570,wave1,Goedel-Pset-695707,misaligned,false_claim;encoding_bug,"R_max 未绑定，被 autoImplicit 隐式全称量化，命题成为 ∀R_max, a>0 → R_max=a/2，显然假；答案变量本身从未定义。",medium,ai_draft,3
+571,wave1,Goedel-Pset-698931,aligned,,,high,ai_draft,5
+572,wave1,Goedel-Pset-705742,aligned,,"对任意 A>0 存在 n>0,m 使 10^m·A<2^n<10^m·(A+1)，即 2^n 以 A 的十进制数字开头，命题正确。",medium,ai_draft,10
+573,wave1,Goedel-Pset-706678,weak,vacuous,"−x²+2x−7 在 [2,∞) 严格递减，故不存在使 f 单调不减（Monotone）的 a，前提矛盾；正确范围应为 [−2,0]。",high,ai_draft,2
+574,wave1,Goedel-Pset-706711,misaligned,false_claim;encoding_bug,"h₀ 用角度而 Real.tan 吃弧度：α = arctan(3/4)+58π ≈ 182.86 落在 (180,270)、tan α = 3/4 但 sin α = +3/5，命题为假（按角度读才是 -3/5）。",high,ai_draft,7
+575,wave1,Goedel-Pset-707337,aligned,,,high,ai_draft,1
+576,wave1,Goedel-Pset-707847,aligned,,4080→6120→9180→13770→20655 ✓（各步除以 2 均整除）,high,ai_draft,3
+577,wave1,Goedel-Pset-712451,weak,weak_claim,右边正是左边逐项展开（terms 1..5），命题恒真，未断言期望值等于任何具体数。,high,ai_draft,2
+578,wave1,Goedel-Pset-720350,aligned,,提取 2^1998 得 11，对应选项 C；选择题格式 A) 未被 has_options 正则识别,human,human_purity,3
+579,wave1,Goedel-Pset-722118,aligned,,"虚部为 0 得 b(3a²-b²)=107 → a=6,b=1，实部 c=a³-3ab²=198，正确",human,human_purity,5
+580,wave1,Goedel-Pset-723112,aligned,,1/4 小时 = 1/4 × 60 = 15 分钟，小时→分钟的换算已体现在结论中,medium,ai_draft,4
+581,wave1,Goedel-Pset-724839,misaligned,false_claim; irrelevant,"椭圆与 x+2y-8=0 交于 y=2±√2/2 两点，并非 x=6∧y=1（(6,1) 甚至不在椭圆上）；题目所求直线 x+2y=8 反而没有被断言。",high,ai_draft,10
+582,wave1,Goedel-Pset-725000,misaligned,false_claim,方程即 (x-2)²+(y-3)²=1，x-y=-1+cos t-sin t，最大值为 √2-1≈0.414；M=1+√2≈2.414 不可达，存在性断言为假。,high,ai_draft,8
+583,wave1,Goedel-Pset-725901,misaligned,false_claim,没有定积分；Lean 断言 101 项黎曼和 Σf(k/101)=0，但每项为正、和约 10.49，不可能为 0（积分真值约 0.1006）。,high,ai_draft,3
+584,wave1,Goedel-Pset-727431,misaligned,false_claim,x=±2 联立得 5f(4)=-3，即 f(4)=-3/5，不是 -3,human,human_purity,10
+585,wave1,Goedel-Pset-72834,aligned,,n=288/2.4=120，正确值 n/2.4=50，再除以 5 得 10 ✓,high,ai_draft,3
+586,wave1,Goedel-Pset-728820,aligned,,,high,ai_draft,9
+587,wave1,Goedel-Pset-735823,aligned,,"f(x-2)+f(x) = 2x²-2x+2 > 0 恒成立，解集为空；∀x, ≥0 正好否定 <0。",high,ai_draft,7
+588,wave1,Goedel-Pset-736707,aligned,,,high,ai_draft,5
+589,wave1,Goedel-Pset-739199,weak,conclusion_in_hypothesis,结论与前提完全相同（0.5+2.5=3），并未断言配方需要 3 杯；答案 3 正确但命题恒真空转。,high,ai_draft,10
+590,wave1,Goedel-Pset-741655,aligned,,p=7 时交叉相乘得 24=28，方程无解，正是正确选项 D 的内容。,medium,ai_draft,2
+591,wave1,Goedel-Pset-753319,misaligned,false_claim; encoding_bug,signFactor 与“每 (5k)² 换号”不符：k=1 时 LHS=Σ_{n<36} sign·n=−20 而 RHS=213·9=1917，k=2 时 7260≠3097，故为假。,high,ai_draft,5
+592,wave1,Goedel-Pset-753429,aligned,,,high,ai_draft,2
+593,wave1,Goedel-Pset-762104,misaligned,encoding_bug;false_claim,"满足 lcm(n,100)=gcd(n,100)+300 的只有 n=400（和 400）；Lean 用 gcd=50、lcm=350 定义的集合为空（lcm 必须被 4 整除），和为 0≠350",high,ai_draft,1
+594,wave1,Goedel-Pset-763410,aligned,,cos(π/3)=1/2，π/3 正是 60°，用弧度正确,high,ai_draft,4
+595,wave1,Goedel-Pset-763605,aligned,,,high,ai_draft,2
+596,wave1,Goedel-Pset-765028,partial,extra_assumption;weak_claim,额外加入题面没有的前提 0<a、a≠2，且结论 ¬Nat.Prime 允许 0/1，弱于‘存在合数’。,medium,ai_draft,9
+597,wave1,Goedel-Pset-765618,aligned,,,high,ai_draft,6
+598,wave1,Goedel-Pset-766351,weak,circular,答案 40 直接写在 markup_percent 定义里，结论只是把它代回算出 profit=12，属于验算而非求解（也未断言 40 的唯一性）；正确值确为 40。,medium,ai_draft,8
+599,wave1,Goedel-Pset-770838,aligned,,,high,ai_draft,5
+600,wave1,Goedel-Pset-772279,aligned,,"由 {a,b}={a²,b²} 且 a≠b、ab≠0 得 a,b 为三次单位根，a+b=-1，正确",human,human_purity,9
+601,wave1,Goedel-Pset-776201,aligned,,"穷举 x,y,z,t ≤ 20（含 0）没有反例，pairwise distinct 的 6 个互异条件齐全，题设与结论一致",medium,ai_draft,4
+602,wave1,Goedel-Pset-778504,misaligned,false_claim;encoding_bug,h_E_on_BC 强制 E = (3B+4C)/7 即 BE = 4（BE:EC = 4:3），此时 ∠BAE = ∠EAC（并非 3 倍）且 4AE² = 144 ≠ 135；正确的 E 满足 BE = 5.5，4AE² = 135。,high,ai_draft,6
+603,wave1,Goedel-Pset-779842,aligned,,135/180×100 = 75 ✓。,high,ai_draft,7
+604,wave1,Goedel-Pset-782333,aligned,,前提 p²=u²+2v²（v≠0）对应 p²∈A，结论 p=a²+2b²（b≠0）正确（ℕ 限制不影响只含平方的表示）；p<3000 穷举无反例,high,ai_draft,1
+605,wave1,Goedel-Pset-783171,weak,vacuous,"(¬∃x, P) ↔ (∀x, ¬P) 对任意谓词恒真（not_exists），未涉及 x²-x+3 的任何内容，属恒真式。",medium,ai_draft,6
+606,wave1,Goedel-Pset-784015,misaligned,numerical_error;vacuous,"真折扣 = √(PW·BG) = √(576·16) = 96，不是 16；且 ∃td, td=16 与 pw,bg 完全无关、恒真，未表达题目所求。",high,ai_draft,2
+607,wave1,Goedel-Pset-784633,partial,weak_claim,点用 ℝ（一维）表示，只覆盖共线退化情形，未处理平面三角形；虽一维命题为真，但不是原题的二维结论。,low,ai_draft,2
+608,wave1,Goedel-Pset-790387,aligned,,“有理点取值全为有理数” ⟺ 系数全为有理数，双向断言正确，degree≤n 只是无害的界。,high,ai_draft,8
+609,wave1,Goedel-Pset-796252,aligned,,f'(1) = 3，切线 y-2 = 3(x-1) ⟺ 3x-y-1 = 0，两式等价,high,ai_draft,4
+610,wave1,Goedel-Pset-797036,aligned,,对 e^{iγ}+e^{iδ} 取共轭即得 e^{-iγ}+e^{-iδ} = -1/2-(5/4)i,high,ai_draft,4
+611,wave1,Goedel-Pset-799321,misaligned,false_claim;encoding_bug,无类型标注，按 ℕ 解释时 1/(k+2) = 0 使连乘 = 1，而右边 1/(n+1) = 0，命题变成 1 = 0（正确值 1/2008 只在 ℝ 中成立）。,medium,ai_draft,6
+612,wave1,Goedel-Pset-8071,misaligned,wrong_answer,由正弦/余弦定理 YZ=50√2 且唯一，和为 50√2；Lean 断言 √(XY²+XZ²)=50√6（真恒等式但与 YZ 无关），答非所问,high,ai_draft,1
+613,wave1,Goedel-Pset-807505,weak,vacuous;wrong_premise,"前提 h:∀x, f x > f 1 在 x=1 处自相矛盾（不可满足），命题空转；且题目的解集是 x>1，完全未被断言",high,ai_draft,1
+614,wave1,Goedel-Pset-812136,aligned,,,high,ai_draft,9
+615,wave1,Goedel-Pset-812939,weak,weak_claim,三个前提与结论完全相同（P→P），属循环/空转；尽管 100 的算术正确。,high,ai_draft,2
+616,wave1,Goedel-Pset-822082,aligned,,,high,ai_draft,6
+617,wave1,Goedel-Pset-828148,misaligned,false_claim,"tan x∈{1,1/3} 在 [0,2π] 内共 4 个解，不是 6 个",human,human_purity,6
+618,wave1,Goedel-Pset-829295,weak,vacuous,h₁ : 0<Re z 与 h₃ : Re z=0 直接矛盾，前提不可满足；且题设下 Im z 可取 0 或 -2，并不唯一。,high,ai_draft,8
+619,wave1,Goedel-Pset-8311,aligned,,若 Σ_{n∈S}1/(n+1) 收敛，则计数函数 A(n)≤A(N)+n·ε，故 A(n)/n→0，命题真且与题一致。,medium,ai_draft,3
+620,wave1,Goedel-Pset-831982,aligned,,,high,ai_draft,5
+621,wave1,Goedel-Pset-836166,aligned,,20062006*2007+20072007*2008-2006*20072007-2007*20082008=0 ✓,high,ai_draft,3
+622,wave1,Goedel-Pset-837896,misaligned,encoding_bug,"结论中 y′ 未与 x 关联（正确反射应为 (x,y) ↦ (y-1, x+1)），且前提额外要求点同时在 l 上，只覆盖 E∩l 的两个交点，未断言整条反射曲线 5x²+4xy+2y²+6x-19 = 0。",medium,ai_draft,6
+623,wave1,Goedel-Pset-842684,aligned,,f(x)=½cos2x，确为偶函数且以 π 为周期，两个性质均正确；题面'性质'较笼统。,medium,ai_draft,3
+624,wave1,Goedel-Pset-843066,aligned,,"C(5,3)/C(7,3)=10/35=2/7，正确",human,human_purity,7
+625,wave1,Goedel-Pset-844646,aligned,,,high,ai_draft,9
+626,wave1,Goedel-Pset-845780,weak,vacuous; weak_claim,h₁ 与 h₂ 用同一个和却同时要求均值 41 与 41.5，前提矛盾不可满足；也未编码“48 被记为 23”的 +25 修正（正确 n=50）。,high,ai_draft,5
+627,wave1,Goedel-Pset-846738,weak,encoding_bug;vacuous,度制下和为 1/sin1°=57.2987（故 n=1 正确），但 Lean 用弧度且只求和 k=1..44 得 0.02938，而 |1/sin n| 或为 0 或 ≥1，等式无解 → 前提不可满足，命题空转,medium,ai_draft,1
+628,wave1,Goedel-Pset-852204,aligned,,9(j-2/3)²+23 = 9j²-12j+27，且 q/p = 23/(-2/3) = -69/2 ✓。,high,ai_draft,7
+629,wave1,Goedel-Pset-852978,misaligned,false_claim,"前提只有 0<a,b<360，取 a=b=1 时 a+b=324 为假；图中方与正五边形的角度关系完全没有编码。",low,ai_draft,10
+630,wave1,Goedel-Pset-853817,weak,vacuous,末三位 2B7 均不被 8 整除，前提不可满足，故 B=3∨B=6 空转；题目实际无可行 B,human,human_purity,1
+631,wave1,Goedel-Pset-853852,weak,vacuous;encoding_bug,f x=18 在 ℤ 上无解（(x-1)²=17），前提不可满足；结论化简为 f x=56 亦无整数解，整个表达式未被计算,human,human_purity,7
+632,wave1,Goedel-Pset-855027,aligned,,46-21=25 ✓,high,ai_draft,3
+633,wave1,Goedel-Pset-856240,aligned,,设最小为 n，则第二大为 n+4、均值 n+5/2，条件 n+4 < 3(n+5/2) ⟺ n > -7/4，最小整数 -1；Lean 同时断言 n≥-1 与 n=-1 可行,high,ai_draft,4
+634,wave1,Goedel-Pset-856258,aligned,,"与题面一致（x,y,z>0, xy+yz+zx=1），20 万组随机数值检验无反例",high,ai_draft,1
+635,wave1,Goedel-Pset-858482,aligned,,20 以下素数和 77 乘 2 得 154，正确,human,human_purity,9
+636,wave1,Goedel-Pset-859588,aligned,,LHS=(Σa⁴-Σa)/2；由 Σa=Σa² 及 a²+a+1 在 a>1 时 >3、在 0<a<1 时 <3，得 Σ_{a>1}(a⁴-a) ≥ Σ_{0<a<1}(a-a⁴)，故 ≥0。,high,ai_draft,3
+637,wave1,Goedel-Pset-859952,aligned,,"g(xy-1)=19 素数 ⇒ (g=1,xy=20) 或 (g=19,xy=2)，恰为所列 6 对 ✓",high,ai_draft,3
+638,wave1,Goedel-Pset-862318,misaligned,false_claim; wrong_value,圆为 (x−3)²+(y−8)²=22，y=7 以下面积 = 22·arccos(1/√22)−√21 ≈ 25.25，Lean 的 25π/2−6.31≈32.96 错；且 h₁ 已把“答案”写在前提（循环）。,high,ai_draft,5
+639,wave1,Goedel-Pset-862458,weak,vacuous,"答案应为 100（(1-s/2)²+(2-s/2)²=(s/2)² ⟹ s²-12s+20=0 ⟹ s=10），但 h₁:(x+1)(y+2)=1 与 0<x,0<y 矛盾（左边>2），前提不可满足；结论 (x+y)²=1 也与面积无关",high,ai_draft,4
+640,wave1,Goedel-Pset-870602,misaligned,false_claim,由 g(1)=1 与 g(x+y)=5^y g(x)+3^x g(y) 可解出 g(x)=(5^x−3^x)/2（因 5−3=2，需乘 1/2），故 g(x)=5^x−3^x 为假。,high,ai_draft,5
+641,wave1,Goedel-Pset-870726,aligned,,896=p(1+0.05*2.4)=1.12p → p=800，正确,human,human_purity,10
+642,wave1,Goedel-Pset-870802,misaligned,false_claim;circular,正确 M=2511（≤5000 且二进制 1 比 0 多），M mod 1000 = 511；Lean 直接假设 m=4733（错）并断言 733（错），且结论由前提循环得出,high,ai_draft,1
+643,wave1,Goedel-Pset-870825,aligned,,,high,ai_draft,5
+644,wave1,Goedel-Pset-877875,weak,vacuous;encoding_bug,log 解析为 Nat.log（两参 ℕ），1/2 在 ℕ 中为 0，命题即 0=0；应为 Real.logb 9 3 = 1/2,human,ai_draft,7
+645,wave1,Goedel-Pset-878936,partial,weak_claim,"只断言存在 m∈(−2,−1) 使两点异侧，并未给出/断言完整范围 −2<m<−1；按题面（求 m 的范围）只算存在性。",low,ai_draft,9
+646,wave1,Goedel-Pset-87945,misaligned,false_claim;premise_mismatch,h₀ 0<k 与 h₁ 0<-1/k 互相矛盾；正确斜率是 k = -1/2 或 -2（面积各为 1），Lean 断言的 1/2、2 面积都是 9。,medium,ai_draft,7
+647,wave1,Goedel-Pset-883953,misaligned,false_claim,x = 1 时 y = 10/6，x+2y = 13/3 ≠ 5，不是交点；A–D 均不满足，正确选项为 E) None of these（真实交点满足 x³-5x²+5x-5=0，x ≈ 4.07）。,high,ai_draft,6
+648,wave1,Goedel-Pset-884575,aligned,,5 的幂 mod 7 周期为 6，每周期和 21≡0，余下 k=0..3 为 1+5+4+6=16≡2，余数 2（选项 B）正确,high,ai_draft,1
+649,wave1,Goedel-Pset-885562,aligned,,,high,ai_draft,2
+650,wave1,Goedel-Pset-886024,aligned,,g 4 = 32-8-3 = 21，f(21) = 2√21+12/√21，结论正是这个闭式,medium,ai_draft,4
+651,wave1,Goedel-Pset-886072,aligned,,,high,ai_draft,2
+652,wave1,Goedel-Pset-889276,weak,vacuous; encoding_bug,前提 h₆ 断言 8^2*2=39（实为 128），前提不可满足故命题空转；且 a=b=c=d=10 时 a+b+c+d=40≠8。题目的答案应为 AC=5（弦长 10 的一半），形式化与几何无关。,high,ai_draft,10
+653,wave1,Goedel-Pset-889584,aligned,,"x+15≡75≡30 (mod 45) 得 x≡15，1≤x<150 内为 15,60,105 共 3 个，与结论一致。",high,ai_draft,8
+654,wave1,Goedel-Pset-892594,aligned,,,high,ai_draft,6
+655,wave1,Goedel-Pset-893942,misaligned,false_claim,a+b=15、a−b=26 解得 a=41/2、b=−11/2，不是 11/2（符号错）。,high,ai_draft,9
+656,wave1,Goedel-Pset-894165,aligned,,,high,ai_draft,5
+657,wave1,Goedel-Pset-894509,weak,vacuous,结论与前提 h2 完全相同（循环）；题目信息不足（“some fewer”无具体数），无法确定答案,human,human_purity,5
+658,wave1,Goedel-Pset-894560,misaligned,false_claim,d=1（或 -1）整除 2n+1 与 3n+1，反例立刻成立；断言会假，应加 d>1 之类的条件,high,ai_draft,4
+659,wave1,Goedel-Pset-896,partial,weak_claim,只证了必要性：由 x=1 得 6 ≤ m（h_suff ⇒ m ≥ 6），未证 m ≥ 6 时 p 确实是 q 的充分条件。,medium,ai_draft,6
+660,wave1,Goedel-Pset-897375,aligned,,"P=1/5,Q=−3,R=19/5 正确；额外假设 f1=3,f4=18,f6=38 与题无关但相容（f 在 1,4,6 处自由），不改变结论。",medium,ai_draft,2
+661,wave1,Goedel-Pset-904177,aligned,,,high,ai_draft,2
+662,wave1,Goedel-Pset-906065,misaligned,false_claim,六根均在 |z−2/3|=4/3 上：z=2 满足 (2+2)^6=64·2^6，但 |2−2/3|=4/3≠2/3，故半径 2/3 错。,high,ai_draft,5
+663,wave1,Goedel-Pset-906343,partial,weak_claim;encoding_bug,面积公式等于 area(n+1)（差一位）：area(7)=925、area(8)=1625，最小 n 应为 8；Lean 只给出单侧下界 n≥7，无最优性与存在性,high,ai_draft,1
+664,wave1,Goedel-Pset-906763,aligned,,,high,ai_draft,6
+665,wave1,Goedel-Pset-907709,weak,answer_in_premise,"结论 d<r 已作为前提 h₁ 直接给出（d=4,r=5）；'直线与圆相交'这一位置关系并未被断言。",high,ai_draft,3
+666,wave1,Goedel-Pset-909605,aligned,,"令 u=log₂x,v=log₂y 解得 u=2,v=4 即 x=4,y=16，Lean 验证该组值满足两方程；未断言唯一性。",medium,ai_draft,10
+667,wave1,Goedel-Pset-911464,misaligned,false_claim;encoding_bug,ℕ 除法下 q=1 时 1^(1)/2 = 0、n%1 = 0，0<0 为假（n=1 与 4 都失败）；且只证 1、4 满足性质，没有列出全部。,medium,ai_draft,7
+668,wave1,Goedel-Pset-91468,misaligned,false_claim,两式平方和给 cos(x-y)=-1/2，进而 sin(x+y)=28560/28561、cos x cos y=-29039/114044，tan x+tan y=-114240/29039≈-3.934（取 x≈105.2°、y≈-14.8° 满足前提），非 0。,high,ai_draft,8
+669,wave1,Goedel-Pset-917033,misaligned,false_claim,正确计数 (3^n-1)/2，Lean 右边只数了非空子集 2^n-1；n=2 时 4≠3，命题为假,human,human_purity,1
+670,wave1,Goedel-Pset-917250,aligned,,(1+2i)²=-3+4i，(1+2i)³=-11-2i，六次方=117+44i ✓,high,ai_draft,3
+671,wave1,Goedel-Pset-91941,weak,vacuous,x=5、x=9 均不满足 x²+9(3x/(x-3))²=90（分别得 531.25、263.25），hx 与 h_eq 不可同时成立，前提不可满足；另 y(9)=1188/7≠169。,high,ai_draft,8
+672,wave1,Goedel-Pset-919553,malformed,encoding_bug,"左端 (a+b, a^n+b^n) 是 ℕ×ℕ，右端 if ... then a+b else Nat.gcd 2 (a+b) 是 ℕ，类型不匹配无法 elaboration；数学内容（n 奇时 gcd=a+b，n 偶时 gcd=gcd(2,a+b)）本身正确。",high,ai_draft,8
+673,wave1,Goedel-Pset-925795,misaligned,false_claim,96 km/h = 26.667 m/s，36 s 走 960 m，车长 = 960-480 = 480 m；Lean 却断言 x-480 = 480.12,high,ai_draft,4
+674,wave1,Goedel-Pset-933988,misaligned,false_claim; encoding_bug,"hR 漏掉 e1²=e1、e2²=e2（取 e1=x,e2=1 即平凡满足），ℤ 满足 hR1 但 2²≠2，故 ∀x, x²=x 为假；且只涉及 b) 未证 a) 1 是唯一单位。",high,ai_draft,5
+675,wave1,Goedel-Pset-934467,partial,incomplete_answer,题目要求给出有序解对（两组 x=(22±√430)/3），Lean 只断言存在两个不同解，未给出解值,medium,ai_draft,1
+676,wave1,Goedel-Pset-934705,misaligned,false_claim; encoding_bug,前提过弱（C' 仅受 B'-A'=D'-C' 约束），不能推出四条棱线共点，可构造反例；且 D 的共点式误用了 t₃。,medium,ai_draft,10
+677,wave1,Goedel-Pset-937608,aligned,,,high,ai_draft,6
+678,wave1,Goedel-Pset-944243,misaligned,false_claim,n = 2 时 2·3·4·5 = 120，120 % 1000 = 120，既不等于 24 也不等于 0；题面本意是「末三位 024 或末位为 0」。,high,ai_draft,6
+679,wave1,Goedel-Pset-944640,misaligned,false_claim,"t=3 时速度向量 (8,4)，速率=√(64+16)=√80=4√5≈8.944，非 √97。",high,ai_draft,8
+680,wave1,Goedel-Pset-944870,aligned,,,medium,ai_draft,9
+681,wave1,Goedel-Pset-948406,aligned,,1/27*999=37，8/27*999=296，对应三位循环节 037、296，均正确；题面较笼统。,low,ai_draft,3
+682,wave1,Goedel-Pset-955942,misaligned,false_claim;encoding_bug,"h₂-h₄ 只要求存在 x≠y、x≠z、y≠z 的表示，同一表示 (1,2,3) 即可满足 n=14，而 14<110，命题假；完全没编码'3 种不同方式'。",high,ai_draft,3
+683,wave1,Goedel-Pset-956972,aligned,,"x+y=18, x-y=24 → x=21, y=-3 ✓。",high,ai_draft,7
+684,wave1,Goedel-Pset-957122,aligned,,,high,ai_draft,6
+685,wave1,Goedel-Pset-965949,aligned,,,medium,ai_draft,9
+686,wave1,Goedel-Pset-971429,misaligned,false_claim,"由 a²+ab+b²=0 得 (a/b)=-ω、ω³=1，ω⁶=1、(ω+1)⁶=1，故 (a⁶+b⁶)/(a+b)⁶=2（取 a=ω,b=1 复数验算得 2），非 18。",high,ai_draft,8
+687,wave1,Goedel-Pset-973098,misaligned,irrelevant,结论谈 x+y+z+w=4 与 x^2+y^2+z^2+w^2=25 等与本题无关的方程组，而本题答案是 3×4 矩形内 4 点的最小上界 C=5/2,high,ai_draft,1
+688,wave1,Goedel-Pset-976406,weak,vacuous;encoding_bug,"ℕ 除法使 h₀,h₁ 只在 w=f=0 时成立，结论退化为 0=0；正确答案 25%。",high,ai_draft,2
+689,wave1,Goedel-Pset-97685,aligned,,(2x+y)(2z+w)=N+2(xw+yz)=N+12=15 → N=3，正确,human,human_purity,2
+690,wave1,Goedel-Pset-978900,misaligned,figure_missing;irrelevant_hypotheses,题目依赖缺失图形（等边三角形网格），无法核对角是否为 90°；Lean 改用「等腰三角形+中点」的人为假设直接推出 AC⊥BC，完全没有涉及网格构型,low,ai_draft,4
+691,wave1,Goedel-Pset-982974,aligned,,,high,ai_draft,9
+692,wave1,Goedel-Pset-983377,misaligned,false_claim,"n²+10n-2010=m² 等价于 (n+5)²-m²=2035=5·11·37，正整数解为 41,93,201,1013，T=1348，T mod 1000=348；90 不是解（90²+900-2010=6990 非平方数）",high,ai_draft,4
+693,wave1,Goedel-Pset-984282,aligned,,,high,ai_draft,5
+694,wave1,Goedel-Pset-986571,misaligned,false_claim,"四式相加得 w+x+y+z=7+8+4+3=22（解为 w=8,x=4,y=3,z=7），不是 11。",high,ai_draft,10
+695,wave1,Goedel-Pset-987343,aligned,,(3x+4)(2x-12)=0，根为 6 与 -4/3，和 14/3 ✓（Lean 给出两个不同根并断言其和）,medium,ai_draft,3
+696,wave1,Goedel-Pset-987778,aligned,,,high,ai_draft,9
+697,wave1,Goedel-Pset-989922,aligned,,,high,ai_draft,10
+698,wave1,Goedel-Pset-993770,misaligned,false_claim,非零数字且数字和为 20 的三位数共有 36 个（171−3·45=36），不是 4。,high,ai_draft,9
+699,wave1,Goedel-Pset-997106,aligned,,设 x 为初始水量：4x = x+60 ⇔ 2x/(x+60) = 1/2，初始体积 3x = 60 ✓。,medium,ai_draft,6
+700,wave1,Goedel-Pset-997761,aligned,,,medium,ai_draft,5
+701,wave2,Goedel-Pset-1001342,partial,weak_claim;missing_existence,只断言满足条件的素数 p 必为 29 或 31（且把“恰好 3 个两位数倍数”直接写进前提），既未断言 29、31 确实满足条件，也未断言个数为 2，缺存在性/计数（题目问的是有几个这样的素数，答 2）。,medium,ai_draft,6
+702,wave2,Goedel-Pset-1002521,misaligned,false_claim;wrong_value,27^27 = 443426488243037769948249630619149892803（=3^81），Lean 断言 27^27 = 7625597484987 = 3^27，数值错误，且未给出题面选项对应的值。,high,ai_draft,5
+703,wave2,Goedel-Pset-1003805,misaligned,unrelated;vacuous,与“直角三角形是否只有一条高”这一判断题无关，且前提 x=3 与 x=2 同时成立不可满足，命题只是空话；该命题目应为假（三角形有三条高）。,high,ai_draft,6
+704,wave2,Goedel-Pset-1006311,aligned,,,high,ai_draft,9
+705,wave2,Goedel-Pset-1008515,misaligned,encoding_bug; false_claim,无 ℝ 标注时按 ℕ 语义（已在 Lean 中确认）：1/3=0，左式=792000^0=1，右式=20·99^0=20，命题为假；正确值为 20∛99。,high,ai_draft,2
+706,wave2,Goedel-Pset-1009545,aligned,,(a+b+c)²=48+2·26=100，非负 ⇒ a+b+c=10,high,ai_draft,3
+707,wave2,Goedel-Pset-1011818,aligned,,10(6x-8π)=4·5(3x-4π)=4Q ✓（选项 B）,high,ai_draft,10
+708,wave2,Goedel-Pset-1012152,misaligned,false_claim;wrong_value,"32400 = 2⁴·3⁴·5² has (2+1)(2+1)(1+1) = 18 perfect-square divisors, not 12.",high,ai_draft,8
+709,wave2,Goedel-Pset-1012840,misaligned,unrelated;encoding_bug,几何命题『DM∥BC』被换成 1 维实数代数式 b*m=d*c（另有 a*m=b*d、b*d=c*a 等自造前提），全无向量/平行概念，无法视为同一命题。,low,ai_draft,7
+710,wave2,Goedel-Pset-1020933,aligned,,,high,ai_draft,5
+711,wave2,Goedel-Pset-1022517,aligned,,,high,ai_draft,8
+712,wave2,Goedel-Pset-1022610,aligned,,"根为 1,3±2√2，最大 3+√8、最小 3−√8，ab=1 故 a/b+b/a=a²+b²=36−2=34",high,ai_draft,4
+713,wave2,Goedel-Pset-1024897,aligned,,配方得 (x+4)²+(y+2)²=k+20，半径 7 ⇒ k+20=49 ⇒ k=29 ✓,high,ai_draft,10
+714,wave2,Goedel-Pset-1026376,aligned,,"唯一（不计次序）解 (4,5,7)，和为 16 ✓（枚举确认）",high,ai_draft,10
+715,wave2,Goedel-Pset-1027775,misaligned,false_claim;encoding_bug,"`(given : ℕ := 18)` 只是 optParam 默认值,定理类型是 ∀ given left, given+left=34(已用 Lean 验证),given=left=0 即假。",high,ai_draft,1
+716,wave2,Goedel-Pset-1032290,aligned,,,high,ai_draft,7
+717,wave2,Goedel-Pset-1034003,aligned,,"前提可满足（x+y=3, xy=1），配方得 (xy-1)²+(x+y-3)²=0 ⇒ x²+y²=7，与选项 (A) 一致。",high,ai_draft,5
+718,wave2,Goedel-Pset-1038443,aligned,,,medium,ai_draft,2
+719,wave2,Goedel-Pset-104222,aligned,,,high,ai_draft,6
+720,wave2,Goedel-Pset-1046804,weak,tautology; missing_answer,"结论只是算术恒等式 C(6,2)=15，与 (x+1/√x)^6 的常数项无关（常数项来自 k=4，系数为 C(6,4)=15），未断言常数项是 15。",low,ai_draft,2
+721,wave2,Goedel-Pset-105007,aligned,,,high,ai_draft,8
+722,wave2,Goedel-Pset-1052413,weak,vacuous;trivial_conclusion,"题解 20 已写在 h5 里，结论 ∃x:ℝ, x=20 与全部前提无关、恒真（x:=20 即可），并未断言初始 overs = 20。",high,ai_draft,5
+723,wave2,Goedel-Pset-1054659,weak,trivial; encoding_bug,"isHyperbola 定义为 ∃x y, (x-h)^2/a^2-(y-k)^2/b^2=d，对任何 d>0 都可满足（如 x=1+√6,y=1），证明的是恒真命题；且 b=2 与配方结果 (x-1)^2-4(y-1)^2=5 不符。",medium,ai_draft,2
+724,wave2,Goedel-Pset-1056181,aligned,,,high,ai_draft,5
+725,wave2,Goedel-Pset-1059130,aligned,,2.3M 组随机正数中满足 abc≤a+b+c 的点无一违反（a=b=c=√3 取等），前提与结论与题面一致。,medium,ai_draft,9
+726,wave2,Goedel-Pset-1059551,misaligned,false_claim;conclusion_mismatch,"末段断言不存在三项素数等差数列(公差6),但 (5,11,17) 三项都是素数且公差 6,该合取项为假;且完全没有断言长度 5 是极大(不存在更长的 AP)。",high,ai_draft,1
+727,wave2,Goedel-Pset-1061664,misaligned,false_claim;wrong_value,x=15 时 Lean 的式子 15+5+5+5 = 30 ≠ 22；实际最多 15+5+1+1 = 22（包装纸逐轮兑换）。,high,ai_draft,5
+728,wave2,Goedel-Pset-1061982,weak,vacuous;wrong_value,锐角时 sin(θ/2) < 1/√2，而 √((x+1)/(2x)) > 1/√2（x>0），前提不可满足故空转；且正确结论是 cot θ = −1/√(x²−1)（x=2 时为 −1/√3），Lean 的 (x−1)/√(2x−1) 符号与数值都不对。,high,ai_draft,6
+729,wave2,Goedel-Pset-1063662,aligned,,,high,ai_draft,7
+730,wave2,Goedel-Pset-1065293,misaligned,false_claim; wrong_value,"最大值为 √17≈4.123：表达式 = y(4√2x+6z) ≤ √68·y√(1-y²) ≤ √68/2。取 x=y=1/√2, z=0 得 2√2≈2.828 > √2，故 “≤√2” 为假。",high,ai_draft,9
+731,wave2,Goedel-Pset-1070029,misaligned,wrong_answer,垂切交点轨迹应为 x^2+y^2=a^2-b^2（准圆），Lean 写成 a^2+b^2，且只断言存在一点而非轨迹集合,high,ai_draft,3
+732,wave2,Goedel-Pset-1074564,misaligned,false_claim;unrelated,题目是填空（圆心、半径的定义），Lean 证的是度量球面的唯一性；该命题在一般度量空间为假：离散度量下取 r₁=r₂=1/2、c₁≠c₂ 时两侧恒假而 c₁≠c₂。,low,ai_draft,7
+733,wave2,Goedel-Pset-1076697,partial,weak_claim;one_direction,由 m²-4um+4v=0 得 m₁+m₂=4u、m₁m₂=4v，代入 |(m₁-m₂)/(1+m₁m₂)|=1/√3 恰化为 u²-(v+7/4)²/3=-1，但 Lean 只证必要条件（⇒），未证轨迹上任一点都能作出夹角 30° 的双切线；且题面未指明具体抛物线。,low,ai_draft,5
+734,wave2,Goedel-Pset-1077271,misaligned,false_claim,"(x1+x2+x3)^2(y1+y2)=2548 有解：S=7,T=52（15·51=765 组）与 S=14,T=13（78·12=936 组），共 1701 组；命题却断言无解。",high,ai_draft,2
+735,wave2,Goedel-Pset-1079105,misaligned,false_claim,15³−3·15²−24·15−10=2330≠0，主定理为假；第二个定理因该方程无整数解而空转，且按 b 进制两位数和求和也解不出 b=15,high,ai_draft,4
+736,wave2,Goedel-Pset-1079676,aligned,,,medium,ai_draft,8
+737,wave2,Goedel-Pset-1079861,misaligned,false_claim;encoding_bug,"h₀ 少括号:x-60/3=x-20,解得 x=124/9≈13.78≠24.8;正确方程 (x-60)/3=(4-3x)/6 才有 x=24.8。",high,ai_draft,1
+738,wave2,Goedel-Pset-108076,misaligned,extra_premise;encoding_bug,题面对任意凸多边形，Lean 却加了『任两边之和 ≤ 某对角线』的强前提 h_triangle（一般凸多边形不成立），且对角线下标用 sorry 填、n=3 时 n(n-3)/2=0 使 ℝ 除法退化，未忠实表达原题。,medium,ai_draft,7
+739,wave2,Goedel-Pset-1081451,malformed,encoding_bug,"hf 中的 x 未绑定（自由变量），本意是 ∀x, f x=1+log₅x (x≥1) 或 2x-1；现写法无法表达“唯一零点 x=1/2”",high,ai_draft,10
+740,wave2,Goedel-Pset-1083489,partial,weak_claim; missing_existence,"令 p=a+c, q=b+d，表达式 = p+2q-pq，在 p,q∈[-13,13] 上最大值 182（a=c=-6.5, b=d=6.5 取到）。Lean 只给 ≤182，缺“可达/最大值”。",high,ai_draft,9
+741,wave2,Goedel-Pset-1084926,weak,vacuous;encoding_bug,h₁ 把上下游时间比写反：63/(63+v)=2·63/(63−v) 迫使 v=−21，与 v>0 矛盾，前提不可满足；正确为 63/(63−v)=2·63/(63+v) ⟹ v=21,high,ai_draft,4
+742,wave2,Goedel-Pset-1087900,aligned,,,medium,ai_draft,8
+743,wave2,Goedel-Pset-1088446,aligned,,,high,ai_draft,1
+744,wave2,Goedel-Pset-1090399,misaligned,false_claim;semantic_drift,"h₀:t=1、h₁:v=8 时 2*(v*t)=16≠7.82;正确总路程=2d,d=1/(1/9.2+1/6.8)=3.91,2d=7.82,但既未用流速,左边也写成了 2vt。",high,ai_draft,1
+745,wave2,Goedel-Pset-1090964,aligned,,,high,ai_draft,2
+746,wave2,Goedel-Pset-1091750,weak,trivial; conclusion_restates_premise,结论 (a+b)/2=(c+d)/2 直接由 h5 a+b=c+d 得到，与四边形、交点连线、中点都无关。,high,ai_draft,2
+747,wave2,Goedel-Pset-1093531,malformed,encoding_bug,"h₀ 中的 A 是未声明自由变量,且 A² 不依赖 a,b,定理无法 elaboration。",high,ai_draft,1
+748,wave2,Goedel-Pset-1100738,misaligned,irrelevant;vacuous,与梯形题完全无关（无 PQ、RS、面积 12）；且 a+b+c=1、abc=1/6 本身不可满足（abc≤1/27）；正解为 △PQS 面积 4,high,ai_draft,3
+749,wave2,Goedel-Pset-1101990,weak,conclusion_in_premise,"结论 x²/25+y²/20=1 与前提 h₂ 完全相同（恒等重述），没有任何内容把“同焦点（c=√5）+ 离心率 √5/5 ⟹ a=5, b²=20”联系起来；答案本身正确但形式化空转。",high,ai_draft,9
+750,wave2,Goedel-Pset-1102336,aligned,,,medium,ai_draft,2
+751,wave2,Goedel-Pset-1102588,aligned,,|x|≥2 时存在 t≠0 使 t+1/t=x，f x=(t+1/t)²-2=x²-2，取值域外的限制是必要的,high,ai_draft,3
+752,wave2,Goedel-Pset-110260,malformed,encoding_bug,h₁ 中 y 未绑定（自由变量），无法 elaborate；且没有任何“0 到 3π 覆盖三个周期”的前提,high,ai_draft,4
+753,wave2,Goedel-Pset-1103834,aligned,,,high,ai_draft,7
+754,wave2,Goedel-Pset-1103876,aligned,,,high,ai_draft,6
+755,wave2,Goedel-Pset-1106270,aligned,,12−7=5 正确,high,ai_draft,4
+756,wave2,Goedel-Pset-1107152,aligned,,"b=0 等价于两根之和 -b/a=0(答案 0);由 h₁ 在 x→-1 两侧取极限可强制 b=0,命题内容即答案,只是写成怪异的蕴含式。",low,ai_draft,1
+757,wave2,Goedel-Pset-1112027,weak,circular;answer_in_premise,"The answer m=3 is already assumed in hypothesis h3 (and n=3 in h2), and the conclusion just repeats n=3∧m=3; the chemical problem is not modeled.",high,ai_draft,8
+758,wave2,Goedel-Pset-1113340,misaligned,false_claim;encoding_bug,"除零反例:m=0,a=0,b=1,c=d=0 满足 h₀/h₁/h₂,但右边 m*a/(cad+m)=0/0=0≠b=1(结论需 cad+m≠0)。",medium,ai_draft,1
+759,wave2,Goedel-Pset-111368,misaligned,false_claim,19n≡5678 (mod 11) 即 8n≡2，最小 n=3（19·3=57≡2），不是 8（19·8=152≡9）。,high,ai_draft,2
+760,wave2,Goedel-Pset-1114664,aligned,,,high,ai_draft,2
+761,wave2,Goedel-Pset-1114794,misaligned,false_claim;wrong_value,"√3-√2 is a root of x⁴-10x²+1, not x⁴-10x²+11 (p(√3-√2) ≈ 10).",high,ai_draft,8
+762,wave2,Goedel-Pset-1115307,misaligned,false_claim,BM = √(6²+2.5²) = 6.5 = 13/2（直角三角形斜边中线），故 k = (13/2)/√2 = 13√2/4 ≈ 4.596；但 Lean 断言 dist B M = 13√2/4 ≈ 4.596 ≠ 6.5，命题为假（k 的值被当成了 BM）。,high,ai_draft,6
+763,wave2,Goedel-Pset-1116182,aligned,,,high,ai_draft,7
+764,wave2,Goedel-Pset-1124460,misaligned,false_claim,1894≡1 (mod 3)，最小正 x 应为 3，且 3∤1894·2=3788；n=0 时 3∣0 使第一个合取也假,high,ai_draft,3
+765,wave2,Goedel-Pset-1125145,misaligned,false_claim;encoding_bug,"Real.sin/cos 收弧度:sin 15≈0.6503、cos 345≈0.838,式子≈-0.874≠-2;按角度计算才得 -2。",high,ai_draft,1
+766,wave2,Goedel-Pset-1125688,aligned,,,high,ai_draft,5
+767,wave2,Goedel-Pset-1125852,aligned,,,high,ai_draft,2
+768,wave2,Goedel-Pset-1129575,misaligned,false_claim; wrong_value,153/445≈0.343820 而 0.3438=1719/5000，等式为假（用截断小数代替精确分数）；两个两位正整数至少共享一位数字的真实概率为 79/225≈0.3511,high,ai_draft,10
+769,wave2,Goedel-Pset-1129677,misaligned,false_claim;missing_hypotheses,反例：等边三角形 a=b=c=1 满足全部前提（a²+b²+c²=3 < 2·3），但 1/√3 ≈ 0.577 < 2√3/3 ≈ 1.155；且题面的面积=1 归一化与『存在内点』都未形式化。,high,ai_draft,5
+770,wave2,Goedel-Pset-1131687,aligned,,6 人时每层 15 天，30 层共 450 天，450·6·100=270000 正确,high,ai_draft,4
+771,wave2,Goedel-Pset-1132364,weak,unrelated;vacuous,"题面本身残缺；Lean 只断言存在非零 a,b,c 与有理 q 使 b²-4ac=q²（取 a=b=c=1 即 q=0），恒真且与题目无关。",low,ai_draft,7
+772,wave2,Goedel-Pset-1133695,aligned,,,high,ai_draft,8
+773,wave2,Goedel-Pset-1134941,aligned,,,high,ai_draft,8
+774,wave2,Goedel-Pset-1135615,partial,weak_claim,只证 (x²+2)/x ≥ 2√2，未断言最小值可达（x=√2>1 时取到 2√2），缺最优性/存在性,high,ai_draft,3
+775,wave2,Goedel-Pset-1136372,aligned,,,high,ai_draft,7
+776,wave2,Goedel-Pset-1138170,weak,vacuous,"h₂(∑p i=24)与 h₀(24 个 p i 每个 ≥5)矛盾,前提不可满足;结论(每个 p²≡1 mod 24,24 项和≡0)本身正确但空转。",high,ai_draft,1
+777,wave2,Goedel-Pset-1139366,aligned,,x≤1 且 x>2a−3 恰有三整数解 ⟺ −2≤2a−3<−1 ⟺ 1/2≤a<1，正确,high,ai_draft,4
+778,wave2,Goedel-Pset-1139461,aligned,,,high,ai_draft,5
+779,wave2,Goedel-Pset-1140691,aligned,,,high,ai_draft,8
+780,wave2,Goedel-Pset-114166,aligned,,(60+30)/360*20=5 计算正确，但阴影区域依赖缺失图形，按两扇形之和解读,low,ai_draft,4
+781,wave2,Goedel-Pset-1144098,weak,vacuous;encoding_bug,"h₃: 65≤z∧z≤37 不可满足使命题空转；x=12,y=37,z=65,t=14 确实满足 182，但范围约束编码错误",medium,ai_draft,4
+782,wave2,Goedel-Pset-1154774,misaligned,false_claim; encoding_bug,(√8+√1+1)/3≈1.6095 不是根（代入约 95），实根≈0.5448；题面要求立方根形式 (∛p+∛q+1)/r 并求 p+q+r。,high,ai_draft,2
+783,wave2,Goedel-Pset-1155976,aligned,,,high,ai_draft,9
+784,wave2,Goedel-Pset-1158170,weak,constant_only,只在 a=5.2 一个实例上验算，且 Int.floor a = 5（即答案）已作前提，未刻画 s* 的类型；题面给的 1.2000000000000002 与 0.2 也不符,low,ai_draft,3
+785,wave2,Goedel-Pset-1158255,misaligned,false_claim;unrelated_to_problem;encoding_bug,"Hypotheses are satisfiable (a=1,b=3,c=4-2√3) but then 12abc/(a+b+c)=4.253 ≠ √3·a²=1.732, so the conclusion is false; the claimed angles (30°,30°,120°) are never asserted anywhere.",high,ai_draft,8
+786,wave2,Goedel-Pset-1160765,weak,vacuous; encoding_bug,h₁-h₄ 不可满足：由 h₄ 得 a=(√b±√c)²；(√b+√c)²>b+c 违反三角不等式；(√b-√c)² 时 a+b>c 要求 b>c、a+c>b 要求 c>b，矛盾。且把边长当弧度传给 cos,high,ai_draft,10
+787,wave2,Goedel-Pset-1161971,misaligned,false_claim; wrong_value,方程判别式 577 不是平方，根为 (-17±√577)/2 ≈ 3.510 与 -20.510；把 -24 代入得 576-408-72=96≠0，故断言较小根为 -24 为假（较小根约为 -20.51）。,high,ai_draft,9
+788,wave2,Goedel-Pset-1167652,misaligned,false_claim;encoding_bug,Real.rpow x (1/3) 在 x<0 时是复数主值实部 = |x|^{1/3}cos(π/3)，不是 ∛x；取 x=8 则 f(8)=-f(-8)=64-1=63，而结论要求 ∛8+64=66，命题为假（正确结论 f(x)=∛x+x²）。,high,ai_draft,7
+789,wave2,Goedel-Pset-1169026,misaligned,false_claim;encoding_bug,"Real.sqrt 全定义使 (∃y, y = √(1-√(2-√(3-x)))) 恒真，命题退化为 ∀x, x∈[-1,2]，为假；正确定义域 [-1,2] 来自 3-x≥0、√(3-x)≤2、√(3-x)≥1。",high,ai_draft,5
+790,wave2,Goedel-Pset-1177861,partial,missing_conclusion;weak_claim,配方正确，但题面问面积 = π·4² = 16π，Lean 只证了圆的方程等价，未断言面积。,high,ai_draft,5
+791,wave2,Goedel-Pset-1179214,aligned,,,high,ai_draft,9
+792,wave2,Goedel-Pset-118077,weak,vacuous,由 p+q+r=26、p²+q²=r²、pq=240 推得 r=49/13、p+q=289/13，但 (289/13)²-960<0 无实解 → 前提不可满足，命题空转；且 p·q·r 不是面积（面积应为 120 = 10·24/2）。,high,ai_draft,9
+793,wave2,Goedel-Pset-1180919,aligned,,4π/5-2x=π-u、3π/10-2x=π/2-u，值 = sin u + cos²u = √3/3+2/3 = (2+√3)/3，与结论一致,high,ai_draft,3
+794,wave2,Goedel-Pset-118183,aligned,,与题面为同一不等式；大量随机取值未找到反例,high,ai_draft,10
+795,wave2,Goedel-Pset-118310,misaligned,false_claim;encoding_bug,"无类型标注时按 ℕ 解释:(4^100+3^100)/(4^95+3^95)=1023(取整),第一合取项 1023<1023 为假;实值商 1023.999…的向下取整确为 1023。",high,ai_draft,1
+796,wave2,Goedel-Pset-1184019,partial,weak_claim;missing_optimality,"只证 α=1 时 ∀x≥1 成立（数值检验无反例），未证最小性；如 (a,b)=(2,1) 时 x=0.9 有 3^0.9−2^0.9−1≈−0.178<0，故 α 不能更小，此半未断言",medium,ai_draft,4
+797,wave2,Goedel-Pset-1187701,aligned,,,high,ai_draft,7
+798,wave2,Goedel-Pset-1188668,aligned,,"C(14,9)+6C(13,8)=9724，总 C(20,9)=167960，比 =11/190，与枚举 9724/167960 精确一致",high,ai_draft,10
+799,wave2,Goedel-Pset-1193228,aligned,,,high,ai_draft,6
+800,wave2,Goedel-Pset-1194794,aligned,,8(z−5)=64 且 z>0 得 z=13 正确,high,ai_draft,4
+801,wave2,Goedel-Pset-1196673,partial,weak_claim; missing_existence,"最小值 11 在 (k,l)=(1,2) 取到；Lean 只对 36^k-5^l>0 断言下界 11≤…，未断言可取到，也未处理负值与绝对值",high,ai_draft,10
+802,wave2,Goedel-Pset-1198003,aligned,,"主定理断言不存在这样的相邻两组二次三项式，与答案“不存在”一致；|a|,|b|,|c|≤40 枚举无反例",high,ai_draft,10
+803,wave2,Goedel-Pset-1202419,aligned,,|x₁-x₂|=30 ✓。,high,ai_draft,1
+804,wave2,Goedel-Pset-1202603,misaligned,false_claim;encoding_bug,"2sin b=cos b 的解是 tan b=1/2(即 b≈0.4636 rad 或 ≈3.605),b=45 不满足 h₂;断言 b=45 为假(且度数当弧度)。",medium,ai_draft,1
+805,wave2,Goedel-Pset-1203258,misaligned,false_claim; missing_hypothesis,interior_angle 与 n 毫无关联（前提只有 n>2），取 n=3 满足前提而结论 3=8 为假；需 135=(n-2)·180/n 才能推出 8,high,ai_draft,10
+806,wave2,Goedel-Pset-1203289,aligned,,1200·(1-0.15)=1020 ✓,high,ai_draft,10
+807,wave2,Goedel-Pset-1207703,aligned,,(6750+54450)/510=120 正确,high,ai_draft,4
+808,wave2,Goedel-Pset-1208952,aligned,,,high,ai_draft,2
+809,wave2,Goedel-Pset-1209654,aligned,,,high,ai_draft,2
+810,wave2,Goedel-Pset-1213219,aligned,,,low,ai_draft,2
+811,wave2,Goedel-Pset-121659,aligned,,"4-2k=0 ⇒ k=2，项 = C(4,2)·2²·(-1)² = 24，与 term 2=24 一致",high,ai_draft,3
+812,wave2,Goedel-Pset-121745,partial,weak_claim; extra_premise,结论只断言一个边长比 dist QP/dist PA = dist RA/dist AB，并未断言 RAB、QPA、SPB 三三角形相似；h_isosceles_QPA 写成 PQ=PA（题意为 PQ=AQ），h_similar 也是题面没有的额外前提。,low,ai_draft,2
+813,wave2,Goedel-Pset-1217852,misaligned,false_claim,真解为 x=−9±√61（乘积 20）；x=−3 时左 −15≠0，x=−5 时左 −35≠2√(−20)=0，故结论假，且未给所求乘积,high,ai_draft,4
+814,wave2,Goedel-Pset-121906,misaligned,false_claim;encoding_bug,第二个因子被写成 −1*m+1+m = 1（应为 2(−1)+1+m = m−1），于是右端等价于 m>0；m=1/2 时右端真而左端 (m<0∨m>1) 假，命题为假。正确结论是 m(m−1)>0 即 m<0∨m>1。,high,ai_draft,6
+815,wave2,Goedel-Pset-1220192,aligned,,97×97=9409 ✓。,high,ai_draft,1
+816,wave2,Goedel-Pset-1224788,aligned,,,high,ai_draft,8
+817,wave2,Goedel-Pset-1228107,aligned,,0.7x=0.6·80+22 → x=100 ✓。,high,ai_draft,1
+818,wave2,Goedel-Pset-1228346,misaligned,false_claim,Σ_{k≥1}1/(y_k+1)=1/4+1/14+1/184+…≈0.326893≠1/3；若含 k=0（y0=1）则 ≈0.826893；ℕ 除法下各项还是 0,medium,ai_draft,4
+819,wave2,Goedel-Pset-1230365,aligned,,"1000 mod 360 = 280，结论正确；第二个合取项（∀x<280, x ≠ 280）虽空转但真。",medium,ai_draft,5
+820,wave2,Goedel-Pset-1232706,aligned,,f(x+4)=f(x)，99≡3 (mod 4)，f(99)=f(3)=1/f(1)=1/2 ✓,high,ai_draft,10
+821,wave2,Goedel-Pset-1233573,misaligned,false_claim,"结论 35≤a²+b²+c²+d² 与题无关且为假：a=b=c=d=2 时和为 16<35；正确答案是 C(7,3)=35 种",high,ai_draft,4
+822,wave2,Goedel-Pset-1235813,misaligned,missing_premise;false_claim,缺『根是负整数』这一关键前提：取 r=2010^{1/4}-1≈5.70，f(x)=(x+r)^4 满足 h_poly/h_roots(根 -r<0)/h_coef_sum，但 d=r^4≈1052.45≠528。,medium,ai_draft,7
+823,wave2,Goedel-Pset-1238785,aligned,,x=√27+2-3tan60°=2，代入化简式得 1/2；Lean 直接把 x 设为 2，跳过 x=2 的推导（值正确）,medium,ai_draft,3
+824,wave2,Goedel-Pset-1239388,misaligned,false_claim; encoding_bug,正确答案是 P(X>6-a)=P(X<a)=1-0.2=0.8，不是 0.7；由 h_symm 只有 P(6-a)=P(a)=0.2，形式化也没有任何 CDF/概率公理。,high,ai_draft,2
+825,wave2,Goedel-Pset-124009,aligned,,81-41=40，结论 joan=40 正确,high,ai_draft,3
+826,wave2,Goedel-Pset-1240538,aligned,,110000/(2π·175)≈100.04，⌊·⌋=100，答案 100 rpm 正确,medium,ai_draft,3
+827,wave2,Goedel-Pset-1244214,aligned,,,medium,ai_draft,8
+828,wave2,Goedel-Pset-1248846,weak,circular;unrelated_to_problem,"The conclusion (x-m)(y-m)=0 ∧ (x-a)(y-a)=0 is exactly h7∧h8, and the angle-bisector claim is never stated.",high,ai_draft,8
+829,wave2,Goedel-Pset-1249867,aligned,,,high,ai_draft,8
+830,wave2,Goedel-Pset-12501,misaligned,false_claim;wrong_value,正确解 y=√(410−123√2)/82≈0.187366；1/√19≈0.229416 代入得 arcsin y+arcsin 3y≈56.75°≠45°,high,ai_draft,4
+831,wave2,Goedel-Pset-1250133,aligned,,五重复合得 −1/3^32=−1/1853020188851841 正确,high,ai_draft,4
+832,wave2,Goedel-Pset-1250596,malformed,encoding_bug,U、M 都未声明（自由变量），且元素类型无法确定（ℝ/ℕ 均可能），无法确认 U\M={x|2<x∨x<-2},medium,ai_draft,10
+833,wave2,Goedel-Pset-1250716,aligned,,,medium,ai_draft,8
+834,wave2,Goedel-Pset-1253644,aligned,,b²-4ac=81-80=1 ✓,high,ai_draft,10
+835,wave2,Goedel-Pset-1258516,misaligned,false_claim;encoding_bug,"h_right 指 ∠A=90°，则 AB²+AC²=BC²=49，不可能 AB=24,AC=25（7-24-25 的直角在 B）；反例 A=(0,0),B=(0,1),C=(√48,0) 满足全部前提",medium,ai_draft,4
+836,wave2,Goedel-Pset-1262762,misaligned,false_claim;conclusion_mismatch,"∑_{k=101}^{202}(2k+1)=31008≠30780;而且题问的是个数,正确范围是 201..403 的奇数(和 30804),不是 203..405。",high,ai_draft,1
+837,wave2,Goedel-Pset-1263419,aligned,,,high,ai_draft,7
+838,wave2,Goedel-Pset-1265283,aligned,,,high,ai_draft,6
+839,wave2,Goedel-Pset-1267419,aligned,,,high,ai_draft,6
+840,wave2,Goedel-Pset-1267692,aligned,,全偶时各因子偶次幂非负；全奇时取 x<y<z 三因子皆负、乘积为负；混合奇偶必失败，故 iff 成立,high,ai_draft,10
+841,wave2,Goedel-Pset-1268273,aligned,,i(1+i)=−1+i，实部 −1 正确,high,ai_draft,4
+842,wave2,Goedel-Pset-1268401,aligned,,,high,ai_draft,8
+843,wave2,Goedel-Pset-1270009,weak,vacuous,第一个前提为假（y≈1.7693 满足 y³-2y+5=7 却不满足 32y³-4y-1=0），命题空转；正确的三次方程是 2048y³-16y-1=0（根和 0 虽仍是 0）。,medium,ai_draft,7
+844,wave2,Goedel-Pset-1271444,aligned,,,high,ai_draft,7
+845,wave2,Goedel-Pset-1280853,aligned,,,high,ai_draft,2
+846,wave2,Goedel-Pset-128111,weak,tautology,结论 (α+β)+(α₁+β₁)=180 只是前提 α+α₁+β+β₁=180 的改写，命题恒真，完全未编码四点共圆,high,ai_draft,4
+847,wave2,Goedel-Pset-1281231,aligned,,12·(4-2)=24 ✓,high,ai_draft,10
+848,wave2,Goedel-Pset-1282075,misaligned,false_claim;wrong_quantifier,"最短距离为 4√2（抛物线上 (5,5)、直线上 (9,1)），但 Lean 断言 ∀a ∃b 同时满足抛物线点纵坐标 = a-8 且距离²=32：a=0 时 b²-9b+33=0 无实根，a=9 时 (a-b)² 也不等于 32，命题为假。",high,ai_draft,5
+849,wave2,Goedel-Pset-128291,malformed,encoding_bug,h₀ 与结论里的 x 未绑定（自由变量），无法 elaboration；且 a=4∫₀^{π/2}cos(2x+π/6)dx=4·(-1/2)=-2 未写出（h₀ 写成了 sin 值），题目所求 x⁴ 系数 40 也没断言。,high,ai_draft,7
+850,wave2,Goedel-Pset-1285886,malformed,encoding_bug;conclusion_mismatch,"结论中的 t 未绑定(自由变量);即便补 ∀t,也只反复断言 x′(0)、y′(0) 非零,从未断言 dy/dx|₀=1。",medium,ai_draft,1
+851,wave2,Goedel-Pset-1287764,weak,vacuous;wrong_premise,"前提 ∀y, 3 ≤ f y ↔ y ≥ -1 不可满足（凸抛物线在 y<-1 处仍 ≥3），命题空转；f=7/2 虽正确",medium,ai_draft,3
+852,wave2,Goedel-Pset-1290540,aligned,,1²+6+9 = 16，√16 = 4，与结论一致。,medium,ai_draft,5
+853,wave2,Goedel-Pset-1292224,aligned,,,high,ai_draft,2
+854,wave2,Goedel-Pset-1292576,weak,tautology,结论是 a=90∧b=30∧c=30 的重述（P→Q→P 恒真），未断言 AB=20√2（cos C=1/3 ⟹ AB=30sin C=20√2）,high,ai_draft,4
+855,wave2,Goedel-Pset-1298119,aligned,,,high,ai_draft,8
+856,wave2,Goedel-Pset-1299322,aligned,,,high,ai_draft,1
+857,wave2,Goedel-Pset-1300643,partial,weak_claim,只给出一种摆法 111/111+1/1+1=3，未断言 3 是最小整数结果（穷举 2 个÷、2 个+ 的全部摆法，整数值最小确为 3）,medium,ai_draft,3
+858,wave2,Goedel-Pset-1302127,misaligned,false_claim,"存在解：m=n=1 时 mn=1 整除 3+1=4；还有 (1,2),(2,1) 等，故 ¬∃ 的断言为假。",high,ai_draft,6
+859,wave2,Goedel-Pset-1302354,aligned,,唯一解 ⟺ 抛物线最小值 =2，即 −a²+3a=2 ⟹ a=1 或 2，与原题答案一致,high,ai_draft,4
+860,wave2,Goedel-Pset-1304899,malformed,free_variable;encoding_bug,x、y 未绑定（自由变量），无法 elaborate；六个解对确满足方程，但未写成'解出全部整数对',high,ai_draft,3
+861,wave2,Goedel-Pset-1306603,aligned,,,high,ai_draft,8
+862,wave2,Goedel-Pset-1311552,aligned,,"a=16,r=8,m=11，8+16+11=35 ✓",high,ai_draft,10
+863,wave2,Goedel-Pset-1318492,aligned,,,high,ai_draft,7
+864,wave2,Goedel-Pset-1319878,aligned,,,high,ai_draft,5
+865,wave2,Goedel-Pset-1321750,aligned,,"C(6,4)·3⁴·(-2)² = 15·81·4 = 4860",high,ai_draft,3
+866,wave2,Goedel-Pset-1324735,weak,vacuous; encoding_bug,x=-1 时 x+1=0，ℝ 上 `%` 退化为 a%0=a，命题只是常数验算 50=50；余数定理（常数余式 50）未被编码,medium,ai_draft,10
+867,wave2,Goedel-Pset-1327119,aligned,,,high,ai_draft,7
+868,wave2,Goedel-Pset-1328373,aligned,,,high,ai_draft,7
+869,wave2,Goedel-Pset-133025,aligned,,πr²=2.5·2πr 且 r>0 得 r=5 正确,high,ai_draft,4
+870,wave2,Goedel-Pset-1330478,partial,weak_claim,"只断言 ∃x∈[3,4], x^(x/2)=12（真但无数值）；实际解 x≈3.7557，第二个定理给出的区间 [3.464,3.465] 根本不含解。",medium,ai_draft,2
+871,wave2,Goedel-Pset-1331869,misaligned,false_claim;encoding_bug,h₀ 写成 2−2 = (2x+1)/3−2，等价于 (2x+1)/3=2 即 x=5/2，h₁ 同样给出 x=5/2，与结论 x=−8 矛盾，命题为假；正确的等差条件应是 (2x+1)/3−2 = (2x+4)−(2x+1)/3，由此得 x=−8。,high,ai_draft,6
+872,wave2,Goedel-Pset-1335598,misaligned,false_claim;unrelated_to_problem,"h0 forces A={1,3,5,7,9} (cardinality 5, which also satisfies h1), so A.card=272 is false, and no 9-digit numbers are modeled at all.",high,ai_draft,8
+873,wave2,Goedel-Pset-1335942,aligned,,,high,ai_draft,7
+874,wave2,Goedel-Pset-1336995,weak,vacuous;encoding_bug,∃x 作用域错位：形如 ∃x (root x → …)，取非根 x 即平凡成立，与'最多一个整数解'无关；也未处理 (b) 问,medium,ai_draft,3
+875,wave2,Goedel-Pset-134320,aligned,,p³=1/27 ✓。,high,ai_draft,1
+876,wave2,Goedel-Pset-1344215,misaligned,false_claim;weak_claim,"最小值是 25(a=b=1/5 取得),而 26+12√6≈55.39;代入 a=b=1/5 得 25<55.39,命题为假,且只给下界未断言可达。",high,ai_draft,1
+877,wave2,Goedel-Pset-1344566,aligned,,,high,ai_draft,8
+878,wave2,Goedel-Pset-1350440,aligned,,,medium,ai_draft,2
+879,wave2,Goedel-Pset-1352961,aligned,,,high,ai_draft,2
+880,wave2,Goedel-Pset-1354610,misaligned,false_claim;encoding_bug,"Lean 中 Real.sqrt 全定义，(∃y, f(f x)=y) 对任意 x 恒真，命题退化为 ∀x, x ≥ 30，为假（x=0）；题面要的是 f∘f 的定义域下界 30。",high,ai_draft,5
+881,wave2,Goedel-Pset-136436,aligned,,任意 k≠0 取 r=4 即成等比（40k=10k·4、160k=40k·4），Lean 正确刻画'所有非零 k',medium,ai_draft,3
+882,wave2,Goedel-Pset-136532,misaligned,false_claim; wrong_value,"化简 f(x)=(sin2x-2sin²x)/sinx = 2(cosx-sinx) = 2√2cos(x+π/4)，在 (0,π) 上值域 (-2√2, 2)，故 2√2 ≤ f x 对每个 x 都假（f≤2 < 2√2≈2.83）。题面问最大值（上确界 2，x→0 不取到）与递增区间 (3π/4,π)，均未编码。",high,ai_draft,9
+883,wave2,Goedel-Pset-1370370,malformed,encoding_bug,"hf/hg 中的 x 未绑定（自由变量），本意应是 ∀x, f x=|3x+6| ∧ g x=-|2x-4|；按现写法无法表达“无交点”",high,ai_draft,10
+884,wave2,Goedel-Pset-1371140,partial,weak_claim,"只证 a+b ≥ 3+2√2，未断言可取到（a=1+√2,b=2+√2 取等），缺最优性",high,ai_draft,3
+885,wave2,Goedel-Pset-1373899,misaligned,false_claim;encoding_bug,"Mathlib 中负底数 rpow 定义为 |x|^y·cos(πy),故 (1-√2)^x=|1-√2|^x cos(πx);x≈1.50425 时 cos>0、方程两边=2 成立但 x≠0,断言 x=0 为假。",high,ai_draft,1
+886,wave2,Goedel-Pset-137501,aligned,,,high,ai_draft,7
+887,wave2,Goedel-Pset-1378325,misaligned,false_claim;encoding_bug,"ℕ 含 0：m=0,n=1 时式值 2 是素数，故 ¬∃ 为假；正自然数下才分解为 (n+2019m)(n−m+1)",medium,ai_draft,4
+888,wave2,Goedel-Pset-1379172,partial,weak_claim,只证 xy≤81，未断言 x=y=9 时面积 81 可达，缺最优性/存在性。,high,ai_draft,2
+889,wave2,Goedel-Pset-1386206,aligned,,a₃=180-130=50 且三角均<90 → 锐角 ✓。,high,ai_draft,1
+890,wave2,Goedel-Pset-1387221,misaligned,false_claim;wrong_value,垂直条件解得 t=-26/19 正确，但距离应为 √122/√19 = √2318/19 ≈ 2.534，Lean 给 √2750/19 ≈ 2.760。,high,ai_draft,5
+891,wave2,Goedel-Pset-1389640,aligned,,d/dx(sin²-cos²)=4 sin x cos x=2 sin 2x，结论正确,high,ai_draft,3
+892,wave2,Goedel-Pset-1390929,weak,extra_hypothesis,关键几何事实 h=(a+b)/2=5（由对角线互相垂直推出：((a+b)/2)² = h²）被直接写进前提 h₂，于是只验证了 (10/2)·5 = 25；“对角线垂直”未编码，属空转（面积 25 本身正确）。,medium,ai_draft,9
+893,wave2,Goedel-Pset-1391400,weak,vacuous,结论是 let 之后的 `True`（恒真），既没断言 M 是 N 的必要条件也没断言不充分（正确答案：必要但不充分）。,high,ai_draft,7
+894,wave2,Goedel-Pset-1394774,weak,vacuous;encoding_bug,前提 ∏(m mod 10^k)=210 在五位数中穷举为空，命题空转；且断言的 76111 数位积为 42，正确答案 M=76511、数位和 20,medium,ai_draft,3
+895,wave2,Goedel-Pset-139832,aligned,,,high,ai_draft,6
+896,wave2,Goedel-Pset-1403639,malformed,encoding_bug,h₂、h₃ 中的 x3、y3 未在绑定中出现（只绑定了 x1 y1 x2 y2），是自由变量，Lean 无法 elaboration。,high,ai_draft,6
+897,wave2,Goedel-Pset-1404858,aligned,,按唯一可类型化的 Nat.log 读，Nat.log 8 64=2，9²=81 正确（若当作 Real.log 则该项不合法）,low,ai_draft,4
+898,wave2,Goedel-Pset-1408973,aligned,,10^6≡1(mod 13) 且 6 为最小阶，周期 6 正确（前面的 ∀n 冗余但无害）,medium,ai_draft,4
+899,wave2,Goedel-Pset-1410990,aligned,,,high,ai_draft,7
+900,wave2,Goedel-Pset-1412045,misaligned,encoding_bug; false_claim,17 又 1/9 = 154/9，形式化写成 17·(1/9)=17/9，两边立方根 ∛(17/9) 与 ∛(154/9) 不相等。,high,ai_draft,2
+901,wave2,Goedel-Pset-1412697,aligned,,,high,ai_draft,6
+902,wave2,Goedel-Pset-141347,aligned,,,high,ai_draft,7
+903,wave2,Goedel-Pset-1418209,aligned,,600-(3/4)·600=150 ✓（ℚ 除法精确）,high,ai_draft,10
+904,wave2,Goedel-Pset-141939,weak,vacuous;weak_claim,"h₁ 写成 ∃k, b²=4b+5(k 未用),只允许 b=5,与 6<b 矛盾 → 前提不可满足;且结论只给 11≤b,未断言最小值 11。",high,ai_draft,1
+905,wave2,Goedel-Pset-1419704,misaligned,false_claim;encoding_bug,"穷举得可能总和为 {-10,-6,-2,2,6,14}；Lean 结论漏掉 14，且额外加了『各面乘积=1、顶点>0』的前提，使前提成立时总和恒为 8+6=14，不在结论列表中，命题为假。",high,ai_draft,7
+906,wave2,Goedel-Pset-1420234,aligned,,,medium,ai_draft,7
+907,wave2,Goedel-Pset-1423629,aligned,,(40+20)-(20+10)=30，与结论一致,high,ai_draft,3
+908,wave2,Goedel-Pset-1425921,aligned,,,high,ai_draft,8
+909,wave2,Goedel-Pset-1427263,aligned,,(4/3)πp³ / ((2/3)π(3p)³) = 2/27，半球体积 1/2·4/3·π·(3p)³ 算式正确,high,ai_draft,3
+910,wave2,Goedel-Pset-142792,aligned,,,high,ai_draft,5
+911,wave2,Goedel-Pset-1432754,aligned,,"命题即'三数不可能全为完全平方'，¬∃r s t 的写法正确；a,b,c≤100 穷举无反例",medium,ai_draft,3
+912,wave2,Goedel-Pset-1434821,misaligned,false_claim;wrong_value,枚举得符合条件的四位偶数共 270 个（末两位只能是 48、66、84 三种，前两位 9×10=90 种），Lean 断言 S.card = 27，数值错。,high,ai_draft,6
+913,wave2,Goedel-Pset-1439419,partial,partial_solution,"只验证 (x,y)=(−4,−3) 这一组解（−60−24=−84=24−108），未断言“所有整数解”",high,ai_draft,4
+914,wave2,Goedel-Pset-1443834,aligned,,,high,ai_draft,9
+915,wave2,Goedel-Pset-1445318,aligned,,,high,ai_draft,8
+916,wave2,Goedel-Pset-1449807,aligned,,"三位幂只有 128,256,512，对应 Finset 唯一且 card=3 ✓",high,ai_draft,10
+917,wave2,Goedel-Pset-1450833,aligned,,,high,ai_draft,9
+918,wave2,Goedel-Pset-1451114,aligned,,(D₂/D₁)²=0.8²=0.64 正确,high,ai_draft,4
+919,wave2,Goedel-Pset-1453694,weak,circular_premise;no_geometry,h_valid (n+2k ≥ 3(k+1)) 与结论 k ≤ n-3 等价（n ≥ k+3），答案已含于前提；且完全没有多边形的几何内容。,high,ai_draft,5
+920,wave2,Goedel-Pset-1455292,misaligned,false_claim;encoding_bug,"Real.cos 收弧度:cos 60≈-0.9524,2cos 60≈-1.905≠1;按角度 2cos 60°=1。",high,ai_draft,1
+921,wave2,Goedel-Pset-1456613,misaligned,false_claim,8/(40-a)=0.2(1+a/(40-a))，三项系数均 1/5，故目标式=(1/5)(3+8)=11/5，不是 40,high,ai_draft,3
+922,wave2,Goedel-Pset-1458512,misaligned,false_claim;encoding_bug,200220220_5 = 788810 = 2·5·11·71·101，最大素因子 101；Lean 把数写成 2(5^8+5^5+5^4+5^3+5^2) = 789050 = 2·5²·43·367，其中 31 根本不整除它。,high,ai_draft,5
+923,wave2,Goedel-Pset-1461320,malformed,encoding_bug,m 在 (h_def) 的类型中被使用后才由 (m : ℝ) 声明，属未声明绑定，无法 elaboration；即便补齐，f(-1)=-3 还需 m=-1，题面未给。,medium,ai_draft,5
+924,wave2,Goedel-Pset-1464777,weak,vacuous,"h₂ 要求 0<k≤n 时 C(n,k) 全为偶数，但 k=n 时 C(n,n)=1 为奇数，故任何 n 都不满足前提 → 空转。题面问的是“有多少行”（满足者为 n=3,7,15，共 3 行），不是断言 n=3。",high,ai_draft,9
+925,wave2,Goedel-Pset-1465629,misaligned,false_claim;encoding_bug,结论对任意 z 断言 x−y−z = −4，但 z=2 时 4−7−2 = −5 ≠ −4，命题为假；且未表达“最小”（应取 z=1 得最小值 −4）。,high,ai_draft,6
+926,wave2,Goedel-Pset-1466097,aligned,,,high,ai_draft,6
+927,wave2,Goedel-Pset-1468474,misaligned,false_claim; wrong_value,g(1) = 1+1/3+6/4+3·4/4 = 35/6 ≈ 5.833 < 6，故下界 6 为假；数值最小约 5.387（x≈1.78），题面问的最小值既非 6，也未断言可达。,high,ai_draft,9
+928,wave2,Goedel-Pset-1472438,misaligned,false_claim;encoding_bug,candy_per_friend 无任何前提约束，取 candy_per_friend=5 时前提成立而结论 5=420/35=12 为假；缺 candy_per_friend*35=420 之类约束,high,ai_draft,3
+929,wave2,Goedel-Pset-1472474,partial,weak_claim;no_attainment,最小值确为 6（x-2=2 即 x=4 取到），但 Lean 只断言 6 ≤ x+4/(x-2)，没有给出可达性。,high,ai_draft,5
+930,wave2,Goedel-Pset-1475930,aligned,,,high,ai_draft,6
+931,wave2,Goedel-Pset-1478591,aligned,,题面即断言无此函数，¬∃ 形式一致,high,ai_draft,4
+932,wave2,Goedel-Pset-1481893,aligned,,,high,ai_draft,9
+933,wave2,Goedel-Pset-1483425,aligned,,,high,ai_draft,6
+934,wave2,Goedel-Pset-148696,aligned,,"r=9 时系数 C(12,9)·2³·(−1)^9=220·8·(−1)=−1760 正确",high,ai_draft,4
+935,wave2,Goedel-Pset-1489824,aligned,,T=(4/3)(T−4) 得 T=16，正确,high,ai_draft,4
+936,wave2,Goedel-Pset-1490357,aligned,,"6=20-14 ✓(只含常数算术,答案正确)。",low,ai_draft,1
+937,wave2,Goedel-Pset-1491057,misaligned,false_claim;wrong_value,"α=π satisfies sin(α/2)-2cos(α/2)=1 but the quotient is 0, not 3/4 (the other branch gives 4/3), so the claim is false.",high,ai_draft,8
+938,wave2,Goedel-Pset-1494964,partial,weak_claim; missing_upper_bound,实算交点为 11 个（n=-3..2，含原点）；Lean 只断言存在 11 个满足方程的点（即 ≥11），没有断言这就是全部交点,medium,ai_draft,10
+939,wave2,Goedel-Pset-149660,misaligned,false_claim;encoding_bug,"结论是 ℕ 下的 300 ≤ (1/6)*25*24*3,而 ℕ 中 1/6=0,即 300≤0 为假(Lean 的 decide 已判假);正确计数是 300。",high,ai_draft,1
+940,wave2,Goedel-Pset-1507204,aligned,,"x²+y²+z²+1-C(x+y+z) 的最小值为 1-3C²/4，故可行 C 集恰为 C²≤4/3 即 [-2/√3,2/√3]，最大常数 2/√3 在集内可取；iff 完整刻画了答案。",medium,ai_draft,9
+941,wave2,Goedel-Pset-1509796,misaligned,false_claim;encoding_bug,"∠P=90° 时 sin Q=PR/QR,不是 PQ/QR;由 PQ=15、sin Q=0.6 得 QR=15/0.8=75/4=18.75,断言 25 是错的。",high,ai_draft,1
+942,wave2,Goedel-Pset-1510207,partial,weak_claim,只断言极限存在（∃c 使 x_n→c），没有给出极限值 (√(1+4a)-1)/2，而题目要求『证明存在并求出』。,high,ai_draft,7
+943,wave2,Goedel-Pset-1511531,aligned,,,high,ai_draft,9
+944,wave2,Goedel-Pset-1513296,aligned,,,high,ai_draft,1
+945,wave2,Goedel-Pset-1515952,misaligned,false_claim; wrong_value,h₀ 给出 n=17·16/2·10=1360（n 取 1360 满足前提），结论却称 n=680；正确答案为 1360,high,ai_draft,10
+946,wave2,Goedel-Pset-1516618,misaligned,false_claim;encoding_bug;conclusion_mismatch,"x y:ℕ 下为截断减法:取 x=2,y=1 左边=4·1=4、右边=4·321=1284,等式假;且从未断言所求系数 49。",high,ai_draft,1
+947,wave2,Goedel-Pset-1517240,misaligned,false_claim,"取 b=23·14=322：gcd(345,322)=23、lcm=23·15·14（x=14）、15∣345 均成立，但 x=14≠23，结论为假；正确 x=14",medium,ai_draft,3
+948,wave2,Goedel-Pset-1518634,aligned,,,high,ai_draft,6
+949,wave2,Goedel-Pset-1524491,aligned,,"结论（4 是唯一小于 5 的元素、其余元素均 ≥5）在显式集合 {4,5,8} 上等价于“5 是第二小”，答案正确、无多余前提。",medium,ai_draft,9
+950,wave2,Goedel-Pset-1524610,aligned,,"2M 组随机 (x,y,z)∈(0,π/2)³ 中 LHS-RHS 最小值约 0.234>0，严格不等式与题面一致。",medium,ai_draft,9
+951,wave2,Goedel-Pset-1524784,weak,encoding_bug,默认 ℕ 语义下 7921/225=35（截断），命题恰真；但数学上 (2024-1935)²/225 = 7921/225 ≈ 35.204 ≠ 35，35 仅由取整得到，属 ℕ 除法陷阱。,medium,ai_draft,9
+952,wave2,Goedel-Pset-1527819,aligned,,,high,ai_draft,8
+953,wave2,Goedel-Pset-1533347,weak,vacuous;wrong_answer,"h₁,h₂ 要求 2a-3<a+2 且 a+2<2a-3，互相矛盾，前提不可满足；且由对称性 (2a-3)+(a+2)=6 得 a=7/3 而非 8/3",medium,ai_draft,3
+954,wave2,Goedel-Pset-1536970,misaligned,false_claim; encoding_bug,默认 ℕ 语义：7/12=0、4/9=0，左边 = (5/2)/0 = 2/0 = 0（Lean 中 x/0=0），右边 242/63 = 3，故命题为 0=3，为假；真值 (5/2)/(7/12)-4/9 = 30/7-4/9 = 242/63。,medium,ai_draft,9
+955,wave2,Goedel-Pset-153883,aligned,,"A=(0,2), B=(0,c), A=B ⇒ c=2 ✓（A、B 为隐式绑定的集合变量，不影响语义）",medium,ai_draft,10
+956,wave2,Goedel-Pset-1540051,aligned,,,high,ai_draft,6
+957,wave2,Goedel-Pset-1542296,aligned,,面积 4.5/12=3/8 正确,high,ai_draft,4
+958,wave2,Goedel-Pset-1543875,misaligned,false_claim;encoding_bug,条件写成四位成等差（仅为“某数字是另两数平均”的特例）；按所给定义枚举得 540≠168，按题意应为 2466（允许 0）或 1800（不含 0）；且 isValidDigit 声明 Bool 而体为 Prop,medium,ai_draft,4
+959,wave2,Goedel-Pset-1550285,misaligned,false_claim;wrong_value,"The minimum is 4 (a=√2, b=√2/2 gives 2+2=4), so the claim 5 ≤ a²+1/(b(a-b)) is false and the encoded answer (5, option D) is wrong.",high,ai_draft,8
+960,wave2,Goedel-Pset-1553975,aligned,,内积=1/2（cos60°）时 |e₁-2e₂|²=1+4-4·(1/2)=3，答案 √3 正确；唯 e₁ • e₂ 在 ℝ×ℝ 上能否 elaborate 存疑,low,ai_draft,3
+961,wave2,Goedel-Pset-1554409,malformed,free_variable;encoding_bug,p、k 未声明（自由变量），无法 elaborate,high,ai_draft,3
+962,wave2,Goedel-Pset-1554671,misaligned,false_claim;encoding_bug,取 k=1 得 N=4-8+2=-2，而 N:ℕ 不可能为负，∀k 命题为假；内层因子条件也与 x^8+Nx^4+1 的四次分解无关,high,ai_draft,3
+963,wave2,Goedel-Pset-1555292,aligned,,,high,ai_draft,9
+964,wave2,Goedel-Pset-155930,misaligned,false_claim;wrong_value,f(x+8)=f(x)，1989≡5 (mod 8)；f(5)=g²(2+√2)=√2/2-1 ≈ -0.293，Lean 断言 √2-1 ≈ 0.414，数值错误。,high,ai_draft,5
+965,wave2,Goedel-Pset-1562971,aligned,,,high,ai_draft,6
+966,wave2,Goedel-Pset-1563864,aligned,,,high,ai_draft,8
+967,wave2,Goedel-Pset-1563951,weak,conclusion_in_premise,结论与前提 h₁ 完全相同（循环）；数值 10!/(7!3!)=120 本身正确,high,ai_draft,10
+968,wave2,Goedel-Pset-156594,aligned,,,high,ai_draft,9
+969,wave2,Goedel-Pset-1567503,partial,weak_claim; extra_premise,"题面对任意满足 x^8+y^8≤1 的实数 x,y 证明；形式化额外加了 x≥0、y≥0、x≥y（题面没有），只覆盖一个子集。",medium,ai_draft,2
+970,wave2,Goedel-Pset-1567666,aligned,,10+3·10=40，与结论一致,high,ai_draft,3
+971,wave2,Goedel-Pset-1568602,weak,vacuous,h1 p=81 与 h2 m=81 推出 p-m=0，与 h0 p-m=68 矛盾，前提不可满足（正确：p=81，m=13）。,high,ai_draft,2
+972,wave2,Goedel-Pset-1570543,aligned,,,high,ai_draft,9
+973,wave2,Goedel-Pset-15709,aligned,,,high,ai_draft,5
+974,wave2,Goedel-Pset-1574219,aligned,,10x=x+720 ⇒ x=80，故题面断言 800 为假；Lean 证出真值 80（蕴含 800 不成立），与判断 False 一致,medium,ai_draft,10
+975,wave2,Goedel-Pset-1574476,misaligned,encoding_bug; false_claim,y 未绑定（autoImplicit 会将其隐含全称），且 S 是整数集而非格点集：对任意 y，S={x | x^2-y^2=N} 至多 2 元，card=30 为假；30 本身才是原题答案。,medium,ai_draft,2
+976,wave2,Goedel-Pset-1577538,partial,weak_claim; missing_minimality,p_11≈10^95.5≤10^100，p_12≈10^154.5>10^100，题面 c 从 1 起计数时最小 n 为 13，远小于 45；Lean 只给 n≥45 的充分条件，无最小性,high,ai_draft,10
+977,wave2,Goedel-Pset-1577983,aligned,,5·2=10 ✓,high,ai_draft,10
+978,wave2,Goedel-Pset-1580338,aligned,,,medium,ai_draft,2
+979,wave2,Goedel-Pset-1580603,misaligned,false_claim,"反例 x=-1, y=2, a=5：左边 1+4-2-8+5=0 成立，而 2²+(-4)²-4a=0 不 >0，命题为假。正确范围是 a<5（判别式 20-4a>0），即圆存在要求 5-a>0；用严格 > 把 a=5 的反例放了进来。",high,ai_draft,9
+980,wave2,Goedel-Pset-158188,aligned,,(-1)^5-(-1)^4=-1-1=-2 ✓(Lean 自动取 ℤ)。,high,ai_draft,1
+981,wave2,Goedel-Pset-1583039,partial,weak_claim;no_attainment,"实际最大值 = (9/8)^3(9/8)^3(3/4)^2 = 4782969/4194304 ≈ 1.1403（x=y=9/8, z=3/4 取到）；Lean 只证 x³y³z² ≤ 3^14/5^8 ≈ 12.244 这个宽松上界，既非最优值也无可达性。",high,ai_draft,5
+982,wave2,Goedel-Pset-1583086,misaligned,false_claim,"边长与角之间没有任何约束:取 a=b=c=1(满足 0<a,b,c)得 1+1≠1,命题为假。",high,ai_draft,1
+983,wave2,Goedel-Pset-1586333,misaligned,irrelevant_encoding; false_claim,结论只是“存在元素落在 Icc 1 7 或 Icc 1 3 的 Finset”，与“每线 3 站、任两点有线路、任两线恰交 1 站”的 Steiner 三元系无关；且 n≥8 时两析取都不可能（card≤7 或 ≤3），命题为假。答案应为 7 条线路。,medium,ai_draft,9
+984,wave2,Goedel-Pset-1590271,aligned,,"令 s=x+y,p=xy 化归得 (s-10/3)(s+2/3)²/(s+2)≥0 且 |p|≤25/9，解集恰为 (5/3,5/3) 与 (-1/3,-1/3)",high,ai_draft,3
+985,wave2,Goedel-Pset-1590293,partial,weak_claim,"只给下界 sum ≥ 228，未断言 228 可达；最小值确为 228（{17,34,59,118}：乘积 4·17²·59²=2006²，和为 228）。",high,ai_draft,7
+986,wave2,Goedel-Pset-1594715,aligned,,,high,ai_draft,9
+987,wave2,Goedel-Pset-1598853,aligned,,,high,ai_draft,1
+988,wave2,Goedel-Pset-1599509,partial,weak_claim,"只证明了“x 属于所列集合 → 满足方程”这一侧（所列 1,2,−2,1±√2 确实都是根），没有断言这些就是全部实根（反方向缺失）；题问的是方程的（全部）不同实根集。",high,ai_draft,6
+989,wave2,Goedel-Pset-1604359,aligned,,"A={1,2,3}，U\A={4,5} 正确",high,ai_draft,4
+990,wave2,Goedel-Pset-1607469,misaligned,unrelated_to_problem;vacuous,"The locus is never described: the conclusion ∃! L:ℝ, L=3|AB|/(2√2) is trivially true and says nothing about where C may lie.",medium,ai_draft,8
+991,wave2,Goedel-Pset-161162,misaligned,wrong_answer,题面要求 φ 严格递减，Lean 断言 φ(a_i) < φ(a_{i+1})（递增）方向相反；取素数序列即可满足 Lean（命题真但与题意相反）,high,ai_draft,3
+992,wave2,Goedel-Pset-1612037,aligned,,"gcd(187,119)=17，且 17=3·5+2 即五进制 32 ✓",high,ai_draft,10
+993,wave2,Goedel-Pset-1615854,aligned,,,high,ai_draft,6
+994,wave2,Goedel-Pset-1616800,aligned,,,high,ai_draft,9
+995,wave2,Goedel-Pset-1619273,aligned,,,high,ai_draft,6
+996,wave2,Goedel-Pset-1621906,misaligned,false_claim;encoding_bug,"f(n+1)−f n=3∨5 在 ℕ 中迫使序列严格递增，199 步增量和 ≥597，与 f 199≤200 矛盾；题面应为 |差|=3 或 5（该排列确实存在，如 1,4,7,2,5,8,3,6 分块）",high,ai_draft,4
+997,wave2,Goedel-Pset-1622232,misaligned,false_claim; encoding_bug,Lean 中 (-27)^(1/3) 并不等于 -3：指数 1/3 若落到 ℕ 即为 0，即 (-27)^0=1；若按 Real.rpow 则经 log(-27)=0 也取 1。于是左边 = 1+|1-√2|+1-2 = √2-1≈0.414，而右边 √2-5≈-3.586，命题为假。正确值应为 √2-5（实立方根 ∛(-27)=-3）。,high,ai_draft,9
+998,wave2,Goedel-Pset-1623585,partial,missing_step;weak_claim,"The conclusion gives the unrounded sum 140.1225; the problem asks for the result rounded to the nearest hundredth, 140.12.",high,ai_draft,8
+999,wave2,Goedel-Pset-1624250,aligned,,,high,ai_draft,6
+1000,wave2,Goedel-Pset-1627058,aligned,,y=-x²，a^x+a^y ≥ 2a^{(x-x²)/2} ≥ 2a^{1/8}（(x-1/2)²≥0），再取 0<a<1 的递减对数即得结论，命题成立。,high,ai_draft,5
+1001,wave2,Goedel-Pset-1628586,misaligned,wrong_value;false_claim,"0.85*40 - (20/100)*25 = 34 - 5 = 29, not 14; the correct fraction is 80% (34 - 0.80*25 = 14).",high,ai_draft,8
+1002,wave2,Goedel-Pset-1632862,aligned,,"b=60,a=44,c=16：44+4=48=60-12=3·16，和 120 ✓",high,ai_draft,10
+1003,wave2,Goedel-Pset-1632951,aligned,,,medium,ai_draft,6
+1004,wave2,Goedel-Pset-1636173,aligned,,1−(36/52)²=1−81/169=88/169 正确,high,ai_draft,4
+1005,wave2,Goedel-Pset-1636272,aligned,,,high,ai_draft,8
+1006,wave2,Goedel-Pset-1640882,partial,weak_claim;wrong_premise,方程有两解 x=0 与 x=(13-√41)/16≈0.4123；额外的 h₃ 等前提把第二个解排除，只得到 x=0，解集不完整,medium,ai_draft,3
+1007,wave2,Goedel-Pset-1648582,misaligned,false_claim; encoding_bug,"h2 恒真（∀x,∃!y,y=f x），取 x0=1,y0=0 满足全部前提但 0≠3-2+2=3；切线条件根本没编码，正确切线为 y=-x 与 y=8x-22。",high,ai_draft,2
+1008,wave2,Goedel-Pset-1653528,aligned,,,high,ai_draft,6
+1009,wave2,Goedel-Pset-1653697,misaligned,false_claim;encoding_bug,"准线值 35/12 对，但结论把顶点式 y=3(x-2)^2+3 与 x=2、y=35/12 并列，而 3(x-2)^2+3 ≥ 3 > 35/12，故结论恒假（如 x=0,y=15 满足 h₀ 却违反结论）。",high,ai_draft,7
+1010,wave2,Goedel-Pset-1658139,aligned,,,high,ai_draft,5
+1011,wave2,Goedel-Pset-1660285,aligned,,,high,ai_draft,9
+1012,wave2,Goedel-Pset-1665190,aligned,,2a²-4a+2023=2(a²-2a)+2023=2+2023=2025 ✓,high,ai_draft,10
+1013,wave2,Goedel-Pset-1668484,misaligned,false_claim;wrong_answer,精确和为 401/2=200.5（403/3+399/9+395/27+…），不是 405/2-5/(2·3^99)≈202.5；按 ℕ 语义则为 197≠202，两种读法都假。,high,ai_draft,7
+1014,wave2,Goedel-Pset-1670250,misaligned,false_claim;wrong_formula,x 比 y 少 (1-x/y)·100 = 300/7 ≈ 42.857%，Lean 断言 (x/y)·100 = 42.857…，而 (x/y)·100 = 400/7 ≈ 57.14，等式为假。,high,ai_draft,5
+1015,wave2,Goedel-Pset-167159,aligned,,,medium,ai_draft,8
+1016,wave2,Goedel-Pset-1675708,aligned,,,high,ai_draft,5
+1017,wave2,Goedel-Pset-1677059,aligned,,7.5/x=15/12=1.25 ⇒ x=6，与结论一致,high,ai_draft,3
+1018,wave2,Goedel-Pset-1677306,weak,vacuous,"h₁: ∀x, f x=2x+a 与 h₀: ∀x, f x=x²+3a² 矛盾（x=0 得 a=3a²，x=1 得 1+a=2+a），前提不可满足；且题问“有多少个 a”，结论未给个数 2",medium,ai_draft,4
+1019,wave2,Goedel-Pset-1678534,weak,trivially_true; integer_division,"式子的类型被 ∃k:ℤ 逼成 ℤ，`/` 是截断除法，取 k=该式本身即恒真，整性内容被抹掉（验算 n=0..5 得 0,0,1,50,1731,51700 确为整数）",medium,ai_draft,10
+1020,wave2,Goedel-Pset-1678970,aligned,,,high,ai_draft,9
+1021,wave2,Goedel-Pset-1679378,misaligned,unrelated;vacuous,与“DA 为 BD、CD 的等比中项”无关；且 a+b+c+d=1 与 abcd=1/64 由 AM-GM（积≤1/256）不可满足，命题空转,medium,ai_draft,4
+1022,wave2,Goedel-Pset-1681742,aligned,,,high,ai_draft,6
+1023,wave2,Goedel-Pset-1689456,misaligned,false_claim;encoding_bug,"集合条件实为 re²-9im²=144,45²=2025≠144 故 45∉S,结论 z∈S↔z=45 为假;原方程 √(9+3z)=12 的解确是 z=45。",high,ai_draft,1
+1024,wave2,Goedel-Pset-1692319,aligned,,,high,ai_draft,9
+1025,wave2,Goedel-Pset-1693627,aligned,,"(x+1)(y+1)=55 ⇒ {x,y}={4,10} ⇒ t=14，结论正确",high,ai_draft,3
+1026,wave2,Goedel-Pset-1697686,aligned,,,high,ai_draft,9
+1027,wave2,Goedel-Pset-1699674,aligned,,一个根为 (-23±√809)/20 ✓(前提 t²+(23/10)t-7/10=0 即 t 为根)。,high,ai_draft,1
+1028,wave2,Goedel-Pset-1705226,aligned,,,high,ai_draft,7
+1029,wave2,Goedel-Pset-1705335,misaligned,false_claim; wrong_value,"根 4,5,6 给出 a(x-4)(x-5)(x-6) = a(x³-15x²+74x-120)，故 c=74a、d=-120a，c/d = -37/60 ≈ -0.617，不是 1/8。",high,ai_draft,9
+1030,wave2,Goedel-Pset-1705996,weak,answer_in_premise;constant_check,The answer 6 is hard-wired as the default argument water_added := 6; the conclusion only verifies 12·0.6=(12+6)·0.4 and never asserts that 6 ounces are required (as a Π-type it even fails for water_added≠6).,medium,ai_draft,8
+1031,wave2,Goedel-Pset-1707102,aligned,,,high,ai_draft,2
+1032,wave2,Goedel-Pset-1707141,aligned,,,high,ai_draft,8
+1033,wave2,Goedel-Pset-171056,aligned,,,high,ai_draft,9
+1034,wave2,Goedel-Pset-1711995,misaligned,false_claim;encoding_bug,定义把 2^m·5^n 加在分母位置上的 p 上：14q=64p ⇒ 7|p，而 p 不可能是 2^m·5^n，故 IsTerminatingFraction 14 64 为假（n=14 确是最小解，对应 14/64=7/32，分母 32=2^5）；且未断言最小性。,high,ai_draft,5
+1035,wave2,Goedel-Pset-1712641,misaligned,false_claim,"存在解 (x,y,z)=(4,4,2):2⁴+2009=2025=3⁴·5²,故 ¬∃ 为假。",high,ai_draft,1
+1036,wave2,Goedel-Pset-1714481,aligned,,,high,ai_draft,8
+1037,wave2,Goedel-Pset-1716315,aligned,,,high,ai_draft,1
+1038,wave2,Goedel-Pset-1718362,aligned,,m²-2=2 ⇒ m=±2，m+1<0 ⇒ m=-2，与结论一致,high,ai_draft,3
+1039,wave2,Goedel-Pset-1719658,weak,vacuous,设 n=2^a3^b5^c·m，则 d(120n³) = (4+3a)(2+3b)(2+3c)·K（K 为若干 3e+1 之积）≡ 1 (mod 3)，而 120 ≡ 0 (mod 3)，故 d(120n³)=120 永不可满足（n<4000 扫描结果全部 ≡1 mod 3），前提空转，375 并未被真正证明。,high,ai_draft,6
+1040,wave2,Goedel-Pset-1722134,aligned,,,high,ai_draft,9
+1041,wave2,Goedel-Pset-1723873,aligned,,2πr=(1/3)πr² ⇒ r=6 ✓,high,ai_draft,10
+1042,wave2,Goedel-Pset-1727311,aligned,,,medium,ai_draft,8
+1043,wave2,Goedel-Pset-172733,aligned,,,high,ai_draft,5
+1044,wave2,Goedel-Pset-175122,misaligned,false_claim;condition_loss,"丢了『1..2004 的排列/互异』条件:常数列 a n=1 使每 10 项和=10≡0 (mod 10),故 ¬∃ 为假。",high,ai_draft,1
+1045,wave2,Goedel-Pset-178186,malformed,encoding_bug,"hf : f x = x^3 - a*x 中的 x 未在 binder 声明（只有 a、f），属自由变量；若按 autoImplicit 绑成隐变量，则 f 仅在一点被约束，∀x y, x<y → f x<f y 与 a≤0 不再等价，命题为假。",medium,ai_draft,9
+1046,wave2,Goedel-Pset-180041,aligned,,,high,ai_draft,2
+1047,wave2,Goedel-Pset-182290,aligned,,,medium,ai_draft,8
+1048,wave2,Goedel-Pset-183407,aligned,,5y/7y·100=500/7 正确,high,ai_draft,4
+1049,wave2,Goedel-Pset-184928,weak,vacuous,前提自相矛盾（h₃: a+c+d=180 与 h₁₁: a+c+d=240），前提不可满足故命题空转；结论 a+b+c+d=360 也不是题目所问的 ∠ABC，且与 60°/23° 的几何条件无关。,high,ai_draft,6
+1050,wave2,Goedel-Pset-189215,aligned,,,high,ai_draft,2
+1051,wave2,Goedel-Pset-189506,partial,weak_claim,只断言 7! % 8 = 0（即至少有 1 个零），未断言恰有 k=1 个（7! % 64 = 48 ≠ 0），是单侧必要条件,high,ai_draft,3
+1052,wave2,Goedel-Pset-189532,misaligned,false_claim; nat_division,数字无类型标注默认为 ℕ：60/100=0、4/5=0，左式=0≠4，命题为假；正确值 4 需在 ℚ/ℝ 中计算,medium,ai_draft,10
+1053,wave2,Goedel-Pset-196495,aligned,,,high,ai_draft,2
+1054,wave2,Goedel-Pset-197773,partial,missing_answer,只把方程改写为 (x-1)^4=2011，未求非实根之积；正确值为 (1+2011^(1/4)i)(1-2011^(1/4)i)=1+√2011。,high,ai_draft,2
+1055,wave2,Goedel-Pset-198136,weak,vacuous;floor_division,ℕ 除法是取整：由 ad−bc=1 得 a/b−c/d = 1/(bd)，可证 ⌊a/b⌋ > ⌊c/d⌋ 永不成立（只会落在同一整数区间，b=1 时也只是 ⌊c/d⌋=a−1），故 h₃/h₄ 不可满足、命题空转；结论本身（q≥b+d 与 q=b+d→p=a+c）是对的。,high,ai_draft,6
+1056,wave2,Goedel-Pset-199887,weak,circular;answer_in_premise,"The conclusion is literally the conjunction of hypotheses h0 (16+14=30) and h1 (30/5=6); the number of rows is assumed, not derived.",high,ai_draft,8
+1057,wave2,Goedel-Pset-203794,misaligned,wrong_value,面积条件 12|s² 给出最小 s=6（只 3 块），而 3 块 3×4 不能铺满 6×6；真实最小为 12 块（12×12），Lean 只编码了面积整除性,medium,ai_draft,10
+1058,wave2,Goedel-Pset-20423,malformed,encoding_bug;vacuous,"h₁₁ 中 x,y,z,w 未绑定（自由变量），无法 elaborate；即便绑定，h₄: 215<8² 为假使前提不可满足",medium,ai_draft,4
+1059,wave2,Goedel-Pset-205835,malformed,free_variable;encoding_bug,m 未绑定（自由变量），无法 elaborate；语义上 n=17、47 都是解（29²、61²），¬∃ 本身也是假的,high,ai_draft,3
+1060,wave2,Goedel-Pset-208549,aligned,,题面未定义 suitable/unsuitable；按 Lean 自造定义数值成立：(10^12-9^12)-10^12/9 = 606459352408 > 5·10^11，结论方向（unsuitable 更多）正确。,low,ai_draft,5
+1061,wave2,Goedel-Pset-209266,aligned,,x³+y³+z³-3xyz=(x+y+z)((x+y+z)²-3(xy+yz+zx))=8·4=32 ✓,high,ai_draft,10
+1062,wave2,Goedel-Pset-213967,partial,weak_claim,只断言 1<√3∧√3<2（真），既未断言答案是整数 2，也没用上 n 与前提 1<n。,medium,ai_draft,7
+1063,wave2,Goedel-Pset-215467,aligned,,,high,ai_draft,7
+1064,wave2,Goedel-Pset-221539,aligned,,数值计算 |∏_{k=0}^{15}(1+e^{2πik²/31})|≈2.000000（精确为 2）,high,ai_draft,4
+1065,wave2,Goedel-Pset-221730,aligned,,,high,ai_draft,5
+1066,wave2,Goedel-Pset-224676,misaligned,false_claim;encoding_bug,11000 在 Lean 中是十进制数，结论 24=11000 为假；正确应为 11000₂=24（q=e 对，e=d 错）,high,ai_draft,3
+1067,wave2,Goedel-Pset-224859,aligned,,48+96=144，480-144=336；默认参数与 h_* 重复但结论 336 与题面（两类人互不重叠）一致。,medium,ai_draft,9
+1068,wave2,Goedel-Pset-228210,aligned,,62 项移位求和与 192021…7980 一致，实测 A ≡ 0 (mod 1980)，确实可被 1980 整除,high,ai_draft,3
+1069,wave2,Goedel-Pset-22908,partial,weak_claim;approximation,只断言带容差的 ∃ cost_price（由 final=0.96·cost 得 cost = 96.2/0.96 ≈ 100.21，再要求 |100.21×1.002−100.41|<0.01），既没有精确断言成本价，也与通常读法 96.2 = cost×0.96×1.002（得 ≈100.0）不一致。,low,ai_draft,6
+1070,wave2,Goedel-Pset-239880,aligned,,,high,ai_draft,6
+1071,wave2,Goedel-Pset-245055,aligned,,5!/3!=120/6=20 正确,high,ai_draft,4
+1072,wave2,Goedel-Pset-245189,aligned,,,high,ai_draft,9
+1073,wave2,Goedel-Pset-249708,aligned,,,high,ai_draft,8
+1074,wave2,Goedel-Pset-250275,aligned,,,high,ai_draft,1
+1075,wave2,Goedel-Pset-252419,misaligned,false_claim; wrong_value,两向量之和 = 24cos(π/52)e^{i·13π/52}，模长 24cos(π/52)≈23.956、幅角 π/4；Lean 取 r=12√(2+√2)≈22.173（相当于半角差 π/8），与和的模长不符，等式为假（θ=π/4 正确）。,high,ai_draft,9
+1076,wave2,Goedel-Pset-256604,misaligned,false_claim; wrong_value,"反例 b=2, c=21/16：b⁴+(1-4c)b²+1=16-17+1=0 但 c≠3/4；题面“存在唯一正 b 使三次方程只有一个解”的条件未被编码",high,ai_draft,10
+1077,wave2,Goedel-Pset-258295,aligned,,,high,ai_draft,8
+1078,wave2,Goedel-Pset-259680,partial,weak_claim; missing_existence,"由 a³+3a 单调递增，条件等价于 a≥2/(b+1)；令 t=b+1，2a+3b≥4/t+3t-3，在 t=2/√3 取最小 4√3-3≈3.928（a=√3, b=2/√3-1 取到）。Lean 只给 ≥4√3-3，缺可达性/最优性。",high,ai_draft,9
+1079,wave2,Goedel-Pset-26067,aligned,,,high,ai_draft,8
+1080,wave2,Goedel-Pset-263229,aligned,,,high,ai_draft,9
+1081,wave2,Goedel-Pset-269192,aligned,,,high,ai_draft,2
+1082,wave2,Goedel-Pset-271226,weak,vacuous;nat_division,无类型标注时 1/10、9/10 在 Lean 中按 ℕ 截断为 0，命题退化为 0=0 恒真；作为 ℝ 等式 5·(1/10)^4·(9/10)=9/20000 才是正确概率。,medium,ai_draft,7
+1083,wave2,Goedel-Pset-273467,misaligned,false_claim,"(-1/3,2/3) 代入第一式得 37/9>2 不满足；且在 2x-4y=-3 上 13x²-4xy+4y² 最小值 9/4>2，方程组实际无解",high,ai_draft,3
+1084,wave2,Goedel-Pset-275411,aligned,,"r=√(64+24)=2√22,θ=arctan(√6/4) ✓。",high,ai_draft,1
+1085,wave2,Goedel-Pset-275710,aligned,,,high,ai_draft,6
+1086,wave2,Goedel-Pset-281386,misaligned,false_claim; wrong_value,"det=0 且三式相容 ⇒ 无穷多解，正确参数族为 (29/7-t, t-3/7, t)；Lean 的 (7-5t,1-t,t) 仅满足第一式（t=0 时第二式 17≠7）",high,ai_draft,10
+1087,wave2,Goedel-Pset-283248,aligned,,,high,ai_draft,8
+1088,wave2,Goedel-Pset-284494,partial,weak_claim;encoding_bug,"y:ℤ 使结论中的 20/21 变成 Int 除法=0,实际只断言 y>0;题问最小整数 y=1,只给了下界。",high,ai_draft,1
+1089,wave2,Goedel-Pset-288018,aligned,,,high,ai_draft,2
+1090,wave2,Goedel-Pset-291873,aligned,,,high,ai_draft,6
+1091,wave2,Goedel-Pset-294789,misaligned,unrelated,结论 (a+b)(b+c)(c+a) ≤ 8/27 是 AM-GM 型不等式，与“从 1234567…60 中删去 100 个数字使剩余数最小/最大”毫无关系。,high,ai_draft,6
+1092,wave2,Goedel-Pset-296083,aligned,,15/3=5，结论正确,high,ai_draft,3
+1093,wave2,Goedel-Pset-29843,misaligned,false_claim;encoding_bug,"第二因子应为 1+x²+…+x^2008,Lean 写成 x²+…+x^2010;改写后的方程除 x=1 外还有解 x≈0.999997,故 ∃! 为假(原式确实只有 x=1)。",high,ai_draft,1
+1094,wave2,Goedel-Pset-298663,misaligned,false_claim;wrong_answer,正确值 ≈200.751（精确比 910396456363789830578983/4534950068595839393923），即使按 ℤ 截断也是 200，绝不是 -182（符号也相反）。,high,ai_draft,7
+1095,wave2,Goedel-Pset-300266,partial,extra_hypothesis,题面只给 ∠N≅∠M≅∠B 与 ∠U+∠S=180，由此 3B+E=540，B 并不唯一确定；Lean 额外加了 h_E : E = B 才得 4B=540 → B=135。答案 135 依赖未给出的条件（缺失图形）。,low,ai_draft,9
+1096,wave2,Goedel-Pset-300577,misaligned,false_claim;wrong_value,"62y16 被 6 整除 ⟺ y∈{0,3,6,9}（如 62016=6·10336），其和为 18；Lean 断言唯一解 y=3，命题为假，且没给“和”。",high,ai_draft,6
+1097,wave2,Goedel-Pset-300959,aligned,,,high,ai_draft,9
+1098,wave2,Goedel-Pset-307817,aligned,,"x=2,y=5 ✓。",high,ai_draft,1
+1099,wave2,Goedel-Pset-310457,misaligned,false_claim;wrong_statement,"曲线即 x²=4y、F=(0,1)，|AF|=√2；但 Lean 断言的量是曲线上点 (x,y) 到 F 的距离 = 2cos²θ+1，θ=π/3 时为 1.5 ≠ √2（θ=π/4 时为 2），命题为假。",high,ai_draft,5
+1100,wave2,Goedel-Pset-312614,aligned,,,medium,ai_draft,7
+1101,wave2,Goedel-Pset-315218,weak,vacuous,"h_roots 不可满足：x=0 时左 −2·0+6=6>0 为真，右 0<−2∨0>3 为假；且 a=2 时 −2x²+ax+6 的根为 −2,3 需常数项 12 而非 6",medium,ai_draft,4
+1102,wave2,Goedel-Pset-316067,aligned,,a n=(1/2)(−2)^{n−1}，a1=1/2、a4=−4，公比 −2 以递推形式断言，符合题意,medium,ai_draft,4
+1103,wave2,Goedel-Pset-317576,misaligned,false_claim;condition_loss,"丢了 a,b>0 的前提:a=-14,b=10 时方程 x²+16x-561=0 有有理根 17、-33,但 a≠b。",high,ai_draft,1
+1104,wave2,Goedel-Pset-323774,aligned,,,high,ai_draft,2
+1105,wave2,Goedel-Pset-324394,misaligned,false_claim,"由 (lnN)²=2(lnM)² 可知 MN 无界：M=4、N=4^{√2}≈7.10 满足全部前提且 M≠N，但 MN≈28.4，不满足 1<MN<2（MN 不被夹在 (1,2)）。",high,ai_draft,7
+1106,wave2,Goedel-Pset-325202,misaligned,unrelated_to_problem;ambiguous_model,"The equation 2*(x+6)+11=35 forces x=6, but x's meaning is left undefined and the equation models neither 'gave equal numbers to 2 friends' nor '11 left', so the initial number of crackers (23 or 35) is not asserted.",low,ai_draft,8
+1107,wave2,Goedel-Pset-327003,misaligned,false_claim; encoding_bug,Lean 中 Real.sqrt(负数)=0 且 a/0=0：取 x=0 得 2/√(-2)=0，故 ∃y 成立而 x>2 不成立，双条件为假；正确定义域是 x>2。,high,ai_draft,2
+1108,wave2,Goedel-Pset-327515,aligned,,,high,ai_draft,5
+1109,wave2,Goedel-Pset-32998,misaligned,false_claim;wrong_answer,由 PR·10/100=700 得 PR=7000；前 5 年利息 350，本金三倍后再 5 年利息 1050，总利息应为 1400，不是 805。,high,ai_draft,7
+1110,wave2,Goedel-Pset-334386,misaligned,false_claim;encoding_bug,A 被钉死为 A i j = i*n+j（取值 0..n²−1，不是 1..n²），列和 ∑j (i*n+j) = i*n² + n(n−1)/2 随 i 变化；n=2 时第 0 列和为 1 ≠ 2n+1=5，命题为假，且完全没有表达“可以重排”。,high,ai_draft,6
+1111,wave2,Goedel-Pset-336572,partial,weak_claim,"只证了必要条件 d<16;h₁ 已假设方程有解,未证 0<d<16 时确有解,也没断言区间 (0,16)。",high,ai_draft,1
+1112,wave2,Goedel-Pset-336625,aligned,,,high,ai_draft,7
+1113,wave2,Goedel-Pset-338322,weak,circular;answer_in_premise,"The conclusion r = 2√69 is exactly hypothesis h3, so the inradius is assumed rather than derived.",high,ai_draft,8
+1114,wave2,Goedel-Pset-338763,aligned,,n+(n+1)=217 ⇒ n=108，108·109=11772 ✓,high,ai_draft,10
+1115,wave2,Goedel-Pset-340651,weak,vacuous;encoding_bug,"ℕ 下 (k+1)/k=1,乘积恒为 1≠16,h₁ 不可满足,与 h₂(a/b=16) 一起使前提矛盾;正确解 a=64,b=63,a+b=127。",high,ai_draft,1
+1116,wave2,Goedel-Pset-341612,aligned,,(15·3739)/(21·3739)=15/21=5/7 正确,high,ai_draft,4
+1117,wave2,Goedel-Pset-343826,weak,trivially_true; conclusion_in_premise; encoding_bug,"h₀ 已把 l 定为 y=x+a（斜率 1），h₁（(4,6) 上 l=x+2）直接推出 a=2，结论退化成 a=2↔a=2；题意应是斜率 a/2 与 1 相等",medium,ai_draft,10
+1118,wave2,Goedel-Pset-356744,misaligned,false_claim;encoding_bug,"求和只到 10x(题面到 2012x),且 1/671≤x<3/2012 时所有 floor 为 0、和=0≠2013,等价式不成立。",high,ai_draft,1
+1119,wave2,Goedel-Pset-359452,aligned,,,high,ai_draft,6
+1120,wave2,Goedel-Pset-364870,misaligned,false_claim;wrong_value,M(Al₂O₃) = 2×26.98+3×16.00 = 101.96，Al% = 53.96/101.96 = 52.9227%，|52.9227−52.91| = 0.0127 > 0.01，命题为假（应约 52.92%）。,high,ai_draft,6
+1121,wave2,Goedel-Pset-365037,aligned,,,high,ai_draft,5
+1122,wave2,Goedel-Pset-366529,aligned,,"1806=2·3·7·43,满足 p|1806 ↔ (p-1)|1806 对全部素数 p 成立 ✓。",high,ai_draft,1
+1123,wave2,Goedel-Pset-366835,aligned,,,high,ai_draft,5
+1124,wave2,Goedel-Pset-368833,aligned,,(72−8·2)/8=7 正确,high,ai_draft,4
+1125,wave2,Goedel-Pset-369287,weak,vacuous;nat_division,无类型标注：(3*3)/2=4、(4)/12=0、3/8=0，命题退化为 0=0 恒真；按 ℝ 才有 4.5/12=3/8（正确概率）。,medium,ai_draft,7
+1126,wave2,Goedel-Pset-370064,aligned,,,high,ai_draft,9
+1127,wave2,Goedel-Pset-372608,aligned,,245+758=1003 正确,high,ai_draft,4
+1128,wave2,Goedel-Pset-375101,partial,missing_answer,只算出对角线 √(15^2+20^2)=25，没有求绕该对角线旋转所得旋转体的体积。,high,ai_draft,2
+1129,wave2,Goedel-Pset-375583,aligned,,,high,ai_draft,2
+1130,wave2,Goedel-Pset-377155,partial,weak_claim,"解集是 (-2,3)，Lean 用 Set.Ioc (-2) 3（含 3）只给超集且只证单方向；x=3 时 9<9 不成立",high,ai_draft,3
+1131,wave2,Goedel-Pset-377740,misaligned,false_claim; division_by_zero,取 a=b=c=d=0 满足三个前提，但 a·c/(b·d)=0/0=0≠15；需补 b·d≠0（题面隐含非零）,high,ai_draft,10
+1132,wave2,Goedel-Pset-378405,weak,trivial; conclusion_restates_premise,"结论 ∃e f g h 只是重复前提 a,b,c,d 及 d<a+b+c，完全没有断言能构成梯形。",high,ai_draft,2
+1133,wave2,Goedel-Pset-381940,aligned,,,high,ai_draft,6
+1134,wave2,Goedel-Pset-383988,aligned,,g 整除 (97^10+97^3+1)-(97^10+1)=97^3 且 g 与 97 互素 ⇒ g=1 ✓,high,ai_draft,10
+1135,wave2,Goedel-Pset-384575,misaligned,false_claim,第六次落地总路程=150+100(1+1/3+1/9+1/27+1/81)=150+100·121/81≈299.38；式中和=150(1+1/3+…+1/243)≈224.69，也不等于 299.2。,high,ai_draft,2
+1136,wave2,Goedel-Pset-387354,misaligned,false_claim;encoding_bug,Int.toNat (4 % 7)=4≠2；4/7 的第 125 位确实是 2，但该式断言的是 4%7=2,high,ai_draft,4
+1137,wave2,Goedel-Pset-388192,aligned,,h(3)=26，h(26)=3·676+26-4=2050,high,ai_draft,3
+1138,wave2,Goedel-Pset-389723,aligned,,,high,ai_draft,6
+1139,wave2,Goedel-Pset-389871,weak,circular;answer_in_premise,"The conclusion 2*18=36 is identical to hypothesis h2, and the compound asked for (H₂) is never identified.",high,ai_draft,8
+1140,wave2,Goedel-Pset-393157,aligned,,,high,ai_draft,8
+1141,wave2,Goedel-Pset-393283,aligned,,,high,ai_draft,6
+1142,wave2,Goedel-Pset-393707,aligned,,,high,ai_draft,7
+1143,wave2,Goedel-Pset-397114,misaligned,false_claim;wrong_quantifier,题面要求列出 p≤1000 且 2p+1 为完全幂的所有素数，Lean 反而断言所有这样的 p 都 ≤1000（且 h 中的 m 未绑定）；反例 p=1093，2·1093+1=2187=3^7>1000。,medium,ai_draft,5
+1144,wave2,Goedel-Pset-397593,aligned,,糖 10 ⇒ 黄油 4、面粉 6，合计 20 ✓,high,ai_draft,10
+1145,wave2,Goedel-Pset-398240,weak,vacuous;irrelevant,前提不可满足：a<b<c<d<e 且 a+b+c+d+e=100 给 e=20，则 a+b+c+d ≤ 16+17+18+19=70 < 80；且与题面的圆内接四点、比值等式毫无关系。,high,ai_draft,5
+1146,wave2,Goedel-Pset-399898,misaligned,false_claim; encoding_bug,S 未被规定为全体这类根：取 S={2} 即满足 h₀（2^2013=2^2013）与 h₁（k=1），但 ∏z = 2 ≠ 1；题面应为全体这类根的乘积即 -2^813（非原始 2013 次单位根个数 813=2013-1200）。,high,ai_draft,9
+1147,wave2,Goedel-Pset-407703,misaligned,false_claim,52₈-27₈ = 42-23 = 19 = 23₈，而 Lean 的右边 2·8+5 = 21，数值错（应为 2·8+3）,high,ai_draft,3
+1148,wave2,Goedel-Pset-408151,aligned,,半价 14 ⇒ 总价 2·14=28，结论 2x=28 正确,medium,ai_draft,3
+1149,wave2,Goedel-Pset-409930,aligned,,苹果每打 2、香蕉 3 ✓。,high,ai_draft,1
+1150,wave2,Goedel-Pset-414047,partial,weak_claim,log8(5x)=3 得 x=512/5，精确值 log_x125=3ln5/(9ln2-ln5)≈1.043083，而 10428/10000=1.0428 只是近似值。,medium,ai_draft,2
+1151,wave2,Goedel-Pset-414313,misaligned,false_claim,"x<1 时 √((x-2)²)=2-x,左式=|3x-2|;取 x=4/5 得左 0.4、右 2-3x=-0.4,命题为假。",high,ai_draft,1
+1152,wave2,Goedel-Pset-415753,weak,vacuous;weak_claim;encoding_bug,"h4 is unsatisfiable (at j=0 the constant sequence k_seq≡i always gives k consecutive cells), so the statement is vacuous; the board is unused and 4(n-k) is only a one-sided bound, with n/2 and 2n/3 being ℕ floor division.",medium,ai_draft,8
+1153,wave2,Goedel-Pset-424910,aligned,,,high,ai_draft,5
+1154,wave2,Goedel-Pset-429277,aligned,,,high,ai_draft,6
+1155,wave2,Goedel-Pset-435339,aligned,,,high,ai_draft,2
+1156,wave2,Goedel-Pset-436090,aligned,,,high,ai_draft,7
+1157,wave2,Goedel-Pset-440870,aligned,,54 km/h=15 m/s，15·30-130=320 ✓,high,ai_draft,10
+1158,wave2,Goedel-Pset-44129,misaligned,false_claim,2^{-1/2}≈0.7071 > log₃2≈0.6309，故结论 b<c 为假；最小者 a=1/2 虽对，但整条链式比较不成立。,high,ai_draft,7
+1159,wave2,Goedel-Pset-441751,aligned,,,medium,ai_draft,5
+1160,wave2,Goedel-Pset-444419,aligned,,,high,ai_draft,5
+1161,wave2,Goedel-Pset-445965,aligned,,,high,ai_draft,7
+1162,wave2,Goedel-Pset-445969,misaligned,false_claim; wrong_value,i^(2(k+1)) = (-1)^(k+1)，和 = Σ_{j=1}^{2004} j(-1)^j = (2-1)+(4-3)+…+(2004-2003) = 1002，不是 1503。,high,ai_draft,9
+1163,wave2,Goedel-Pset-445971,aligned,,(-1)^36+1^27 = 1+1 = 2，选项 D,high,ai_draft,3
+1164,wave2,Goedel-Pset-448238,aligned,,(7/12)/(1/2)=7/6 正确,high,ai_draft,4
+1165,wave2,Goedel-Pset-448943,aligned,,,high,ai_draft,6
+1166,wave2,Goedel-Pset-449160,aligned,,1/16−1/24=1/48，结论 1/sohan=48（sohan 表速率）对应 48 天，正确,medium,ai_draft,4
+1167,wave2,Goedel-Pset-451362,aligned,,,high,ai_draft,2
+1168,wave2,Goedel-Pset-452894,weak,circular,"hC 直接给 C=125、hD 给 D=180-C,结论由前提立即得到;B=180-A 也是假设而非由平行四边形性质推出。",high,ai_draft,1
+1169,wave2,Goedel-Pset-453159,weak,tautological,"结论 x₁+x₂=-2 是封闭常数式（-3+1=-2），整个蕴含链恒真、方程从未被使用；-3,1 确为全部解且和为 -2",medium,ai_draft,3
+1170,wave2,Goedel-Pset-459193,weak,encoding_bug,ℕ 除法截断：63/81=0、7/9=0，等式 0=0 恒真，完全没表达比值（Molly=81，比值应为 7/9≈0.778）。,high,ai_draft,9
+1171,wave2,Goedel-Pset-462044,aligned,,,high,ai_draft,7
+1172,wave2,Goedel-Pset-464066,aligned,,,high,ai_draft,7
+1173,wave2,Goedel-Pset-464803,weak,vacuous;unrelated_to_problem,"The conclusion ∃ v, v = catalan n is trivially true (take v itself) and never counts triangulations of the (n+2)-gon.",medium,ai_draft,8
+1174,wave2,Goedel-Pset-464905,misaligned,wrong_answer;false_claim,"所求概率应为 C(13,2)·13³/C(52,5)=2197/33320≈0.0659，Lean 的 2197/83300≈0.0264 不是本题答案（且该式只是无关的纯数值恒等式）。",high,ai_draft,7
+1175,wave2,Goedel-Pset-465897,aligned,,,high,ai_draft,2
+1176,wave2,Goedel-Pset-471130,aligned,,2·3·4·5·6·10=7200 ✓,high,ai_draft,10
+1177,wave2,Goedel-Pset-472431,misaligned,false_claim;encoding_bug,无类型标注时 125/10000 与 5/2 均按 ℕ 解释：125/10000=0，0*40=0 ≠ 2=5/2，命题为假（在 ℚ/ℝ 下才是 5/2）。,medium,ai_draft,5
+1178,wave2,Goedel-Pset-473441,partial,weak_claim;no_attainment,乘积 = n³(n+1)(2n+1)²/12，n≤2010 中满足为完全平方的只有 1 和 48（答案 48）；Lean 只断言 n ≤ 1935，既非答案也无 1935 可达性。,high,ai_draft,5
+1179,wave2,Goedel-Pset-473547,weak,vacuous;encoding_bug,"h₃: z=12 与 h₁,h₂,h₄ 矛盾（x−y=7、x+y=25 给 x=16,y=9，则 x²+y²=337 ≠ 144），前提不可满足故空转；题中 12 应是斜边上的高（两段乘积 pq=144），答案为 15,20,25，Lean 的结论也与 h₃ 冲突。",high,ai_draft,6
+1180,wave2,Goedel-Pset-474784,aligned,,,high,ai_draft,8
+1181,wave2,Goedel-Pset-475225,aligned,,,high,ai_draft,5
+1182,wave2,Goedel-Pset-476357,partial,weak_claim,"只断言 log_{1/2}x≥0 ∧ 0<x ⇒ 0<x≤1（且 x≤1 几乎是前提的重述），没有给出定义域的完整刻画（反方向 x∈(0,1] 时根号有定义）。",medium,ai_draft,7
+1183,wave2,Goedel-Pset-483075,aligned,,,high,ai_draft,2
+1184,wave2,Goedel-Pset-486503,weak,vacuous,h₃ 使 |x-4|+|x+6|=10，结论退化为 1 ≤ 10+|x|，恒真；未涉及题面所问的最小值 11,medium,ai_draft,3
+1185,wave2,Goedel-Pset-486648,weak,vacuous;weak_claim,"x,y>0 时 xy/(x²+y²)∈(0,1/2],arccos≤60°(π/3 rad),h₂ 的 90≤arccos 不可满足;体积上界 (5√2-7)/162 虽正确但只给 ≤ 且无可达性。",high,ai_draft,1
+1186,wave2,Goedel-Pset-490863,aligned,,,high,ai_draft,7
+1187,wave2,Goedel-Pset-491258,malformed,encoding_bug,"m 未声明绑定(h₁ : q.degree = m),无法 elaboration;即便绑定,由 8m=12 得 m=3/2,断言 m=4 也错。",high,ai_draft,1
+1188,wave2,Goedel-Pset-49126,aligned,,,high,ai_draft,6
+1189,wave2,Goedel-Pset-492129,malformed,encoding_bug,结论中的 x 没有任何 binder（自由变量/未声明绑定），定理无法 elaboration；数学上 (x-1)(x²+4x+5) 使命题对 ℝ 成立。,medium,ai_draft,5
+1190,wave2,Goedel-Pset-492259,aligned,,,medium,ai_draft,5
+1191,wave2,Goedel-Pset-492690,weak,vacuous,h₀ 把方向写反（成了 P⇒x<m，即『充分』），且对任意有限 m 都不可满足（取 x 任意大即矛盾），命题空转；正确答案最大 m=-2。,medium,ai_draft,7
+1192,wave2,Goedel-Pset-503930,partial,weak_claim;missing_existence;wrong_value,"Only the lower bound 1/a+3/b ≥ 15 is proved; the true minimum is 11+6√2 ≈ 19.485 (at a≈0.160, b≈0.227), and neither optimality nor attainment is asserted.",high,ai_draft,8
+1193,wave2,Goedel-Pset-504582,aligned,,,high,ai_draft,1
+1194,wave2,Goedel-Pset-506027,partial,weak_claim,"题目问 1≤n≤50 中 σ(n) 为奇素数的个数（共 5 个：n=2,4,9,16,25，σ=3,7,13,31,31），Lean 只断言存在一个这样的 n，完全没有计数。",high,ai_draft,7
+1195,wave2,Goedel-Pset-507955,aligned,,,high,ai_draft,8
+1196,wave2,Goedel-Pset-512057,aligned,,,high,ai_draft,2
+1197,wave2,Goedel-Pset-513988,aligned,,,high,ai_draft,7
+1198,wave2,Goedel-Pset-516208,aligned,,,high,ai_draft,9
+1199,wave2,Goedel-Pset-517088,aligned,,n=512 ⇒ 511=n-1，答案 511 ✓,medium,ai_draft,10
+1200,wave2,Goedel-Pset-517316,misaligned,irrelevant_encoding,命题讲的是 Finset 与函数 Fin 6→Fin 6 的存在性，与“6×6 多米诺铺砌必有一条不切断骨牌的直线”毫无关系；board 取全格时结论平凡成立，题面内容完全没编码。,high,ai_draft,9
+1201,wave2,Goedel-Pset-518759,partial,weak_claim,"只证值域⊆[-1/3,1]；未断言区间内每个值可达（sinθ=±1 取端点），范围未完整刻画",medium,ai_draft,3
+1202,wave2,Goedel-Pset-519669,aligned,,"21600=2.16×10⁴ ✓(Lean 中该式是 Float 等式,2.16*10^4=21600 成立)。",medium,ai_draft,1
+1203,wave2,Goedel-Pset-523303,weak,vacuous,前提 (7⁻¹:ZMod 101)=55 为假：7·29=203≡1 (mod 101)，故 7⁻¹=29≠55，前提不可满足 → 空转。题面数据下 55²=3025≡96 与结论一致，但真实 49⁻¹=29²=33，与 96 不同。,high,ai_draft,9
+1204,wave2,Goedel-Pset-527798,misaligned,false_claim; wrong_value,实算 49^303·3993^202·39^606 ≡ 561 (mod 1000)，即选项 C，不是 721,high,ai_draft,10
+1205,wave2,Goedel-Pset-528465,misaligned,wrong_value; wrong_scope,100 与 1000 之间的三位回文共 90 个，含数字 5 的有 18 个 ⇒ 20%；Lean 用 9/90 又并入四位回文，得 37/180≈20.56%,high,ai_draft,10
+1206,wave2,Goedel-Pset-529446,aligned,,,high,ai_draft,8
+1207,wave2,Goedel-Pset-538354,aligned,,由 (ab+bc+ca)²≥3abc(a+b+c) 及 sp=ab+bc+ca 得 ab+bc+ca≥3，即 a+b+c≥3/(abc)，等号 a=b=c=1,high,ai_draft,4
+1208,wave2,Goedel-Pset-539145,aligned,,,high,ai_draft,2
+1209,wave2,Goedel-Pset-544596,aligned,,"ℕ 除法即向下取整,与 a_k=⌊n^k/k⌋ 一致;断言无穷多 k 使 a_k 为奇数 ✓(依赖 Nat.floor 在 ℕ 上可 elaboration)。",low,ai_draft,1
+1210,wave2,Goedel-Pset-547392,misaligned,false_claim;vacuous_premise,36⁻¹ ≡ 28 (mod 53)（36·28=1008≡1），Lean 断言 15（36·15≡10）；且给定前提 17⁻¹≡38 本身为假（17·38≡10），前提不可满足。,high,ai_draft,5
+1211,wave2,Goedel-Pset-554580,aligned,,,high,ai_draft,5
+1212,wave2,Goedel-Pset-557554,misaligned,false_claim; encoding_bug,"Lean 的大运算符体延伸到行尾，求和实为 Σ_{k=0}^{33}(C(33,k)-1) = 2^33-34 = 8589934558 ≡ 1 (mod 9)，不为 7；只有写成 (Σ C(33,k))-1 = 2^33-1 才 ≡ 7。按真实语义命题为假。",medium,ai_draft,9
+1213,wave2,Goedel-Pset-563686,misaligned,false_claim;weak_claim,"最大值 49/4=12.25(y=0,x=z=3.5 时取到),21/2=10.5,断言为假;且只给上界未断言可达。",high,ai_draft,1
+1214,wave2,Goedel-Pset-56758,misaligned,encoding_bug; false_claim,0.145145145145 是有限小数 145145145145/10^12=29029029029/200000000000，num+den=229029029029≠1144；1144 对应循环小数 0.145145…=145/999。,high,ai_draft,2
+1215,wave2,Goedel-Pset-569510,aligned,,,high,ai_draft,9
+1216,wave2,Goedel-Pset-570424,misaligned,false_claim;encoding_bug,"该 filter 统计 [0,9999] 中不等于 0,1,2,3 的数 = 9996≠192；正确值 3·4³=192",high,ai_draft,4
+1217,wave2,Goedel-Pset-571341,aligned,,,high,ai_draft,8
+1218,wave2,Goedel-Pset-573525,partial,weak_claim;missing_converse,"只证 |x−3|<2 ⇒ 1<x<5（单向），未证 (1,5) 中每个 x 都是解，故解集断言不完整；另多加前提 h₂: 0<x",medium,ai_draft,4
+1219,wave2,Goedel-Pset-574301,misaligned,false_claim;encoding_bug,"正确计数 5(首位)·10(末位)·56(中间两位乘积>10)=2800,不是 3050;且 % 左结合使条件成为 ((n/10)%10*(n/100))%10>10,恒假。",high,ai_draft,1
+1220,wave2,Goedel-Pset-574592,aligned,,1.2·0.5=0.6，即选项 B，正确,high,ai_draft,4
+1221,wave2,Goedel-Pset-578221,weak,tautology,结论 2(Va+Vb+Vc)=4V+V_total 对定义的 V 恒成立（两边都等于 (4/3)R^3(α+β+γ)），并未断言该体积就是所求几何体的体积。,high,ai_draft,2
+1222,wave2,Goedel-Pset-581643,aligned,,3·(-1)+(-2)·5+4·(-3)=-25 ✓,high,ai_draft,10
+1223,wave2,Goedel-Pset-583294,weak,vacuous; wrong_value,x²+42x+384=0 的根是 (-42±√228)/2 ≈ -13.45 与 -28.55，差 √228 = 2√57 ≈ 15.10；-24 代入得 576-1008+384 = -48 ≠ 0（-16 亦然），前件为假 → 命题空转，答案 8 也不对。,high,ai_draft,9
+1224,wave2,Goedel-Pset-584592,partial,weak_claim;encoding_bug,只证二倍角恒等式 (cosθ+isinθ)²=cos2θ+isin2θ（对任意角恒真），且 75/150 在 Lean 中是弧度，未断言 z² 所在象限（应第二象限）,medium,ai_draft,3
+1225,wave2,Goedel-Pset-589292,aligned,,,medium,ai_draft,5
+1226,wave2,Goedel-Pset-591519,aligned,,0.4·800=320 正确,high,ai_draft,4
+1227,wave2,Goedel-Pset-596299,aligned,,8250/400=20.625，20.625/5.5=3.75，结论正确,high,ai_draft,3
+1228,wave2,Goedel-Pset-597350,weak,circular,"IsInflation p 的定义就是 ∀t₁<t₂, p t₁<p t₂,与 h_mono 相同,结论即前提;且完全没有图形/选项内容。",high,ai_draft,1
+1229,wave2,Goedel-Pset-598865,misaligned,false_claim;division_by_zero,"C=−15/2, D=27/2 是对的，但 Lean 的 ∀x 恒等式在极点失效：x=3 时左端 (18−3)/0 = 0（Lean 中 a/0=0），右端 C/0 + (27/2)/(−2) = −27/4 ≠ 0，故 ↔ 的 ← 方向为假，整个命题为假（应限制 x∉{3,5}）。",high,ai_draft,6
+1230,wave2,Goedel-Pset-600592,misaligned,unrelated,"结论 ∃ x y, x+y=2 ∧ x>0 ∧ y>0 与“从凸四边形某顶点作直线平分面积”无关，而且取 x=y=1 即恒真，属无关的空话。",high,ai_draft,6
+1231,wave2,Goedel-Pset-603882,malformed,encoding_bug,"结论中 k 未声明（自由变量 2^k），无法 elaborate；且题问的是满足条件的 (a,b,n) 个数，未被断言",high,ai_draft,4
+1232,wave2,Goedel-Pset-604309,aligned,,,high,ai_draft,9
+1233,wave2,Goedel-Pset-606174,aligned,,"tan 值 1,2,3 对应角 45°,63.43°,71.57° 和为 180°，A>B>C 时 tan B=2 正确",high,ai_draft,4
+1234,wave2,Goedel-Pset-609495,aligned,,,high,ai_draft,7
+1235,wave2,Goedel-Pset-611647,aligned,,若三者都<1：由 b=2-x<1 得 x>1 ⇒ x²>1 ⇒ a=x²+1/2>1，矛盾，故至少一个 ≥1 ✓,high,ai_draft,10
+1236,wave2,Goedel-Pset-618141,aligned,,,high,ai_draft,8
+1237,wave2,Goedel-Pset-620386,malformed,encoding_bug,z 未在 binder 中声明（定理只声明 f : ℝ→ℝ 且未被使用），结论含自由变量 z，无法 elaboration；且 (4z⁴-6z³+7z²-17z+3)/(5z+4) 也不是“商”，而是整式比值。,high,ai_draft,9
+1238,wave2,Goedel-Pset-624840,partial,missing_case;one_solution_only,"Only the tangent 3x+4y=12 is provided, but x=4 is also tangent to the circle through (4,0); the problem's answer (two tangents) is only half covered.",medium,ai_draft,8
+1239,wave2,Goedel-Pset-625378,weak,vacuous,前提矛盾：M=60π 与 M=πr² 给 r²=60，而 M/N=15、N=2πr 给 r=30；前提不可满足，r=2√15 只是面积条件的推论,high,ai_draft,3
+1240,wave2,Goedel-Pset-629047,partial,weak_claim;missing_uniqueness,"对应题目的 tangent_circles_specific_case 只是 ∃ r₂ 满足相切条件且 r₂∈{3,7}（存在性，r₂=3 即可），并未断言“相切时 r₂ 必为 3 或 7”；另一条一般性定理还是假的（r₁=5,r₂=2,d=3 时 d=|r₁−r₂| 成立，但 r₂≠d+r₁ 也≠d−r₁）。",medium,ai_draft,6
+1241,wave2,Goedel-Pset-629318,weak,vacuous,结论 8√3 = 8√3 是恒真等式，完全没有断言面积；正解为 8√3/3,high,ai_draft,3
+1242,wave2,Goedel-Pset-629530,misaligned,false_claim; encoding_bug,取 x=y=0 时两条前提均为 0=0，但结论 2xy=60 不成立；非退化时两条件又互相矛盾，两个外接圆半径的几何完全没有被编码。,medium,ai_draft,2
+1243,wave2,Goedel-Pset-63296,aligned,,,high,ai_draft,8
+1244,wave2,Goedel-Pset-633450,weak,vacuous;encoding_bug,ℕ 截断减法使 k=0 时 2^0-m=0，任何素数都整除 0，取任意 n 个素数即可平凡满足，题目的真正素因子内容被空转,medium,ai_draft,3
+1245,wave2,Goedel-Pset-634320,aligned,,,high,ai_draft,5
+1246,wave2,Goedel-Pset-636464,partial,weak_claim,"只证 B⊆A ⇒ m∈{-1/2,0,1/3}（必要性），未证这些 m 都使 B⊆A；答案集合本身正确",medium,ai_draft,3
+1247,wave2,Goedel-Pset-638224,misaligned,false_claim;unrelated_to_problem;encoding_bug,"Taking a=b=c=d=1003 satisfies all hypotheses, but 2006 % 4 = 2, so every disjunct of the conclusion is false; the statement has nothing to do with the 2006×2006 board.",high,ai_draft,8
+1248,wave2,Goedel-Pset-641925,aligned,,Jim 20 分钟（1/3 h）走 3 mi，Bob 走 2 mi ⇒ x=6 mph ✓,high,ai_draft,10
+1249,wave2,Goedel-Pset-645436,misaligned,unrelated,"两个定积分完全没有出现；结论 ∃x, x=∑_{i<q} p^i cos(ix) 对任意 p,q 都平凡成立，与题目无关。",high,ai_draft,7
+1250,wave2,Goedel-Pset-645694,misaligned,false_claim,(2x+4)/(x+2)=2（x≠-2），故 -x^2=2 无实根；x=-1 时右边=2≠-1、x=-2 时分母为 0，等价关系两边都不成立,high,ai_draft,3
+1251,wave2,Goedel-Pset-654048,misaligned,false_claim;wrong_value,"√200 = 10√2 ≈ 14.142, not 10, so the claimed equality is false.",high,ai_draft,8
+1252,wave2,Goedel-Pset-655637,aligned,,,high,ai_draft,9
+1253,wave2,Goedel-Pset-655735,misaligned,false_claim,"x=0 时左端 2/2 + 5/4 = 2.25 > 2 = 2−x，故 x=0 不满足不等式，但 0 ≤ 1，“x≤1 ↔ 不等式”为假；解集并不等于 (−∞,1]。",high,ai_draft,6
+1254,wave2,Goedel-Pset-657565,misaligned,false_claim; irrelevant_encoding,"h₀ 里 5 个 %10≠0 条件都退化为“末位非 0”，且 n≤100，故 S 是 1..100 中末位非 0 的数，card = 100-10 = 90 ≠ 7；题面的“数字和=5”“合数”完全没编码（真实反例 9 个：14,32,122,212,221,1112,1121,1211,11111）。",high,ai_draft,9
+1255,wave2,Goedel-Pset-662437,weak,trivially_true; conclusion_in_premise,均值-中位数=(x+8)-(x+4)=4 对任意 x 恒成立（题面本身不足以定 x）；结论只是把 h₈ 移项,high,ai_draft,10
+1256,wave2,Goedel-Pset-663919,aligned,,,high,ai_draft,2
+1257,wave2,Goedel-Pset-666436,misaligned,false_claim,374^2022 mod 1000：374^2≡876、^3≡624、^4≡376（此后偶数次为 376），故末三位是 376，不是 816。,high,ai_draft,2
+1258,wave2,Goedel-Pset-667116,weak,tautology,"结论 1·(1/199)=1/199 是恒真算术式，未断言所求概率 100/C(200,2)=1/199。",medium,ai_draft,2
+1259,wave2,Goedel-Pset-667364,aligned,,,high,ai_draft,6
+1260,wave2,Goedel-Pset-674720,aligned,,f(n)=2(n-1)(9n-2) → f(17)=4832 ✓。,high,ai_draft,1
+1261,wave2,Goedel-Pset-677396,aligned,,,high,ai_draft,9
+1262,wave2,Goedel-Pset-677948,partial,weak_claim,只证了 a ≤ 1（必要条件），未断言最大值可达 a=1；且 h₁ 用 f x ≤ f(x+1) 的离散步长，实际把前提收紧成 a ≤ 1/2。,medium,ai_draft,7
+1263,wave2,Goedel-Pset-679520,weak,trivially_true; irrelevant_claim,"Nat.gcd n 1=1 对任意 n 恒成立，根本没有计算这些数之间的公因数；正确值 1（gcd(101,111)=1）只是巧合对上（集合还含非回文 991）",medium,ai_draft,10
+1264,wave2,Goedel-Pset-680215,misaligned,false_claim; encoding_bug,"解为 (x,y)=(1,7),(-15,-9),(9,3)，对应 x+y = 8,-24,12（其总和 8-24+12 = -4 才是题面所求）；Lean 断言每个解都满足 x+y=-4，为假。",high,ai_draft,9
+1265,wave2,Goedel-Pset-687224,aligned,,,high,ai_draft,6
+1266,wave2,Goedel-Pset-690344,weak,circular,y 由 let y := 280 直接给定，蕴含式的前提自动成立，结论退化为 280=280（答案 280 对但完全空转）。,high,ai_draft,7
+1267,wave2,Goedel-Pset-694727,weak,vacuous,"x³+5x²-13x-35 并不以 (x-7)(x+1)² 为因式(D(7)=462,D(-1)=-18),A,B,C 不存在 → 前提不可满足;按预期分母 (x-7)(x+1)² 算 B=-1/32 而非 1/16。",high,ai_draft,1
+1268,wave2,Goedel-Pset-697397,malformed,free_variable;encoding_bug;false_claim,"z is a free variable (no binder), so the statement cannot elaborate; even ignoring that, the coefficients are wrong (z³ should be 16, not 17; z⁴ should be -12, not -8).",high,ai_draft,8
+1269,wave2,Goedel-Pset-697782,partial,weak_claim,"只断言所给值属于 [-2,1]∪{-3}（单向包含），没有断言该集合中每个值都能取到（真值域确实等于此集合，需存在性）。",medium,ai_draft,7
+1270,wave2,Goedel-Pset-702825,aligned,,,high,ai_draft,8
+1271,wave2,Goedel-Pset-703597,misaligned,false_claim;encoding_bug,ℕ 中 2/3=0，故 s=0，结论 s=40 为假；且题问四站之后 60·(2/3)^4≈11.85，不是一次,high,ai_draft,3
+1272,wave2,Goedel-Pset-705181,aligned,,,high,ai_draft,2
+1273,wave2,Goedel-Pset-706068,aligned,,10·7=70 ✓,high,ai_draft,10
+1274,wave2,Goedel-Pset-70969,weak,vacuous,"h₁: ∀ x, 0 < x 在 ℝ 上不可满足，前提空转、命题恒真；另外 f:ℝ→ℝ 的 f⁻¹ 是逐点取倒数，f⁻¹ 2 = (2/5)⁻¹ = 5/2 ≠ −2/3（f⁻¹(2) 的正确值是 −2/3）。",medium,ai_draft,6
+1275,wave2,Goedel-Pset-711795,misaligned,false_claim,"正确解为 (1/2,3/2) 与 (3/2,1/2)（√(1/2)+√(3/2)=√(2+√3)），此时 a≠b，故结论 a=b 为假",high,ai_draft,3
+1276,wave2,Goedel-Pset-712942,misaligned,false_claim;encoding_bug,"行列式 = -(x-a-b-c)(x²-(a²+b²+c²-ab-ac-bc))，根正是结论三项，但多加的前提 (a-x)(b-x)(c-x)=0 破坏命题：a=b=c=1,x=1 时前提成立而 x=1∉{3,0}。",high,ai_draft,7
+1277,wave2,Goedel-Pset-714603,misaligned,false_claim;encoding_bug,前提未要求 a₁ 与 a₂₀₁₇ 是不同根：取常数列 a_n≡2 满足 h_arith（差分为 0）且 a₁、a₂₀₁₇ 皆为根，但 a₂+a₁₀₀₉+a₂₀₁₆ = 6 ≠ 15，命题为假（正确值 15 需 a₁≠a₂₀₁₇）。,high,ai_draft,6
+1278,wave2,Goedel-Pset-717033,weak,vacuous;wrong_premise,"由解集 (-2,3) 得 b=a、c=-6a<0，与 h₀ 的 c>0 矛盾，前提不可满足；结论 (-3,2) 本身正确",medium,ai_draft,3
+1279,wave2,Goedel-Pset-717377,aligned,,,high,ai_draft,5
+1280,wave2,Goedel-Pset-71771,aligned,,,high,ai_draft,7
+1281,wave2,Goedel-Pset-719270,misaligned,unrelated;vacuous,与求 M 坐标无关；a+b+c=1 与 ab+bc+ca=1/2 不可满足（≤1/3），命题空转,medium,ai_draft,4
+1282,wave2,Goedel-Pset-719557,aligned,,,medium,ai_draft,6
+1283,wave2,Goedel-Pset-731694,aligned,,,high,ai_draft,5
+1284,wave2,Goedel-Pset-733547,malformed,free_variable;encoding_bug,"m_c and h_c are free (undeclared) variables, so the statement cannot elaborate; it also never uses the perpendicular-medians hypothesis.",high,ai_draft,8
+1285,wave2,Goedel-Pset-734333,partial,weak_claim;wrong_value;missing_existence,"Only e ≤ 215 is proved; the true maximum is 53 (43,43,43,43,53 has sum 225 and range 10), so the bound is off and neither tightness nor attainment is asserted.",high,ai_draft,8
+1286,wave2,Goedel-Pset-742878,misaligned,false_claim,Σ_{k≥1} k^3/3^k = 33/8 = 4.125（如 k=1..4 部分和 1/3+8/9+1+256/81 已远超 1.5），不是 3/2。,high,ai_draft,2
+1287,wave2,Goedel-Pset-743032,partial,missing_answer,"只验证 (p,q)=(7,3) 这一组解（13,17,7,13,11 均为素数），没有求出或断言全部满足条件的素数对。",high,ai_draft,2
+1288,wave2,Goedel-Pset-750132,aligned,,,medium,ai_draft,8
+1289,wave2,Goedel-Pset-752354,aligned,,,high,ai_draft,6
+1290,wave2,Goedel-Pset-752463,misaligned,false_claim;wrong_answer,"f(x)=ax-1 恒过 A=(0,-1)；Lean 改为断言 f(1)=1（即 a-1=1，a=2），在 a>0 且 a≠1 下不成立（如 a=3 时 f(1)=2）。",high,ai_draft,5
+1291,wave2,Goedel-Pset-755062,aligned,,2·124-110=138，结论 y=138 正确,high,ai_draft,3
+1292,wave2,Goedel-Pset-755949,aligned,,"令 u=x+1，(u+1)⁸=Σa_k u^k ⇒ a_k=C(8,k)，Σk·a_k=8·2⁷=1024 ✓（x 为隐式全称绑定，不影响结论）",medium,ai_draft,10
+1293,wave2,Goedel-Pset-75644,aligned,,,high,ai_draft,1
+1294,wave2,Goedel-Pset-758042,weak,answer_in_premise;vacuous,结论与前提 h₁ 完全相同（循环恒真）；且 h₀: 0<n 与 h₁: ∑_{k=n}^{n+19} k = 20n+190 = 190 矛盾（迫使 n=0），前提不可满足，也没有表达“最小”。,high,ai_draft,6
+1295,wave2,Goedel-Pset-758592,aligned,,,high,ai_draft,5
+1296,wave2,Goedel-Pset-758717,misaligned,false_claim; encoding_bug,百分号被漏掉：左边 = (63+4/5)·3150-(48+3/7)·2800+(17+2/3)·945/2 = 200970-135600+8347.5 = 73717.5，比正确值 737.175 大 100 倍，等式为假（正确值 737.175 = 2009.7-1356+83.475）。,high,ai_draft,9
+1297,wave2,Goedel-Pset-765747,aligned,,,high,ai_draft,6
+1298,wave2,Goedel-Pset-773021,aligned,,k≥5 时 k!≡0 (mod 10)，和 ≡1+2+6+24+78=111≡1 ✓,high,ai_draft,10
+1299,wave2,Goedel-Pset-773605,misaligned,false_claim;encoding_bug,"The stated formula evaluates to 2·2 + 2·2·3 + 3 = 19, not 17 (two circles meet in at most 2 points, not 2·circle_count), so the claimed equality is false even though 17 is the true answer.",high,ai_draft,8
+1300,wave2,Goedel-Pset-773869,misaligned,false_claim;missing_premise,"只有 a0=12,a1=−24 且未设等比，a 102 不受约束（取 a102=0 即违反）；若补等比则 a 102=12·2^{102}，非 −12·2^{101}",high,ai_draft,4
+1301,wave2,Goedel-Pset-776064,misaligned,false_claim,"命题断言所有满足 a^5≡0 (mod b^2) 的 a,b 都有 a^2≢0 (mod b)，但 a=1,b=1（或 a=4,b=32）即反例；题目只要求举出一个反例，不是全称否定。",high,ai_draft,2
+1302,wave2,Goedel-Pset-776668,aligned,,,high,ai_draft,5
+1303,wave2,Goedel-Pset-776797,aligned,,顶点 x=-b/2a=-4，f(-4)=-80+160-100=-20 ✓,high,ai_draft,10
+1304,wave2,Goedel-Pset-776988,misaligned,encoding_bug,∏_{n<k}(2n+1) 是前 k 个奇数之积（3·5·7·9…），不是前 k 个奇素数之积：k=3 时为 15 而非 105，故并非题面所问。,medium,ai_draft,2
+1305,wave2,Goedel-Pset-777352,weak,vacuous; wrong_value,前提在 ℝ 上不可满足：t³-3t²+t-1 只有 1 个实根（其余为共轭复根），故必有 x=y=z=r 且 r³=1、3r²=1 矛盾 → 空转。且若成立，恒等式给出 x³+y³+z³ = 3xyz+(x+y+z)(x²+y²+z²-xy-yz-zx) = 3+3·6 = 21，不是 1。,high,ai_draft,9
+1306,wave2,Goedel-Pset-780048,misaligned,false_claim;encoding_bug,斜率应为 -2/(m+1) 与 -m/3，Lean 的式子化为 -(m+1)=-3；m=2 时两边都等于 -3 使 ↔ 失败，而 m=2 时两直线重合，正确 m=-3,high,ai_draft,3
+1307,wave2,Goedel-Pset-781946,partial,weak_claim,结论多出错误分支：x = 4−8√3 时 √(x+12) = 2√3−2，u−8/u = −4 ≠ 4，并非解；正确解集只有 {4+8√3}，Lean 给的是超集（相当于把选项 C 的内容当作答案）。,medium,ai_draft,6
+1308,wave2,Goedel-Pset-783529,weak,restricted_premise,附加前提 a+…+g = 7 且各数 >0（ℕ）迫使 a=b=…=g=1，结论 Even(a+b) 只在“全为 1”这一平凡特例下成立，并未证明任意 7 个自然数写在圆周上的情形。,medium,ai_draft,6
+1309,wave2,Goedel-Pset-784261,misaligned,false_claim; weak_claim,"最小和实际是 41（x,y,z=10,15,16，10·15·16=2400），故 x+y+z≥43 为假；且只给单侧下界、未断言 43 可达。",high,ai_draft,2
+1310,wave2,Goedel-Pset-785250,weak,circular;constant_only,b 由 let b := 180-2a 直接定义、a=38 又作为前提加入，结论只是常数验算；切线弦定理与 AB=PB 的几何关系未断言（题面本身也未给出 a=38）。,medium,ai_draft,7
+1311,wave2,Goedel-Pset-786826,misaligned,false_claim;encoding_bug,"4√2/(4√2)=1，故 LHS = sin(arccos 1) = 0 ≠ √2/2；且立方体（A(0,0,0),C(2,2,0),E(0,0,2)）中 cos∠EAC=0、sin∠EAC=1，命题与题面都不符。",high,ai_draft,5
+1312,wave2,Goedel-Pset-791986,weak,vacuous,"A,B,C∈ℝ 要求三根共轭封闭：v-2i 与 v+7i 共轭需 Im v=-5/2，此时 3v+5 虚部非零且无法配对，故不存在这样的 v，前提不可满足、结论空转。",medium,ai_draft,2
+1313,wave2,Goedel-Pset-796340,aligned,,,high,ai_draft,6
+1314,wave2,Goedel-Pset-796623,weak,vacuous;encoding_bug,余角应为 90°-x，h₁ 误用 180-x 得 x=135，与 h₀(0<x<90) 矛盾，前提不可满足；正确答案 67.5°,high,ai_draft,3
+1315,wave2,Goedel-Pset-797843,weak,vacuous;encoding_bug,"h₀ (x+y+k=0) 与 h₄ (x+y=16) 给出 k=-16，而 h₂,h₃,h₄ 给出 -8k/15=16 即 k=-30，前提自相矛盾，命题空转（答案 k=-30 本身正确）。",high,ai_draft,5
+1316,wave2,Goedel-Pset-800885,aligned,,,high,ai_draft,6
+1317,wave2,Goedel-Pset-805021,aligned,,,high,ai_draft,9
+1318,wave2,Goedel-Pset-806030,misaligned,false_claim,13737.1/9·100=152634.444…≠152634.44；152634.44/147000000≈0.00104≠1038.33；1480689/6900000≈0.2146≠214.59；55084/1≠55.084,medium,ai_draft,4
+1319,wave2,Goedel-Pset-806992,aligned,,,high,ai_draft,7
+1320,wave2,Goedel-Pset-80716,aligned,,"解为 x=33,34,35，和 102；range 36 已覆盖全部解，filter 求和确为 102",medium,ai_draft,3
+1321,wave2,Goedel-Pset-809842,aligned,,m=1、b=−8，b+m=−7 正确,high,ai_draft,4
+1322,wave2,Goedel-Pset-810292,misaligned,false_claim,前提只强制 a=b=c 与 p=q=r;取 a=b=c=1、p=q=r=1 满足全部前提但 q=1≠120。,high,ai_draft,1
+1323,wave2,Goedel-Pset-81132,partial,weak_claim; missing_existence,|2a-b|² = (2cosθ-√3)²+(2sinθ+1)² = 8-4√3cosθ+4sinθ ≤ 16，最大值 4（在 -4√3cosθ+4sinθ=8 处取到）。Lean 只断言 ≤4，缺可达性/最大值。,high,ai_draft,9
+1324,wave2,Goedel-Pset-814141,misaligned,unrelated;false_claim,x+y=2 与“单项式 3ab 的次数”无关，且作为 ∀x y:ℕ 为假（x=y=0）；正确答案是次数 2。,high,ai_draft,6
+1325,wave2,Goedel-Pset-814892,weak,vacuous; encoding_bug,x:ℕ 下 7/23=0，故 7/23*x+…=0=899，前提为假、命题空转；玉米+土豆应为 8·2586/23=20688/23≈899.48，也不是 899。,high,ai_draft,2
+1326,wave2,Goedel-Pset-818555,aligned,,3x-5=40 ⇒ x=15 ✓,high,ai_draft,10
+1327,wave2,Goedel-Pset-8195,aligned,,,high,ai_draft,6
+1328,wave2,Goedel-Pset-820190,aligned,,,high,ai_draft,7
+1329,wave2,Goedel-Pset-824361,aligned,,"2310=2·3·5·7·11,和为 28 ✓(选项 B)。",high,ai_draft,1
+1330,wave2,Goedel-Pset-82568,aligned,,,high,ai_draft,1
+1331,wave2,Goedel-Pset-825933,aligned,,"断言不存在两两互素的正整数三元组,与题答『不存在』一致(150 以内穷举无解)。",high,ai_draft,1
+1332,wave2,Goedel-Pset-829760,aligned,,"(a-5)(a+5-2·2^x)<0 对 2^x∈[2,4] 恒成立 ⇔ 3<a<5 ✓",high,ai_draft,10
+1333,wave2,Goedel-Pset-829893,aligned,,,high,ai_draft,2
+1334,wave2,Goedel-Pset-838445,weak,tautology,结论写成 (f+k=a∧h+k=b∧h+f=c)→(同一个合取)，恒真；完全未断言 FH 平分 BC,high,ai_draft,4
+1335,wave2,Goedel-Pset-84384,aligned,,,high,ai_draft,6
+1336,wave2,Goedel-Pset-844144,aligned,,4·√((d₁²+d₂²)/4)=2√(d₁²+d₂²)，菱形对角线垂直，公式正确,high,ai_draft,10
+1337,wave2,Goedel-Pset-84433,aligned,,,medium,ai_draft,6
+1338,wave2,Goedel-Pset-844614,weak,verifies_given;no_answer,只验算 Σ_{k=0}^{20}k²=2870（即 n=20 时的已知和），未断言所求 n=20；题面本身表述残缺,low,ai_draft,4
+1339,wave2,Goedel-Pset-853899,misaligned,false_claim; floor_division,k>1 时 (1/k:ℕ)=0，故 (a n)^(1/k)=1，递推退化为 a_{n+1}=a_n+1，a_n^{k+1}/n^k→∞，极限不是 (1+1/k)^k；需实 k 次根,high,ai_draft,10
+1340,wave2,Goedel-Pset-854234,aligned,,,high,ai_draft,5
+1341,wave2,Goedel-Pset-857198,aligned,,,high,ai_draft,5
+1342,wave2,Goedel-Pset-857397,weak,circular,h₁ : s+80=500 与结论完全相同，答案已在前提；总量确为 14·30+80=500,high,ai_draft,3
+1343,wave2,Goedel-Pset-858626,aligned,,嵌套式即 2+4+…+256=510 ✓,high,ai_draft,10
+1344,wave2,Goedel-Pset-859322,aligned,,m/7=p/9 ⟹ p=9m/7>m，正确,high,ai_draft,4
+1345,wave2,Goedel-Pset-859953,misaligned,false_claim; encoding_bug,反例：s(k)=92 (k<12)、s12=s13=s14=82、s15=110，则 h₀=1104+246=1350=90·15、h₁=1104=92·12、h₂=110 全满足，但 s1+s2=184≠136。最高分 s15 落在求和范围之外，题面的“去掉最高与两个最低”没有编码（正确和为 1350-1104-110=136）。,high,ai_draft,9
+1346,wave2,Goedel-Pset-8624,aligned,,45 按弧度传入虽与题目度数不符，但 tan(-45)=-tan(45) 使 (1/tan(-45))·tan45 = -1 恒成立，答案 -1 正确。,medium,ai_draft,5
+1347,wave2,Goedel-Pset-863824,aligned,,,high,ai_draft,7
+1348,wave2,Goedel-Pset-864286,aligned,,e^{πi}=−1、e^{2πi}=1 正确,high,ai_draft,4
+1349,wave2,Goedel-Pset-865679,misaligned,wrong_answer;encoding_bug,按通行读法（14 km/h 时比实际多走 20 km、实际 50 km）应有 70/14=50/x 即 x=10 km/h；Lean 用 30/x=50/14 得 x=8.4，模型与题面不符。,low,ai_draft,7
+1350,wave2,Goedel-Pset-866060,partial,missing_answer,只证明了配方与无实根两个引理，完全没有给出题面所求 ∫(Mx+N)/(x^2+px+q)^m dx 的公式。,high,ai_draft,2
+1351,wave2,Goedel-Pset-870930,aligned,,,high,ai_draft,5
+1352,wave2,Goedel-Pset-871792,misaligned,false_claim; irrelevant_claim,"前提给 a·b=2，而 2^1000≠1000；题面答案是 [[1,0],[2000,1]]，与结论无关",high,ai_draft,10
+1353,wave2,Goedel-Pset-873084,aligned,,100-17-72=11，蔬菜花费 11,high,ai_draft,3
+1354,wave2,Goedel-Pset-873691,partial,weak_claim; missing_solution,g(g x)=6 的解为 x=-3 与 x=4.5（共 2 个）；h₂:0<x 把 -3 排除，且定理从未断言解的个数 2,high,ai_draft,10
+1355,wave2,Goedel-Pset-874983,aligned,,,high,ai_draft,8
+1356,wave2,Goedel-Pset-876192,partial,conclusion_mismatch,"题问『位数越多数越大』的真假(答 False);Lean 只断言 3.456<4.6 一个实例,既未给位数关系也未断言原命题为假。",medium,ai_draft,1
+1357,wave2,Goedel-Pset-877581,aligned,,,high,ai_draft,5
+1358,wave2,Goedel-Pset-88098,aligned,,,high,ai_draft,9
+1359,wave2,Goedel-Pset-883002,aligned,,去分母得 3x−4=2(x+3) ⟹ x=10，且加 x+3≠0 正确,high,ai_draft,4
+1360,wave2,Goedel-Pset-897914,misaligned,false_claim;wrong_value,利润 = 72900-(X+14000)，令 (58900-X)/(X+14000)·100 = 545/31 得 X = 48000 精确成立；Lean 断言 |X-50075|<1，且把分母写成 original_cost，按其自身公式解得 X≈50093.28，仍不满足。,high,ai_draft,5
+1361,wave2,Goedel-Pset-902184,weak,vacuous;false_premise,"3156%9=6、3156%70≠0、3156%25≠0，前提为假使命题空转（题面数字应为 3153/3150，LCM(9,70,25)=3150）",medium,ai_draft,4
+1362,wave2,Goedel-Pset-902223,aligned,,c²=12、a=4√3，面积 (1/2)ac sin B=6√3 正确,high,ai_draft,4
+1363,wave2,Goedel-Pset-903958,weak,only_constant_check,答案 √2/2 对（最短对角线 R√2、最长 2R），但 Lean 把两条对角线硬编码成 1 与 √2，结论只是 1/√2=√2/2 的算术恒等式；interior_angle 未参与,medium,ai_draft,10
+1364,wave2,Goedel-Pset-904847,aligned,,b=1/21 ⇒ a=2/21，合速 3/21=1/7 ⇒ 7 天 ✓,high,ai_draft,10
+1365,wave2,Goedel-Pset-907637,aligned,,4−25=−21 正确,high,ai_draft,4
+1366,wave2,Goedel-Pset-910650,misaligned,encoding_bug; false_claim,1A=10+A，故一次项系数为 11+A、常数项为 11A，方程即 (x-11)(x-A)=0，任一 A∈{1..9} 都有正整数解；形式化把 p+q 写成 10+A 并断言无解。,medium,ai_draft,2
+1367,wave2,Goedel-Pset-912147,weak,vacuous;unrelated,取 N=0 即可使命题成立（N=k*k 恒假），整句平凡为真；与『至少 2002 个 b 使某整数为三位回文数』无关。,medium,ai_draft,7
+1368,wave2,Goedel-Pset-913079,weak,vacuous,"前提不可满足：h₁ 迫使 {a,b}={4,13}，h₂ 迫使 b=12，无交，命题空转；且按题面 a+b+c 应为 22（a=13,b=4,c=5）而非 27。",high,ai_draft,7
+1369,wave2,Goedel-Pset-916458,aligned,,,high,ai_draft,2
+1370,wave2,Goedel-Pset-918733,partial,weak_claim,只由单调性推出 b>-3（必要性），未断言 b>-3 时数列单调；且前提在 n=0 上要求 b>-1，强于题面（n≥1）的 b>-3。,medium,ai_draft,7
+1371,wave2,Goedel-Pset-922237,misaligned,false_claim; wrong_value,"余式 = p(2) = 8·16-18·8+27·4-31·2+14 = 128-144+108-62+14 = 44（多项式除法余项也为 44），不是 30，故 ∃q, p=(4x-8)q+30 为假。",high,ai_draft,9
+1372,wave2,Goedel-Pset-93368,weak,vacuous; encoding_bug,"h1 断言 ∀c, f^4(c)=0，而 f=x^2+2x 时（如 c=1）不成立，前提不可满足；题目问的是不同 c 的个数 2，结论中的 c 也不在 h1 的辖域内。",medium,ai_draft,2
+1373,wave2,Goedel-Pset-935959,aligned,,"三段断言合起来恰为定义域 [-19,6]：6-x≥0 → x≤6；5-√(6-x)≥0 → x≥-19；第三式在 [-19,6] 上恒成立，区间外恰失败。",high,ai_draft,9
+1374,wave2,Goedel-Pset-937168,partial,weak_claim,只断言 |√45·√27-34.8|<0.1；精确积 √1215≈34.8569，最近十分位应为 34.9，属近似常数代替精确值,medium,ai_draft,3
+1375,wave2,Goedel-Pset-937983,misaligned,false_claim;encoding_bug,"(2,5) 不在曲线 y=x²+3x+1 上（f(2)=11），故 f 2 = 5 为假；过 (2,5) 的真正切线斜率是 7±2√6（两条），不是 7x-y=9。",high,ai_draft,7
+1376,wave2,Goedel-Pset-938190,misaligned,unrelated_to_problem;vacuous,"The conclusion ∃x, x²-10x+16>0 is trivially true and never counts the integer solutions (for >0 there are infinitely many); the added bound x≤20 is unrelated to the question.",medium,ai_draft,8
+1377,wave2,Goedel-Pset-940086,misaligned,false_claim; wrong_value,"解得 x=2,y=4，20x²+24xy+20y²=80+192+320=592，不是 468",high,ai_draft,10
+1378,wave2,Goedel-Pset-952009,aligned,,lg 为 10 为底的对数：log₁₀2+log₁₀5=log₁₀10=1 ✓（`log` 若为 Mathlib 单参 Real.log 则可能无法 elaborate，需人工复核）,low,ai_draft,10
+1379,wave2,Goedel-Pset-953341,aligned,,,high,ai_draft,7
+1380,wave2,Goedel-Pset-95368,weak,circular,"h₁ 已是 ∃! x, f x=0（比'最多一个解'更强），结论就是 h₁ 的改写，循环；原题并不保证存在唯一解",high,ai_draft,3
+1381,wave2,Goedel-Pset-956423,malformed,free_variable;encoding_bug,"t is a free (undeclared) variable in h0-h2, so the statement cannot elaborate; the correct intersection with the xz-plane is (-1,0,1).",high,ai_draft,8
+1382,wave2,Goedel-Pset-956881,aligned,,16500/800=20.625，20.625/3.75=5.5 ✓（ℝ 除法）,high,ai_draft,10
+1383,wave2,Goedel-Pset-956953,aligned,,42.5·100/85=50 正确,high,ai_draft,4
+1384,wave2,Goedel-Pset-958250,weak,vacuous,结论写成 P ↔ P 的同义反复，解集 -1 ≤ x < -1/2 完全没有与不等式组关联。,high,ai_draft,7
+1385,wave2,Goedel-Pset-96322,aligned,,,high,ai_draft,5
+1386,wave2,Goedel-Pset-96410,weak,circular_premise;premise_mismatch,h₁ 化简为 q(2x+1)=2x+1，即 q 在 ℝ 上恒等，故结论 a=1∧b=0 已直接含在前提里；且题面条件 p²(q x)=q(p² x) 被换成了 p(q(p x))=p(p x)，前提与题意不符。,medium,ai_draft,5
+1387,wave2,Goedel-Pset-967177,misaligned,false_claim; irrelevant_encoding,"命题与 19x+20y=1909 在第一象限的格点数无关（该数应为 5：x≡11 mod 20，x=11,31,51,71,91）；且 A=B=C=3/2 时 A²+B²+C²=6.75=2ABC，故否定式为假。",high,ai_draft,9
+1388,wave2,Goedel-Pset-967465,weak,conclusion_mismatch;vacuous,"结论是 ∃S 满足『正根且 |S|≤n』,取 S=∅ 恒真;未断言全部正根构成的集合大小 ≤ n。",high,ai_draft,1
+1389,wave2,Goedel-Pset-967785,aligned,,(1/3)(a²√3/4)(a√(2/3))=a³√2/12 ✓。,high,ai_draft,1
+1390,wave2,Goedel-Pset-968031,misaligned,false_claim;missing_hypotheses,"题面答案应为 6（鸟 B = 3+2+1 = 6）；Lean 无任何前提，只断言 ∀B S:ℕ, B = S+3，是假命题。",high,ai_draft,5
+1391,wave2,Goedel-Pset-972476,aligned,,f(u)=u²+2 → f(3)=11 ✓。,high,ai_draft,1
+1392,wave2,Goedel-Pset-973161,misaligned,unrelated_to_problem;vacuous,"The hypotheses a>b>c>a are unsatisfiable and the statement never mentions the locus of C, so it is vacuous and unrelated to the acute-triangle locus.",high,ai_draft,8
+1393,wave2,Goedel-Pset-974681,weak,vacuous;unused_hypothesis,"结论只是 ∃ area, area = 64−16√5，对任意实数恒可取到，完全没断言它是内接正方形的面积（let s 也未使用）；而区域宽仅 4（抛物线根 x=1,5），内接正方形面积 ≤ 16 < 64−16√5 ≈ 28.22。",high,ai_draft,6
+1394,wave2,Goedel-Pset-974951,malformed,encoding_bug,"AB/AC/BC/k 均未声明绑定(自由变量),定理无法 elaboration;数值 cos C=√5/5、sin C=2√5/5 本身正确(按 tan C=2)。",high,ai_draft,1
+1395,wave2,Goedel-Pset-978213,weak,vacuous;encoding_bug,"答案 B=-88 正确（根为 1,1,2,2,2,2，e₃=88），但 h₃: List.Pairwise (·≠·) [1,2,2,2,2,1] 要求 2≠2，前提不可满足，命题空转。",high,ai_draft,5
+1396,wave2,Goedel-Pset-981567,misaligned,false_claim,"a=1,b=c=12 满足 a>0、b=c、a<b、abc=144，但和为 25≠16；题给条件推不出 16（另有 4,6,6 得 16）。",medium,ai_draft,2
+1397,wave2,Goedel-Pset-983130,aligned,,,high,ai_draft,8
+1398,wave2,Goedel-Pset-983149,aligned,,,high,ai_draft,2
+1399,wave2,Goedel-Pset-9984,aligned,,,high,ai_draft,8
+1400,wave2,Goedel-Pset-99897,partial,weak_claim;missing_conclusion,"20m+18n=2018 的正解 m 共 12 个（1,10,…,100），Lean 只给 1≤m∧m≤111 的两侧界，未给个数，且 m≤111 非紧（应为 ≤100）。",high,ai_draft,5

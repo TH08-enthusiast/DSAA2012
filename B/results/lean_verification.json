@@ -1,0 +1,147 @@
+{
+ "lean_project": "C:\\Users\\SOSOS\\Documents\\Obsidian\\Lean4\\my_project",
+ "n": 260,
+ "original_ok": 248,
+ "perturbed_ok": 244,
+ "both_ok": 244,
+ "per_type": {
+  "answer_shift": {
+   "n": 130,
+   "original_ok": 124,
+   "perturbed_ok": 122,
+   "both_ok": 122
+  },
+  "equality_weaken": {
+   "n": 130,
+   "original_ok": 124,
+   "perturbed_ok": 122,
+   "both_ok": 122
+  }
+ },
+ "errors": [
+  {
+   "pair_id": "testp-answer_shift-neg-0006",
+   "messages": [
+    "original:52:5: unexpected token 'in'; expected ','",
+    "perturbed:59:5: unexpected token 'in'; expected ','"
+   ]
+  },
+  {
+   "pair_id": "testp-answer_shift-neg-0008",
+   "messages": [
+    "original:69:11: unexpected token 'in'; expected ','",
+    "perturbed:72:45: unexpected token 'in'; expected ','"
+   ]
+  },
+  {
+   "pair_id": "testp-answer_shift-neg-0038",
+   "messages": [
+    "original:407:11: unexpected token 'in'; expected ','",
+    "perturbed:413:11: unexpected token 'in'; expected ','"
+   ]
+  },
+  {
+   "pair_id": "testp-answer_shift-neg-0065",
+   "messages": [
+    "perturbed:725:29: Function expected at"
+   ]
+  },
+  {
+   "pair_id": "testp-answer_shift-neg-0070",
+   "messages": [
+    "perturbed:773:28: Function expected at"
+   ]
+  },
+  {
+   "pair_id": "testp-answer_shift-neg-0095",
+   "messages": [
+    "original:1010:5: unexpected token 'in'; expected ','",
+    "perturbed:1013:38: unexpected token 'in'; expected ','"
+   ]
+  },
+  {
+   "pair_id": "testp-answer_shift-neg-0110",
+   "messages": [
+    "original:1154:30: unexpected token 'in'; expected ','",
+    "perturbed:1157:30: unexpected token 'in'; expected ','"
+   ]
+  },
+  {
+   "pair_id": "testp-answer_shift-neg-0130",
+   "messages": [
+    "original:1367:40: Function expected at",
+    "original:1367:53: Function expected at",
+    "perturbed:1371:40: Function expected at",
+    "perturbed:1371:53: Function expected at"
+   ]
+  },
+  {
+   "pair_id": "testp-equality_weaken-neg-0006",
+   "messages": [
+    "original:1420:5: unexpected token 'in'; expected ','",
+    "perturbed:1427:5: unexpected token 'in'; expected ','"
+   ]
+  },
+  {
+   "pair_id": "testp-equality_weaken-neg-0008",
+   "messages": [
+    "original:1437:11: unexpected token 'in'; expected ','",
+    "perturbed:1440:45: unexpected token 'in'; expected ','"
+   ]
+  },
+  {
+   "pair_id": "testp-equality_weaken-neg-0038",
+   "messages": [
+    "original:1775:11: unexpected token 'in'; expected ','",
+    "perturbed:1781:11: unexpected token 'in'; expected ','"
+   ]
+  },
+  {
+   "pair_id": "testp-equality_weaken-neg-0065",
+   "messages": [
+    "perturbed:2093:29: Function expected at"
+   ]
+  },
+  {
+   "pair_id": "testp-equality_weaken-neg-0070",
+   "messages": [
+    "perturbed:2141:28: Function expected at"
+   ]
+  },
+  {
+   "pair_id": "testp-equality_weaken-neg-0095",
+   "messages": [
+    "original:2378:5: unexpected token 'in'; expected ','",
+    "perturbed:2381:38: unexpected token 'in'; expected ','"
+   ]
+  },
+  {
+   "pair_id": "testp-equality_weaken-neg-0110",
+   "messages": [
+    "original:2522:30: unexpected token 'in'; expected ','",
+    "perturbed:2525:30: unexpected token 'in'; expected ','"
+   ]
+  },
+  {
+   "pair_id": "testp-equality_weaken-neg-0130",
+   "messages": [
+    "original:2735:40: Function expected at",
+    "original:2735:53: Function expected at",
+    "perturbed:2739:40: Function expected at",
+    "perturbed:2739:53: Function expected at"
+   ]
+  }
+ ],
+ "lean_output_tail": [
+  "C:\\Users\\SOSOS\\Documents\\Obsidian\\Academic\\materials\\DL\\project\\A\\B\\tmp\\lean_verify.lean:2739:53: error: Function expected at",
+  "  det",
+  "but this term has type",
+  "  ?m.1",
+  "",
+  "Note: Expected a function because this term is being applied to the argument",
+  "  (N ^ 5)",
+  "",
+  "Hint: The identifier `det` is unknown, and Lean's `autoImplicit` option causes an unknown identifier to be treated as an implicitly bound variable with an unknown type. However, the unknown type cannot be a function, and a function is what Lean expects here. This is often the result of a typo or a missing `import` or `open` statement.",
+  ""
+ ]
+}

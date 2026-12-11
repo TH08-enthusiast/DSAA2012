@@ -1,0 +1,199 @@
+{
+ "stage": "B",
+ "status": "complete",
+ "frozen_at": "2026-12-11T04:05:43",
+ "design": "two sampling waves; wave 2 is test-only so the enlarged test set is out-of-sample for the model trained on wave 1",
+ "labels": {
+  "source": "AI first pass with the frozen A1 codebook, 5 hidden human rows per batch",
+  "n": 1400,
+  "counts": {
+   "aligned": 719,
+   "misaligned": 378,
+   "partial": 95,
+   "weak": 169,
+   "malformed": 39
+  },
+  "aligned_rate": 0.5136,
+  "by_wave": {
+   "wave1": {
+    "n": 700,
+    "counts": {
+     "aligned": 363,
+     "misaligned": 204,
+     "partial": 39,
+     "weak": 77,
+     "malformed": 17
+    },
+    "aligned": 363,
+    "aligned_rate": 0.5186
+   },
+   "wave2": {
+    "n": 700,
+    "counts": {
+     "partial": 56,
+     "misaligned": 174,
+     "aligned": 356,
+     "weak": 92,
+     "malformed": 22
+    },
+    "aligned": 356,
+    "aligned_rate": 0.5086
+   }
+  },
+  "calibration": {
+   "wave1": {
+    "mean_exact_agreement": 0.92,
+    "mean_binary_agreement": 0.94,
+    "n_human": 50
+   },
+   "wave2": {
+    "mean_exact_agreement": 0.84,
+    "mean_binary_agreement": 0.88,
+    "n_human": 50
+   },
+   "note": "5 human-accepted rows per batch, hidden from the labelers"
+  },
+  "human_spot_check_wave2": {
+   "n": 40,
+   "perturbation_negative_valid": 24,
+   "aligned_positive_aligned": 16,
+   "by": "author",
+   "date": "2026-12-11",
+   "sheet": "B/review/wave2_spotcheck_40.md"
+  },
+  "note": "labels_1400.csv is canonical; the wave-1 build record (build_stats.json) predates two relabelled anchors"
+ },
+ "splits": {
+  "unit": "problem_id",
+  "sizes": {
+   "train": 188,
+   "val": 47,
+   "test": 405
+  },
+  "overlap_checks": {
+   "train__test": 0,
+   "val__test": 0
+  },
+  "wave2_reserve_positives": 7
+ },
+ "anchors": {
+  "total": 405,
+  "wave1": 120,
+  "wave2": 285,
+  "wave1_selection": "130 candidates, Lean-checked, 120 valid for both perturbation types",
+  "wave2_candidates": 292
+ },
+ "random_negatives": {
+  "construction": "informal from one anchor, formal from another anchor in the same wave",
+  "counts": {
+   "test": 405
+  }
+ },
+ "perturbations": {
+  "types": [
+   "answer_shift",
+   "equality_weaken"
+  ],
+  "coverage_on_aligned": {
+   "wave1": {
+    "answer_shift": 324,
+    "relation_flip": 36,
+    "equality_weaken": 305,
+    "quantifier_swap": 43
+   },
+   "wave2": {
+    "answer_shift": 323,
+    "relation_flip": 39,
+    "equality_weaken": 302,
+    "quantifier_swap": 42
+   }
+  },
+  "rejected_types": {
+   "relation_flip": 36,
+   "quantifier_swap": 43
+  },
+  "reason_rejected": "fewer than 100 anchors in either wave",
+  "per_type": {
+   "answer_shift": {
+    "positives": 405,
+    "negatives": 405
+   },
+   "equality_weaken": {
+    "positives": 405,
+    "negatives": 405
+   }
+  },
+  "lean_verification": {
+   "wave1": {
+    "n_generated": 260,
+    "both_ok": 244,
+    "per_type": {
+     "answer_shift": {
+      "n": 130,
+      "original_ok": 124,
+      "perturbed_ok": 122,
+      "both_ok": 122
+     },
+     "equality_weaken": {
+      "n": 130,
+      "original_ok": 124,
+      "perturbed_ok": 122,
+      "both_ok": 122
+     }
+    }
+   },
+   "wave2": {
+    "n_generated": 584,
+    "both_ok": 570,
+    "per_type": {
+     "answer_shift": {
+      "n": 292,
+      "original_ok": 285,
+      "perturbed_ok": 285,
+      "both_ok": 285
+     },
+     "equality_weaken": {
+      "n": 292,
+      "original_ok": 285,
+      "perturbed_ok": 285,
+      "both_ok": 285
+     }
+    },
+    "jobs": 6,
+    "wall_seconds": 35.5
+   }
+  }
+ },
+ "vectors": {
+  "files": [
+   "train.npz",
+   "val.npz",
+   "test_random.npz",
+   "test_perturbed.npz"
+  ],
+  "feature_dim": 3072,
+  "pair_counts": {
+   "test_random": 810,
+   "test_perturbed": 1620
+  },
+  "origin_key": "0 = wave 1, 1 = wave 2",
+  "wave2_encoding_seconds": 66.5,
+  "archived_wave1": "B/vectors/_wave1/"
+ },
+ "decisions": [
+  "label the whole pool instead of only the 50 purity rows (B needs positives)",
+  "split by problem_id: train 188 / val 47 from wave 1",
+  "wave 2 of the pool (700 rows) is test-only: the enlarged test set stays out-of-sample for the model trained on wave 1",
+  "random negatives are cross-id pairs inside the same wave",
+  "two perturbation types: answer_shift and equality_weaken (highest coverage)",
+  "relation_flip (36) and quantifier_swap (43) rejected for <100 anchors",
+  "test anchors are conditioned on both perturbations being generatable",
+  "every original and perturbed statement is Lean-checked; wave-2 checking runs in parallel shards after a regression test against the wave-1 verdicts"
+ ],
+ "open": [
+  "AI-drafted positives carry label noise (wave 1: 92% exact / 94% binary on 50 hidden rows; wave 2: 84% / 88% on 50 hidden rows)",
+  "test anchors are selected for perturbation applicability, not uniformly from the pool",
+  "perturbations guarantee a syntactic semantic change, not a machine-checked inequivalence proof",
+  "the 71 wave-2 aligned rows that are not anchors are held out and unused"
+ ]
+}

@@ -1,0 +1,235 @@
+{
+ "n": 700,
+ "counts": {
+  "aligned": 365,
+  "misaligned": 204,
+  "partial": 39,
+  "weak": 75,
+  "malformed": 17
+ },
+ "aligned": 365,
+ "aligned_rate": 0.5214,
+ "strict_errors": 335,
+ "error_type_counts": {
+  "false_claim": 192,
+  "encoding_bug": 128,
+  "weak_claim": 52,
+  "vacuous": 48,
+  "circular": 6,
+  "irrelevant": 5,
+  "premise_mismatch": 4,
+  "condition_loss": 3,
+  "constant_only": 3,
+  "numerical_error": 3,
+  "missing_part": 3,
+  "circular_premise": 3,
+  "wrong_answer": 3,
+  "conclusion_in_premise": 2,
+  "no_problem_content": 2,
+  "wrong_value": 2,
+  "conclusion_in_hypothesis": 2,
+  "incomplete": 2,
+  "wrong_premise": 2,
+  "answer_in_premise": 2,
+  "incomplete_answer": 2,
+  "extra_assumption": 2,
+  "partial_formalization": 1,
+  "off_by_one": 1,
+  "only_sufficient": 1,
+  "incomplete_solution": 1,
+  "missing_answer": 1,
+  "approximation": 1,
+  "semantic_drift": 1,
+  "wrong_model": 1,
+  "missing_premise": 1,
+  "wrong_interpretation": 1,
+  "free_variable": 1,
+  "degree_radian": 1,
+  "only_necessary": 1,
+  "only_one_case": 1,
+  "figure_missing": 1,
+  "irrelevant_hypotheses": 1
+ },
+ "sources": {
+  "human_purity": 50,
+  "ai_draft": 650
+ },
+ "calibration": {
+  "per_batch": {
+   "batch_01": {
+    "n_known": 5,
+    "exact_agreement": 1.0,
+    "binary_agreement": 1.0
+   },
+   "batch_02": {
+    "n_known": 5,
+    "exact_agreement": 1.0,
+    "binary_agreement": 1.0
+   },
+   "batch_03": {
+    "n_known": 5,
+    "exact_agreement": 1.0,
+    "binary_agreement": 1.0
+   },
+   "batch_04": {
+    "n_known": 5,
+    "exact_agreement": 0.8,
+    "binary_agreement": 0.8
+   },
+   "batch_05": {
+    "n_known": 5,
+    "exact_agreement": 0.8,
+    "binary_agreement": 0.8
+   },
+   "batch_06": {
+    "n_known": 5,
+    "exact_agreement": 0.8,
+    "binary_agreement": 0.8
+   },
+   "batch_07": {
+    "n_known": 5,
+    "exact_agreement": 0.8,
+    "binary_agreement": 1.0
+   },
+   "batch_08": {
+    "n_known": 5,
+    "exact_agreement": 1.0,
+    "binary_agreement": 1.0
+   },
+   "batch_09": {
+    "n_known": 5,
+    "exact_agreement": 1.0,
+    "binary_agreement": 1.0
+   },
+   "batch_10": {
+    "n_known": 5,
+    "exact_agreement": 1.0,
+    "binary_agreement": 1.0
+   }
+  },
+  "mean_exact_agreement": 0.92,
+  "mean_binary_agreement": 0.94,
+  "note": "5 human-accepted rows per batch, hidden from the labelers"
+ },
+ "ai_confidence": {
+  "high": 512,
+  "medium": 119,
+  "low": 19
+ },
+ "low_confidence": [
+  {
+   "index": 78,
+   "problem_id": "Goedel-Pset-1185347",
+   "verdict": "aligned",
+   "evidence": "按 ℤ/ℝ 解释表达式为 -1+16/(-8)*4=-9，正确；注意无类型标注时 Lean 默认 ℕ 会退化成 0=0"
+  },
+  {
+   "index": 86,
+   "problem_id": "Goedel-Pset-1201749",
+   "verdict": "aligned",
+   "evidence": "加成额 = 0.35*48+18 = 16.80+18 = 34.80；若题目要求百分比则为 34.80/48=72.5%，故存歧义。"
+  },
+  {
+   "index": 117,
+   "problem_id": "Goedel-Pset-1262789",
+   "verdict": "misaligned",
+   "evidence": "1..5000 中偶数各位数字之和 = 37505，不是 49325（且 37505 不在给定选项中，题目数据可能有误）。"
+  },
+  {
+   "index": 126,
+   "problem_id": "Goedel-Pset-1279822",
+   "verdict": "aligned",
+   "evidence": "∃x y, x+y=4 ∧ 4x²+y²=36 ∧ 0<x ∧ 0<y 为真（x≈2.95, y≈1.05），与答案「能」一致；但该式与 3×4×6 棱柱投影的几何对应无法从题面核实。"
+  },
+  {
+   "index": 194,
+   "problem_id": "Goedel-Pset-1418753",
+   "verdict": "malformed",
+   "evidence": "x、y 未声明绑定（自由变量），命题无法说明是哪个点；正确点取 3x=3 即 x=1、4y=2·(-2)-6=-10 得 y=-5/2，坐标和 -3/2"
+  },
+  {
+   "index": 268,
+   "problem_id": "Goedel-Pset-1612903",
+   "verdict": "partial",
+   "evidence": "只给容差近似 |t−7.64|<0.01；精确值 137500/18000=275/36≈7.6389，未断言精确答案。"
+  },
+  {
+   "index": 285,
+   "problem_id": "Goedel-Pset-1650289",
+   "verdict": "weak",
+   "evidence": "r₂=r₁、h₂=2h₁ 使 v₂=2v₁ 由定义即真，属恒真验算；题面缺圆柱图形与 (A)-(D) 选项，无法核对究竟哪个圆柱（低置信）。"
+  },
+  {
+   "index": 289,
+   "problem_id": "Goedel-Pset-1657131",
+   "verdict": "malformed",
+   "evidence": "b = {x | …} 是 Set 的 set-builder，不能赋给 Finset ℤ（类型不匹配），无法 elaboration；若改用 filter，B={-2,-3}、和为 -5 才对"
+  },
+  {
+   "index": 377,
+   "problem_id": "Goedel-Pset-262136",
+   "verdict": "misaligned",
+   "evidence": "级数和 = 29/630 ≈ 0.046032，不是 13/288 ≈ 0.045139；且 b 0 未受约束而求和从 n=0 起（ℕ 下各项截断为 0，命题还会退化成 0=0）。"
+  },
+  {
+   "index": 383,
+   "problem_id": "Goedel-Pset-27260",
+   "verdict": "aligned",
+   "evidence": "14.01+4×1.01+126.90 = 144.95 ✓（NH₄I）；小数常量未标注类型，按 ℝ 判。"
+  },
+  {
+   "index": 508,
+   "problem_id": "Goedel-Pset-552855",
+   "verdict": "aligned",
+   "evidence": "120/216=6·5·4/6³=5/9，即 P(A)=5/9，答案正确（B 为干扰项）。"
+  },
+  {
+   "index": 535,
+   "problem_id": "Goedel-Pset-607040",
+   "verdict": "partial",
+   "evidence": "题面未给 c 的取值，编码强行取 c:=1 并断言第二级数=1；一般 c 时和为 a/(a+c−1)，而 a 不由 a/(b−1)=5 唯一确定。"
+  },
+  {
+   "index": 569,
+   "problem_id": "Goedel-Pset-692570",
+   "verdict": "aligned",
+   "evidence": "x=9.237333333333334*0.03/69.28≈0.004，答案正确；但 Lean 十进制字面量是精确有理数，严格的等式只在近似意义下成立。"
+  },
+  {
+   "index": 607,
+   "problem_id": "Goedel-Pset-784633",
+   "verdict": "partial",
+   "evidence": "点用 ℝ（一维）表示，只覆盖共线退化情形，未处理平面三角形；虽一维命题为真，但不是原题的二维结论。"
+  },
+  {
+   "index": 629,
+   "problem_id": "Goedel-Pset-852978",
+   "verdict": "misaligned",
+   "evidence": "前提只有 0<a,b<360，取 a=b=1 时 a+b=324 为假；图中方与正五边形的角度关系完全没有编码。"
+  },
+  {
+   "index": 644,
+   "problem_id": "Goedel-Pset-877875",
+   "verdict": "aligned",
+   "evidence": "log₉3 = 1/2 数值正确；但 `log` 在 Mathlib 无二元形式（应为 Real.logb），按语义判为对齐，符号解析存疑。"
+  },
+  {
+   "index": 645,
+   "problem_id": "Goedel-Pset-878936",
+   "verdict": "partial",
+   "evidence": "只断言存在 m∈(−2,−1) 使两点异侧，并未给出/断言完整范围 −2<m<−1；按题面（求 m 的范围）只算存在性。"
+  },
+  {
+   "index": 681,
+   "problem_id": "Goedel-Pset-948406",
+   "verdict": "aligned",
+   "evidence": "1/27*999=37，8/27*999=296，对应三位循环节 037、296，均正确；题面较笼统。"
+  },
+  {
+   "index": 690,
+   "problem_id": "Goedel-Pset-978900",
+   "verdict": "misaligned",
+   "evidence": "题目依赖缺失图形（等边三角形网格），无法核对角是否为 90°；Lean 改用「等腰三角形+中点」的人为假设直接推出 AC⊥BC，完全没有涉及网格构型"
+  }
+ ]
+}

@@ -1,0 +1,57 @@
+{
+ "types": [
+  "answer_shift",
+  "equality_weaken"
+ ],
+ "candidate_anchors": 292,
+ "n_anchors": 285,
+ "dropped_anchors": {
+  "Goedel-Pset-1103876": [],
+  "Goedel-Pset-1678970": [],
+  "Goedel-Pset-196495": [],
+  "Goedel-Pset-221539": [],
+  "Goedel-Pset-366835": [],
+  "Goedel-Pset-755949": [],
+  "Goedel-Pset-773021": []
+ },
+ "lean_verification": {
+  "n": 584,
+  "both_ok": 570,
+  "per_type": {
+   "answer_shift": {
+    "n": 292,
+    "original_ok": 285,
+    "perturbed_ok": 285,
+    "both_ok": 285
+   },
+   "equality_weaken": {
+    "n": 292,
+    "original_ok": 285,
+    "perturbed_ok": 285,
+    "both_ok": 285
+   }
+  },
+  "jobs": 6,
+  "wall_seconds": 35.5
+ },
+ "new_sets": {
+  "test_random": {
+   "n": 570,
+   "positives": 285,
+   "negatives": 285
+  },
+  "test_perturbed": {
+   "n": 1140,
+   "per_type": {
+    "answer_shift": {
+     "positives": 285,
+     "negatives": 285
+    },
+    "equality_weaken": {
+     "positives": 285,
+     "negatives": 285
+    }
+   }
+  }
+ }
+}

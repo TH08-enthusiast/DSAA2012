@@ -1,0 +1,228 @@
+{
+ "stage": "A",
+ "status": "complete",
+ "frozen_at": "2026-11-29T03:23:15",
+ "dataset": {
+  "id": "Goedel-LM/Goedel-Pset-v1",
+  "split": "train",
+  "revision_sha": "79fc4fbe87b4c694a941bc63ad92dc38d39d41db",
+  "rows_total": 1732594,
+  "shards": {
+   "train-00000-of-00004.parquet": {
+    "bytes": 206936100,
+    "sha256_etag": "f677066c23b5eb8c9db405cb723f2a3ec032f6326642cef28f518301a0e49f9f"
+   },
+   "train-00001-of-00004.parquet": {
+    "bytes": 206876344,
+    "sha256_etag": "b1c244679ab7f77e71c7162132efda959b81e7c0cb34000b138f4d0c6c41782a"
+   },
+   "train-00002-of-00004.parquet": {
+    "bytes": 206705860,
+    "sha256_etag": "63ebe34ef5ae357cd0bb9b5fff220da47123294a1f4b6cf2e22c9cf9988a5e43"
+   },
+   "train-00003-of-00004.parquet": {
+    "bytes": 206944306,
+    "sha256_etag": "1773296c6e4aaf04f276c6a17add261a007d7c9ac13673071e3686524f32a345"
+   }
+  }
+ },
+ "sampling": {
+  "strategy": "C: single-question, non-multiple-choice, short informal",
+  "method": "uniform reservoir over the full train split (no shuffle window)",
+  "seed": 43,
+  "pool_size": 700,
+  "filters": {
+   "max_informal_chars_exclusive": 200,
+   "max_part_markers": 1,
+   "max_option_markers_exclusive": 2,
+   "blacklist": "A\\A1\\data\\blacklist_ids.txt"
+  },
+  "counts": {
+   "rows_scanned": 1732594,
+   "length_qualified": 774090,
+   "length_qualified_fraction": 0.4468,
+   "stage1_reservoir": 6000,
+   "text_filter_pass_rate": 0.8653,
+   "blacklist_hits": 1,
+   "duplicates_dropped": 0,
+   "unique_after_filters": 5192
+  },
+  "estimated_filtered_population": 669845
+ },
+ "cleaning": {
+  "version": "a2-clean-v1",
+  "rules": [
+   "remove --, /- -/ (nested), /-- -/ comments with a string-aware state machine",
+   "drop import/open/open_locale/set_option and namespace/section/end lines",
+   "keep def/abbrev/instance/variable/... support declarations",
+   "replace theorem/lemma/example proofs with ':=' by sorry",
+   "collapse trailing spaces and blank-line runs"
+  ],
+  "qa": {
+   "rows": 700,
+   "empty_after_clean": 0,
+   "no_theorem": 0,
+   "echo_ge80_before": 192,
+   "echo_ge80_after": 0,
+   "rows_with_comments_removed": 594,
+   "comment_chars_removed": 128710,
+   "mean_chars_raw": 583.6,
+   "mean_chars_clean": 165.2,
+   "warnings": 0
+  }
+ },
+ "encoder": {
+  "model": "microsoft/unixcoder-base",
+  "token_mode": "<encoder-only>",
+  "max_length": 320,
+  "max_length_rule": "smallest candidate with pair_either_side == 0",
+  "pair_truncation_rate": 0.0,
+  "pooling": "mean over non-pad tokens",
+  "dim": 768,
+  "dtype": "float32",
+  "informal_tokens": {
+   "p50": 44,
+   "p90": 72,
+   "p95": 81,
+   "p99": 97,
+   "p100": 111,
+   "mean": 45.9
+  },
+  "formal_tokens": {
+   "p50": 82,
+   "p90": 142,
+   "p95": 164,
+   "p99": 246,
+   "p100": 302,
+   "mean": 88.9
+  }
+ },
+ "purity": {
+  "n": 50,
+  "seed": 20261129,
+  "counts": {
+   "aligned": 25,
+   "weak": 11,
+   "misaligned": 12,
+   "partial": 2
+  },
+  "aligned_rate": 0.5,
+  "aligned_wilson_95": [
+   0.3664,
+   0.6336
+  ],
+  "strict_error_rate": 0.5,
+  "lenient_error_rate": 0.24,
+  "expected_a1_subgroup": 0.52,
+  "acceptance": "PASS",
+  "reviewer": "AI draft (deepseek), pending human spot-check"
+ },
+ "vectors": {
+  "informal": "A/vectors/informal.npy",
+  "formal": "A/vectors/formal.npy",
+  "pool_hash": "f43861f356100d399e4c107667e44a4cef2cb636cf02cb9b17de0c10f2741453",
+  "n": 700,
+  "seconds": 102.7,
+  "sanity": {
+   "true_pair_cosine": {
+    "mean": 0.4883,
+    "std": 0.1333,
+    "min": 0.0979,
+    "p10": 0.3029,
+    "p90": 0.6475,
+    "max": 0.7675
+   },
+   "random_pair_cosine": {
+    "mean": 0.268,
+    "std": 0.0864
+   },
+   "margin_mean": 0.2204,
+   "top1_retrieval": 0.44857142857142857,
+   "n": 700,
+   "note": "signal check only; the baseline experiment is Stage C"
+  }
+ },
+ "decisions": [
+  "sample the whole train split instead of A1's first-10k-row window",
+  "freeze cleaning as a2-clean-v1 (state machine, defs kept, proofs to ':=' by sorry)",
+  "max_length 320 (zero truncation; 256 would truncate 1.0% of formal statements)",
+  "accept Strategy C: purity 50% (95% CI 36.6-63.4) vs 52% predicted, above the 40% fail line",
+  "cache sentence embeddings once (float32, 700x768) for Stage C"
+ ],
+ "open": [
+  "human spot-check of the 25 purity errors before the report",
+  "decide whether A1's 78 audited positives join the Stage-B training pool",
+  "the option-marker regex misses 'A)' style multiple choice (seen once in the purity sample)"
+ ],
+ "layout": "A1 audit + A2 pool merged; see README.md",
+ "wave2": {
+  "purpose": "second sampling wave; used only to enlarge the test set",
+  "frozen_at": "2026-12-11T04:05:52",
+  "sampling": {
+   "strategy": "C: single-question, non-multiple-choice, short informal (identical to a2_sample)",
+   "method": "uniform reservoir over the full train split, identical to wave 1",
+   "seed": 20261212,
+   "pool_size": 700,
+   "excluded": [
+    "A/data/pool_clean.json (B pool)",
+    "A/data/sample_cache.json (A1 audit sample)",
+    "A/data/blacklist_ids.txt"
+   ],
+   "counts": {
+    "rows_scanned": 1732594,
+    "eligible_after_exclusion": 773304,
+    "already_inspected_skipped": 786,
+    "stage1_reservoir": 8000,
+    "text_filter_pass_rate": 0.8646,
+    "unique_after_filters": 6917
+   },
+   "scan_seconds": 15.8
+  },
+  "cleaning": {
+   "version": "a2-clean-v1",
+   "rows": 700,
+   "empty_after_clean": 0,
+   "no_theorem": 0,
+   "echo_ge80_before": 167,
+   "echo_ge80_after": 0,
+   "warnings": 0,
+   "mean_chars_clean": 166.4
+  },
+  "labels": {
+   "file": "A/data/labels_wave2.csv",
+   "counts": {
+    "partial": 56,
+    "misaligned": 174,
+    "aligned": 356,
+    "weak": 92,
+    "malformed": 22
+   },
+   "aligned_rate": 0.5086,
+   "calibration": {
+    "mean_exact_agreement": 0.84,
+    "mean_binary_agreement": 0.88,
+    "n_human": 50
+   },
+   "human_spot_check": {
+    "n": 40,
+    "perturbation_negative_valid": 24,
+    "aligned_positive_aligned": 16,
+    "by": "author",
+    "date": "2026-12-11",
+    "sheet": "B/review/wave2_spotcheck_40.md"
+   }
+  },
+  "combined": {
+   "file": "A/data/labels_1400.csv",
+   "n": 1400,
+   "counts": {
+    "aligned": 719,
+    "misaligned": 378,
+    "partial": 95,
+    "weak": 169,
+    "malformed": 39
+   },
+   "aligned_rate": 0.5136
+  }
+ }
+}

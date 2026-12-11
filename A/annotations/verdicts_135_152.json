@@ -1,0 +1,20 @@
+[
+ {"problem_id": "Goedel-Pset-1307395", "verdict": "weak", "error_type": "vacuous", "evidence": "a=36、b=1、c=16 被直接假定,结论只是把三者相加;概率模型与几何完全未出现(答案 53 本身合理)"},
+ {"problem_id": "Goedel-Pset-1302485", "verdict": "partial", "error_type": "missing_step", "evidence": "formal 只算周长 120 英寸=10 英尺,缺“framing 按整英尺出售需向上取整”这一步;周长恰为整数使数值巧合相等,但命题与“最少须买几英尺”不等价"},
+ {"problem_id": "Goedel-Pset-1305474", "verdict": "misaligned", "error_type": "false_claim", "evidence": "p、q 被全称量化却断言 p=0+2,对任意 p、q 不成立;应把 p=2、q=±3 作为待求事实而非 ∀ 结论"},
+ {"problem_id": "Goedel-Pset-1299754", "verdict": "weak", "error_type": "vacuous", "evidence": "定理只是 ¬p → ¬p,把要选的结论当成前提;四个选项一个都没被编码"},
+ {"problem_id": "Goedel-Pset-1302920", "verdict": "aligned", "error_type": "", "evidence": "25 盒×8 美元×0.9=180,与题一致"},
+ {"problem_id": "Goedel-Pset-1303813", "verdict": "misaligned", "error_type": "conclusion_mismatch", "evidence": "formal 只要求存在一组“连接任意两格”的向量其和为 0(空集即可满足),既没有蓝绿各自连线的要求,也没有箭头与原题的对应"},
+ {"problem_id": "Goedel-Pset-1309273", "verdict": "misaligned", "error_type": "false_claim", "evidence": "sin(arcsin 1/2)=sin(π/4)=0.7071,formal 断言 0.623396;大圆航线与最北纬度完全未建模"},
+ {"problem_id": "Goedel-Pset-1301591", "verdict": "misaligned", "error_type": "semantic_drift", "evidence": "h 被定义为 n 减去“n 的因数中整除 M 的个数”,与原题的“[n] 中与 M 互素的个数”不同,命题讨论的是另一个函数"},
+ {"problem_id": "Goedel-Pset-1302211", "verdict": "misaligned", "error_type": "false_claim", "evidence": "由 a+hf=70、pf=3a 得 a=15、pf=45、hf=55,再由总数 250 得 pnf+hnf=135,即 hnf=60;formal 断言 30"},
+ {"problem_id": "Goedel-Pset-1303531", "verdict": "misaligned", "error_type": "encoding_bug", "evidence": "2·Σ_{k=1}^{168} 5(168-k)/168 - 5 = 2·417.5-5 = 830,而 formal 断言等于 840;求和式与 840 的答案不自洽"},
+ {"problem_id": "Goedel-Pset-1309372", "verdict": "aligned", "error_type": "", "evidence": "25%·1280=320=0.2x+190 ⇒ x=650"},
+ {"problem_id": "Goedel-Pset-1307980", "verdict": "misaligned", "error_type": "conclusion_mismatch", "evidence": "原题是概率概念的四个判断(正确答案 A);formal 变成 a+b=1 ⇒ ab≤1/4 的 AM-GM 练习,与选项无关"},
+ {"problem_id": "Goedel-Pset-1299792", "verdict": "aligned", "error_type": "", "evidence": "A 必含 0,1 与 -1 可各自取舍,共 2²=4 个集合"},
+ {"problem_id": "Goedel-Pset-1301785", "verdict": "misaligned", "error_type": "semantic_drift", "evidence": "formal 只反复证 1%2=1、45%2=1、7%2=1、21%2=1 这些数值事实,S_10、S_7 的计数根本没被表达"},
+ {"problem_id": "Goedel-Pset-1307662", "verdict": "weak", "error_type": "vacuous", "evidence": "h₁ 已经是 12!/10!=12·11,结论只是把 12·11 算成 132,属循环"},
+ {"problem_id": "Goedel-Pset-1300029", "verdict": "aligned", "error_type": "", "evidence": "h+10=2h ⇒ h=10"},
+ {"problem_id": "Goedel-Pset-1308002", "verdict": "weak", "error_type": "vacuous", "evidence": "18 与 8 全部硬编码,只证 108=18·6;红盘不相邻的计数与网格结构未进入命题"},
+ {"problem_id": "Goedel-Pset-1302259", "verdict": "misaligned", "error_type": "false_claim", "evidence": "内心应为 (a x₁+b x₂+c x₃)/(a+b+c),formal 却断言该商等于 A 的坐标 x₁、y₁;且 a、b、c 与三边长无任何联系"}
+]

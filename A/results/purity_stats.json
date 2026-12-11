@@ -1,0 +1,35 @@
+{
+ "sample": "A\\A2\\annotations\\purity_50_verdicts.json",
+ "n": 50,
+ "counts": {
+  "aligned": 25,
+  "weak": 11,
+  "misaligned": 12,
+  "partial": 2
+ },
+ "aligned": 25,
+ "aligned_rate": 0.5,
+ "aligned_wilson_95": [
+  0.3664,
+  0.6336
+ ],
+ "strict_errors": 25,
+ "strict_error_rate": 0.5,
+ "lenient_errors": 12,
+ "lenient_error_rate": 0.24,
+ "expected_rate_a1_subgroup": 0.52,
+ "fail_threshold": 0.4,
+ "acceptance": "PASS",
+ "error_type_counts": {
+  "vacuous": 11,
+  "false_claim": 11,
+  "encoding_bug": 7,
+  "condition_loss": 3,
+  "partial_formalization": 1,
+  "weak_claim": 1,
+  "semantic_drift": 1
+ },
+ "reviewer": "AI draft (deepseek), pending human spot-check",
+ "date": "2026-11-29",
+ "policy": "Judged under Lean's actual semantics (total division: a/0=0). A premise made unsatisfiable by junk values counts as vacuous (weak), matching the A1 treatment of encoding defects."
+}

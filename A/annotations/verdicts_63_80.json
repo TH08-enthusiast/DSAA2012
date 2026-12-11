@@ -1,0 +1,20 @@
+[
+ {"problem_id": "Goedel-Pset-1303112", "verdict": "misaligned", "error_type": "semantic_drift", "evidence": "informal 写 x%5=20(余数不可能为 20,题面已损坏);formal 变成 ∃x, x=4∧(x+3)%5=2∧(x+8)%5=2,与 20 无关"},
+ {"problem_id": "Goedel-Pset-1309121", "verdict": "weak", "error_type": "vacuous;encoding_bug", "evidence": "要证的上下界 4n≤10m、10m≤6n 被直接列为前提,结论只是把它们改写;且 ℕ 下 2/5=0,界退化为 m/n=0"},
+ {"problem_id": "Goedel-Pset-1303554", "verdict": "aligned", "error_type": "", "evidence": "选项 C 实数;formal 断言 ℝ 上恒等映射双射,内容指向正确但形式化平凡"},
+ {"problem_id": "Goedel-Pset-1302704", "verdict": "aligned", "error_type": "", "evidence": "27.6-(6.8+7.6)=13.2,除以 2 得 6.6;只是把六个数的平均值写成常数算式,未建模" },
+ {"problem_id": "Goedel-Pset-1308501", "verdict": "aligned", "error_type": "", "evidence": "65+0.4x=0.6x ⇒ x=325"},
+ {"problem_id": "Goedel-Pset-1303150", "verdict": "aligned", "error_type": "", "evidence": "P(ξ<4)=3/n=0.3 ⇒ n=10,即选项 C"},
+ {"problem_id": "Goedel-Pset-1300209", "verdict": "aligned", "error_type": "", "evidence": "偶函数 + 关于 x=2 对称 ⇒ 周期 4;x∈[-6,-2] 时 f(x)=f(x+4)=-(x+4)²+1"},
+ {"problem_id": "Goedel-Pset-1304141", "verdict": "partial", "error_type": "partial_formalization", "evidence": "只求 b=2(代入 x=e 后 ae 项抵消,正确);第(2)问单调区间缺失"},
+ {"problem_id": "Goedel-Pset-1307402", "verdict": "misaligned", "error_type": "false_claim", "evidence": "令 u=2^{-2k},原式为 u/2-2u+u=-u/2=-2^{-(2k+1)},即选项 C,不等于 0"},
+ {"problem_id": "Goedel-Pset-1301340", "verdict": "aligned", "error_type": "", "evidence": "J=90 ⇒ A=50 ⇒ M=70,J-M=20;J=90 由 5 题错推得,已写入前提"},
+ {"problem_id": "Goedel-Pset-1304075", "verdict": "malformed", "error_type": "encoding_bug", "evidence": "a、b 未在绑定中声明即出现在 h_ratio,语句无法编译;内容上 cosB=4/5、cosA=7/25 是对的"},
+ {"problem_id": "Goedel-Pset-1300745", "verdict": "aligned", "error_type": "", "evidence": "A∪B=(2,10),补集交 B=[7,10);C⊆B ⇒ a≤3"},
+ {"problem_id": "Goedel-Pset-1306310", "verdict": "malformed", "error_type": "encoding_bug", "evidence": "三条勾股式互相矛盾迫使 a=b=c=0,与 0<a,b,c 冲突使命题空真;结论里的 diameter 又是未声明自由变量"},
+ {"problem_id": "Goedel-Pset-1304203", "verdict": "aligned", "error_type": "", "evidence": "f(-2)=3(-2)+7=1"},
+ {"problem_id": "Goedel-Pset-1302747", "verdict": "aligned", "error_type": "", "evidence": "180/15=12"},
+ {"problem_id": "Goedel-Pset-1301715", "verdict": "misaligned", "error_type": "false_claim", "evidence": "AB=AC=5、∠A=60 已定死正三角形,ΔABG 面积应为 25√3/12≈3.61,formal 给 6.25;题面的 AD=1、DE=2 与此三角形不相容(E 落在 AB 延长线外),原题本身不自洽"},
+ {"problem_id": "Goedel-Pset-1305090", "verdict": "misaligned", "error_type": "false_claim", "evidence": "LaTeX 与 Lean 的括号分组一致,都是 √(49·√25·√64)=√1960≈44.27;28²=784≠1960。即使按“根号拆开”读作 √49·√25·√64 也等于 280,28 疑为漏写一个 0"},
+ {"problem_id": "Goedel-Pset-1306144", "verdict": "misaligned", "error_type": "false_claim", "evidence": "(x-3)²+(y-1)²=25 有 24 组整数解,formal 的析取只列 11 组,例如 (8,1) 就未包含"}
+]

@@ -1,0 +1,28 @@
+{
+ "cleaning_version": "a2-clean-v1",
+ "cleaned_at": "2026-11-29T03:15:09",
+ "source": "A\\A2\\data\\candidates_raw.json",
+ "n_rows": 700,
+ "n_empty_after_clean": 0,
+ "n_no_theorem": 0,
+ "n_with_warnings": 0,
+ "n_echo_raw_ge80": 192,
+ "n_echo_clean_ge80": 0,
+ "n_proof_remnant": 0,
+ "n_comment_marker_left": 0,
+ "max_echo_run_raw": 120,
+ "max_echo_run_clean": 0,
+ "n_rows_with_comments_removed": 594,
+ "comment_chars_removed_total": 128710,
+ "comment_chars_removed_median": 132,
+ "mean_chars_raw": 583.6,
+ "mean_chars_clean": 165.2,
+ "declaration_kind_counts": {
+  "example": 4,
+  "theorem": 700,
+  "def": 13,
+  "inductive": 1,
+  "lemma": 1
+ },
+ "warnings": []
+}

@@ -1,0 +1,167 @@
+{
+ "by_wave": {
+  "wave1": {
+   "mlp": {
+    "test_random": {
+     "accuracy": 0.9,
+     "accuracy_ci95": [
+      0.8625,
+      0.9333
+     ],
+     "auroc": 0.9649,
+     "confusion": {
+      "tp": 111,
+      "fp": 15,
+      "tn": 105,
+      "fn": 9
+     },
+     "n": 240
+    },
+    "test_perturbed": {
+     "accuracy": 0.5021,
+     "accuracy_ci95": [
+      0.4583,
+      0.5458
+     ],
+     "auroc": 0.5033,
+     "confusion": {
+      "tp": 222,
+      "fp": 221,
+      "tn": 19,
+      "fn": 18
+     },
+     "n": 480
+    },
+    "gap": 0.3979
+   },
+   "cosine": {
+    "test_random": {
+     "accuracy": 0.8667,
+     "accuracy_ci95": [
+      0.825,
+      0.9083
+     ],
+     "auroc": 0.934,
+     "confusion": {
+      "tp": 96,
+      "fp": 8,
+      "tn": 112,
+      "fn": 24
+     },
+     "n": 240
+    },
+    "test_perturbed": {
+     "accuracy": 0.5,
+     "accuracy_ci95": [
+      0.4542,
+      0.5417
+     ],
+     "auroc": 0.4992,
+     "confusion": {
+      "tp": 192,
+      "fp": 192,
+      "tn": 48,
+      "fn": 48
+     },
+     "n": 480
+    }
+   },
+   "sizes": {
+    "random": 240,
+    "perturbed": 480
+   }
+  },
+  "wave2": {
+   "mlp": {
+    "test_random": {
+     "accuracy": 0.9,
+     "accuracy_ci95": [
+      0.8754,
+      0.9228
+     ],
+     "auroc": 0.9692,
+     "confusion": {
+      "tp": 264,
+      "fp": 36,
+      "tn": 249,
+      "fn": 21
+     },
+     "n": 570
+    },
+    "test_perturbed": {
+     "accuracy": 0.4974,
+     "accuracy_ci95": [
+      0.4693,
+      0.5272
+     ],
+     "auroc": 0.5046,
+     "confusion": {
+      "tp": 528,
+      "fp": 531,
+      "tn": 39,
+      "fn": 42
+     },
+     "n": 1140
+    },
+    "gap": 0.4026
+   },
+   "cosine": {
+    "test_random": {
+     "accuracy": 0.8965,
+     "accuracy_ci95": [
+      0.8684,
+      0.9211
+     ],
+     "auroc": 0.9477,
+     "confusion": {
+      "tp": 245,
+      "fp": 19,
+      "tn": 266,
+      "fn": 40
+     },
+     "n": 570
+    },
+    "test_perturbed": {
+     "accuracy": 0.5026,
+     "accuracy_ci95": [
+      0.4746,
+      0.5325
+     ],
+     "auroc": 0.4965,
+     "confusion": {
+      "tp": 490,
+      "fp": 487,
+      "tn": 83,
+      "fn": 80
+     },
+     "n": 1140
+    }
+   },
+   "sizes": {
+    "random": 570,
+    "perturbed": 1140
+   }
+  }
+ },
+ "sizes": {
+  "test_random": 810,
+  "test_perturbed": 1620,
+  "wave1_random": 240,
+  "wave1_perturbed": 480,
+  "wave2_random": 570,
+  "wave2_perturbed": 1140,
+  "anchors": 405
+ },
+ "wave1_paired": {
+  "n_anchors": 120,
+  "random_accuracy": 0.9,
+  "perturbed_accuracy": 0.5021,
+  "gap": 0.3979,
+  "ci95": [
+   0.3625,
+   0.4313
+  ],
+  "p_bootstrap_one_sided": 0.0,
+  "p_permutation_two_sided": 0.0
+ }
+}

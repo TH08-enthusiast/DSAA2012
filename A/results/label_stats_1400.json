@@ -1,0 +1,63 @@
+{
+ "n": 1400,
+ "counts": {
+  "aligned": 719,
+  "misaligned": 378,
+  "partial": 95,
+  "weak": 169,
+  "malformed": 39
+ },
+ "aligned": 719,
+ "aligned_rate": 0.5136,
+ "by_wave": {
+  "wave1": {
+   "n": 700,
+   "counts": {
+    "aligned": 363,
+    "misaligned": 204,
+    "partial": 39,
+    "weak": 77,
+    "malformed": 17
+   },
+   "aligned": 363,
+   "aligned_rate": 0.5186
+  },
+  "wave2": {
+   "n": 700,
+   "counts": {
+    "partial": 56,
+    "misaligned": 174,
+    "aligned": 356,
+    "weak": 92,
+    "malformed": 22
+   },
+   "aligned": 356,
+   "aligned_rate": 0.5086
+  }
+ },
+ "calibration": {
+  "wave1": {
+   "mean_exact_agreement": 0.92,
+   "mean_binary_agreement": 0.94,
+   "n_human": 50
+  },
+  "wave2": {
+   "mean_exact_agreement": 0.84,
+   "mean_binary_agreement": 0.88,
+   "n_human": 50
+  },
+  "note": "5 human-accepted rows per batch, hidden from the labelers"
+ },
+ "human_spot_check_wave2": {
+  "n": 40,
+  "perturbation_negative_valid": 24,
+  "aligned_positive_aligned": 16,
+  "by": "author",
+  "date": "2026-12-11",
+  "sheet": "B/review/wave2_spotcheck_40.md"
+ },
+ "sources": {
+  "wave1": "labels_700.csv",
+  "wave2": "labels_wave2.csv"
+ }
+}

@@ -1,0 +1,565 @@
+{
+ "batch": 2,
+ "rows": [
+  {
+   "index": 227,
+   "problem_id": "Goedel-Pset-148932",
+   "verdict": "misaligned",
+   "error_type": "false_claim",
+   "evidence": "无任何前提且 v 全称量化，命题 ∀v, v=252.144 为假；正确速度 = 500/7·3.6 − 5 = 1765/7 ≈ 252.1429 km/h，252.144 也数值不符。",
+   "confidence": "high"
+  },
+  {
+   "index": 336,
+   "problem_id": "Goedel-Pset-188417",
+   "verdict": "weak",
+   "error_type": "weak_claim",
+   "evidence": "答案 b=−33 直接作为前提 hb 给出，结论只验证 Q 4=0（循环/空转），并未断言 b 的唯一确定值。",
+   "confidence": "high"
+  },
+  {
+   "index": 241,
+   "problem_id": "Goedel-Pset-1533682",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "high"
+  },
+  {
+   "index": 462,
+   "problem_id": "Goedel-Pset-42714",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "high"
+  },
+  {
+   "index": 590,
+   "problem_id": "Goedel-Pset-741655",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "p=7 时交叉相乘得 24=28，方程无解，正是正确选项 D 的内容。",
+   "confidence": "medium"
+  },
+  {
+   "index": 394,
+   "problem_id": "Goedel-Pset-297719",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "high"
+  },
+  {
+   "index": 525,
+   "problem_id": "Goedel-Pset-588757",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "high"
+  },
+  {
+   "index": 500,
+   "problem_id": "Goedel-Pset-520895",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "high"
+  },
+  {
+   "index": 422,
+   "problem_id": "Goedel-Pset-338402",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "high"
+  },
+  {
+   "index": 595,
+   "problem_id": "Goedel-Pset-763605",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "high"
+  },
+  {
+   "index": 661,
+   "problem_id": "Goedel-Pset-904177",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "high"
+  },
+  {
+   "index": 511,
+   "problem_id": "Goedel-Pset-559740",
+   "verdict": "weak",
+   "error_type": "weak_claim",
+   "evidence": "前提 h₀ 与结论完全相同（27·10+3·20=330 → 同式），命题为 P→P 恒真，属空转。",
+   "confidence": "high"
+  },
+  {
+   "index": 606,
+   "problem_id": "Goedel-Pset-784015",
+   "verdict": "misaligned",
+   "error_type": "numerical_error;vacuous",
+   "evidence": "真折扣 = √(PW·BG) = √(576·16) = 96，不是 16；且 ∃td, td=16 与 pw,bg 完全无关、恒真，未表达题目所求。",
+   "confidence": "high"
+  },
+  {
+   "index": 334,
+   "problem_id": "Goedel-Pset-183495",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "high"
+  },
+  {
+   "index": 395,
+   "problem_id": "Goedel-Pset-298562",
+   "verdict": "misaligned",
+   "error_type": "false_claim;encoding_bug",
+   "evidence": "ℕ 除法是地板除：(∑a i)/10=10 只保证总和∈[100,109]；取 a={1,…,9,64}（和 109）时 64>55，命题假；另外只给上界、未断言 55 可达。",
+   "confidence": "high"
+  },
+  {
+   "index": 492,
+   "problem_id": "Goedel-Pset-50635",
+   "verdict": "misaligned",
+   "error_type": "false_claim",
+   "evidence": "把平面两直线距离问题写成 ℝ 上的集合等式；取 c=2,e=1,f=3 时左边={2}、右边=[1,3]，命题假。",
+   "confidence": "high"
+  },
+  {
+   "index": 170,
+   "problem_id": "Goedel-Pset-1377391",
+   "verdict": "misaligned",
+   "error_type": "false_claim;encoding_bug",
+   "evidence": "系数顺序写反：题意为 2015+2014x+…+x^2014，Lean 为 1+2x+…+2014x^2013+x^2014；且 f(−1.01)≈−5.1×10^11<1008，命题假（原题最小值 1008 在 x=−1）。",
+   "confidence": "high"
+  },
+  {
+   "index": 196,
+   "problem_id": "Goedel-Pset-14207",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "按 C+2H₂→CH₄，min(3,6/2)=3；若“hydrogen”指 H 原子则应 1.5，故只中等把握。",
+   "confidence": "medium"
+  },
+  {
+   "index": 352,
+   "problem_id": "Goedel-Pset-215147",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "high"
+  },
+  {
+   "index": 77,
+   "problem_id": "Goedel-Pset-118158",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "high"
+  },
+  {
+   "index": 370,
+   "problem_id": "Goedel-Pset-247388",
+   "verdict": "misaligned",
+   "error_type": "false_claim;encoding_bug",
+   "evidence": "ℕ 下 5/8=0，条件只变成 b<g；取 b=1,g=2,t=3 满足前提但 g≠160；总数 260 也未编码。",
+   "confidence": "high"
+  },
+  {
+   "index": 447,
+   "problem_id": "Goedel-Pset-388174",
+   "verdict": "misaligned",
+   "error_type": "false_claim",
+   "evidence": "Finset.range 50 求和为 0+…+49=1225，不是 1275（1275 是 1+…+50）。",
+   "confidence": "high"
+  },
+  {
+   "index": 379,
+   "problem_id": "Goedel-Pset-26792",
+   "verdict": "partial",
+   "error_type": "weak_claim",
+   "evidence": "只证 K≥−3；实际 K=(x−y)²(x+y)(x²+y²)+x²+4x+7≥3，最小值 3 在 (−2,2)，未给最优性与取等点。",
+   "confidence": "high"
+  },
+  {
+   "index": 323,
+   "problem_id": "Goedel-Pset-1720537",
+   "verdict": "partial",
+   "error_type": "weak_claim",
+   "evidence": "只证必要条件 a≤10/3，未证充分性（a≤10/3 时不等式恒成立），不是完整的 a 取值范围。",
+   "confidence": "medium"
+  },
+  {
+   "index": 321,
+   "problem_id": "Goedel-Pset-1716751",
+   "verdict": "weak",
+   "error_type": "vacuous",
+   "evidence": "不存在四个连续偶数乘积为 6720（6·8·10·12=5760，8·10·12·14=13440），前提不可满足；且 n=8 给的是 13440。",
+   "confidence": "high"
+  },
+  {
+   "index": 56,
+   "problem_id": "Goedel-Pset-1111949",
+   "verdict": "weak",
+   "error_type": "weak_claim",
+   "evidence": "只把中点定义展开成恒等式，未涉及 (10,−3,5)、(−2,7,−4)，也未断言答案 (4,2,1/2)。",
+   "confidence": "high"
+  },
+  {
+   "index": 131,
+   "problem_id": "Goedel-Pset-1287691",
+   "verdict": "misaligned",
+   "error_type": "false_claim",
+   "evidence": "由 a(n+1)=a n+2n+1, a1=1 得 a_n=n²，故 a5+a6+a7=25+36+49=110≠33（33 才是 9+11+13）。",
+   "confidence": "high"
+  },
+  {
+   "index": 558,
+   "problem_id": "Goedel-Pset-6661",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "high"
+  },
+  {
+   "index": 423,
+   "problem_id": "Goedel-Pset-338887",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "high"
+  },
+  {
+   "index": 185,
+   "problem_id": "Goedel-Pset-1408165",
+   "verdict": "misaligned",
+   "error_type": "false_claim",
+   "evidence": "由方程只得 A=π/3；取 A=π/3,B=π/2,C=π/6 满足前提但 B≠π/12，缺少“sinB·cosC 取最小值”这一条件。",
+   "confidence": "high"
+  },
+  {
+   "index": 167,
+   "problem_id": "Goedel-Pset-1367516",
+   "verdict": "misaligned",
+   "error_type": "false_claim;encoding_bug",
+   "evidence": "集合条件写成 c<10000 而非 n<10000；a=9993,b=9994,c=9995 给 n=299640110>8750 且 7|n，故 8750 不是最大元。",
+   "confidence": "high"
+  },
+  {
+   "index": 649,
+   "problem_id": "Goedel-Pset-885562",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "high"
+  },
+  {
+   "index": 269,
+   "problem_id": "Goedel-Pset-1616192",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "high"
+  },
+  {
+   "index": 555,
+   "problem_id": "Goedel-Pset-662514",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "high"
+  },
+  {
+   "index": 63,
+   "problem_id": "Goedel-Pset-1136208",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "high"
+  },
+  {
+   "index": 359,
+   "problem_id": "Goedel-Pset-220157",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "high"
+  },
+  {
+   "index": 92,
+   "problem_id": "Goedel-Pset-1217730",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "high"
+  },
+  {
+   "index": 592,
+   "problem_id": "Goedel-Pset-753429",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "high"
+  },
+  {
+   "index": 231,
+   "problem_id": "Goedel-Pset-1504162",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "N={0,4,6,9,14,21,49}，|N|=7，子集数 2^7=128，正确。",
+   "confidence": "medium"
+  },
+  {
+   "index": 280,
+   "problem_id": "Goedel-Pset-1644358",
+   "verdict": "misaligned",
+   "error_type": "false_claim;encoding_bug",
+   "evidence": "序列从 a 0 起算，∑_{k<9} a k = a0+…+a8；由条件 a0=3−5d，和 = 27−9d，d=1 时和为 18≠27（题面答案 27 对应 1-index）。",
+   "confidence": "high"
+  },
+  {
+   "index": 85,
+   "problem_id": "Goedel-Pset-1200616",
+   "verdict": "misaligned",
+   "error_type": "false_claim",
+   "evidence": "2²(3²+6²)=180，√180≈13.42 > √52≈7.21，第一合取项为假；最长边应为 √52=2√13。",
+   "confidence": "high"
+  },
+  {
+   "index": 235,
+   "problem_id": "Goedel-Pset-1509472",
+   "verdict": "misaligned",
+   "error_type": "false_claim",
+   "evidence": "1/5+1/7+1/9+1/7=188/315≈0.5968≠5/14≈0.3571；虽然原题答案正是 5/14，但该等式为假。",
+   "confidence": "high"
+  },
+  {
+   "index": 436,
+   "problem_id": "Goedel-Pset-36346",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "high"
+  },
+  {
+   "index": 28,
+   "problem_id": "Goedel-Pset-1070011",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "high"
+  },
+  {
+   "index": 457,
+   "problem_id": "Goedel-Pset-415825",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "high"
+  },
+  {
+   "index": 150,
+   "problem_id": "Goedel-Pset-1338103",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "high"
+  },
+  {
+   "index": 660,
+   "problem_id": "Goedel-Pset-897375",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "P=1/5,Q=−3,R=19/5 正确；额外假设 f1=3,f4=18,f6=38 与题无关但相容（f 在 1,4,6 处自由），不改变结论。",
+   "confidence": "medium"
+  },
+  {
+   "index": 120,
+   "problem_id": "Goedel-Pset-1266246",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "high"
+  },
+  {
+   "index": 199,
+   "problem_id": "Goedel-Pset-1429751",
+   "verdict": "misaligned",
+   "error_type": "false_claim;encoding_bug",
+   "evidence": "Lean 按十进制：1101·111=122211≠1001111；正确二进制结果 1011011₂=91（1001111₂=79）。",
+   "confidence": "high"
+  },
+  {
+   "index": 688,
+   "problem_id": "Goedel-Pset-976406",
+   "verdict": "weak",
+   "error_type": "vacuous;encoding_bug",
+   "evidence": "ℕ 除法使 h₀,h₁ 只在 w=f=0 时成立，结论退化为 0=0；正确答案 25%。",
+   "confidence": "high"
+  },
+  {
+   "index": 484,
+   "problem_id": "Goedel-Pset-494595",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "high"
+  },
+  {
+   "index": 254,
+   "problem_id": "Goedel-Pset-1569071",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "high"
+  },
+  {
+   "index": 245,
+   "problem_id": "Goedel-Pset-1543389",
+   "verdict": "weak",
+   "error_type": "vacuous;encoding_bug",
+   "evidence": "3|7n+1 与 3|8n+1 分别要求 n≡2、n≡1 (mod 3)，前提不可满足；“三数成等比”被误写成被 3 整除；实际最小 n=6。",
+   "confidence": "high"
+  },
+  {
+   "index": 577,
+   "problem_id": "Goedel-Pset-712451",
+   "verdict": "weak",
+   "error_type": "weak_claim",
+   "evidence": "右边正是左边逐项展开（terms 1..5），命题恒真，未断言期望值等于任何具体数。",
+   "confidence": "high"
+  },
+  {
+   "index": 531,
+   "problem_id": "Goedel-Pset-599575",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "high"
+  },
+  {
+   "index": 144,
+   "problem_id": "Goedel-Pset-1319782",
+   "verdict": "weak",
+   "error_type": "weak_claim;encoding_bug",
+   "evidence": "未假设两方程有公共根，只断言存在某个以 β,γ 为根集的二次式（对任意 β,γ 恒真），从未给出所求方程的系数。",
+   "confidence": "medium"
+  },
+  {
+   "index": 615,
+   "problem_id": "Goedel-Pset-812939",
+   "verdict": "weak",
+   "error_type": "weak_claim",
+   "evidence": "三个前提与结论完全相同（P→P），属循环/空转；尽管 100 的算术正确。",
+   "confidence": "high"
+  },
+  {
+   "index": 204,
+   "problem_id": "Goedel-Pset-1442005",
+   "verdict": "weak",
+   "error_type": "vacuous;numerical_error;encoding_bug",
+   "evidence": "h₀ 迫使 b=0∈S（r=s=0），与 h₁:0∉S 矛盾，前提不可满足；且 r+s 应为 b（符号反），正确 |S|=64288 而非 72324。",
+   "confidence": "high"
+  },
+  {
+   "index": 573,
+   "problem_id": "Goedel-Pset-706678",
+   "verdict": "weak",
+   "error_type": "vacuous",
+   "evidence": "−x²+2x−7 在 [2,∞) 严格递减，故不存在使 f 单调不减（Monotone）的 a，前提矛盾；正确范围应为 [−2,0]。",
+   "confidence": "high"
+  },
+  {
+   "index": 346,
+   "problem_id": "Goedel-Pset-205338",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "high"
+  },
+  {
+   "index": 134,
+   "problem_id": "Goedel-Pset-1291402",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "high"
+  },
+  {
+   "index": 431,
+   "problem_id": "Goedel-Pset-35477",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "high"
+  },
+  {
+   "index": 339,
+   "problem_id": "Goedel-Pset-193601",
+   "verdict": "misaligned",
+   "error_type": "false_claim;numerical_error",
+   "evidence": "解得 x=110/7,y=170/7，|y−x|=60/7=180/21≈8.571，不是 170/21≈8.095。",
+   "confidence": "high"
+  },
+  {
+   "index": 651,
+   "problem_id": "Goedel-Pset-886072",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "high"
+  },
+  {
+   "index": 311,
+   "problem_id": "Goedel-Pset-1695706",
+   "verdict": "misaligned",
+   "error_type": "false_claim;encoding_bug",
+   "evidence": "应为 ∏_{k=2}^{63} log(k+1)/log k = log₂64 = 6；Lean 取倒数且算到 64，得 ln2/ln65≈0.166≠1，答案也不是 1。",
+   "confidence": "high"
+  },
+  {
+   "index": 9,
+   "problem_id": "Goedel-Pset-1027805",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "high"
+  },
+  {
+   "index": 607,
+   "problem_id": "Goedel-Pset-784633",
+   "verdict": "partial",
+   "error_type": "weak_claim",
+   "evidence": "点用 ℝ（一维）表示，只覆盖共线退化情形，未处理平面三角形；虽一维命题为真，但不是原题的二维结论。",
+   "confidence": "low"
+  },
+  {
+   "index": 689,
+   "problem_id": "Goedel-Pset-97685",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "high"
+  },
+  {
+   "index": 508,
+   "problem_id": "Goedel-Pset-552855",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "120/216=6·5·4/6³=5/9，即 P(A)=5/9，答案正确（B 为干扰项）。",
+   "confidence": "low"
+  },
+  {
+   "index": 374,
+   "problem_id": "Goedel-Pset-257363",
+   "verdict": "misaligned",
+   "error_type": "false_claim;encoding_bug",
+   "evidence": "m 被写成 ∑(x(k+1)−x k)=x n−x 0（望远镜和），而 x n 不受约束；n=2,x0=0,x1=1,x2=1000 时 m=1000>√2，命题假；也未给最大值与存在性。",
+   "confidence": "high"
+  }
+ ]
+}

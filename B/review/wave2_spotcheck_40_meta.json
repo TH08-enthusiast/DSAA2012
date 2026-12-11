@@ -1,0 +1,15 @@
+{
+ "seed": 20261214,
+ "n_perturbation": 24,
+ "n_aligned_positive": 16,
+ "per_type": {
+  "answer_shift": 12,
+  "equality_weaken": 12
+ },
+ "n_new_tested": 1710,
+ "files": [
+  "wave2_spotcheck_40.md",
+  "wave2_spotcheck_40.csv"
+ ],
+ "note": "only new wave-2 items are sampled; expected verdicts are the construction intent, not ground truth"
+}

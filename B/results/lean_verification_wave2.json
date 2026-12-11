@@ -1,0 +1,223 @@
+{
+ "lean_project": "C:\\Users\\SOSOS\\Documents\\Obsidian\\Lean4\\my_project",
+ "jobs": 6,
+ "wall_seconds": 35.5,
+ "shards": [
+  {
+   "shard": 0,
+   "n": 98,
+   "seconds": 32.5,
+   "returncode": 1,
+   "warnings": 190,
+   "n_errors": 4,
+   "tail": [
+    "C:\\Users\\SOSOS\\Documents\\Obsidian\\Academic\\materials\\DL\\project\\B\\tmp\\lean_verify_wave2_shard_00.lean:1086:8: warning: declaration uses `sorry`",
+    "C:\\Users\\SOSOS\\Documents\\Obsidian\\Academic\\materials\\DL\\project\\B\\tmp\\lean_verify_wave2_shard_00.lean:1096:8: warning: declaration uses `sorry`",
+    "C:\\Users\\SOSOS\\Documents\\Obsidian\\Academic\\materials\\DL\\project\\B\\tmp\\lean_verify_wave2_shard_00.lean:1105:8: warning: declaration uses `sorry`",
+    "C:\\Users\\SOSOS\\Documents\\Obsidian\\Academic\\materials\\DL\\project\\B\\tmp\\lean_verify_wave2_shard_00.lean:1109:8: warning: declaration uses `sorry`",
+    ""
+   ]
+  },
+  {
+   "shard": 1,
+   "n": 98,
+   "seconds": 32.4,
+   "returncode": 1,
+   "warnings": 188,
+   "n_errors": 10,
+   "tail": [
+    "C:\\Users\\SOSOS\\Documents\\Obsidian\\Academic\\materials\\DL\\project\\B\\tmp\\lean_verify_wave2_shard_01.lean:996:8: warning: declaration uses `sorry`",
+    "C:\\Users\\SOSOS\\Documents\\Obsidian\\Academic\\materials\\DL\\project\\B\\tmp\\lean_verify_wave2_shard_01.lean:1008:8: warning: declaration uses `sorry`",
+    "C:\\Users\\SOSOS\\Documents\\Obsidian\\Academic\\materials\\DL\\project\\B\\tmp\\lean_verify_wave2_shard_01.lean:1019:8: warning: declaration uses `sorry`",
+    "C:\\Users\\SOSOS\\Documents\\Obsidian\\Academic\\materials\\DL\\project\\B\\tmp\\lean_verify_wave2_shard_01.lean:1023:8: warning: declaration uses `sorry`",
+    ""
+   ]
+  },
+  {
+   "shard": 2,
+   "n": 97,
+   "seconds": 33.0,
+   "returncode": 1,
+   "warnings": 187,
+   "n_errors": 6,
+   "tail": [
+    "C:\\Users\\SOSOS\\Documents\\Obsidian\\Academic\\materials\\DL\\project\\B\\tmp\\lean_verify_wave2_shard_02.lean:1062:8: warning: declaration uses `sorry`",
+    "C:\\Users\\SOSOS\\Documents\\Obsidian\\Academic\\materials\\DL\\project\\B\\tmp\\lean_verify_wave2_shard_02.lean:1068:8: warning: declaration uses `sorry`",
+    "C:\\Users\\SOSOS\\Documents\\Obsidian\\Academic\\materials\\DL\\project\\B\\tmp\\lean_verify_wave2_shard_02.lean:1073:8: warning: declaration uses `sorry`",
+    "C:\\Users\\SOSOS\\Documents\\Obsidian\\Academic\\materials\\DL\\project\\B\\tmp\\lean_verify_wave2_shard_02.lean:1080:8: warning: declaration uses `sorry`",
+    ""
+   ]
+  },
+  {
+   "shard": 3,
+   "n": 97,
+   "seconds": 32.4,
+   "returncode": 1,
+   "warnings": 191,
+   "n_errors": 2,
+   "tail": [
+    "C:\\Users\\SOSOS\\Documents\\Obsidian\\Academic\\materials\\DL\\project\\B\\tmp\\lean_verify_wave2_shard_03.lean:1042:8: warning: declaration uses `sorry`",
+    "C:\\Users\\SOSOS\\Documents\\Obsidian\\Academic\\materials\\DL\\project\\B\\tmp\\lean_verify_wave2_shard_03.lean:1045:8: warning: declaration uses `sorry`",
+    "C:\\Users\\SOSOS\\Documents\\Obsidian\\Academic\\materials\\DL\\project\\B\\tmp\\lean_verify_wave2_shard_03.lean:1048:8: warning: declaration uses `sorry`",
+    "C:\\Users\\SOSOS\\Documents\\Obsidian\\Academic\\materials\\DL\\project\\B\\tmp\\lean_verify_wave2_shard_03.lean:1054:8: warning: declaration uses `sorry`",
+    ""
+   ]
+  },
+  {
+   "shard": 4,
+   "n": 97,
+   "seconds": 32.4,
+   "returncode": 1,
+   "warnings": 184,
+   "n_errors": 6,
+   "tail": [
+    "C:\\Users\\SOSOS\\Documents\\Obsidian\\Academic\\materials\\DL\\project\\B\\tmp\\lean_verify_wave2_shard_04.lean:1097:8: warning: declaration uses `sorry`",
+    "C:\\Users\\SOSOS\\Documents\\Obsidian\\Academic\\materials\\DL\\project\\B\\tmp\\lean_verify_wave2_shard_04.lean:1100:8: warning: declaration uses `sorry`",
+    "C:\\Users\\SOSOS\\Documents\\Obsidian\\Academic\\materials\\DL\\project\\B\\tmp\\lean_verify_wave2_shard_04.lean:1103:8: warning: declaration uses `sorry`",
+    "C:\\Users\\SOSOS\\Documents\\Obsidian\\Academic\\materials\\DL\\project\\B\\tmp\\lean_verify_wave2_shard_04.lean:1109:8: warning: declaration uses `sorry`",
+    ""
+   ]
+  },
+  {
+   "shard": 5,
+   "n": 97,
+   "seconds": 32.6,
+   "returncode": 1,
+   "warnings": 187,
+   "n_errors": 8,
+   "tail": [
+    "C:\\Users\\SOSOS\\Documents\\Obsidian\\Academic\\materials\\DL\\project\\B\\tmp\\lean_verify_wave2_shard_05.lean:1038:8: warning: declaration uses `sorry`",
+    "C:\\Users\\SOSOS\\Documents\\Obsidian\\Academic\\materials\\DL\\project\\B\\tmp\\lean_verify_wave2_shard_05.lean:1041:8: warning: declaration uses `sorry`",
+    "C:\\Users\\SOSOS\\Documents\\Obsidian\\Academic\\materials\\DL\\project\\B\\tmp\\lean_verify_wave2_shard_05.lean:1044:8: warning: declaration uses `sorry`",
+    "C:\\Users\\SOSOS\\Documents\\Obsidian\\Academic\\materials\\DL\\project\\B\\tmp\\lean_verify_wave2_shard_05.lean:1050:8: warning: declaration uses `sorry`",
+    ""
+   ]
+  }
+ ],
+ "n": 584,
+ "original_ok": 570,
+ "perturbed_ok": 570,
+ "both_ok": 570,
+ "per_type": {
+  "answer_shift": {
+   "n": 292,
+   "original_ok": 285,
+   "perturbed_ok": 285,
+   "both_ok": 285
+  },
+  "equality_weaken": {
+   "n": 292,
+   "original_ok": 285,
+   "perturbed_ok": 285,
+   "both_ok": 285
+  }
+ },
+ "errors": [
+  {
+   "pair_id": "w2-answer_shift-neg-0134",
+   "messages": [
+    "original:265:8: Function expected at",
+    "original:265:25: Function expected at",
+    "original:265:38: Function expected at",
+    "perturbed:269:8: Function expected at",
+    "perturbed:269:25: Function expected at",
+    "perturbed:269:38: Function expected at"
+   ]
+  },
+  {
+   "pair_id": "w2-answer_shift-neg-0254",
+   "messages": [
+    "original:463:8: unexpected token 'in'; expected ','",
+    "perturbed:466:43: unexpected token 'in'; expected ','"
+   ]
+  },
+  {
+   "pair_id": "w2-equality_weaken-neg-0250",
+   "messages": [
+    "original:921:23: unexpected token 'in'; expected ','",
+    "perturbed:926:23: unexpected token 'in'; expected ','"
+   ]
+  },
+  {
+   "pair_id": "w2-answer_shift-neg-0155",
+   "messages": [
+    "original:302:17: unexpected token 'in'; expected ','",
+    "perturbed:307:17: unexpected token 'in'; expected ','"
+   ]
+  },
+  {
+   "pair_id": "w2-answer_shift-neg-0179",
+   "messages": [
+    "original:342:6: unexpected token 'in'; expected ','",
+    "perturbed:346:34: unexpected token 'in'; expected ','"
+   ]
+  },
+  {
+   "pair_id": "w2-equality_weaken-neg-0019",
+   "messages": [
+    "original:603:15: unexpected token 'in'; expected ','",
+    "perturbed:614:15: unexpected token 'in'; expected ','"
+   ]
+  },
+  {
+   "pair_id": "w2-answer_shift-neg-0250",
+   "messages": [
+    "original:413:23: unexpected token 'in'; expected ','",
+    "perturbed:418:23: unexpected token 'in'; expected ','"
+   ]
+  },
+  {
+   "pair_id": "w2-answer_shift-neg-0019",
+   "messages": [
+    "original:62:15: unexpected token 'in'; expected ','",
+    "perturbed:73:15: unexpected token 'in'; expected ','"
+   ]
+  },
+  {
+   "pair_id": "w2-equality_weaken-neg-0153",
+   "messages": [
+    "original:870:5: unexpected token 'in'; expected ','",
+    "perturbed:874:57: unexpected token 'in'; expected ','"
+   ]
+  },
+  {
+   "pair_id": "w2-equality_weaken-neg-0134",
+   "messages": [
+    "original:806:8: Function expected at",
+    "original:806:25: Function expected at",
+    "original:806:38: Function expected at",
+    "perturbed:810:8: Function expected at",
+    "perturbed:810:25: Function expected at",
+    "perturbed:810:38: Function expected at"
+   ]
+  },
+  {
+   "pair_id": "w2-equality_weaken-neg-0254",
+   "messages": [
+    "original:1004:8: unexpected token 'in'; expected ','",
+    "perturbed:1007:43: unexpected token 'in'; expected ','"
+   ]
+  },
+  {
+   "pair_id": "w2-answer_shift-neg-0153",
+   "messages": [
+    "original:303:5: unexpected token 'in'; expected ','",
+    "perturbed:307:57: unexpected token 'in'; expected ','"
+   ]
+  },
+  {
+   "pair_id": "w2-equality_weaken-neg-0155",
+   "messages": [
+    "original:841:17: unexpected token 'in'; expected ','",
+    "perturbed:846:17: unexpected token 'in'; expected ','"
+   ]
+  },
+  {
+   "pair_id": "w2-equality_weaken-neg-0179",
+   "messages": [
+    "original:881:6: unexpected token 'in'; expected ','",
+    "perturbed:885:34: unexpected token 'in'; expected ','"
+   ]
+  }
+ ]
+}

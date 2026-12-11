@@ -1,0 +1,369 @@
+{
+ "mlp_threshold": 0.2126,
+ "cosine_threshold": 0.4029,
+ "sizes": {
+  "test_random": 810,
+  "test_perturbed": 1620,
+  "wave1_random": 240,
+  "wave1_perturbed": 480,
+  "wave2_random": 570,
+  "wave2_perturbed": 1140,
+  "anchors": 405
+ },
+ "mlp": {
+  "test_random": {
+   "accuracy": 0.9,
+   "accuracy_ci95": [
+    0.879,
+    0.9198
+   ],
+   "auroc": 0.9679,
+   "confusion": {
+    "tp": 375,
+    "fp": 51,
+    "tn": 354,
+    "fn": 30
+   },
+   "n": 810
+  },
+  "test_perturbed": {
+   "accuracy": 0.4988,
+   "accuracy_ci95": [
+    0.4747,
+    0.5235
+   ],
+   "auroc": 0.5036,
+   "confusion": {
+    "tp": 750,
+    "fp": 752,
+    "tn": 58,
+    "fn": 60
+   },
+   "n": 1620
+  },
+  "by_type": {
+   "answer_shift": {
+    "accuracy": 0.5,
+    "accuracy_ci95": [
+     0.4654,
+     0.5346
+    ],
+    "auroc": 0.5106,
+    "confusion": {
+     "tp": 375,
+     "fp": 375,
+     "tn": 30,
+     "fn": 30
+    },
+    "n": 810
+   },
+   "equality_weaken": {
+    "accuracy": 0.4975,
+    "accuracy_ci95": [
+     0.463,
+     0.5309
+    ],
+    "auroc": 0.4967,
+    "confusion": {
+     "tp": 375,
+     "fp": 377,
+     "tn": 28,
+     "fn": 30
+    },
+    "n": 810
+   }
+  }
+ },
+ "cosine": {
+  "test_random": {
+   "accuracy": 0.8877,
+   "accuracy_ci95": [
+    0.8654,
+    0.9086
+   ],
+   "auroc": 0.9428,
+   "confusion": {
+    "tp": 341,
+    "fp": 27,
+    "tn": 378,
+    "fn": 64
+   },
+   "n": 810
+  },
+  "test_perturbed": {
+   "accuracy": 0.5019,
+   "accuracy_ci95": [
+    0.4784,
+    0.5253
+   ],
+   "auroc": 0.4976,
+   "confusion": {
+    "tp": 682,
+    "fp": 679,
+    "tn": 131,
+    "fn": 128
+   },
+   "n": 1620
+  }
+ },
+ "gap": {
+  "mlp": {
+   "mean": 0.4011,
+   "ci95": [
+    0.3698,
+    0.4327
+   ]
+  },
+  "cosine": {
+   "mean": 0.3858,
+   "ci95": [
+    0.3537,
+    0.4173
+   ]
+  }
+ },
+ "paired_tests": {
+  "mlp_vs_cosine_random": {
+   "n01": 38,
+   "n10": 48,
+   "p_value": 0.33183
+  }
+ },
+ "score_means": {
+  "random_positive": 6.9495,
+  "random_negative": -4.4034,
+  "pert_positive": 6.9495,
+  "pert_negative": 6.9066
+ },
+ "by_wave": {
+  "wave1": {
+   "mlp": {
+    "test_random": {
+     "accuracy": 0.9,
+     "accuracy_ci95": [
+      0.8625,
+      0.9333
+     ],
+     "auroc": 0.9649,
+     "confusion": {
+      "tp": 111,
+      "fp": 15,
+      "tn": 105,
+      "fn": 9
+     },
+     "n": 240
+    },
+    "test_perturbed": {
+     "accuracy": 0.5021,
+     "accuracy_ci95": [
+      0.4583,
+      0.5458
+     ],
+     "auroc": 0.5033,
+     "confusion": {
+      "tp": 222,
+      "fp": 221,
+      "tn": 19,
+      "fn": 18
+     },
+     "n": 480
+    },
+    "gap": 0.3979
+   },
+   "cosine": {
+    "test_random": {
+     "accuracy": 0.8667,
+     "accuracy_ci95": [
+      0.825,
+      0.9083
+     ],
+     "auroc": 0.934,
+     "confusion": {
+      "tp": 96,
+      "fp": 8,
+      "tn": 112,
+      "fn": 24
+     },
+     "n": 240
+    },
+    "test_perturbed": {
+     "accuracy": 0.5,
+     "accuracy_ci95": [
+      0.4542,
+      0.5417
+     ],
+     "auroc": 0.4992,
+     "confusion": {
+      "tp": 192,
+      "fp": 192,
+      "tn": 48,
+      "fn": 48
+     },
+     "n": 480
+    }
+   },
+   "sizes": {
+    "random": 240,
+    "perturbed": 480
+   }
+  },
+  "wave2": {
+   "mlp": {
+    "test_random": {
+     "accuracy": 0.9,
+     "accuracy_ci95": [
+      0.8754,
+      0.9228
+     ],
+     "auroc": 0.9692,
+     "confusion": {
+      "tp": 264,
+      "fp": 36,
+      "tn": 249,
+      "fn": 21
+     },
+     "n": 570
+    },
+    "test_perturbed": {
+     "accuracy": 0.4974,
+     "accuracy_ci95": [
+      0.4693,
+      0.5272
+     ],
+     "auroc": 0.5046,
+     "confusion": {
+      "tp": 528,
+      "fp": 531,
+      "tn": 39,
+      "fn": 42
+     },
+     "n": 1140
+    },
+    "gap": 0.4026
+   },
+   "cosine": {
+    "test_random": {
+     "accuracy": 0.8965,
+     "accuracy_ci95": [
+      0.8684,
+      0.9211
+     ],
+     "auroc": 0.9477,
+     "confusion": {
+      "tp": 245,
+      "fp": 19,
+      "tn": 266,
+      "fn": 40
+     },
+     "n": 570
+    },
+    "test_perturbed": {
+     "accuracy": 0.5026,
+     "accuracy_ci95": [
+      0.4746,
+      0.5325
+     ],
+     "auroc": 0.4965,
+     "confusion": {
+      "tp": 490,
+      "fp": 487,
+      "tn": 83,
+      "fn": 80
+     },
+     "n": 1140
+    }
+   },
+   "sizes": {
+    "random": 570,
+    "perturbed": 1140
+   }
+  }
+ },
+ "embedding_distances": {
+  "cos_original_vs_perturbed_formal": {
+   "mean": 0.9811,
+   "p10": 0.9617,
+   "p90": 0.9945,
+   "wave1": 0.9795,
+   "wave2": 0.9818,
+   "n": 810
+  },
+  "cos_informal_vs_original_formal": 0.5235,
+  "cos_informal_vs_perturbed_formal": 0.5241,
+  "cos_original_formal_vs_mismatched_formal": {
+   "mean": 0.4486,
+   "wave1": 0.4551,
+   "wave2": 0.4458,
+   "n": 405
+  },
+  "by_type": {
+   "answer_shift": {
+    "mean": 0.9744,
+    "wave2": 0.9755
+   },
+   "equality_weaken": {
+    "mean": 0.9878,
+    "wave2": 0.9881
+   }
+  }
+ },
+ "anchor_sensitivity": {
+  "mean_score_gap": 0.0429,
+  "fraction_positive_scored_higher": 0.521,
+  "n_comparisons": 810
+ },
+ "paired": {
+  "n_anchors": 405,
+  "random_accuracy": 0.9056,
+  "perturbed_accuracy": 0.4988,
+  "gap": 0.4069,
+  "ci95": [
+   0.3854,
+   0.4262
+  ],
+  "p_bootstrap_one_sided": 0.0,
+  "p_permutation_two_sided": 0.0,
+  "by_type": {
+   "answer_shift": {
+    "n_anchors": 405,
+    "random_accuracy": 0.9056,
+    "perturbed_accuracy": 0.5,
+    "gap": 0.4056,
+    "ci95": [
+     0.3844,
+     0.4245
+    ],
+    "p_bootstrap_one_sided": 0.0,
+    "p_permutation_two_sided": 0.0
+   },
+   "equality_weaken": {
+    "n_anchors": 405,
+    "random_accuracy": 0.9056,
+    "perturbed_accuracy": 0.4975,
+    "gap": 0.4081,
+    "ci95": [
+     0.3858,
+     0.4277
+    ],
+    "p_bootstrap_one_sided": 0.0,
+    "p_permutation_two_sided": 0.0
+   }
+  },
+  "wave1_only": {
+   "n_anchors": 120,
+   "random_accuracy": 0.9,
+   "perturbed_accuracy": 0.5021,
+   "gap": 0.3979,
+   "ci95": [
+    0.3625,
+    0.4313
+   ],
+   "p_bootstrap_one_sided": 0.0,
+   "p_permutation_two_sided": 0.0
+  }
+ },
+ "error_counts": {
+  "random": 81,
+  "perturbed": 812
+ }
+}

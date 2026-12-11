@@ -1,0 +1,19 @@
+{
+ "date": "2026-12-06",
+ "reviewer": "human",
+ "dropped": {
+  "Goedel-Pset-1288021": {
+   "verdict": "weak",
+   "error_type": "vacuous;encoding_bug",
+   "evidence": "基础 6 展开写成 13*6^5（十进制 13），前提 105158+216m=12710 不可满足，命题空转"
+  },
+  "Goedel-Pset-877875": {
+   "verdict": "weak",
+   "error_type": "vacuous;encoding_bug",
+   "evidence": "log 解析为 Nat.log（两参 ℕ），1/2 在 ℕ 中为 0，命题即 0=0；应为 Real.logb 9 3 = 1/2"
+  }
+ },
+ "kept_with_note": {
+  "Goedel-Pset-258676": "find all roots: Lean asserts completeness (P -> z in {+/-sqrt2, +/-2}); the four candidates were checked by substitution. Kept under the frozen one-directional A1 convention; noted as a limitation."
+ }
+}

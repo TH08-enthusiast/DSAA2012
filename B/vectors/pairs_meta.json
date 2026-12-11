@@ -1,0 +1,72 @@
+{
+ "splits": {
+  "train": {
+   "n": 376,
+   "positives": 188,
+   "negatives": 188,
+   "conditions": {
+    "positive": 188,
+    "random_mismatch": 188
+   },
+   "types": {
+    "": 376
+   },
+   "source": "B\\data\\train.csv",
+   "source_sha256": "1b223505e59bd5ae7a7640cc28f1878ddce31ca45834c8e50edb7050abbb3440"
+  },
+  "val": {
+   "n": 94,
+   "positives": 47,
+   "negatives": 47,
+   "conditions": {
+    "positive": 47,
+    "random_mismatch": 47
+   },
+   "types": {
+    "": 94
+   },
+   "source": "B\\data\\val.csv",
+   "source_sha256": "21bf49ef7a7cfe720f72fac6761438bfebec0923076a67299aa5d3d9d2c1f428"
+  },
+  "test_random": {
+   "n": 240,
+   "positives": 120,
+   "negatives": 120,
+   "conditions": {
+    "positive": 120,
+    "random_mismatch": 120
+   },
+   "types": {
+    "": 240
+   },
+   "source": "B\\data\\test_random_final.csv",
+   "source_sha256": "4529031e7ed7481ea3d66e596f421c5bb863887f14cc9ad8a09d761eda2bd278"
+  },
+  "test_perturbed": {
+   "n": 480,
+   "positives": 240,
+   "negatives": 240,
+   "conditions": {
+    "positive": 240,
+    "perturbed": 240
+   },
+   "types": {
+    "answer_shift": 240,
+    "equality_weaken": 240
+   },
+   "source": "B\\data\\test_perturbed_final.csv",
+   "source_sha256": "2e428f0a9bd84b33950b6b007badd2a2d5b6b48cdb9de20b851fa5f29f022827"
+  }
+ },
+ "a2_pool_hash": "f43861f356100d399e4c107667e44a4cef2cb636cf02cb9b17de0c10f2741453",
+ "perturbed_hash": "0d647376fd09b3c9a0cdc5ca7f6e20b39b68301346dd4ff2f0f7fbadce7c57b3",
+ "id_overlap": {
+  "train__val": 0,
+  "train__test_random": 0,
+  "train__test_perturbed": 0,
+  "val__test_random": 0,
+  "val__test_perturbed": 0,
+  "test_random__test_perturbed": 120
+ },
+ "leaks": {}
+}

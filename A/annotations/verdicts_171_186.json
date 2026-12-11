@@ -1,0 +1,18 @@
+[
+ {"problem_id": "Goedel-Pset-1300507", "verdict": "aligned", "error_type": "", "evidence": "由有理点作参数化得到无限多个有理解,陈述与原题一致"},
+ {"problem_id": "Goedel-Pset-1300346", "verdict": "misaligned", "error_type": "false_claim", "evidence": "取 a=b=1? 用 a=1,b=3,c=1,d=3、e=f=2 代入,左边 8、右边 2.25,等式不成立;假设也重复罗列了两次"},
+ {"problem_id": "Goedel-Pset-1307161", "verdict": "partial", "error_type": "partial_formalization", "evidence": "只证了 d₁d₂ 与 (Ax+By+C) 乘积同号这一平凡引理,没有回答①②③④中哪些正确"},
+ {"problem_id": "Goedel-Pset-1306669", "verdict": "malformed", "error_type": "encoding_bug", "evidence": "两个不等式里的下标 k 未绑定(自由变量),语句无法编译;题目要求的 2..17、互不整除等条件也完全没有出现"},
+ {"problem_id": "Goedel-Pset-1306413", "verdict": "aligned", "error_type": "", "evidence": "第 n 式从 n 起共 2n-1 项,第 6 式为 6+…+16=121"},
+ {"problem_id": "Goedel-Pset-1304064", "verdict": "aligned", "error_type": "", "evidence": "1200x=12 ⇒ x=0.01"},
+ {"problem_id": "Goedel-Pset-1306616", "verdict": "aligned", "error_type": "", "evidence": "c=√(49-9)=2√10,焦距 2c=4√10"},
+ {"problem_id": "Goedel-Pset-1301058", "verdict": "misaligned", "error_type": "encoding_bug", "evidence": "原题求和是 a₁a₂+…+a_{n-1}a_n 共 n-1 项(得 n=4,5);formal 的 Icc 1 n 是 n 项,和变为 1-1/(n+1),n=5 时等于 5/6,严格不等式不成立"},
+ {"problem_id": "Goedel-Pset-1308452", "verdict": "partial", "error_type": "weak_claim", "evidence": "原题求 x+y 的最小值 4,formal 只断言下界 4 ≤ x+y,没有断言在 x=y=2 处取到,缺少存在性一半"},
+ {"problem_id": "Goedel-Pset-1304456", "verdict": "aligned", "error_type": "", "evidence": "180(n-2)=2340 ⇒ n=15,n+4=19 ⇒ 180·17=3060"},
+ {"problem_id": "Goedel-Pset-1308826", "verdict": "misaligned", "error_type": "encoding_bug", "evidence": "h₀ 把 S 定义成所有 a≥b≥c>0 且都小于 7 的三元组(不限三角形不等式),h₂ 又用 ℕ 除法表达相似;此集合远大于 15,结论不成立"},
+ {"problem_id": "Goedel-Pset-1300969", "verdict": "partial", "error_type": "condition_loss", "evidence": "原题指数是 2^{3m},formal 固定成 2^3(等于 m=1);2^{3m} mod 11 随 m 循环为 8,9,6,m≡0 时模 11 为 0 根本不可逆"},
+ {"problem_id": "Goedel-Pset-1304419", "verdict": "misaligned", "error_type": "conclusion_mismatch", "evidence": "原题是比较方差回答 B;formal 变成“前四阶矩相等 ⇒ 五阶矩相等”的矩问题,两方差都没出现"},
+ {"problem_id": "Goedel-Pset-1306409", "verdict": "misaligned", "error_type": "conclusion_mismatch", "evidence": "formal 的 a,b,c,d,m 之间只有和为 1、a+b=c+d、m=(c+d)/2 等数量关系,梯形、2 倍关系、BM⊥CD 全无对应"},
+ {"problem_id": "Goedel-Pset-1304402", "verdict": "misaligned", "error_type": "false_claim", "evidence": "四个条件唯一确定三次多项式 p(x)=(-61x³+641x²-2171x+2491)/900,p(1)=1、p(2)=1/4、p(3)=1/9、p(5)=1/25 全部代入成功,而 p(4)=159/900=53/300≈0.177,并非 -1/30"},
+ {"problem_id": "Goedel-Pset-1303907", "verdict": "weak", "error_type": "vacuous", "evidence": "n=20 直接写成前提,结论只是比较 S₂₀ 与 S₂₁;真正的“使 S_n 最大”的论证没有出现(答案 C=20 正确)"}
+]

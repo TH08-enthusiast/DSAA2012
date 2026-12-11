@@ -1,0 +1,15 @@
+{
+ "cleaning_version": "a2-clean-v1",
+ "cleaned_at": "2026-12-11T02:35:20",
+ "source": "F\\data\\new_candidates_raw.json",
+ "n_rows": 700,
+ "n_empty_after_clean": 0,
+ "n_no_theorem": 0,
+ "n_with_warnings": 0,
+ "n_echo_raw_ge80": 167,
+ "n_echo_clean_ge80": 0,
+ "max_echo_run_clean": 30,
+ "mean_chars_clean": 166.4,
+ "warnings": [],
+ "n_warnings_total": 0
+}

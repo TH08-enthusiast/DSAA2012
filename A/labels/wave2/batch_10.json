@@ -1,0 +1,456 @@
+{
+ "batch": 10,
+ "n": 75,
+ "rows": [
+  {
+   "index": 274,
+   "problem_id": "Goedel-Pset-1574219",
+   "informal_statement": "A number is multiplied by 10, and the product is 720 more than the original number. The original number is 800. (Judge true or false)",
+   "formal_statement_clean": "theorem number_times_ten_diff_720 (x : ℝ) (h : 10 * x = x + 720) : x = 80 := by sorry"
+  },
+  {
+   "index": 603,
+   "problem_id": "Goedel-Pset-776797",
+   "informal_statement": "A parabola is described by the equation $y = -5x^2 - 40x - 100$. What is the y-coordinate of the vertex for this parabola?",
+   "formal_statement_clean": "theorem parabola_vertex_y_coord :\n  let f (x : ℝ) := -5*x^2 - 40*x - 100\n  let vertex_y := f (-4)\n  vertex_y = -20 := by sorry"
+  },
+  {
+   "index": 166,
+   "problem_id": "Goedel-Pset-1324735",
+   "informal_statement": " What is the remainder when $x^{51}+51$ is divided by $x+1$?\n\n$ \\textbf{(A)}\\ 0 \\qquad\\textbf{(B)}\\ 1 \\qquad\\textbf{(C)}\\ 49 \\qquad\\textbf{(D)}\\ 50 \\qquad\\textbf{(E)}\\ 51 $ ",
+   "formal_statement_clean": "theorem lean_workbook_29091  (x : ℝ)\n  (h₀ : x = -1) :\n  (x^51 + 51) % (x + 1) = 50 := by sorry"
+  },
+  {
+   "index": 86,
+   "problem_id": "Goedel-Pset-1160765",
+   "informal_statement": "In $\\triangle ABC$, if $\\sin A + \\sin B = \\sin C (\\cos A + \\cos B)$, the shape of this triangle is _______ triangle.",
+   "formal_statement_clean": "theorem lean_workbook_plus_31596  (a b c : ℝ)\n  (h₀ : 0 < a ∧ 0 < b ∧ 0 < c)\n  (h₁ : a + b > c)\n  (h₂ : a + c > b)\n  (h₃ : b + c > a)\n  (h₄ : a^2 + b^2 + c^2 = 2 * (a * b + b * c + c * a))\n  : c * (Real.cos a + Real.cos b) = a + b := by sorry"
+  },
+  {
+   "index": 302,
+   "problem_id": "Goedel-Pset-1632862",
+   "informal_statement": "The sum of three numbers \\(a\\), \\(b\\), and \\(c\\) is 120. If we increase \\(a\\) by 4, decrease \\(b\\) by 12, and multiply \\(c\\) by 3, the three resulting numbers are equal. What is the value of \\(b\\)?",
+   "formal_statement_clean": "theorem lean_workbook_plus_14266  (a b c : ℝ)\n  (h₀ : a + b + c = 120)\n  (h₁ : a + 4 = b - 12)\n  (h₂ : b - 12 = 3 * c) :\n  b = 60 := by sorry"
+  },
+  {
+   "index": 183,
+   "problem_id": "Goedel-Pset-1370370",
+   "informal_statement": "How many points of intersection are there between the graphs of the following equations:\n\\[\ny = |3x + 6|, \\quad y = -|2x - 4|\n\\]",
+   "formal_statement_clean": "theorem lean_workbook_plus_38983 (f g : ℝ → ℝ) (hf: f x = |3 * x + 6|) (hg: g x = -|2 * x - 4|) : ¬ ∃ x, f x = g x := by sorry"
+  },
+  {
+   "index": 457,
+   "problem_id": "Goedel-Pset-440870",
+   "informal_statement": "The length of the bridge, which a train 130 meters long and traveling at 54 km/hr can cross in 30 seconds, is:",
+   "formal_statement_clean": "theorem bridge_length_calculation\n  (train_length : ℝ)\n  (train_speed_kmh : ℝ)\n  (crossing_time_s : ℝ)\n  (h_length : train_length = 130)\n  (h_speed : train_speed_kmh = 54)\n  (h_time : crossing_time_s = 30) :\n  let train_speed_ms := train_speed_kmh * 1000 / 3600\n  let total_distance := train_speed_ms * crossing_time_s\n  let bridge_length := total_distance - train_length\n  bridge_length = 320 := by sorry"
+  },
+  {
+   "index": 319,
+   "problem_id": "Goedel-Pset-1678534",
+   "informal_statement": " Prove that if \\( n \\) is a nonnegative integer, then \n\n$$\n\\frac{3^{2n}}{112} - \\frac{4^{2n}}{63} + \\frac{5^{2n}}{144}\n$$\n\nis an integer. ",
+   "formal_statement_clean": "theorem lean_workbook_17548  (n : ℕ) :\n  ∃ k : ℤ, (3^(2 * n)) / 112 - (4^(2 * n)) / 63 + (5^(2 * n)) / 144 = k := by sorry"
+  },
+  {
+   "index": 654,
+   "problem_id": "Goedel-Pset-873691",
+   "informal_statement": "Let \\[ g(x) = \\left\\{\n\\begin{array}{cl}\n-x + 2 & \\text{if } x \\le 1, \\\\\n2x - 4 & \\text{if } x > 1.\n\\end{array}\n\\right.\\]\nHow many solutions does the equation $g(g(x)) = 6$ have?",
+   "formal_statement_clean": "theorem lean_workbook_plus_50839  (g : ℝ → ℝ)\n  (h₀ : ∀ x, x ≤ 1 → g x = -x + 2)\n  (h₁ : ∀ x, 1 < x → g x = 2 * x - 4)\n  (h₂ : 0 < x) :\n  g (g x) = 6 ↔ x = -3 ∨ x = 4.5 := by sorry"
+  },
+  {
+   "index": 267,
+   "problem_id": "Goedel-Pset-1563951",
+   "informal_statement": "Compute without using a calculator: $\\dfrac{10!}{7!3!}$",
+   "formal_statement_clean": "theorem lean_workbook_19112 (h₁ : 10! / (7! * 3!) = 120) : 10! / (7! * 3!) = 120 := by sorry"
+  },
+  {
+   "index": 636,
+   "problem_id": "Goedel-Pset-844144",
+   "informal_statement": "If the diagonals of a rhombus have lengths d1 and d2, and the angle between them is θ, what is the perimeter of the rhombus?",
+   "formal_statement_clean": "theorem rhombus_perimeter_from_diagonals (d₁ d₂ : ℝ) (hd₁ : 0 < d₁) (hd₂ : 0 < d₂) :\n  let side := Real.sqrt ((d₁ ^ 2 + d₂ ^ 2) / 4)\n  let perimeter := 4 * side\n  perimeter = 2 * Real.sqrt (d₁ ^ 2 + d₂ ^ 2) := by sorry"
+  },
+  {
+   "index": 98,
+   "problem_id": "Goedel-Pset-1188668",
+   "informal_statement": "A random line-up consists of 20 kindergarteners, including 11 girls and 9 boys. Find the probability that there are no more than five girls between the first and last boys.",
+   "formal_statement_clean": "theorem line_up_probability :\n  let n_girls : ℕ := 11\n  let n_boys : ℕ := 9\n  let total : ℕ := n_girls + n_boys\n  let total_arrangements := choose total n_boys\n  let valid_arrangements := choose 14 n_boys + 6 * choose 13 (n_boys - 1)\n  (valid_arrangements : ℚ) / total_arrangements = 9724 / 167960 := by sorry"
+  },
+  {
+   "index": 312,
+   "problem_id": "Goedel-Pset-1665190",
+   "informal_statement": "If $a$ is a solution of the equation $x^{2}-2x-1=0$, then the value of the algebraic expression $2a^{2}-4a+2023$ is ______.",
+   "formal_statement_clean": "theorem lean_workbook_27880 (a : ℝ) (h : a^2 - 2*a - 1 = 0) : 2*a^2 - 4*a + 2023 = 2025 := by sorry"
+  },
+  {
+   "index": 203,
+   "problem_id": "Goedel-Pset-1418209",
+   "informal_statement": "Linda spent 3/4 of her savings on furniture and the rest on a TV. Her original savings were $600. How much did the TV cost her?",
+   "formal_statement_clean": "theorem tv_cost\n  (savings : ℚ)\n  (h_savings : savings = 600)\n  (furniture_ratio : ℚ)\n  (h_furniture_ratio : furniture_ratio = 3/4)\n  : savings - (furniture_ratio * savings) = 150 := by sorry"
+  },
+  {
+   "index": 682,
+   "problem_id": "Goedel-Pset-956881",
+   "informal_statement": "The length of a room is some meters and the width is 3.75 m. The cost of paving the floor by slabs at the rate of Rs. 800 per sq. meter is Rs. 16500. What is the length of the room?",
+   "formal_statement_clean": "theorem room_length_calculation\n    (width : ℝ)\n    (cost_per_sqm : ℝ)\n    (total_cost : ℝ)\n    (h_width : width = 3.75)\n    (h_cost_per_sqm : cost_per_sqm = 800)\n    (h_total_cost : total_cost = 16500) :\n    let area := total_cost / cost_per_sqm\n    let length := area / width\n    length = 5.5 := by sorry"
+  },
+  {
+   "index": 598,
+   "problem_id": "Goedel-Pset-773021",
+   "informal_statement": "What is the units digit of the sum of the twelve terms of the sequence $1! + 1, \\, 2! + 2, \\, 3! + 3, \\, ..., \\, 11! + 11, \\, 12! + 12$?",
+   "formal_statement_clean": "theorem factorial_plus_n_units_digit :\n    (∑ n in Finset.range 12, (factorial n.succ + n.succ)) % 10 = 1 := by sorry"
+  },
+  {
+   "index": 626,
+   "problem_id": "Goedel-Pset-818555",
+   "informal_statement": " The difference of 3 times a number and 5 is 40. What is the number? ",
+   "formal_statement_clean": "theorem lean_workbook_plus_45735  (x : ℝ)\n  (h₀ : 3 * x - 5 = 40) :\n  x = 15 := by sorry"
+  },
+  {
+   "index": 162,
+   "problem_id": "Goedel-Pset-1311552",
+   "informal_statement": "After tennis training, Andy collects twice as many balls as Roger and five more than Maria. They collect 35 balls in total. How many balls does Andy collect?",
+   "formal_statement_clean": "theorem tennis_balls_problem :\n  ∀ (a r m : ℚ),\n  (a = 2 * r) →\n  (a = m + 5) →\n  (a + r + m = 35) →\n  a = 16 := by sorry"
+  },
+  {
+   "index": 476,
+   "problem_id": "Goedel-Pset-471130",
+   "informal_statement": "Evaluate the product \\[(n-1) \\cdot n \\cdot (n+1) \\cdot (n+2) \\cdot (n+3) \\cdot (n^2 + 1)\\] where $n=3$.",
+   "formal_statement_clean": "theorem product_eval_at_three :\n  (3 - 1) * 3 * (3 + 1) * (3 + 2) * (3 + 3) * (3^2 + 1) = 7200 := by sorry"
+  },
+  {
+   "index": 245,
+   "problem_id": "Goedel-Pset-1515952",
+   "informal_statement": "there are 17 teams in the hockey league , and each team faces all the other teams 10 times each . how many games are played in the season ?",
+   "formal_statement_clean": "theorem lean_workbook_4014  (n : ℕ)\n  (h₀ : n = 17 * (17 - 1) / 2 * 10) :\n  n = 680 := by sorry"
+  },
+  {
+   "index": 105,
+   "problem_id": "Goedel-Pset-1203258",
+   "informal_statement": "If each interior angle of a regular polygon is $135^{\\circ}$, then the number of sides of this regular polygon is ____.",
+   "formal_statement_clean": "theorem regular_polygon_with_135_deg_interior_angles_has_8_sides\n    (n : ℕ)\n    (hn : n > 2)\n    (interior_angle : ℝ)\n    (h_interior : interior_angle = 135)\n    : n = 8 := by sorry"
+  },
+  {
+   "index": 147,
+   "problem_id": "Goedel-Pset-1281231",
+   "informal_statement": "A four-inch cube is painted on all six faces and then cut into one-inch cubes. How many of these one-inch cubes have exactly two faces painted?",
+   "formal_statement_clean": "theorem painted_cube_faces :\n  let n : ℕ := 4\n  let total_cubes := n * n * n\n  let cubes_per_edge := n - 2\n  let num_edges := 12\n  let two_face_cubes := num_edges * cubes_per_edge\n  two_face_cubes = 24 := by sorry"
+  },
+  {
+   "index": 522,
+   "problem_id": "Goedel-Pset-581643",
+   "informal_statement": "Compute the dot product of the vectors $\\begin{pmatrix} 3 \\\\ -2 \\\\ 4 \\end{pmatrix}$ and $\\begin{pmatrix} -1 \\\\ 5 \\\\ -3 \\end{pmatrix}$.",
+   "formal_statement_clean": "theorem dot_product_example :\n  let v₁ : Fin 3 → ℤ := ![3, -2, 4]\n  let v₂ : Fin 3 → ℤ := ![-1, 5, -3]\n  (∑ i, v₁ i * v₂ i) = -25 := by sorry"
+  },
+  {
+   "index": 639,
+   "problem_id": "Goedel-Pset-853899",
+   "informal_statement": "Let  $k$  be an integer greater than  $1.$  Suppose  $a_{0}>0$  and define\r\n\\[a_{n+1}=a_{n}+\\frac1{\\sqrt[k]{a_{n}}}\\]\r\nfor  $n\\ge 0.$  Evaluate\r\n\\[\\lim_{n\\to\\infty}\\frac{a_{n}^{k+1}}{n^{k}}.\\]",
+   "formal_statement_clean": "theorem sequence_limit_evaluation (k : ℕ) (hk : k > 1)\n    (a : ℕ → ℝ) (ha0 : a 0 > 0)\n    (ha_next : ∀ n, a (n + 1) = a n + 1 / (a n) ^ (1/k)) :\n    ∀ ε > 0, ∃ N, ∀ n ≥ N, |a n ^ (k + 1) / n ^ k - (1 + 1/k : ℝ)^k| < ε := by sorry"
+  },
+  {
+   "index": 643,
+   "problem_id": "Goedel-Pset-858626",
+   "informal_statement": "Compute the following expression:\n\\[ 2(1+2(1+2(1+2(1+2(1+2(1+2(1+2))))))) \\]",
+   "formal_statement_clean": "theorem nested_expression_sum :\n  2 + 2^2 + 2^3 + 2^4 + 2^5 + 2^6 + 2^7 + 2^8 = 510 := by sorry"
+  },
+  {
+   "index": 504,
+   "problem_id": "Goedel-Pset-527798",
+   "informal_statement": "What is the last three digits of $49^{303}\\cdot 3993^{202}\\cdot 39^{606}$?\n\n$ \n\\textbf{(A)}\\ 001\n\\qquad\\textbf{(B)}\\ 081\n\\qquad\\textbf{(C)}\\ 561\n\\qquad\\textbf{(D)}\\ 721\n\\qquad\\textbf{(E)}\\ 961\n$",
+   "formal_statement_clean": "theorem last_three_digits :\n  49^303 * 3993^202 * 39^606 ≡ 721 [ZMOD 1000] := by sorry"
+  },
+  {
+   "index": 444,
+   "problem_id": "Goedel-Pset-397593",
+   "informal_statement": "The ratio of butter:flour:sugar in a cake recipe is 2:3:5. If the recipe uses 10 cups of sugar, how many total cups of these three ingredients are needed for this recipe?",
+   "formal_statement_clean": "theorem recipe_ratio_total\n    (butter flour sugar : ℚ)\n    (h_ratio : butter/sugar = 2/5 ∧ flour/sugar = 3/5)\n    (h_sugar : sugar = 10)\n    : butter + flour + sugar = 20 := by sorry"
+  },
+  {
+   "index": 9035,
+   "problem_id": "Goedel-Pset-595523",
+   "informal_statement": "Integers \\( n \\) and \\( m \\) satisfy the inequalities \\( 3n - m < 5 \\), \\( n + m > 26 \\), and \\( 3m - 2n < 46 \\). What values can \\( 2n + m \\) take? List all possible options.",
+   "formal_statement_clean": "theorem lean_workbook_plus_39326  (n m : ℤ)\n  (h₀ : 3 * n - m < 5)\n  (h₁ : n + m > 26)\n  (h₂ : 3 * m - 2 * n < 46) :\n  2 * n + m = 36 := by sorry"
+  },
+  {
+   "index": 361,
+   "problem_id": "Goedel-Pset-209266",
+   "informal_statement": " If $x + y + z = 8$ and $xy + yz + zx = 20,$ then find\n\\[\nx^3 + y^3 + z^3 - 3xyz.\n\\] ",
+   "formal_statement_clean": "theorem lean_workbook_plus_81195  (x y z : ℝ)\n  (h₀ : x + y + z = 8)\n  (h₁ : x * y + y * z + z * x = 20) :\n  x^3 + y^3 + z^3 - 3 * x * y * z = 32 := by sorry"
+  },
+  {
+   "index": 94,
+   "problem_id": "Goedel-Pset-118183",
+   "informal_statement": " Let $a, b, c$ be positive reals. Prove that\n$a/b+b/c+c/a=>(c+a)/(c+b) + (a+b)/(a+c) + (b+c)/(b+a)$ ",
+   "formal_statement_clean": "theorem lean_workbook_plus_4685 (a b c : ℝ) (ha : 0 < a) (hb : 0 < b) (hc : 0 < c) : a / b + b / c + c / a ≥ (c + a) / (c + b) + (a + b) / (a + c) + (b + c) / (b + a) := by sorry"
+  },
+  {
+   "index": 9046,
+   "problem_id": "Goedel-Pset-858482",
+   "informal_statement": "What is the sum of the prime numbers less than 20, each multiplied by 2?",
+   "formal_statement_clean": "theorem lean_workbook_plus_46218 :\n  ∑ k in (Finset.filter (λ p => Nat.Prime p) (Finset.range 20)), (k * 2) = 154 := by sorry"
+  },
+  {
+   "index": 68,
+   "problem_id": "Goedel-Pset-1129575",
+   "informal_statement": "What is the probability that two randomly selected two-digit positive integers share at least one digit?",
+   "formal_statement_clean": "theorem lean_workbook_plus_23548 :\n  (153 : ℚ) / 445 = 0.3438 := by sorry"
+  },
+  {
+   "index": 505,
+   "problem_id": "Goedel-Pset-528465",
+   "informal_statement": "A palindrome is an integer that reads the same way forward and backward. What percent of the palindromes between 100 and 1000 contain at least one 5?",
+   "formal_statement_clean": "def three_digit_palindrome_with_5 : ℕ := 9\n\ndef four_digit_palindrome_with_5 : ℕ := 28\n\ndef total_three_digit_palindromes : ℕ := 90\n\ndef total_four_digit_palindromes : ℕ := 90\n\ntheorem palindrome_five_percentage :\n    (three_digit_palindrome_with_5 + four_digit_palindrome_with_5 : ℚ) /\n    (total_three_digit_palindromes + total_four_digit_palindromes) = 37/180 := by sorry"
+  },
+  {
+   "index": 101,
+   "problem_id": "Goedel-Pset-1196673",
+   "informal_statement": "Among the numbers of the form \\( 36^{k} - 5^{l} \\) (where \\( k \\) and \\( l \\) are positive integers), which one has the smallest absolute value?",
+   "formal_statement_clean": "theorem lean_workbook_plus_28740  (k l : ℕ)\n  (h₀ : 0 < k ∧ 0 < l)\n  (h₁ : 0 < 36^k - 5^l) :\n  11 ≤ 36^k - 5^l := by sorry"
+  },
+  {
+   "index": 39,
+   "problem_id": "Goedel-Pset-1081451",
+   "informal_statement": "The number of zero points of the function $f(x)= \\begin{cases} 1+\\log _{5}x,x\\geqslant 1 \\\\ 2x-1,x < 1 \\end{cases}$ is $\\_\\_\\_\\_\\_\\_$.",
+   "formal_statement_clean": "theorem lean_workbook_plus_25362 (f : ℝ → ℝ) (hf: f x = if x >= 1 then 1 + Real.logb 5 x else 2 * x - 1) : ∃! x, f x = 0 := by sorry"
+  },
+  {
+   "index": 276,
+   "problem_id": "Goedel-Pset-1577538",
+   "informal_statement": "Let a sequence $c_1, c_2, \\ldots$ be defined as $c_1 = 3$, $c_2 = 6$, and $c_{n+1} = c_n c_{n-1}$. Calculate the smallest $n$ for which $c_n > 10^{100}$.",
+   "formal_statement_clean": "def fib : ℕ → ℕ\n  | 0 => 0\n  | 1 => 1\n  | (n + 2) => fib (n + 1) + fib n\n\ndef power_seq : ℕ → ℕ\n  | 0 => 3\n  | 1 => 6\n  | (n + 2) => power_seq (n + 1) * power_seq n\n\ntheorem power_seq_growth_bound {n : ℕ} (hn : n ≥ 45) :\n  power_seq n > 10^100 := by sorry"
+  },
+  {
+   "index": 102,
+   "problem_id": "Goedel-Pset-1198003",
+   "informal_statement": "Do there exist two quadratic trinomials \\(ax^2 + bx + c\\) and \\((a+1)x^2 + (b+1)x + (c+1)\\) with integer coefficients, each of which has two integer roots?",
+   "formal_statement_clean": "theorem no_consecutive_int_root_quadratics :\n  ¬∃ (a b c : ℤ),\n    (∃ (x₁ x₂ y₁ y₂ : ℤ),\n      (a*x₁^2 + b*x₁ + c = 0) ∧\n      (a*x₂^2 + b*x₂ + c = 0) ∧\n      x₁ ≠ x₂ ∧\n      ((a+1)*y₁^2 + (b+1)*y₁ + (c+1) = 0) ∧\n      ((a+1)*y₂^2 + (b+1)*y₂ + (c+1) = 0) ∧\n      y₁ ≠ y₂) := by sorry"
+  },
+  {
+   "index": 352,
+   "problem_id": "Goedel-Pset-189532",
+   "informal_statement": "how much is 60 % of 40 is greater than 4 / 5 of 25 ?",
+   "formal_statement_clean": "theorem lean_workbook_36611 :\n  60 / 100 * 40 - 4 / 5 * 25 = 4 := by sorry"
+  },
+  {
+   "index": 216,
+   "problem_id": "Goedel-Pset-1449807",
+   "informal_statement": "How many three-digit numbers can be written in the form $2^n$ where $n$ is an integer?",
+   "formal_statement_clean": "theorem three_digit_powers_of_two :\n  ∃! (s : Finset ℕ), (∀ n : ℕ, n ∈ s ↔ 100 ≤ 2^n ∧ 2^n < 1000) ∧ s.card = 3 := by sorry"
+  },
+  {
+   "index": 9023,
+   "problem_id": "Goedel-Pset-1701104",
+   "informal_statement": "Calculate the last two digits of the following sum: $$7! + 14! + 21! + \\cdots + 98!$$",
+   "formal_statement_clean": "theorem sum_factorial_last_digits :\n  (7! + ∑ k in Finset.range 13, (7 + 7 * (k + 1))!) % 100 = 40 := by sorry"
+  },
+  {
+   "index": 292,
+   "problem_id": "Goedel-Pset-1612037",
+   "informal_statement": "Determine the greatest common divisor (GCD) of $187$ and $119$, and represent the result in base $5$ as $\\_\\_\\_\\_\\_\\_ \\; (\\,_{(5)})$.",
+   "formal_statement_clean": "theorem gcd_187_119_base5 : Nat.gcd 187 119 = 17 ∧\n  (3 * 5 + 2 = 17) := by sorry"
+  },
+  {
+   "index": 548,
+   "problem_id": "Goedel-Pset-641925",
+   "informal_statement": " Bob runs at a certain speed. His friend Jim runs at 9 miles per hour. If Bob has a 1 mile head-start, it takes 20 minutes before Jim catches him. How fast does Bob run? ",
+   "formal_statement_clean": "theorem lean_workbook_plus_19893  (x : ℝ)\n  (h₀ : 0 < x)\n  (h₁ : x * (1 / 3) = 2) :\n  x = 6 := by sorry"
+  },
+  {
+   "index": 7,
+   "problem_id": "Goedel-Pset-1011818",
+   "informal_statement": "If $5(3x - 4\\pi) = Q$, then what is the value of $10(6x - 8\\pi)$?\nA) $2Q$\nB) $4Q$\nC) $6Q$\nD) $8Q$\nE) $10Q$",
+   "formal_statement_clean": "theorem lean_workbook_plus_34556  (x : ℝ)\n  (Q : ℝ)\n  (h₀ : 5 * (3 * x - 4 * Real.pi) = Q) :\n  10 * (6 * x - 8 * Real.pi) = 4 * Q := by sorry"
+  },
+  {
+   "index": 132,
+   "problem_id": "Goedel-Pset-1250596",
+   "informal_statement": "Given the universal set $U=\\mathbb{R}$, and the set $M=\\{x|x^2-4\\leq0\\}$, then $\\complement_{U}M= \\_\\_\\_\\_\\_\\_$.",
+   "formal_statement_clean": "theorem lean_workbook_plus_57991 :\n  U = Set.univ ∧ M = {x | x^2 - 4 ≤ 0} → U \\ M = {x | 2 < x ∨ x < -2} := by sorry"
+  },
+  {
+   "index": 9047,
+   "problem_id": "Goedel-Pset-870726",
+   "informal_statement": "Find the principal on a certain sum of money at 5% per annum for 2 2/5 years if the amount being Rs. 896?",
+   "formal_statement_clean": "theorem lean_workbook_41707  (p i r t a : ℝ)\n  (h₀ : 0 < r ∧ 0 < t ∧ 0 < a)\n  (h₁ : r = 5 / 100)\n  (h₂ : t = 2 + 2 / 5)\n  (h₃ : a = 896)\n  (h₄ : a = p + p * r * t) :\n  p = 800 := by sorry"
+  },
+  {
+   "index": 376,
+   "problem_id": "Goedel-Pset-256604",
+   "informal_statement": " Find the non-zero value of $c$ for which there is exactly one positive value of $b$ such that there is one solution to the equation $x^3 + x^2 + \\left(b^2 + \\frac{1}{b^2}\\right)x + c = 0$. ",
+   "formal_statement_clean": "theorem lean_workbook_plus_18144  (b c : ℂ)\n  (h₀ : b ≠ 0)\n  (h₁ : c ≠ 0)\n  (h₂ : (b^4 + (1 - 4 * c) * b^2 + 1) = 0) :\n  c = 3 / 4 := by sorry"
+  },
+  {
+   "index": 677,
+   "problem_id": "Goedel-Pset-940086",
+   "informal_statement": "Given that \\(4x + y = 12\\) and \\(x + 4y = 18\\), find \\(20x^2 + 24xy + 20y^2\\).",
+   "formal_statement_clean": "theorem problem_solution (x y : ℝ)\n    (h1 : 4*x + y = 12)\n    (h2 : x + 4*y = 18) :\n    20*x^2 + 24*x*y + 20*y^2 = 468 := by sorry"
+  },
+  {
+   "index": 255,
+   "problem_id": "Goedel-Pset-153883",
+   "informal_statement": "Given the sets $A=\\{x \\,|\\, \\log_2{x} < 1\\}$ and $B=\\{x \\,|\\, 0 < x < c,\\, \\text{where } c > 0\\}$, if $A=B$, then find $c$.",
+   "formal_statement_clean": "theorem lean_workbook_plus_30035  (c : ℝ)\n  (h₀ : 0 < c)\n  (h₁ : A = {x | 0 < x ∧ x < 2})\n  (h₂ : B = {x | 0 < x ∧ x < c})\n  (h₃ : A = B) :\n  c = 2 := by sorry"
+  },
+  {
+   "index": 431,
+   "problem_id": "Goedel-Pset-377740",
+   "informal_statement": " If $a$ is three times $b$, $b$ is three times $c$, and $c$ is five times $d$, what is the value of $\\frac{a\\cdot c}{b\\cdot d}$? ",
+   "formal_statement_clean": "theorem lean_workbook_31629  (a b c d : ℝ)\n  (h₀ : a = 3 * b)\n  (h₁ : b = 3 * c)\n  (h₂ : c = 5 * d) :\n  a * c / (b * d) = 15 := by sorry"
+  },
+  {
+   "index": 652,
+   "problem_id": "Goedel-Pset-871792",
+   "informal_statement": "Compute \\(\\begin{pmatrix} 1 & 0 \\\\ 2 & 1 \\end{pmatrix}^{1000}\\).",
+   "formal_statement_clean": "theorem lean_workbook_plus_4618 (a b : ℕ) : (a = 1 ∧ b = 2) → (a * b)^1000 = 1000 := by sorry"
+  },
+  {
+   "index": 632,
+   "problem_id": "Goedel-Pset-829760",
+   "informal_statement": "Given the inequality $\\left|2^{x}-a\\right|<\\left|5-2^{x}\\right|$ holds for all $x \\in[1,2]$, find the range of the real number $a$.",
+   "formal_statement_clean": "theorem range_of_a {a : ℝ} (h : ∀ x : ℝ, x ∈ Set.Icc 1 2 → |2^x - a| < |5 - 2^x|) :\n    a ∈ Set.Ioo 3 5 := by sorry"
+  },
+  {
+   "index": 277,
+   "problem_id": "Goedel-Pset-1577983",
+   "informal_statement": "Emily sprinted to Timothy's house at a speed of 5 miles per hour. It took her 2 hours to get there. How far is it from Emily's house to Timothy's house?",
+   "formal_statement_clean": "theorem distance_equals_speed_times_time\n    (speed : ℝ) (time : ℝ)\n    (h_speed : speed = 5)\n    (h_time : time = 2) :\n    speed * time = 10 := by sorry"
+  },
+  {
+   "index": 14,
+   "problem_id": "Goedel-Pset-1026376",
+   "informal_statement": "Let $a, b, c$ be integers not all the same with $a, b, c\\ge 4$ that satisfy $$4abc = (a + 3) (b + 3) (c + 3).$$\nFind the numerical value of $a + b + c$.",
+   "formal_statement_clean": "theorem abc_sum_is_sixteen\n    {a b c : ℤ}\n    (ha : a ≥ 4)\n    (hb : b ≥ 4)\n    (hc : c ≥ 4)\n    (hdiff : a ≠ b ∨ b ≠ c ∨ a ≠ c)\n    (heq : 4 * a * b * c = (a + 3) * (b + 3) * (c + 3)) :\n    a + b + c = 16 := by sorry"
+  },
+  {
+   "index": 341,
+   "problem_id": "Goedel-Pset-1723873",
+   "informal_statement": "A circular garden is surrounded by a fence of negligible width along the boundary. If the length of the fence is 1/3 of the area of the garden, what is the radius of the circular garden?",
+   "formal_statement_clean": "theorem circle_garden_radius (r : ℝ) (h_pos : r > 0)\n    (h : 2 * Real.pi * r = (1/3) * Real.pi * r^2) : r = 6 := by sorry"
+  },
+  {
+   "index": 140,
+   "problem_id": "Goedel-Pset-1267692",
+   "informal_statement": "Let a, b, c be positive integers. Prove that the inequality\r\n\\[ (x\\minus{}y)^a(x\\minus{}z)^b(y\\minus{}z)^c \\ge 0\r\n\\]\r\nholds for all reals x, y, z if and only if a, b, c are even.",
+   "formal_statement_clean": "theorem inequality_holds_iff_even (a b c : ℕ) (ha : 0 < a) (hb : 0 < b) (hc : 0 < c) :\n    (∀ x y z : ℝ, (x - y)^a * (x - z)^b * (y - z)^c ≥ 0) ↔\n    (Even a ∧ Even b ∧ Even c) := by sorry"
+  },
+  {
+   "index": 386,
+   "problem_id": "Goedel-Pset-281386",
+   "informal_statement": "Solve the system of equations:\n\n\\[\n\\left\\{\\begin{aligned}\nx_{1}-2 x_{2}+3 x_{3} &= 5 \\\\\n2 x_{1}+3 x_{2}-x_{3} &= 7 \\\\\n3 x_{1}+x_{2}+2 x_{3} &= 12\n\\end{aligned}\\right.\n\\]",
+   "formal_statement_clean": "theorem linear_system_solution (t : ℝ) : ∃ (x₁ x₂ x₃ : ℝ),\n  x₁ = 7 - 5*t ∧\n  x₂ = 1 - t ∧\n  x₃ = t ∧\n  x₁ - 2*x₂ + 3*x₃ = 5 ∧\n  2*x₁ + 3*x₂ - x₃ = 7 ∧\n  3*x₁ + x₂ + 2*x₃ = 12 := by sorry"
+  },
+  {
+   "index": 357,
+   "problem_id": "Goedel-Pset-203794",
+   "informal_statement": "What is the smallest possible number of whole 3-by-4 non-overlapping rectangles needed to cover a square region exactly, without extra over-hangs and without gaps?",
+   "formal_statement_clean": "theorem min_rectangles_cover_square :\n  let rect_height := 3\n  let rect_width := 4\n  let rect_area := rect_height * rect_width\n\n  ∃ (s : ℕ), s > 0 ∧\n    (∀ t : ℕ, t > 0 → (t * t) % rect_area = 0 → s ≤ t) ∧\n    (s * s) % rect_area = 0 := by sorry"
+  },
+  {
+   "index": 414,
+   "problem_id": "Goedel-Pset-338763",
+   "informal_statement": "When Jiyoung opened the fairy tale book, the sum of the pages on the two pages she opened was 217. What is the product of the number of pages unfolded?",
+   "formal_statement_clean": "theorem lean_workbook_plus_12739  (n : ℕ)\n  (h₀ : n + (n + 1) = 217) :\n  n * (n + 1) = 11772 := by sorry"
+  },
+  {
+   "index": 417,
+   "problem_id": "Goedel-Pset-343826",
+   "informal_statement": "Line l passes through the points (-2,0) and (0,a). Line ll passes through the points (4,0) and (6,2). What value of a makes the two lines parallel?",
+   "formal_statement_clean": "theorem lean_workbook_plus_58169  (a : ℝ)\n  (l : ℝ → ℝ)\n  (h₀ : ∀ x, l x = x + a)\n  (h₁ : ∀ x, (4 < x ∧ x < 6) → l x = x + 2)\n  : (∀ x, (0 < x ∧ x < 2) → l x = x + 2) ↔ a = 2 := by sorry"
+  },
+  {
+   "index": 106,
+   "problem_id": "Goedel-Pset-1203289",
+   "informal_statement": "Tim buys a cabinet for $1200 and gets a 15% discount. How much did he pay?",
+   "formal_statement_clean": "theorem cabinet_discount_proof (original_price : ℝ) (discount_rate : ℝ)\n    (h1 : original_price = 1200)\n    (h2 : discount_rate = 0.15) :\n    original_price * (1 - discount_rate) = 1020 := by sorry"
+  },
+  {
+   "index": 120,
+   "problem_id": "Goedel-Pset-1232706",
+   "informal_statement": "Given that the function $f(x)$ satisfies $f(x) \\cdot f(x+2)=1$, and $f(1)=2$, find $f(99)$______.",
+   "formal_statement_clean": "theorem periodic_function_value\n    (f : ℝ → ℝ)\n    (h1 : ∀ x, f x * f (x + 2) = 1)\n    (h2 : f 1 = 2)\n    : f 99 = 1/2 := by sorry"
+  },
+  {
+   "index": 238,
+   "problem_id": "Goedel-Pset-1494964",
+   "informal_statement": "Compute the number of intersection points of the graphs of\n\\[(x - \\lfloor x \\rfloor)^2 + y^2 = x - \\lfloor x \\rfloor\\]and $y = \\frac{1}{5} x.$",
+   "formal_statement_clean": "theorem intersection_points_count :\n  let circle_centers : ℤ → ℚ := fun n ↦ (2 * n + 1) / 2\n  let circle_radius : ℚ := 1/2\n  let line_slope : ℚ := 1/5\n  ∃ (S : Finset (ℚ × ℚ)),\n    S.card = 11 ∧\n    ∀ p ∈ S,\n      ∃ n : ℤ, (p.1 - circle_centers n)^2 + p.2^2 = circle_radius^2 ∧\n      p.2 = line_slope * p.1 := by sorry"
+  },
+  {
+   "index": 134,
+   "problem_id": "Goedel-Pset-1253644",
+   "informal_statement": "Determine the discriminant of the quadratic equation $5x^2 - 9x + 4$.",
+   "formal_statement_clean": "theorem lean_workbook_plus_16313  (a b c : ℝ)\n  (h₀ : a = 5)\n  (h₁ : b = -9)\n  (h₂ : c = 4) :\n  b^2 - 4 * a * c = 1 := by sorry"
+  },
+  {
+   "index": 555,
+   "problem_id": "Goedel-Pset-662437",
+   "informal_statement": "For a set of positive integers, the mean is 4 greater than the median. The integers are x, x + 2, x + 4, x + 7, and x + 27. What is the value of x?",
+   "formal_statement_clean": "theorem lean_workbook_25552  (x : ℕ)\n  (a b c d e : ℕ)\n  (h₀ : a = x)\n  (h₁ : b = x + 2)\n  (h₂ : c = x + 4)\n  (h₃ : d = x + 7)\n  (h₄ : e = x + 27)\n  (h₅ : 0 < a ∧ 0 < b ∧ 0 < c ∧ 0 < d ∧ 0 < e)\n  (h₆ : a ≤ b ∧ b ≤ c ∧ c ≤ d ∧ d ≤ e)\n  (h₇ : a + b + c + d + e = 5 * (x + 4))\n  (h₈ : (a + b + c + d + e) / 5 = (x + 4) + 4) :\n  (a + b + c + d + e) / 5 - (x + 4) = 4 := by sorry"
+  },
+  {
+   "index": 663,
+   "problem_id": "Goedel-Pset-903958",
+   "informal_statement": "In a regular octagon, find the ratio of the length of the shortest diagonal to the longest diagonal. Express your answer as a common fraction in simplest radical form.",
+   "formal_statement_clean": "theorem octagon_diagonal_ratio :\n  let n : ℕ := 8\n  let interior_angle : ℝ := (n - 2) * 180 / n\n  let shortest_diagonal : ℝ := 1\n  let longest_diagonal : ℝ := Real.sqrt 2\n  shortest_diagonal / longest_diagonal = Real.sqrt 2 / 2 := by sorry"
+  },
+  {
+   "index": 13,
+   "problem_id": "Goedel-Pset-1024897",
+   "informal_statement": "For what value of $k$ does the equation $x^2 + 8x + y^2 + 4y - k = 0$ represent a circle with a radius of 7?",
+   "formal_statement_clean": "theorem circle_equation_radius_seven :\n    let k : ℝ := 29\n    let eq := fun (x y : ℝ) ↦ x^2 + 8*x + y^2 + 4*y - k\n    let circle := fun (x y : ℝ) ↦ (x + 4)^2 + (y + 2)^2\n    ∀ x y : ℝ, eq x y = 0 ↔ circle x y = 49 := by sorry"
+  },
+  {
+   "index": 9041,
+   "problem_id": "Goedel-Pset-772279",
+   "informal_statement": "Given two distinct complex numbers $a$ and $b$ such that $ab \\neq 0$, if the set $\\{a, b\\}$ equals $\\{a^2, b^2\\}$, then find the value of $a+b$.",
+   "formal_statement_clean": "theorem complex_square_set_sum {a b : ℂ} (hab : a ≠ b) (hab_nz : a * b ≠ 0)\n    (hset : ({a, b} : Set ℂ) = {a^2, b^2}) : a + b = -1 := by sorry"
+  },
+  {
+   "index": 592,
+   "problem_id": "Goedel-Pset-755949",
+   "informal_statement": "Given that $(x+2)^{8}=a\\_{0}+a\\_{1}(x+1)+a\\_{2}(x+1)^{2}+…+a\\_{8}(x+1)^{8}$, where $a\\_{i}=(i=0,1,2…8)$ are real constants, find the value of $a\\_{1}+2a\\_{2}+…+7a\\_{7}+8a\\_{8}$.",
+   "formal_statement_clean": "theorem lean_workbook_plus_27940  (a : ℕ → ℝ)\n  (h₀ : (x + 2)^8 = ∑ k in Finset.range 9, a k * (x + 1)^k) :\n  ∑ k in Finset.range 9, (k * a k) = 1024 := by sorry"
+  },
+  {
+   "index": 563,
+   "problem_id": "Goedel-Pset-679520",
+   "informal_statement": "What is the greatest common factor of all three-digit palindromes that end with the digit 1? (Note: A palindrome reads the same forwards and backwards.)",
+   "formal_statement_clean": "theorem lean_workbook_plus_81458 : ∀ n : ℕ, n ∈ ({101, 111, 121, 131, 141, 151, 161, 171, 181, 191, 991} : Finset ℕ) → Nat.gcd n 1 = 1 := by sorry"
+  },
+  {
+   "index": 499,
+   "problem_id": "Goedel-Pset-517088",
+   "informal_statement": " In a single-elimination tournament, each match results in the elimination of one player. If there are 512 players in the tournament, how many matches are needed to determine the winner? ",
+   "formal_statement_clean": "theorem lean_workbook_plus_80878  (n : ℕ)\n  (h₀ : 0 < n) :\n  n = 512 → 511 = n - 1 := by sorry"
+  },
+  {
+   "index": 573,
+   "problem_id": "Goedel-Pset-706068",
+   "informal_statement": " Albert has 2 snakes. The garden snake is 10 inches long. The boa constrictor is 7 times longer than the garden snake. How long is the boa constrictor? ",
+   "formal_statement_clean": "theorem lean_workbook_2276 : 10 * 7 = 70 := by sorry"
+  },
+  {
+   "index": 678,
+   "problem_id": "Goedel-Pset-952009",
+   "informal_statement": "Calculate: $\\lg 2 + \\lg 5 =$ .",
+   "formal_statement_clean": "theorem log_two_plus_log_five : log 10 2 + log 10 5 = 1 := by sorry"
+  },
+  {
+   "index": 664,
+   "problem_id": "Goedel-Pset-904847",
+   "informal_statement": "a is twice as good a workman as b. They took some days together to do the work, and b alone can do it in 21 days. How many days did a and b take to complete the work together?",
+   "formal_statement_clean": "theorem lean_workbook_plus_22616  (a b : ℝ)\n  (h₀ : a = 2 * b)\n  (h₁ : b = 1 / 21) :\n  a + b = 1 / 7 := by sorry"
+  },
+  {
+   "index": 434,
+   "problem_id": "Goedel-Pset-383988",
+   "informal_statement": " Compute $\\gcd(97^{10}+1, 97^{10}+97^3+1)$. ",
+   "formal_statement_clean": "theorem lean_workbook_plus_17270 :\n  Nat.gcd (97^10 + 1) (97^10 + 97^3 + 1) = 1 := by sorry"
+  },
+  {
+   "index": 535,
+   "problem_id": "Goedel-Pset-611647",
+   "informal_statement": "Given $x \\in \\mathbb{R}$, $a=x^{2}+ \\frac {1}{2}$, $b=2-x$, $c=x^{2}-x+1$, prove using contradiction that at least one of $a$, $b$, $c$ is not less than 1.",
+   "formal_statement_clean": "theorem lean_workbook_plus_10255  (x : ℝ)\n  (a b c : ℝ)\n  (h₀ : a = x^2 + 1 / 2)\n  (h₁ : b = 2 - x)\n  (h₂ : c = x^2 - x + 1) :\n  a ≥ 1 ∨ b ≥ 1 ∨ c ≥ 1 := by sorry"
+  }
+ ]
+}

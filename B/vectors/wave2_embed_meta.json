@@ -1,0 +1,22 @@
+{
+ "model": "microsoft/unixcoder-base",
+ "token_mode": "<encoder-only>",
+ "max_length": 320,
+ "dim": 768,
+ "dtype": "float32",
+ "n_unique_wave2_texts": 1140,
+ "encoding_seconds": 66.5,
+ "text_hash": "998cf3b1aff4cd39f1846b93b98115a1a787fc3d38495d67c35994f92d1a13f5",
+ "test_random": {
+  "n": 810,
+  "wave1": 240,
+  "wave2": 570
+ },
+ "test_perturbed": {
+  "n": 1620,
+  "wave1": 480,
+  "wave2": 1140
+ },
+ "note": "wave-1 rows are copied verbatim from B/vectors/_wave1; origin=1 marks wave-2 rows",
+ "created": "2026-12-11T03:58:42"
+}

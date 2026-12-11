@@ -1,0 +1,389 @@
+﻿pair_id,split,condition,label,type,informal_id,formal_id,informal,formal,anchor_id,edit,why_not_equivalent
+val-pos-0001,val,positive,1,,Goedel-Pset-1682197,Goedel-Pset-1682197," Prove that if the numbers $a, b, c$ are the lengths of the sides of some nondegenerate triangle, then the equation $b^2x^2 + (b^2 + c^2 - a^2) x + c^2 = 0$ has imaginary roots. ","theorem lean_workbook_plus_12236 (a b c : ℝ) (hx: a > 0 ∧ b > 0 ∧ c > 0) (hab : a + b > c) (hbc : b + c > a) (hca : a + c > b) : ¬ (∃ x : ℝ, (b^2 * x^2 + (b^2 + c^2 - a^2) * x + c^2 = 0)) := by sorry",Goedel-Pset-1682197,,
+val-pos-0002,val,positive,1,,Goedel-Pset-956972,Goedel-Pset-956972,The sum of two numbers is $18$ and their difference is $24$. What are the numbers?,"theorem numbers_from_sum_and_diff
+    (x y : ℝ)
+    (sum_eq : x + y = 18)
+    (diff_eq : x - y = 24)
+    : x = 21 ∧ y = -3 := by sorry",Goedel-Pset-956972,,
+val-pos-0003,val,positive,1,,Goedel-Pset-1580047,Goedel-Pset-1580047,For what positive value of $t$ is $|8 + 3ti| = 13$?,"theorem complex_magnitude_equals_13 {t : ℝ} (ht : t > 0) :
+  Complex.abs (8 + 3 * t * Complex.I) = 13 → t = Real.sqrt 105 / 3 := by sorry",Goedel-Pset-1580047,,
+val-pos-0004,val,positive,1,,Goedel-Pset-1220952,Goedel-Pset-1220952,$\sqrt{\pi^{2}-6\pi+9}=\_\_\_\_\_\_.$,"theorem lean_workbook_plus_53020 :
+  Real.sqrt (Real.pi^2 - 6 * Real.pi + 9) = Real.pi - 3 := by sorry",Goedel-Pset-1220952,,
+val-pos-0005,val,positive,1,,Goedel-Pset-856240,Goedel-Pset-856240,"In a set of six consecutive integers, the second largest integer is less than three times the average of the six integers. What is the smallest integer that could be in the set?","theorem min_integer_with_second_largest_bound (n : ℤ) :
+  (n + 4 : ℚ) < 3 * ((6*n + 15) / 6) → n ≥ -1 := by sorry
+theorem smallest_value : ∃ n : ℤ, n = -1 ∧
+  (n + 4 : ℚ) < 3 * ((6*n + 15) / 6) := by sorry",Goedel-Pset-856240,,
+val-pos-0006,val,positive,1,,Goedel-Pset-169659,Goedel-Pset-169659,"The average of some numbers is 12. If one number is excluded, the average becomes 10. The excluded number is 20. How many numbers were there initially?","theorem number_count_from_averages
+    {n : ℕ} {S : ℝ}
+    (h1 : S / n = 12)
+    (h2 : (S - 20) / (n - 1) = 10)
+    (h_pos : n > 0)
+    (h_pos_after : n > 1)
+    : n = 5 := by sorry",Goedel-Pset-169659,,
+val-pos-0007,val,positive,1,,Goedel-Pset-1040519,Goedel-Pset-1040519,bruce purchased 7 kg of grapes at the rate of 70 per kg and 9 kg of mangoes at the rate of 55 per kg . how much amount did he pay to the shopkeeper ?,"theorem shopping_calculation
+  (grape_quantity : ℕ) (grape_rate : ℕ)
+  (mango_quantity : ℕ) (mango_rate : ℕ)
+  (h1 : grape_quantity = 7)
+  (h2 : grape_rate = 70)
+  (h3 : mango_quantity = 9)
+  (h4 : mango_rate = 55) :
+  grape_quantity * grape_rate + mango_quantity * mango_rate = 985 := by sorry",Goedel-Pset-1040519,,
+val-pos-0008,val,positive,1,,Goedel-Pset-1246483,Goedel-Pset-1246483,"What is the distance, in units, between the points $(2, -3)$ and $(9, 6)$?","theorem distance_specific_points :
+    Real.sqrt ((9 - 2)^2 + (6 - (-3))^2) = Real.sqrt 130 := by sorry",Goedel-Pset-1246483,,
+val-pos-0009,val,positive,1,,Goedel-Pset-904177,Goedel-Pset-904177," John drinks 1.5 gallons of water, 3 pints of milk, and 20 fluid ounces of juice every day. How many quarts of all these beverages combined does he consume in a week? ","theorem lean_workbook_plus_14697  (gallons_pint_ounce_week : ℝ)
+  (h₀ : gallons_pint_ounce_week = 1.5 * 4 + 3 * 0.5 + 20 * 0.03125) :
+  gallons_pint_ounce_week * 7 = 56.875 := by sorry",Goedel-Pset-904177,,
+val-pos-0010,val,positive,1,,Goedel-Pset-1558587,Goedel-Pset-1558587,"If the sides of a rectangle are increased by a certain percentage, the percentage increase in the area is approximately 32.25%. What is the percentage increase in the sides?","theorem rectangle_increase_sides_area
+  (l w : ℝ)
+  (hl : l > 0)
+  (hw : w > 0)
+  : let increase := 0.15
+    let new_l := l * (1 + increase)
+    let new_w := w * (1 + increase)
+    let new_area := new_l * new_w
+    let orig_area := l * w
+    new_area = orig_area * 1.3225 := by sorry",Goedel-Pset-1558587,,
+val-pos-0011,val,positive,1,,Goedel-Pset-97685,Goedel-Pset-97685,"If 4xz + yw = some number and xw + yz = 6, the value of the expression ( 2x + y ) ( 2z + w ) is 15. What is the result of the first equation?",theorem lean_workbook_plus_47771 (x y z w : ℝ) (N : ℝ) : (4*x*z + y*w = N ∧ x*w + y*z = 6 ∧ (2*x + y)*(2*z + w) = 15) → N = 3 := by sorry,Goedel-Pset-97685,,
+val-pos-0012,val,positive,1,,Goedel-Pset-728820,Goedel-Pset-728820,Let \(y\) be a real number such that \(y + \frac{1}{y} = 5\). Let \(T_m = y^m + \frac{1}{y^m}\). Calculate \(T_6\).,theorem power_sum_calc (y : ℝ) (h : y + 1/y = 5) : y^6 + 1/y^6 = 12098 := by sorry,Goedel-Pset-728820,,
+val-pos-0013,val,positive,1,,Goedel-Pset-433591,Goedel-Pset-433591,Bob has $3$ different fountain pens and $11$ different ink colors. How many ways can he fill his fountain pens with ink if he can only put one ink in each pen?,theorem pen_filling_count : (11 : ℕ)^3 = 1331 := by sorry,Goedel-Pset-433591,,
+val-pos-0014,val,positive,1,,Goedel-Pset-183139,Goedel-Pset-183139,"Let \( a \) and \( b \) be positive numbers, and \( a \neq 1 \), \( b \neq 1 \). Prove that:
+$$
+\frac{a^{5}-1}{a^{4}-1} \cdot \frac{b^{5}-1}{b^{4}-1} > \frac{25}{64}(a+1)(b+1).
+$$","theorem inequality_proof {a b : ℝ} (ha_pos : a > 0) (hb_pos : b > 0)
+    (ha_neq : a ≠ 1) (hb_neq : b ≠ 1) :
+    (a^5 - 1)/(a^4 - 1) * (b^5 - 1)/(b^4 - 1) > 25/64 * (a + 1) * (b + 1) := by sorry",Goedel-Pset-183139,,
+val-pos-0015,val,positive,1,,Goedel-Pset-1026723,Goedel-Pset-1026723,"Given \\(f(x)= \begin{cases} 2^{x}, & x\leqslant 0 \\ \log_{\frac{1}{2}}x, & x > 0\end{cases}\\), then \\(f[f(4)]=\\) \_\_\_\_\_\_.","theorem piecewise_function_composition :
+  let f : ℝ → ℝ := fun x => if x ≤ 0 then 2^x else Real.log x / Real.log (1/2)
+  f (f 4) = 1/4 := by sorry",Goedel-Pset-1026723,,
+val-pos-0016,val,positive,1,,Goedel-Pset-723112,Goedel-Pset-723112,Aiden takes a power nap of one fourth of an hour to freshen up. For how many minutes does he sleep?,"theorem lean_workbook_plus_7253  (h₀ : 1 / 4 = 0.25) :
+  1 / 4 * 60 = 15 := by sorry",Goedel-Pset-723112,,
+val-pos-0017,val,positive,1,,Goedel-Pset-611707,Goedel-Pset-611707, How many different 8-digit positive integers exist where all digits are even numbers? ,"theorem lean_workbook_plus_80014 :
+  ∑ k in Finset.Ico 10000000 100000000, (Nat.digits 10 k).all (· % 2 = 0) = 312500 := by sorry",Goedel-Pset-611707,,
+val-pos-0018,val,positive,1,,Goedel-Pset-220157,Goedel-Pset-220157,Calculate: $(-1)^{10} \times 2 + (-2)^{3} \div 4$.,theorem power_calculation : (-1)^10 * 2 + (-2)^3 / 4 = 0 := by sorry,Goedel-Pset-220157,,
+val-pos-0019,val,positive,1,,Goedel-Pset-202912,Goedel-Pset-202912,the length of a rectangle is increased by 20 % and its breadth is decreased by 20 % . what is the effect on its area ?,"theorem rectangle_area_change (l w : ℝ) (hl : l > 0) (hw : w > 0) :
+  let new_length := l * (1 + 0.2)
+  let new_width := w * (1 - 0.2)
+  let original_area := l * w
+  let new_area := new_length * new_width
+  new_area = original_area * 0.96 := by sorry",Goedel-Pset-202912,,
+val-pos-0020,val,positive,1,,Goedel-Pset-205338,Goedel-Pset-205338,What is the product of the solutions of the equation $3x^2 + 6x - 81 = 0$?,"theorem quadratic_roots_product
+    (r₁ r₂ : ℝ)
+    (h₁ : 3 * r₁^2 + 6 * r₁ - 81 = 0)
+    (h₂ : 3 * r₂^2 + 6 * r₂ - 81 = 0)
+    (h_dist : r₁ ≠ r₂)
+    : r₁ * r₂ = -27 := by sorry",Goedel-Pset-205338,,
+val-pos-0021,val,positive,1,,Goedel-Pset-379464,Goedel-Pset-379464,Let $n>1$ be an integer and $k$ be the number of distinct prime factors of $n$. Prove that there exists an integer $a$ such that $1<a<\frac{n}{k}+1$ and $n$ divides $(a^2 - a)$.,"theorem lean_workbook_32731  (n : ℕ)
+  (h₀ : 1 < n)
+  (h₁ : 0 < n.factorization.support.card) :
+  ∃ a, 1 < a ∧ a < (n / n.factorization.support.card) + 1 ∧ n ∣ (a^2 - a) := by sorry",Goedel-Pset-379464,,
+val-pos-0022,val,positive,1,,Goedel-Pset-415374,Goedel-Pset-415374,"Given $a > 0$, let the function $$f(x)= \frac {2009^{x+1}+2007}{2009^{x}+1}+\sin x \quad (x\in[-a，a])$$ have a maximum value of $M$ and a minimum value of $N$. Then, $M+N= \_\_\_\_\_\_$.","theorem max_min_sum_equals_4016 (a : ℝ) (ha : a > 0) :
+  let f := fun x => (2009^(x + 1) + 2007)/(2009^x + 1) + Real.sin x
+  let M := ⨆ (x ∈ Set.Icc (-a) a), f x
+  let N := ⨅ (x ∈ Set.Icc (-a) a), f x
+  M + N = 4016 := by sorry",Goedel-Pset-415374,,
+val-pos-0023,val,positive,1,,Goedel-Pset-305579,Goedel-Pset-305579,"If $5x + 9 \equiv 3 \pmod{19}$, then what integer between $0$ and $18$, inclusive, is $3x + 15$ congruent to modulo $19$?","theorem lean_workbook_plus_46441  (x : ℕ)
+  (h₀ : 5 * x + 9 ≡ 3 [MOD 19]) :
+  3 * x + 15 ≡ 0 [MOD 19] := by sorry",Goedel-Pset-305579,,
+val-pos-0024,val,positive,1,,Goedel-Pset-776201,Goedel-Pset-776201,"Prove that there do not exist pairwise distinct natural numbers \( x, y, z, t \) such that the equation \( x^{x} + y^{y} = z^{z} + t^{t} \) holds true.","theorem lean_workbook_30405    (x y z t : ℕ)
+    (h₀ : x ≠ y)
+    (h₁ : x ≠ z)
+    (h₂ : x ≠ t)
+    (h₃ : y ≠ z)
+    (h₄ : y ≠ t)
+    (h₅ : z ≠ t)
+    (h₆ : x^x + y^y = z^z + t^t) :
+    False := by sorry",Goedel-Pset-776201,,
+val-pos-0025,val,positive,1,,Goedel-Pset-215147,Goedel-Pset-215147,"Given $2^{a}=5$, then $\lg 0.8=\_\_\_\_\_\_$ (expressed as an algebraic expression containing $a$).",theorem lean_workbook_plus_60978 (a : ℝ) (h : a = Real.logb 2 5) : Real.logb 10 0.8 = (2 - a) / (1 + a) := by sorry,Goedel-Pset-215147,,
+val-pos-0026,val,positive,1,,Goedel-Pset-843066,Goedel-Pset-843066,"in a box of 7 pencils , a total of 2 are defective . if a customer buys 3 pencils selected at random from the box , what is the probability that neither pencils will be defective ?","theorem defective_pencils_probability :
+  let total_pencils : ℕ := 7
+  let defective_pencils : ℕ := 2
+  let selection_size : ℕ := 3
+  let non_defective_pencils : ℕ := total_pencils - defective_pencils
+  (choose non_defective_pencils selection_size : ℚ) /
+  (choose total_pencils selection_size) = 2/7 := by sorry",Goedel-Pset-843066,,
+val-pos-0027,val,positive,1,,Goedel-Pset-987343,Goedel-Pset-987343,Compute the sum of all roots of $(3x+4)(x-5)+(3x+4)(x-7)=0$.,"theorem roots_sum_equation : ∃ (x₁ x₂ : ℚ),
+  (3*x₁ + 4)*(x₁ - 5) + (3*x₁ + 4)*(x₁ - 7) = 0 ∧
+  (3*x₂ + 4)*(x₂ - 5) + (3*x₂ + 4)*(x₂ - 7) = 0 ∧
+  x₁ ≠ x₂ ∧
+  x₁ + x₂ = 14/3 := by sorry",Goedel-Pset-987343,,
+val-pos-0028,val,positive,1,,Goedel-Pset-1043188,Goedel-Pset-1043188,"Let \[f(x) = \left\{
+\begin{array}{cl}
+x^2 - 2 &\text{ if }x>3, \\
+3x + 1 &\text{ if } -3 \le x \le 3, \\
+x + 4 &\text{ if } x <-3.
+\end{array}
+\right.\]Find $f(-4)+f(0)+f(4)$.","theorem lean_workbook_plus_42483  (f : ℝ → ℝ)
+  (h₀ : ∀ x, x > 3 → f x = x^2 - 2)
+  (h₁ : ∀ x, -3 ≤ x ∧ x ≤ 3 → f x = 3 * x + 1)
+  (h₂ : ∀ x, x < -3 → f x = x + 4) :
+  f (-4) + f 0 + f 4 = 15 := by sorry",Goedel-Pset-1043188,,
+val-pos-0029,val,positive,1,,Goedel-Pset-316341,Goedel-Pset-316341,Calculate $3^6 - 1$ and check how many prime numbers it is divisible by. What is the sum of these prime numbers?,"theorem prime_divisors_sum_3_6_minus_1 :
+  (Finset.filter Nat.Prime (Nat.divisors (3^6 - 1))).sum id = 22 := by sorry",Goedel-Pset-316341,,
+val-pos-0030,val,positive,1,,Goedel-Pset-1668917,Goedel-Pset-1668917,"Let $x_1$, ... , $x_{n+1} \in [0,1] $ and $x_1=x_{n+1} $. Prove that \[ \prod_{i=1}^{n} (1-x_ix_{i+1}+x_i^2)\ge 1. \]
+
+
+A. Khrabrov,  F. Petrov","theorem lean_workbook_plus_10575  (x : ℕ → NNReal)
+  (n : ℕ)
+  (h₀ : 0 < n)
+  (h₁ : ∀ i, x i ∈ Set.Icc 0 1)
+  (h₂ : x 0 = x (n + 1)) :
+  1 ≤ ∏ i in Finset.range (n + 1), (1 - x i * x (i + 1) + (x i)^2) := by sorry",Goedel-Pset-1668917,,
+val-pos-0031,val,positive,1,,Goedel-Pset-842684,Goedel-Pset-842684,Determine the properties of the function $f(x) = \sin\left(\frac{\pi}{4} + x\right)\sin\left(\frac{\pi}{4} - x\right)$.,"theorem sin_cos_periodic_even :
+  let f := fun (x : ℝ) => sin (Real.pi/4 + x) * sin (Real.pi/4 - x)
+  ∀ x : ℝ,
+
+    f x = f (-x) ∧
+
+    f (x + Real.pi) = f x := by sorry",Goedel-Pset-842684,,
+val-pos-0032,val,positive,1,,Goedel-Pset-859588,Goedel-Pset-859588,"Let $a_1, a_2, ...,a_n$ be positive real numbers such that $$a_1 + a_2 + ... + a_n = a_1^2 + a_2^2 + ... + a_n^2$$ Prove that $$\sum_{1\le i<j\le n} a_ia_j(1 - a_ia_j) \ge  0$$
+Võ Quốc Bá Cẩn.","theorem sum_product_nonneg {n : ℕ} (a : Fin n → ℝ) (h_pos : ∀ i, 0 < a i)
+    (h_sum : ∑ i, a i = ∑ i, (a i)^2) :
+    ∑ i in Finset.univ.filter (λ i : Fin n × Fin n => i.1 < i.2),
+      (a i.1) * (a i.2) * (1 - (a i.1) * (a i.2)) ≥ 0 := by sorry",Goedel-Pset-859588,,
+val-pos-0033,val,positive,1,,Goedel-Pset-268042,Goedel-Pset-268042,"Find $x$, where $x$ is a square number divisible by three, and between 60 and 130.","theorem square_number_div_three : ∃! x : ℕ,
+  (∃ n : ℕ, x = n^2) ∧
+  60 < x ∧ x < 130 ∧
+  x % 3 = 0 := by sorry",Goedel-Pset-268042,,
+val-pos-0034,val,positive,1,,Goedel-Pset-251577,Goedel-Pset-251577,Cory has $20.00 and she wants to buy a certain number of packs of candies that cost $49.00 each. She needs $78 more to buy the packs of candies. How many packs of candies does Cory want to buy?,"theorem candy_packs_count
+    (current_money : ℚ) (needed_money : ℚ) (price_per_pack : ℚ)
+    (h_current : current_money = 20)
+    (h_needed : needed_money = 78)
+    (h_price : price_per_pack = 49)
+    : (current_money + needed_money) / price_per_pack = 2 := by sorry",Goedel-Pset-251577,,
+val-pos-0035,val,positive,1,,Goedel-Pset-103535,Goedel-Pset-103535,Lewis earns $2 every week during the harvest. He earned a total of $178. How many weeks did the harvest last?,theorem lean_workbook_plus_42747 (total_earned : ℕ) (weekly_earned : ℕ) (h₁ : total_earned = 178) (h₂ : weekly_earned = 2) : total_earned / weekly_earned = 89 := by sorry,Goedel-Pset-103535,,
+val-pos-0036,val,positive,1,,Goedel-Pset-1272867,Goedel-Pset-1272867,Find the number of positive integers $n$ not greater than 2017 such that $n$ divides $20^n + 17k$ for some positive integer $k$.,"theorem lean_workbook_plus_36617 :
+  Finset.card (Finset.filter (λ n => ¬ 17 ∣ n) (Finset.Icc 1 2017)) = 1899 := by sorry",Goedel-Pset-1272867,,
+val-pos-0037,val,positive,1,,Goedel-Pset-1440521,Goedel-Pset-1440521,The cost price of a radio is some amount and it was sold for Rs. 1335. The loss percentage is 11%. What is the cost price of the radio?,"theorem radio_cost_price
+    (selling_price : ℝ)
+    (loss_percentage : ℝ)
+    (h_selling : selling_price = 1335)
+    (h_loss : loss_percentage = 11)
+    : let cost_price := selling_price / (1 - loss_percentage / 100)
+      cost_price = 1500 := by sorry",Goedel-Pset-1440521,,
+val-pos-0038,val,positive,1,,Goedel-Pset-1343417,Goedel-Pset-1343417,"Represent the fractions \(\frac{2}{x^{2} - 1}\) and \(\frac{2x}{x^{2} - 1}\) as the sum of fractions \(\frac{a}{x - 1} + \frac{b}{x + 1}\), where \(a\) and \(b\) are real numbers.","theorem partial_fraction_decomp (x : ℝ) (h₁ : x ≠ 1) (h₂ : x ≠ -1) :
+    let f₁ := 2/(x^2 - 1)
+    let f₂ := 2*x/(x^2 - 1)
+    (f₁ = 1/(x-1) - 1/(x+1)) ∧ (f₂ = 1/(x-1) + 1/(x+1)) := by sorry",Goedel-Pset-1343417,,
+val-pos-0039,val,positive,1,,Goedel-Pset-599640,Goedel-Pset-599640,"Let $x$ be a real number such that $0<x<\frac{\pi}{2}$. Prove that
+\[\cos^2(x)\cot (x)+\sin^2(x)\tan (x)\ge 1\]",theorem lean_workbook_9900 (x : ℝ) (hx : 0 < x ∧ x < Real.pi / 2) : (cos x)^2 * (1 / tan x) + (sin x)^2 * tan x >= 1 := by sorry,Goedel-Pset-599640,,
+val-pos-0040,val,positive,1,,Goedel-Pset-1074483,Goedel-Pset-1074483,"How many zeroes does \(15!\) end with, when \(15!\) is written in base 81?","theorem factorial_15_base_81_zeros : ∃ k : ℕ,
+  (81 * k = 15!) ∧ ¬(∃ m : ℕ, 81^2 * m = 15!) := by sorry",Goedel-Pset-1074483,,
+val-pos-0041,val,positive,1,,Goedel-Pset-1157871,Goedel-Pset-1157871,What is the value of $101^3 + 3(101^2) + 3(101) + 1$?,theorem cubic_expansion_101 : 101^3 + 3*(101^2) + 3*101 + 1 = 1061208 := by sorry,Goedel-Pset-1157871,,
+val-pos-0042,val,positive,1,,Goedel-Pset-381170,Goedel-Pset-381170,"doughnuts , cookies and muffins in a pastry shop are in the ratio of 5 : 3 : 1 . if there are 50 doughnuts , the number of muffins in the shop is : .","theorem pastry_ratio (d c m : ℕ)
+    (ratio_d : d = 50)
+    (ratio : d / 5 = c / 3)
+    (ratio2 : c / 3 = m / 1)
+    : m = 10 := by sorry",Goedel-Pset-381170,,
+val-pos-0043,val,positive,1,,Goedel-Pset-297719,Goedel-Pset-297719,"Given that the terminal side of angle $α$ lies on the line $y=-2x$, find $\tan α=$ \_\_\_\_\_\_ and $\cos (2α+ \frac{3}{2}π)=$ \_\_\_\_\_\_.","theorem angle_terminal_side_properties
+    (α : ℝ)
+    (h_point : ∃ (k : ℝ), k > 0 ∧ k * cos α = 1 ∧ k * sin α = -2) :
+    tan α = -2 ∧ cos (2 * α + 3 * Real.pi / 2) = -4/5 := by sorry",Goedel-Pset-297719,,
+val-pos-0044,val,positive,1,,Goedel-Pset-243476,Goedel-Pset-243476,"How many integers between 1 and 300 are multiples of both 2 and 5 but not of either 6, 8, or 9?","theorem lean_workbook_3564  (S : Finset ℕ)
+  (h₀ : ∀ (n : ℕ), n ∈ S ↔ 1 ≤ n ∧ n ≤ 300 ∧ 2∣n ∧ 5∣n ∧ ¬(6∣n ∨ 8∣n ∨ 9∣n)) :
+  S.card = 15 := by sorry",Goedel-Pset-243476,,
+val-pos-0045,val,positive,1,,Goedel-Pset-1070011,Goedel-Pset-1070011,"On the coordinate plane, find the area of the part enclosed by the curve  $C: (a+x)y^2=(a-x)x^2\ (x\geq 0)$  for  $a>0$ .","theorem curve_area (a : ℝ) (ha : a > 0) :
+  let f (x : ℝ) := (a - x) * x^2 / (a + x)
+  let curve_area := 2 * ∫ x in (0)..(a), √(f x)
+  curve_area = (a^2/2) * (4 - Real.pi) := by sorry",Goedel-Pset-1070011,,
+val-pos-0046,val,positive,1,,Goedel-Pset-393728,Goedel-Pset-393728,What is the remainder of $3^{2040}$ when it is divided by 5?,theorem three_pow_2040_mod_5 : 3^2040 ≡ 1 [MOD 5] := by sorry,Goedel-Pset-393728,,
+val-pos-0047,val,positive,1,,Goedel-Pset-460183,Goedel-Pset-460183,Find the solution set of the inequality $|x+3|-|2x-1| < \frac{x}{2}+1$.,"theorem inequality_solution_set (x : ℝ) :
+  |x + 3| - |2*x - 1| < x/2 + 1 ↔ x < -2/5 ∨ x > 2 := by sorry",Goedel-Pset-460183,,
+val-rand-0001,val,random_mismatch,0,,Goedel-Pset-1026723,Goedel-Pset-379464,"Given \\(f(x)= \begin{cases} 2^{x}, & x\leqslant 0 \\ \log_{\frac{1}{2}}x, & x > 0\end{cases}\\), then \\(f[f(4)]=\\) \_\_\_\_\_\_.","theorem lean_workbook_32731  (n : ℕ)
+  (h₀ : 1 < n)
+  (h₁ : 0 < n.factorization.support.card) :
+  ∃ a, 1 < a ∧ a < (n / n.factorization.support.card) + 1 ∧ n ∣ (a^2 - a) := by sorry",,,
+val-rand-0002,val,random_mismatch,0,,Goedel-Pset-103535,Goedel-Pset-1026723,Lewis earns $2 every week during the harvest. He earned a total of $178. How many weeks did the harvest last?,"theorem piecewise_function_composition :
+  let f : ℝ → ℝ := fun x => if x ≤ 0 then 2^x else Real.log x / Real.log (1/2)
+  f (f 4) = 1/4 := by sorry",,,
+val-rand-0003,val,random_mismatch,0,,Goedel-Pset-103535,Goedel-Pset-1682197,Lewis earns $2 every week during the harvest. He earned a total of $178. How many weeks did the harvest last?,"theorem lean_workbook_plus_12236 (a b c : ℝ) (hx: a > 0 ∧ b > 0 ∧ c > 0) (hab : a + b > c) (hbc : b + c > a) (hca : a + c > b) : ¬ (∃ x : ℝ, (b^2 * x^2 + (b^2 + c^2 - a^2) * x + c^2 = 0)) := by sorry",,,
+val-rand-0004,val,random_mismatch,0,,Goedel-Pset-103535,Goedel-Pset-316341,Lewis earns $2 every week during the harvest. He earned a total of $178. How many weeks did the harvest last?,"theorem prime_divisors_sum_3_6_minus_1 :
+  (Finset.filter Nat.Prime (Nat.divisors (3^6 - 1))).sum id = 22 := by sorry",,,
+val-rand-0005,val,random_mismatch,0,,Goedel-Pset-1070011,Goedel-Pset-1440521,"On the coordinate plane, find the area of the part enclosed by the curve  $C: (a+x)y^2=(a-x)x^2\ (x\geq 0)$  for  $a>0$ .","theorem radio_cost_price
+    (selling_price : ℝ)
+    (loss_percentage : ℝ)
+    (h_selling : selling_price = 1335)
+    (h_loss : loss_percentage = 11)
+    : let cost_price := selling_price / (1 - loss_percentage / 100)
+      cost_price = 1500 := by sorry",,,
+val-rand-0006,val,random_mismatch,0,,Goedel-Pset-1070011,Goedel-Pset-723112,"On the coordinate plane, find the area of the part enclosed by the curve  $C: (a+x)y^2=(a-x)x^2\ (x\geq 0)$  for  $a>0$ .","theorem lean_workbook_plus_7253  (h₀ : 1 / 4 = 0.25) :
+  1 / 4 * 60 = 15 := by sorry",,,
+val-rand-0007,val,random_mismatch,0,,Goedel-Pset-1074483,Goedel-Pset-1272867,"How many zeroes does \(15!\) end with, when \(15!\) is written in base 81?","theorem lean_workbook_plus_36617 :
+  Finset.card (Finset.filter (λ n => ¬ 17 ∣ n) (Finset.Icc 1 2017)) = 1899 := by sorry",,,
+val-rand-0008,val,random_mismatch,0,,Goedel-Pset-1246483,Goedel-Pset-1040519,"What is the distance, in units, between the points $(2, -3)$ and $(9, 6)$?","theorem shopping_calculation
+  (grape_quantity : ℕ) (grape_rate : ℕ)
+  (mango_quantity : ℕ) (mango_rate : ℕ)
+  (h1 : grape_quantity = 7)
+  (h2 : grape_rate = 70)
+  (h3 : mango_quantity = 9)
+  (h4 : mango_rate = 55) :
+  grape_quantity * grape_rate + mango_quantity * mango_rate = 985 := by sorry",,,
+val-rand-0009,val,random_mismatch,0,,Goedel-Pset-1246483,Goedel-Pset-415374,"What is the distance, in units, between the points $(2, -3)$ and $(9, 6)$?","theorem max_min_sum_equals_4016 (a : ℝ) (ha : a > 0) :
+  let f := fun x => (2009^(x + 1) + 2007)/(2009^x + 1) + Real.sin x
+  let M := ⨆ (x ∈ Set.Icc (-a) a), f x
+  let N := ⨅ (x ∈ Set.Icc (-a) a), f x
+  M + N = 4016 := by sorry",,,
+val-rand-0010,val,random_mismatch,0,,Goedel-Pset-1343417,Goedel-Pset-1157871,"Represent the fractions \(\frac{2}{x^{2} - 1}\) and \(\frac{2x}{x^{2} - 1}\) as the sum of fractions \(\frac{a}{x - 1} + \frac{b}{x + 1}\), where \(a\) and \(b\) are real numbers.",theorem cubic_expansion_101 : 101^3 + 3*(101^2) + 3*101 + 1 = 1061208 := by sorry,,,
+val-rand-0011,val,random_mismatch,0,,Goedel-Pset-1343417,Goedel-Pset-202912,"Represent the fractions \(\frac{2}{x^{2} - 1}\) and \(\frac{2x}{x^{2} - 1}\) as the sum of fractions \(\frac{a}{x - 1} + \frac{b}{x + 1}\), where \(a\) and \(b\) are real numbers.","theorem rectangle_area_change (l w : ℝ) (hl : l > 0) (hw : w > 0) :
+  let new_length := l * (1 + 0.2)
+  let new_width := w * (1 - 0.2)
+  let original_area := l * w
+  let new_area := new_length * new_width
+  new_area = original_area * 0.96 := by sorry",,,
+val-rand-0012,val,random_mismatch,0,,Goedel-Pset-1343417,Goedel-Pset-305579,"Represent the fractions \(\frac{2}{x^{2} - 1}\) and \(\frac{2x}{x^{2} - 1}\) as the sum of fractions \(\frac{a}{x - 1} + \frac{b}{x + 1}\), where \(a\) and \(b\) are real numbers.","theorem lean_workbook_plus_46441  (x : ℕ)
+  (h₀ : 5 * x + 9 ≡ 3 [MOD 19]) :
+  3 * x + 15 ≡ 0 [MOD 19] := by sorry",,,
+val-rand-0013,val,random_mismatch,0,,Goedel-Pset-1440521,Goedel-Pset-723112,The cost price of a radio is some amount and it was sold for Rs. 1335. The loss percentage is 11%. What is the cost price of the radio?,"theorem lean_workbook_plus_7253  (h₀ : 1 / 4 = 0.25) :
+  1 / 4 * 60 = 15 := by sorry",,,
+val-rand-0014,val,random_mismatch,0,,Goedel-Pset-1558587,Goedel-Pset-316341,"If the sides of a rectangle are increased by a certain percentage, the percentage increase in the area is approximately 32.25%. What is the percentage increase in the sides?","theorem prime_divisors_sum_3_6_minus_1 :
+  (Finset.filter Nat.Prime (Nat.divisors (3^6 - 1))).sum id = 22 := by sorry",,,
+val-rand-0015,val,random_mismatch,0,,Goedel-Pset-1558587,Goedel-Pset-987343,"If the sides of a rectangle are increased by a certain percentage, the percentage increase in the area is approximately 32.25%. What is the percentage increase in the sides?","theorem roots_sum_equation : ∃ (x₁ x₂ : ℚ),
+  (3*x₁ + 4)*(x₁ - 5) + (3*x₁ + 4)*(x₁ - 7) = 0 ∧
+  (3*x₂ + 4)*(x₂ - 5) + (3*x₂ + 4)*(x₂ - 7) = 0 ∧
+  x₁ ≠ x₂ ∧
+  x₁ + x₂ = 14/3 := by sorry",,,
+val-rand-0016,val,random_mismatch,0,,Goedel-Pset-1668917,Goedel-Pset-1070011,"Let $x_1$, ... , $x_{n+1} \in [0,1] $ and $x_1=x_{n+1} $. Prove that \[ \prod_{i=1}^{n} (1-x_ix_{i+1}+x_i^2)\ge 1. \]
+
+
+A. Khrabrov,  F. Petrov","theorem curve_area (a : ℝ) (ha : a > 0) :
+  let f (x : ℝ) := (a - x) * x^2 / (a + x)
+  let curve_area := 2 * ∫ x in (0)..(a), √(f x)
+  curve_area = (a^2/2) * (4 - Real.pi) := by sorry",,,
+val-rand-0017,val,random_mismatch,0,,Goedel-Pset-1668917,Goedel-Pset-215147,"Let $x_1$, ... , $x_{n+1} \in [0,1] $ and $x_1=x_{n+1} $. Prove that \[ \prod_{i=1}^{n} (1-x_ix_{i+1}+x_i^2)\ge 1. \]
+
+
+A. Khrabrov,  F. Petrov",theorem lean_workbook_plus_60978 (a : ℝ) (h : a = Real.logb 2 5) : Real.logb 10 0.8 = (2 - a) / (1 + a) := by sorry,,,
+val-rand-0018,val,random_mismatch,0,,Goedel-Pset-1668917,Goedel-Pset-316341,"Let $x_1$, ... , $x_{n+1} \in [0,1] $ and $x_1=x_{n+1} $. Prove that \[ \prod_{i=1}^{n} (1-x_ix_{i+1}+x_i^2)\ge 1. \]
+
+
+A. Khrabrov,  F. Petrov","theorem prime_divisors_sum_3_6_minus_1 :
+  (Finset.filter Nat.Prime (Nat.divisors (3^6 - 1))).sum id = 22 := by sorry",,,
+val-rand-0019,val,random_mismatch,0,,Goedel-Pset-1682197,Goedel-Pset-1668917," Prove that if the numbers $a, b, c$ are the lengths of the sides of some nondegenerate triangle, then the equation $b^2x^2 + (b^2 + c^2 - a^2) x + c^2 = 0$ has imaginary roots. ","theorem lean_workbook_plus_10575  (x : ℕ → NNReal)
+  (n : ℕ)
+  (h₀ : 0 < n)
+  (h₁ : ∀ i, x i ∈ Set.Icc 0 1)
+  (h₂ : x 0 = x (n + 1)) :
+  1 ≤ ∏ i in Finset.range (n + 1), (1 - x i * x (i + 1) + (x i)^2) := by sorry",,,
+val-rand-0020,val,random_mismatch,0,,Goedel-Pset-1682197,Goedel-Pset-202912," Prove that if the numbers $a, b, c$ are the lengths of the sides of some nondegenerate triangle, then the equation $b^2x^2 + (b^2 + c^2 - a^2) x + c^2 = 0$ has imaginary roots. ","theorem rectangle_area_change (l w : ℝ) (hl : l > 0) (hw : w > 0) :
+  let new_length := l * (1 + 0.2)
+  let new_width := w * (1 - 0.2)
+  let original_area := l * w
+  let new_area := new_length * new_width
+  new_area = original_area * 0.96 := by sorry",,,
+val-rand-0021,val,random_mismatch,0,,Goedel-Pset-1682197,Goedel-Pset-415374," Prove that if the numbers $a, b, c$ are the lengths of the sides of some nondegenerate triangle, then the equation $b^2x^2 + (b^2 + c^2 - a^2) x + c^2 = 0$ has imaginary roots. ","theorem max_min_sum_equals_4016 (a : ℝ) (ha : a > 0) :
+  let f := fun x => (2009^(x + 1) + 2007)/(2009^x + 1) + Real.sin x
+  let M := ⨆ (x ∈ Set.Icc (-a) a), f x
+  let N := ⨅ (x ∈ Set.Icc (-a) a), f x
+  M + N = 4016 := by sorry",,,
+val-rand-0022,val,random_mismatch,0,,Goedel-Pset-183139,Goedel-Pset-1272867,"Let \( a \) and \( b \) be positive numbers, and \( a \neq 1 \), \( b \neq 1 \). Prove that:
+$$
+\frac{a^{5}-1}{a^{4}-1} \cdot \frac{b^{5}-1}{b^{4}-1} > \frac{25}{64}(a+1)(b+1).
+$$","theorem lean_workbook_plus_36617 :
+  Finset.card (Finset.filter (λ n => ¬ 17 ∣ n) (Finset.Icc 1 2017)) = 1899 := by sorry",,,
+val-rand-0023,val,random_mismatch,0,,Goedel-Pset-183139,Goedel-Pset-305579,"Let \( a \) and \( b \) be positive numbers, and \( a \neq 1 \), \( b \neq 1 \). Prove that:
+$$
+\frac{a^{5}-1}{a^{4}-1} \cdot \frac{b^{5}-1}{b^{4}-1} > \frac{25}{64}(a+1)(b+1).
+$$","theorem lean_workbook_plus_46441  (x : ℕ)
+  (h₀ : 5 * x + 9 ≡ 3 [MOD 19]) :
+  3 * x + 15 ≡ 0 [MOD 19] := by sorry",,,
+val-rand-0024,val,random_mismatch,0,,Goedel-Pset-202912,Goedel-Pset-251577,the length of a rectangle is increased by 20 % and its breadth is decreased by 20 % . what is the effect on its area ?,"theorem candy_packs_count
+    (current_money : ℚ) (needed_money : ℚ) (price_per_pack : ℚ)
+    (h_current : current_money = 20)
+    (h_needed : needed_money = 78)
+    (h_price : price_per_pack = 49)
+    : (current_money + needed_money) / price_per_pack = 2 := by sorry",,,
+val-rand-0025,val,random_mismatch,0,,Goedel-Pset-205338,Goedel-Pset-243476,What is the product of the solutions of the equation $3x^2 + 6x - 81 = 0$?,"theorem lean_workbook_3564  (S : Finset ℕ)
+  (h₀ : ∀ (n : ℕ), n ∈ S ↔ 1 ≤ n ∧ n ≤ 300 ∧ 2∣n ∧ 5∣n ∧ ¬(6∣n ∨ 8∣n ∨ 9∣n)) :
+  S.card = 15 := by sorry",,,
+val-rand-0026,val,random_mismatch,0,,Goedel-Pset-205338,Goedel-Pset-268042,What is the product of the solutions of the equation $3x^2 + 6x - 81 = 0$?,"theorem square_number_div_three : ∃! x : ℕ,
+  (∃ n : ℕ, x = n^2) ∧
+  60 < x ∧ x < 130 ∧
+  x % 3 = 0 := by sorry",,,
+val-rand-0027,val,random_mismatch,0,,Goedel-Pset-220157,Goedel-Pset-728820,Calculate: $(-1)^{10} \times 2 + (-2)^{3} \div 4$.,theorem power_sum_calc (y : ℝ) (h : y + 1/y = 5) : y^6 + 1/y^6 = 12098 := by sorry,,,
+val-rand-0028,val,random_mismatch,0,,Goedel-Pset-243476,Goedel-Pset-169659,"How many integers between 1 and 300 are multiples of both 2 and 5 but not of either 6, 8, or 9?","theorem number_count_from_averages
+    {n : ℕ} {S : ℝ}
+    (h1 : S / n = 12)
+    (h2 : (S - 20) / (n - 1) = 10)
+    (h_pos : n > 0)
+    (h_pos_after : n > 1)
+    : n = 5 := by sorry",,,
+val-rand-0029,val,random_mismatch,0,,Goedel-Pset-243476,Goedel-Pset-215147,"How many integers between 1 and 300 are multiples of both 2 and 5 but not of either 6, 8, or 9?",theorem lean_workbook_plus_60978 (a : ℝ) (h : a = Real.logb 2 5) : Real.logb 10 0.8 = (2 - a) / (1 + a) := by sorry,,,
+val-rand-0030,val,random_mismatch,0,,Goedel-Pset-251577,Goedel-Pset-1668917,Cory has $20.00 and she wants to buy a certain number of packs of candies that cost $49.00 each. She needs $78 more to buy the packs of candies. How many packs of candies does Cory want to buy?,"theorem lean_workbook_plus_10575  (x : ℕ → NNReal)
+  (n : ℕ)
+  (h₀ : 0 < n)
+  (h₁ : ∀ i, x i ∈ Set.Icc 0 1)
+  (h₂ : x 0 = x (n + 1)) :
+  1 ≤ ∏ i in Finset.range (n + 1), (1 - x i * x (i + 1) + (x i)^2) := by sorry",,,
+val-rand-0031,val,random_mismatch,0,,Goedel-Pset-251577,Goedel-Pset-904177,Cory has $20.00 and she wants to buy a certain number of packs of candies that cost $49.00 each. She needs $78 more to buy the packs of candies. How many packs of candies does Cory want to buy?,"theorem lean_workbook_plus_14697  (gallons_pint_ounce_week : ℝ)
+  (h₀ : gallons_pint_ounce_week = 1.5 * 4 + 3 * 0.5 + 20 * 0.03125) :
+  gallons_pint_ounce_week * 7 = 56.875 := by sorry",,,
+val-rand-0032,val,random_mismatch,0,,Goedel-Pset-379464,Goedel-Pset-1668917,Let $n>1$ be an integer and $k$ be the number of distinct prime factors of $n$. Prove that there exists an integer $a$ such that $1<a<\frac{n}{k}+1$ and $n$ divides $(a^2 - a)$.,"theorem lean_workbook_plus_10575  (x : ℕ → NNReal)
+  (n : ℕ)
+  (h₀ : 0 < n)
+  (h₁ : ∀ i, x i ∈ Set.Icc 0 1)
+  (h₂ : x 0 = x (n + 1)) :
+  1 ≤ ∏ i in Finset.range (n + 1), (1 - x i * x (i + 1) + (x i)^2) := by sorry",,,
+val-rand-0033,val,random_mismatch,0,,Goedel-Pset-379464,Goedel-Pset-316341,Let $n>1$ be an integer and $k$ be the number of distinct prime factors of $n$. Prove that there exists an integer $a$ such that $1<a<\frac{n}{k}+1$ and $n$ divides $(a^2 - a)$.,"theorem prime_divisors_sum_3_6_minus_1 :
+  (Finset.filter Nat.Prime (Nat.divisors (3^6 - 1))).sum id = 22 := by sorry",,,
+val-rand-0034,val,random_mismatch,0,,Goedel-Pset-381170,Goedel-Pset-1074483,"doughnuts , cookies and muffins in a pastry shop are in the ratio of 5 : 3 : 1 . if there are 50 doughnuts , the number of muffins in the shop is : .","theorem factorial_15_base_81_zeros : ∃ k : ℕ,
+  (81 * k = 15!) ∧ ¬(∃ m : ℕ, 81^2 * m = 15!) := by sorry",,,
+val-rand-0035,val,random_mismatch,0,,Goedel-Pset-381170,Goedel-Pset-183139,"doughnuts , cookies and muffins in a pastry shop are in the ratio of 5 : 3 : 1 . if there are 50 doughnuts , the number of muffins in the shop is : .","theorem inequality_proof {a b : ℝ} (ha_pos : a > 0) (hb_pos : b > 0)
+    (ha_neq : a ≠ 1) (hb_neq : b ≠ 1) :
+    (a^5 - 1)/(a^4 - 1) * (b^5 - 1)/(b^4 - 1) > 25/64 * (a + 1) * (b + 1) := by sorry",,,
+val-rand-0036,val,random_mismatch,0,,Goedel-Pset-415374,Goedel-Pset-723112,"Given $a > 0$, let the function $$f(x)= \frac {2009^{x+1}+2007}{2009^{x}+1}+\sin x \quad (x\in[-a，a])$$ have a maximum value of $M$ and a minimum value of $N$. Then, $M+N= \_\_\_\_\_\_$.","theorem lean_workbook_plus_7253  (h₀ : 1 / 4 = 0.25) :
+  1 / 4 * 60 = 15 := by sorry",,,
+val-rand-0037,val,random_mismatch,0,,Goedel-Pset-415374,Goedel-Pset-842684,"Given $a > 0$, let the function $$f(x)= \frac {2009^{x+1}+2007}{2009^{x}+1}+\sin x \quad (x\in[-a，a])$$ have a maximum value of $M$ and a minimum value of $N$. Then, $M+N= \_\_\_\_\_\_$.","theorem sin_cos_periodic_even :
+  let f := fun (x : ℝ) => sin (Real.pi/4 + x) * sin (Real.pi/4 - x)
+  ∀ x : ℝ,
+
+    f x = f (-x) ∧
+
+    f (x + Real.pi) = f x := by sorry",,,
+val-rand-0038,val,random_mismatch,0,,Goedel-Pset-433591,Goedel-Pset-415374,Bob has $3$ different fountain pens and $11$ different ink colors. How many ways can he fill his fountain pens with ink if he can only put one ink in each pen?,"theorem max_min_sum_equals_4016 (a : ℝ) (ha : a > 0) :
+  let f := fun x => (2009^(x + 1) + 2007)/(2009^x + 1) + Real.sin x
+  let M := ⨆ (x ∈ Set.Icc (-a) a), f x
+  let N := ⨅ (x ∈ Set.Icc (-a) a), f x
+  M + N = 4016 := by sorry",,,
+val-rand-0039,val,random_mismatch,0,,Goedel-Pset-460183,Goedel-Pset-297719,Find the solution set of the inequality $|x+3|-|2x-1| < \frac{x}{2}+1$.,"theorem angle_terminal_side_properties
+    (α : ℝ)
+    (h_point : ∃ (k : ℝ), k > 0 ∧ k * cos α = 1 ∧ k * sin α = -2) :
+    tan α = -2 ∧ cos (2 * α + 3 * Real.pi / 2) = -4/5 := by sorry",,,
+val-rand-0040,val,random_mismatch,0,,Goedel-Pset-723112,Goedel-Pset-1043188,Aiden takes a power nap of one fourth of an hour to freshen up. For how many minutes does he sleep?,"theorem lean_workbook_plus_42483  (f : ℝ → ℝ)
+  (h₀ : ∀ x, x > 3 → f x = x^2 - 2)
+  (h₁ : ∀ x, -3 ≤ x ∧ x ≤ 3 → f x = 3 * x + 1)
+  (h₂ : ∀ x, x < -3 → f x = x + 4) :
+  f (-4) + f 0 + f 4 = 15 := by sorry",,,
+val-rand-0041,val,random_mismatch,0,,Goedel-Pset-843066,Goedel-Pset-1668917,"in a box of 7 pencils , a total of 2 are defective . if a customer buys 3 pencils selected at random from the box , what is the probability that neither pencils will be defective ?","theorem lean_workbook_plus_10575  (x : ℕ → NNReal)
+  (n : ℕ)
+  (h₀ : 0 < n)
+  (h₁ : ∀ i, x i ∈ Set.Icc 0 1)
+  (h₂ : x 0 = x (n + 1)) :
+  1 ≤ ∏ i in Finset.range (n + 1), (1 - x i * x (i + 1) + (x i)^2) := by sorry",,,
+val-rand-0042,val,random_mismatch,0,,Goedel-Pset-856240,Goedel-Pset-1043188,"In a set of six consecutive integers, the second largest integer is less than three times the average of the six integers. What is the smallest integer that could be in the set?","theorem lean_workbook_plus_42483  (f : ℝ → ℝ)
+  (h₀ : ∀ x, x > 3 → f x = x^2 - 2)
+  (h₁ : ∀ x, -3 ≤ x ∧ x ≤ 3 → f x = 3 * x + 1)
+  (h₂ : ∀ x, x < -3 → f x = x + 4) :
+  f (-4) + f 0 + f 4 = 15 := by sorry",,,
+val-rand-0043,val,random_mismatch,0,,Goedel-Pset-859588,Goedel-Pset-1070011,"Let $a_1, a_2, ...,a_n$ be positive real numbers such that $$a_1 + a_2 + ... + a_n = a_1^2 + a_2^2 + ... + a_n^2$$ Prove that $$\sum_{1\le i<j\le n} a_ia_j(1 - a_ia_j) \ge  0$$
+Võ Quốc Bá Cẩn.","theorem curve_area (a : ℝ) (ha : a > 0) :
+  let f (x : ℝ) := (a - x) * x^2 / (a + x)
+  let curve_area := 2 * ∫ x in (0)..(a), √(f x)
+  curve_area = (a^2/2) * (4 - Real.pi) := by sorry",,,
+val-rand-0044,val,random_mismatch,0,,Goedel-Pset-904177,Goedel-Pset-987343," John drinks 1.5 gallons of water, 3 pints of milk, and 20 fluid ounces of juice every day. How many quarts of all these beverages combined does he consume in a week? ","theorem roots_sum_equation : ∃ (x₁ x₂ : ℚ),
+  (3*x₁ + 4)*(x₁ - 5) + (3*x₁ + 4)*(x₁ - 7) = 0 ∧
+  (3*x₂ + 4)*(x₂ - 5) + (3*x₂ + 4)*(x₂ - 7) = 0 ∧
+  x₁ ≠ x₂ ∧
+  x₁ + x₂ = 14/3 := by sorry",,,
+val-rand-0045,val,random_mismatch,0,,Goedel-Pset-956972,Goedel-Pset-103535,The sum of two numbers is $18$ and their difference is $24$. What are the numbers?,theorem lean_workbook_plus_42747 (total_earned : ℕ) (weekly_earned : ℕ) (h₁ : total_earned = 178) (h₂ : weekly_earned = 2) : total_earned / weekly_earned = 89 := by sorry,,,
+val-rand-0046,val,random_mismatch,0,,Goedel-Pset-987343,Goedel-Pset-202912,Compute the sum of all roots of $(3x+4)(x-5)+(3x+4)(x-7)=0$.,"theorem rectangle_area_change (l w : ℝ) (hl : l > 0) (hw : w > 0) :
+  let new_length := l * (1 + 0.2)
+  let new_width := w * (1 - 0.2)
+  let original_area := l * w
+  let new_area := new_length * new_width
+  new_area = original_area * 0.96 := by sorry",,,
+val-rand-0047,val,random_mismatch,0,,Goedel-Pset-987343,Goedel-Pset-842684,Compute the sum of all roots of $(3x+4)(x-5)+(3x+4)(x-7)=0$.,"theorem sin_cos_periodic_even :
+  let f := fun (x : ℝ) => sin (Real.pi/4 + x) * sin (Real.pi/4 - x)
+  ∀ x : ℝ,
+
+    f x = f (-x) ∧
+
+    f (x + Real.pi) = f x := by sorry",,,

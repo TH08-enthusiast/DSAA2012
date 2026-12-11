@@ -1,0 +1,565 @@
+{
+ "batch": 5,
+ "rows": [
+  {
+   "index": 459,
+   "problem_id": "Goedel-Pset-417407",
+   "verdict": "misaligned",
+   "error_type": "false_claim; encoding_bug",
+   "evidence": "前提未含 Heron 关系：取 a=b=c=1 时 s=3/2、4(s-b)(s-c)/(s(s-a))=4/3、cos=3/5、f=3/5，而结论要求 4/√17≈0.970，故为假（题意需由 Δ=(a-b+c)(a+b-c) 与 Heron 推出 tan(α/2)=1/4，这一步未编码）；另有 r、s、cos_alpha_half、tan_alpha_half 未在绑定中声明。",
+   "confidence": "high"
+  },
+  {
+   "index": 656,
+   "problem_id": "Goedel-Pset-894165",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "high"
+  },
+  {
+   "index": 544,
+   "problem_id": "Goedel-Pset-640957",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "high"
+  },
+  {
+   "index": 214,
+   "problem_id": "Goedel-Pset-1468955",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "high"
+  },
+  {
+   "index": 14,
+   "problem_id": "Goedel-Pset-1040297",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "medium"
+  },
+  {
+   "index": 527,
+   "problem_id": "Goedel-Pset-595221",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "high"
+  },
+  {
+   "index": 579,
+   "problem_id": "Goedel-Pset-722118",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "high"
+  },
+  {
+   "index": 640,
+   "problem_id": "Goedel-Pset-870602",
+   "verdict": "misaligned",
+   "error_type": "false_claim",
+   "evidence": "由 g(1)=1 与 g(x+y)=5^y g(x)+3^x g(y) 可解出 g(x)=(5^x−3^x)/2（因 5−3=2，需乘 1/2），故 g(x)=5^x−3^x 为假。",
+   "confidence": "high"
+  },
+  {
+   "index": 539,
+   "problem_id": "Goedel-Pset-629707",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "high"
+  },
+  {
+   "index": 342,
+   "problem_id": "Goedel-Pset-202962",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "high"
+  },
+  {
+   "index": 433,
+   "problem_id": "Goedel-Pset-360651",
+   "verdict": "misaligned",
+   "error_type": "false_claim",
+   "evidence": "6 个不同球放入 3 个不同盒子且每盒非空 = 3^6−3·2^6+3·1^6 = 540，Lean 的 3^6−3·2^6=537 少加了 3。",
+   "confidence": "high"
+  },
+  {
+   "index": 195,
+   "problem_id": "Goedel-Pset-1419024",
+   "verdict": "weak",
+   "error_type": "weak_claim; constant_only",
+   "evidence": "结论只是常数式 20/6=10/3，p、q、r 是硬写的数而非三次方程的根，未用 Vieta 把答案与 6x³−5x²+20x−10 联系起来（10/3 本身正确）。",
+   "confidence": "medium"
+  },
+  {
+   "index": 98,
+   "problem_id": "Goedel-Pset-1224672",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "high"
+  },
+  {
+   "index": 662,
+   "problem_id": "Goedel-Pset-906065",
+   "verdict": "misaligned",
+   "error_type": "false_claim",
+   "evidence": "六根均在 |z−2/3|=4/3 上：z=2 满足 (2+2)^6=64·2^6，但 |2−2/3|=4/3≠2/3，故半径 2/3 错。",
+   "confidence": "high"
+  },
+  {
+   "index": 216,
+   "problem_id": "Goedel-Pset-1470222",
+   "verdict": "partial",
+   "error_type": "weak_claim",
+   "evidence": "只证必要条件 n≥26（下界），未断言 26 本身满足数字乘积 12（可达性/答案）；最小值为 26。",
+   "confidence": "high"
+  },
+  {
+   "index": 319,
+   "problem_id": "Goedel-Pset-1709859",
+   "verdict": "partial",
+   "error_type": "weak_claim",
+   "evidence": "只证 n≤62 的上界，未断言 62 本身满足 6·2=12（可达性）；最大值为 62。",
+   "confidence": "high"
+  },
+  {
+   "index": 700,
+   "problem_id": "Goedel-Pset-997761",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "medium"
+  },
+  {
+   "index": 441,
+   "problem_id": "Goedel-Pset-379426",
+   "verdict": "weak",
+   "error_type": "weak_claim; circular",
+   "evidence": "h₀ 已断言 ∀x, f x = x²−6x+25，结论与前提逐字相同，命题恒真（答案本身正确）。",
+   "confidence": "high"
+  },
+  {
+   "index": 143,
+   "problem_id": "Goedel-Pset-1317925",
+   "verdict": "misaligned",
+   "error_type": "false_claim; encoding_bug",
+   "evidence": "p 未限制在边长 7 的方形内（S 未使用），命题变成“8 个边长 3 的方形覆盖整个平面”，为假；正确应量化 ∀p∈S。",
+   "confidence": "high"
+  },
+  {
+   "index": 450,
+   "problem_id": "Goedel-Pset-398866",
+   "verdict": "misaligned",
+   "error_type": "false_claim; encoding_bug",
+   "evidence": "8/16 与 1/2 在 ℕ 下均为 0，命题化为 1=0 为假；正确概率 8/16=1/2（选项 D）。",
+   "confidence": "medium"
+  },
+  {
+   "index": 475,
+   "problem_id": "Goedel-Pset-463715",
+   "verdict": "weak",
+   "error_type": "weak_claim; circular",
+   "evidence": "结论 15+7=22 与前提 h₁ 完全相同，命题恒真。",
+   "confidence": "high"
+  },
+  {
+   "index": 674,
+   "problem_id": "Goedel-Pset-933988",
+   "verdict": "misaligned",
+   "error_type": "false_claim; encoding_bug",
+   "evidence": "hR 漏掉 e1²=e1、e2²=e2（取 e1=x,e2=1 即平凡满足），ℤ 满足 hR1 但 2²≠2，故 ∀x, x²=x 为假；且只涉及 b) 未证 a) 1 是唯一单位。",
+   "confidence": "high"
+  },
+  {
+   "index": 693,
+   "problem_id": "Goedel-Pset-984282",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "high"
+  },
+  {
+   "index": 226,
+   "problem_id": "Goedel-Pset-1489105",
+   "verdict": "misaligned",
+   "error_type": "false_claim",
+   "evidence": "代入得 11399·(50/11399)+151·(−11275/151)=50−11275=−11225≠11325，且 y=−11275/151<0 与前提 0<y 矛盾；11325=11399x+151y 有正解（如 y=1, x≈0.98）。",
+   "confidence": "high"
+  },
+  {
+   "index": 113,
+   "problem_id": "Goedel-Pset-1253472",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "high"
+  },
+  {
+   "index": 268,
+   "problem_id": "Goedel-Pset-1612903",
+   "verdict": "partial",
+   "error_type": "weak_claim; approximation",
+   "evidence": "只给容差近似 |t−7.64|<0.01；精确值 137500/18000=275/36≈7.6389，未断言精确答案。",
+   "confidence": "low"
+  },
+  {
+   "index": 626,
+   "problem_id": "Goedel-Pset-845780",
+   "verdict": "weak",
+   "error_type": "vacuous; weak_claim",
+   "evidence": "h₁ 与 h₂ 用同一个和却同时要求均值 41 与 41.5，前提矛盾不可满足；也未编码“48 被记为 23”的 +25 修正（正确 n=50）。",
+   "confidence": "high"
+  },
+  {
+   "index": 504,
+   "problem_id": "Goedel-Pset-547735",
+   "verdict": "misaligned",
+   "error_type": "false_claim",
+   "evidence": "1.9999999999999998/3 = 3333333333333333/5000000000000000 ≈ 0.6666666666666666 ≠ 2/3（差约 6.7e−17），故在 h₁ 下结论为假。",
+   "confidence": "medium"
+  },
+  {
+   "index": 83,
+   "problem_id": "Goedel-Pset-1199223",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "high"
+  },
+  {
+   "index": 560,
+   "problem_id": "Goedel-Pset-682860",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "high"
+  },
+  {
+   "index": 123,
+   "problem_id": "Goedel-Pset-1272867",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "high"
+  },
+  {
+   "index": 309,
+   "problem_id": "Goedel-Pset-1694006",
+   "verdict": "misaligned",
+   "error_type": "false_claim; encoding_bug",
+   "evidence": "b/g 在 ℕ 下是整除（b<g 时 b/g=0，且 3/4=0），取 b=1,g=41 满足前提但 b≠18；正确解 b=18（占 18/42=42.86%，Lean 也未断言该百分比）。",
+   "confidence": "high"
+  },
+  {
+   "index": 257,
+   "problem_id": "Goedel-Pset-1586446",
+   "verdict": "misaligned",
+   "error_type": "false_claim; wrong_premise",
+   "evidence": "703.125×0.8×0.8=450 m³，占 500 m³ 的 90%（非 89.92）；且 h₂ 的 v≤0.8·10·10·5=400 与 v=449.6 矛盾。",
+   "confidence": "high"
+  },
+  {
+   "index": 588,
+   "problem_id": "Goedel-Pset-736707",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "high"
+  },
+  {
+   "index": 119,
+   "problem_id": "Goedel-Pset-1265544",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "high"
+  },
+  {
+   "index": 162,
+   "problem_id": "Goedel-Pset-1357710",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "high"
+  },
+  {
+   "index": 620,
+   "problem_id": "Goedel-Pset-831982",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "high"
+  },
+  {
+   "index": 178,
+   "problem_id": "Goedel-Pset-1393316",
+   "verdict": "weak",
+   "error_type": "vacuous; weak_claim",
+   "evidence": "n/2 = 1+n(n−1)/8 化为 n²−5n+8=0，判别式 −7<0 无解，前提不可满足；正确 AP 条件为 n = 1+n(n−1)/8，解为 n=1 或 8。",
+   "confidence": "high"
+  },
+  {
+   "index": 638,
+   "problem_id": "Goedel-Pset-862318",
+   "verdict": "misaligned",
+   "error_type": "false_claim; wrong_value",
+   "evidence": "圆为 (x−3)²+(y−8)²=22，y=7 以下面积 = 22·arccos(1/√22)−√21 ≈ 25.25，Lean 的 25π/2−6.31≈32.96 错；且 h₁ 已把“答案”写在前提（循环）。",
+   "confidence": "high"
+  },
+  {
+   "index": 535,
+   "problem_id": "Goedel-Pset-607040",
+   "verdict": "partial",
+   "error_type": "weak_claim; encoding_bug",
+   "evidence": "题面未给 c 的取值，编码强行取 c:=1 并断言第二级数=1；一般 c 时和为 a/(a+c−1)，而 a 不由 a/(b−1)=5 唯一确定。",
+   "confidence": "low"
+  },
+  {
+   "index": 18,
+   "problem_id": "Goedel-Pset-104450",
+   "verdict": "misaligned",
+   "error_type": "false_claim; encoding_bug",
+   "evidence": "角度当弧度用：x≈0.232 rad 时 sin x−cos(90−3x)≈0 且满足 0<x<90、0<3x<90，但 x≠45；又 x=45 与 h₂ 的 3x<90 矛盾，故命题为假。",
+   "confidence": "high"
+  },
+  {
+   "index": 89,
+   "problem_id": "Goedel-Pset-1214791",
+   "verdict": "misaligned",
+   "error_type": "false_claim; encoding_bug",
+   "evidence": "取 m=5,n=2：⌊7/2⌋²−⌊3/2⌋²=9−1=8≠10=mn（该式仅 m,n 同奇偶时成立）；且未形式化 f(n)。",
+   "confidence": "high"
+  },
+  {
+   "index": 399,
+   "problem_id": "Goedel-Pset-305077",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "high"
+  },
+  {
+   "index": 192,
+   "problem_id": "Goedel-Pset-1417361",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "high"
+  },
+  {
+   "index": 402,
+   "problem_id": "Goedel-Pset-308204",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "high"
+  },
+  {
+   "index": 80,
+   "problem_id": "Goedel-Pset-1185934",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "high"
+  },
+  {
+   "index": 515,
+   "problem_id": "Goedel-Pset-572548",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "high"
+  },
+  {
+   "index": 247,
+   "problem_id": "Goedel-Pset-1546720",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "high"
+  },
+  {
+   "index": 197,
+   "problem_id": "Goedel-Pset-1423814",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "high"
+  },
+  {
+   "index": 499,
+   "problem_id": "Goedel-Pset-520115",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "medium"
+  },
+  {
+   "index": 643,
+   "problem_id": "Goedel-Pset-870825",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "high"
+  },
+  {
+   "index": 220,
+   "problem_id": "Goedel-Pset-1480461",
+   "verdict": "weak",
+   "error_type": "vacuous; weak_claim",
+   "evidence": "h₁,h₂ 给出 m≈114.99、t≈1.739，此时 1/m+1/t≈0.584≠6，前提不可满足（正确人的速度≈5 km/h≈1.39 m/s）。",
+   "confidence": "high"
+  },
+  {
+   "index": 172,
+   "problem_id": "Goedel-Pset-1382316",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "high"
+  },
+  {
+   "index": 215,
+   "problem_id": "Goedel-Pset-1469107",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "high"
+  },
+  {
+   "index": 270,
+   "problem_id": "Goedel-Pset-1617722",
+   "verdict": "weak",
+   "error_type": "vacuous; weak_claim",
+   "evidence": "h₀ 要求 x+y+z=150，h₁ 要求 x+y+z=120，前提矛盾；h₁ 应为 (x+y+z+280)/10=50，正确答案 220/3。",
+   "confidence": "high"
+  },
+  {
+   "index": 420,
+   "problem_id": "Goedel-Pset-336201",
+   "verdict": "misaligned",
+   "error_type": "false_claim; encoding_bug",
+   "evidence": "漏掉共轭：题干为 z̄(1+2i)=4+3i（正确 z=2+i），Lean 写成 z(1+2i)=4+3i，其解为 z=2−i，故断言 z=2+i 为假。",
+   "confidence": "high"
+  },
+  {
+   "index": 74,
+   "problem_id": "Goedel-Pset-1168121",
+   "verdict": "misaligned",
+   "error_type": "false_claim; encoding_bug",
+   "evidence": "左侧 ∃P 恒真，命题等价于 ∀z, poly(z)=0↔∃i<n, z=a i；取 n=1,a₀=5 时 P=x+5 的根为 −5≠5，为假；且未给出“所有多项式”的答案。",
+   "confidence": "high"
+  },
+  {
+   "index": 306,
+   "problem_id": "Goedel-Pset-1687404",
+   "verdict": "misaligned",
+   "error_type": "false_claim",
+   "evidence": "圆 (x+3/2)²+y²=25/4 过 (−4,0),(0,±2) 而非 (4,0)，且圆上还有其他点（如 (1,0)），↔ 断言为假；标准方程 (x+3/2)²+y²=25/4。",
+   "confidence": "high"
+  },
+  {
+   "index": 591,
+   "problem_id": "Goedel-Pset-753319",
+   "verdict": "misaligned",
+   "error_type": "false_claim; encoding_bug",
+   "evidence": "signFactor 与“每 (5k)² 换号”不符：k=1 时 LHS=Σ_{n<36} sign·n=−20 而 RHS=213·9=1917，k=2 时 7260≠3097，故为假。",
+   "confidence": "high"
+  },
+  {
+   "index": 494,
+   "problem_id": "Goedel-Pset-508955",
+   "verdict": "misaligned",
+   "error_type": "false_claim",
+   "evidence": "断言 ∀x, 1/(x^2008(1−x))=0，取 x=2 得 −1/2^2008≠0，为假；原题求不定积分，未给出原函数。",
+   "confidence": "high"
+  },
+  {
+   "index": 599,
+   "problem_id": "Goedel-Pset-770838",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "high"
+  },
+  {
+   "index": 493,
+   "problem_id": "Goedel-Pset-508384",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "high"
+  },
+  {
+   "index": 657,
+   "problem_id": "Goedel-Pset-894509",
+   "verdict": "weak",
+   "error_type": "weak_claim; circular",
+   "evidence": "结论 J=L+9 与前提 h₂ 完全相同，命题恒真；题面“some fewer”也未给具体数，未断言 Jake 的具体桃子数。",
+   "confidence": "high"
+  },
+  {
+   "index": 49,
+   "problem_id": "Goedel-Pset-1096906",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "high"
+  },
+  {
+   "index": 52,
+   "problem_id": "Goedel-Pset-1101836",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "high"
+  },
+  {
+   "index": 571,
+   "problem_id": "Goedel-Pset-698931",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "high"
+  },
+  {
+   "index": 47,
+   "problem_id": "Goedel-Pset-1092311",
+   "verdict": "weak",
+   "error_type": "weak_claim; circular",
+   "evidence": "前提 h₀∧h₁（m>−2 且 m<2）与结论 m∈(−2,2) 等价，命题退化为同义反复；未断言“双曲线条件 ⟺ m∈(−2,2)”。",
+   "confidence": "medium"
+  },
+  {
+   "index": 315,
+   "problem_id": "Goedel-Pset-170299",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "high"
+  },
+  {
+   "index": 213,
+   "problem_id": "Goedel-Pset-1467351",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "high"
+  },
+  {
+   "index": 326,
+   "problem_id": "Goedel-Pset-1731896",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "high"
+  }
+ ]
+}

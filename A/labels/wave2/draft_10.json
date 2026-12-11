@@ -1,0 +1,605 @@
+{
+ "batch": 10,
+ "rows": [
+  {
+   "index": 274,
+   "problem_id": "Goedel-Pset-1574219",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "10x=x+720 ⇒ x=80，故题面断言 800 为假；Lean 证出真值 80（蕴含 800 不成立），与判断 False 一致",
+   "confidence": "medium"
+  },
+  {
+   "index": 603,
+   "problem_id": "Goedel-Pset-776797",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "顶点 x=-b/2a=-4，f(-4)=-80+160-100=-20 ✓",
+   "confidence": "high"
+  },
+  {
+   "index": 166,
+   "problem_id": "Goedel-Pset-1324735",
+   "verdict": "weak",
+   "error_type": "vacuous; encoding_bug",
+   "evidence": "x=-1 时 x+1=0，ℝ 上 `%` 退化为 a%0=a，命题只是常数验算 50=50；余数定理（常数余式 50）未被编码",
+   "confidence": "medium"
+  },
+  {
+   "index": 86,
+   "problem_id": "Goedel-Pset-1160765",
+   "verdict": "weak",
+   "error_type": "vacuous; encoding_bug",
+   "evidence": "h₁-h₄ 不可满足：由 h₄ 得 a=(√b±√c)²；(√b+√c)²>b+c 违反三角不等式；(√b-√c)² 时 a+b>c 要求 b>c、a+c>b 要求 c>b，矛盾。且把边长当弧度传给 cos",
+   "confidence": "high"
+  },
+  {
+   "index": 302,
+   "problem_id": "Goedel-Pset-1632862",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "b=60,a=44,c=16：44+4=48=60-12=3·16，和 120 ✓",
+   "confidence": "high"
+  },
+  {
+   "index": 183,
+   "problem_id": "Goedel-Pset-1370370",
+   "verdict": "malformed",
+   "error_type": "encoding_bug",
+   "evidence": "hf/hg 中的 x 未绑定（自由变量），本意应是 ∀x, f x=|3x+6| ∧ g x=-|2x-4|；按现写法无法表达“无交点”",
+   "confidence": "high"
+  },
+  {
+   "index": 457,
+   "problem_id": "Goedel-Pset-440870",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "54 km/h=15 m/s，15·30-130=320 ✓",
+   "confidence": "high"
+  },
+  {
+   "index": 319,
+   "problem_id": "Goedel-Pset-1678534",
+   "verdict": "weak",
+   "error_type": "trivially_true; integer_division",
+   "evidence": "式子的类型被 ∃k:ℤ 逼成 ℤ，`/` 是截断除法，取 k=该式本身即恒真，整性内容被抹掉（验算 n=0..5 得 0,0,1,50,1731,51700 确为整数）",
+   "confidence": "medium"
+  },
+  {
+   "index": 654,
+   "problem_id": "Goedel-Pset-873691",
+   "verdict": "partial",
+   "error_type": "weak_claim; missing_solution",
+   "evidence": "g(g x)=6 的解为 x=-3 与 x=4.5（共 2 个）；h₂:0<x 把 -3 排除，且定理从未断言解的个数 2",
+   "confidence": "high"
+  },
+  {
+   "index": 267,
+   "problem_id": "Goedel-Pset-1563951",
+   "verdict": "weak",
+   "error_type": "conclusion_in_premise",
+   "evidence": "结论与前提 h₁ 完全相同（循环）；数值 10!/(7!3!)=120 本身正确",
+   "confidence": "high"
+  },
+  {
+   "index": 636,
+   "problem_id": "Goedel-Pset-844144",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "4·√((d₁²+d₂²)/4)=2√(d₁²+d₂²)，菱形对角线垂直，公式正确",
+   "confidence": "high"
+  },
+  {
+   "index": 98,
+   "problem_id": "Goedel-Pset-1188668",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "C(14,9)+6C(13,8)=9724，总 C(20,9)=167960，比 =11/190，与枚举 9724/167960 精确一致",
+   "confidence": "high"
+  },
+  {
+   "index": 312,
+   "problem_id": "Goedel-Pset-1665190",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "2a²-4a+2023=2(a²-2a)+2023=2+2023=2025 ✓",
+   "confidence": "high"
+  },
+  {
+   "index": 203,
+   "problem_id": "Goedel-Pset-1418209",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "600-(3/4)·600=150 ✓（ℚ 除法精确）",
+   "confidence": "high"
+  },
+  {
+   "index": 682,
+   "problem_id": "Goedel-Pset-956881",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "16500/800=20.625，20.625/3.75=5.5 ✓（ℝ 除法）",
+   "confidence": "high"
+  },
+  {
+   "index": 598,
+   "problem_id": "Goedel-Pset-773021",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "k≥5 时 k!≡0 (mod 10)，和 ≡1+2+6+24+78=111≡1 ✓",
+   "confidence": "high"
+  },
+  {
+   "index": 626,
+   "problem_id": "Goedel-Pset-818555",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "3x-5=40 ⇒ x=15 ✓",
+   "confidence": "high"
+  },
+  {
+   "index": 162,
+   "problem_id": "Goedel-Pset-1311552",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "a=16,r=8,m=11，8+16+11=35 ✓",
+   "confidence": "high"
+  },
+  {
+   "index": 476,
+   "problem_id": "Goedel-Pset-471130",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "2·3·4·5·6·10=7200 ✓",
+   "confidence": "high"
+  },
+  {
+   "index": 245,
+   "problem_id": "Goedel-Pset-1515952",
+   "verdict": "misaligned",
+   "error_type": "false_claim; wrong_value",
+   "evidence": "h₀ 给出 n=17·16/2·10=1360（n 取 1360 满足前提），结论却称 n=680；正确答案为 1360",
+   "confidence": "high"
+  },
+  {
+   "index": 105,
+   "problem_id": "Goedel-Pset-1203258",
+   "verdict": "misaligned",
+   "error_type": "false_claim; missing_hypothesis",
+   "evidence": "interior_angle 与 n 毫无关联（前提只有 n>2），取 n=3 满足前提而结论 3=8 为假；需 135=(n-2)·180/n 才能推出 8",
+   "confidence": "high"
+  },
+  {
+   "index": 147,
+   "problem_id": "Goedel-Pset-1281231",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "12·(4-2)=24 ✓",
+   "confidence": "high"
+  },
+  {
+   "index": 522,
+   "problem_id": "Goedel-Pset-581643",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "3·(-1)+(-2)·5+4·(-3)=-25 ✓",
+   "confidence": "high"
+  },
+  {
+   "index": 639,
+   "problem_id": "Goedel-Pset-853899",
+   "verdict": "misaligned",
+   "error_type": "false_claim; floor_division",
+   "evidence": "k>1 时 (1/k:ℕ)=0，故 (a n)^(1/k)=1，递推退化为 a_{n+1}=a_n+1，a_n^{k+1}/n^k→∞，极限不是 (1+1/k)^k；需实 k 次根",
+   "confidence": "high"
+  },
+  {
+   "index": 643,
+   "problem_id": "Goedel-Pset-858626",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "嵌套式即 2+4+…+256=510 ✓",
+   "confidence": "high"
+  },
+  {
+   "index": 504,
+   "problem_id": "Goedel-Pset-527798",
+   "verdict": "misaligned",
+   "error_type": "false_claim; wrong_value",
+   "evidence": "实算 49^303·3993^202·39^606 ≡ 561 (mod 1000)，即选项 C，不是 721",
+   "confidence": "high"
+  },
+  {
+   "index": 444,
+   "problem_id": "Goedel-Pset-397593",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "糖 10 ⇒ 黄油 4、面粉 6，合计 20 ✓",
+   "confidence": "high"
+  },
+  {
+   "index": 9035,
+   "problem_id": "Goedel-Pset-595523",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "约束合解只有 (n,m)=(8,20)，故 2n+m=36 唯一 ✓（枚举确认）",
+   "confidence": "high"
+  },
+  {
+   "index": 361,
+   "problem_id": "Goedel-Pset-209266",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "x³+y³+z³-3xyz=(x+y+z)((x+y+z)²-3(xy+yz+zx))=8·4=32 ✓",
+   "confidence": "high"
+  },
+  {
+   "index": 94,
+   "problem_id": "Goedel-Pset-118183",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "与题面为同一不等式；大量随机取值未找到反例",
+   "confidence": "high"
+  },
+  {
+   "index": 9046,
+   "problem_id": "Goedel-Pset-858482",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "素数 2+3+5+7+11+13+17+19=77，×2=154 ✓",
+   "confidence": "high"
+  },
+  {
+   "index": 68,
+   "problem_id": "Goedel-Pset-1129575",
+   "verdict": "misaligned",
+   "error_type": "false_claim; wrong_value",
+   "evidence": "153/445≈0.343820 而 0.3438=1719/5000，等式为假（用截断小数代替精确分数）；两个两位正整数至少共享一位数字的真实概率为 79/225≈0.3511",
+   "confidence": "high"
+  },
+  {
+   "index": 505,
+   "problem_id": "Goedel-Pset-528465",
+   "verdict": "misaligned",
+   "error_type": "wrong_value; wrong_scope",
+   "evidence": "100 与 1000 之间的三位回文共 90 个，含数字 5 的有 18 个 ⇒ 20%；Lean 用 9/90 又并入四位回文，得 37/180≈20.56%",
+   "confidence": "high"
+  },
+  {
+   "index": 101,
+   "problem_id": "Goedel-Pset-1196673",
+   "verdict": "partial",
+   "error_type": "weak_claim; missing_existence",
+   "evidence": "最小值 11 在 (k,l)=(1,2) 取到；Lean 只对 36^k-5^l>0 断言下界 11≤…，未断言可取到，也未处理负值与绝对值",
+   "confidence": "high"
+  },
+  {
+   "index": 39,
+   "problem_id": "Goedel-Pset-1081451",
+   "verdict": "malformed",
+   "error_type": "encoding_bug",
+   "evidence": "hf 中的 x 未绑定（自由变量），本意是 ∀x, f x=1+log₅x (x≥1) 或 2x-1；现写法无法表达“唯一零点 x=1/2”",
+   "confidence": "high"
+  },
+  {
+   "index": 276,
+   "problem_id": "Goedel-Pset-1577538",
+   "verdict": "partial",
+   "error_type": "weak_claim; missing_minimality",
+   "evidence": "p_11≈10^95.5≤10^100，p_12≈10^154.5>10^100，题面 c 从 1 起计数时最小 n 为 13，远小于 45；Lean 只给 n≥45 的充分条件，无最小性",
+   "confidence": "high"
+  },
+  {
+   "index": 102,
+   "problem_id": "Goedel-Pset-1198003",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "主定理断言不存在这样的相邻两组二次三项式，与答案“不存在”一致；|a|,|b|,|c|≤40 枚举无反例",
+   "confidence": "high"
+  },
+  {
+   "index": 352,
+   "problem_id": "Goedel-Pset-189532",
+   "verdict": "misaligned",
+   "error_type": "false_claim; nat_division",
+   "evidence": "数字无类型标注默认为 ℕ：60/100=0、4/5=0，左式=0≠4，命题为假；正确值 4 需在 ℚ/ℝ 中计算",
+   "confidence": "medium"
+  },
+  {
+   "index": 216,
+   "problem_id": "Goedel-Pset-1449807",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "三位幂只有 128,256,512，对应 Finset 唯一且 card=3 ✓",
+   "confidence": "high"
+  },
+  {
+   "index": 9023,
+   "problem_id": "Goedel-Pset-1701104",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "14! 起各项 ≡0 (mod 100)，和 ≡7!=5040≡40 ✓",
+   "confidence": "high"
+  },
+  {
+   "index": 292,
+   "problem_id": "Goedel-Pset-1612037",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "gcd(187,119)=17，且 17=3·5+2 即五进制 32 ✓",
+   "confidence": "high"
+  },
+  {
+   "index": 548,
+   "problem_id": "Goedel-Pset-641925",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "Jim 20 分钟（1/3 h）走 3 mi，Bob 走 2 mi ⇒ x=6 mph ✓",
+   "confidence": "high"
+  },
+  {
+   "index": 7,
+   "problem_id": "Goedel-Pset-1011818",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "10(6x-8π)=4·5(3x-4π)=4Q ✓（选项 B）",
+   "confidence": "high"
+  },
+  {
+   "index": 132,
+   "problem_id": "Goedel-Pset-1250596",
+   "verdict": "malformed",
+   "error_type": "encoding_bug",
+   "evidence": "U、M 都未声明（自由变量），且元素类型无法确定（ℝ/ℕ 均可能），无法确认 U\\M={x|2<x∨x<-2}",
+   "confidence": "medium"
+  },
+  {
+   "index": 9047,
+   "problem_id": "Goedel-Pset-870726",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "896=p(1+0.05·2.4)=1.12p ⇒ p=800 ✓",
+   "confidence": "high"
+  },
+  {
+   "index": 376,
+   "problem_id": "Goedel-Pset-256604",
+   "verdict": "misaligned",
+   "error_type": "false_claim; wrong_value",
+   "evidence": "反例 b=2, c=21/16：b⁴+(1-4c)b²+1=16-17+1=0 但 c≠3/4；题面“存在唯一正 b 使三次方程只有一个解”的条件未被编码",
+   "confidence": "high"
+  },
+  {
+   "index": 677,
+   "problem_id": "Goedel-Pset-940086",
+   "verdict": "misaligned",
+   "error_type": "false_claim; wrong_value",
+   "evidence": "解得 x=2,y=4，20x²+24xy+20y²=80+192+320=592，不是 468",
+   "confidence": "high"
+  },
+  {
+   "index": 255,
+   "problem_id": "Goedel-Pset-153883",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "A=(0,2), B=(0,c), A=B ⇒ c=2 ✓（A、B 为隐式绑定的集合变量，不影响语义）",
+   "confidence": "medium"
+  },
+  {
+   "index": 431,
+   "problem_id": "Goedel-Pset-377740",
+   "verdict": "misaligned",
+   "error_type": "false_claim; division_by_zero",
+   "evidence": "取 a=b=c=d=0 满足三个前提，但 a·c/(b·d)=0/0=0≠15；需补 b·d≠0（题面隐含非零）",
+   "confidence": "high"
+  },
+  {
+   "index": 652,
+   "problem_id": "Goedel-Pset-871792",
+   "verdict": "misaligned",
+   "error_type": "false_claim; irrelevant_claim",
+   "evidence": "前提给 a·b=2，而 2^1000≠1000；题面答案是 [[1,0],[2000,1]]，与结论无关",
+   "confidence": "high"
+  },
+  {
+   "index": 632,
+   "problem_id": "Goedel-Pset-829760",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "(a-5)(a+5-2·2^x)<0 对 2^x∈[2,4] 恒成立 ⇔ 3<a<5 ✓",
+   "confidence": "high"
+  },
+  {
+   "index": 277,
+   "problem_id": "Goedel-Pset-1577983",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "5·2=10 ✓",
+   "confidence": "high"
+  },
+  {
+   "index": 14,
+   "problem_id": "Goedel-Pset-1026376",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "唯一（不计次序）解 (4,5,7)，和为 16 ✓（枚举确认）",
+   "confidence": "high"
+  },
+  {
+   "index": 341,
+   "problem_id": "Goedel-Pset-1723873",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "2πr=(1/3)πr² ⇒ r=6 ✓",
+   "confidence": "high"
+  },
+  {
+   "index": 140,
+   "problem_id": "Goedel-Pset-1267692",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "全偶时各因子偶次幂非负；全奇时取 x<y<z 三因子皆负、乘积为负；混合奇偶必失败，故 iff 成立",
+   "confidence": "high"
+  },
+  {
+   "index": 386,
+   "problem_id": "Goedel-Pset-281386",
+   "verdict": "misaligned",
+   "error_type": "false_claim; wrong_value",
+   "evidence": "det=0 且三式相容 ⇒ 无穷多解，正确参数族为 (29/7-t, t-3/7, t)；Lean 的 (7-5t,1-t,t) 仅满足第一式（t=0 时第二式 17≠7）",
+   "confidence": "high"
+  },
+  {
+   "index": 357,
+   "problem_id": "Goedel-Pset-203794",
+   "verdict": "misaligned",
+   "error_type": "wrong_value",
+   "evidence": "面积条件 12|s² 给出最小 s=6（只 3 块），而 3 块 3×4 不能铺满 6×6；真实最小为 12 块（12×12），Lean 只编码了面积整除性",
+   "confidence": "medium"
+  },
+  {
+   "index": 414,
+   "problem_id": "Goedel-Pset-338763",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "n+(n+1)=217 ⇒ n=108，108·109=11772 ✓",
+   "confidence": "high"
+  },
+  {
+   "index": 417,
+   "problem_id": "Goedel-Pset-343826",
+   "verdict": "weak",
+   "error_type": "trivially_true; conclusion_in_premise; encoding_bug",
+   "evidence": "h₀ 已把 l 定为 y=x+a（斜率 1），h₁（(4,6) 上 l=x+2）直接推出 a=2，结论退化成 a=2↔a=2；题意应是斜率 a/2 与 1 相等",
+   "confidence": "medium"
+  },
+  {
+   "index": 106,
+   "problem_id": "Goedel-Pset-1203289",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "1200·(1-0.15)=1020 ✓",
+   "confidence": "high"
+  },
+  {
+   "index": 120,
+   "problem_id": "Goedel-Pset-1232706",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "f(x+4)=f(x)，99≡3 (mod 4)，f(99)=f(3)=1/f(1)=1/2 ✓",
+   "confidence": "high"
+  },
+  {
+   "index": 238,
+   "problem_id": "Goedel-Pset-1494964",
+   "verdict": "partial",
+   "error_type": "weak_claim; missing_upper_bound",
+   "evidence": "实算交点为 11 个（n=-3..2，含原点）；Lean 只断言存在 11 个满足方程的点（即 ≥11），没有断言这就是全部交点",
+   "confidence": "medium"
+  },
+  {
+   "index": 134,
+   "problem_id": "Goedel-Pset-1253644",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "b²-4ac=81-80=1 ✓",
+   "confidence": "high"
+  },
+  {
+   "index": 555,
+   "problem_id": "Goedel-Pset-662437",
+   "verdict": "weak",
+   "error_type": "trivially_true; conclusion_in_premise",
+   "evidence": "均值-中位数=(x+8)-(x+4)=4 对任意 x 恒成立（题面本身不足以定 x）；结论只是把 h₈ 移项",
+   "confidence": "high"
+  },
+  {
+   "index": 663,
+   "problem_id": "Goedel-Pset-903958",
+   "verdict": "weak",
+   "error_type": "only_constant_check",
+   "evidence": "答案 √2/2 对（最短对角线 R√2、最长 2R），但 Lean 把两条对角线硬编码成 1 与 √2，结论只是 1/√2=√2/2 的算术恒等式；interior_angle 未参与",
+   "confidence": "medium"
+  },
+  {
+   "index": 13,
+   "problem_id": "Goedel-Pset-1024897",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "配方得 (x+4)²+(y+2)²=k+20，半径 7 ⇒ k+20=49 ⇒ k=29 ✓",
+   "confidence": "high"
+  },
+  {
+   "index": 9041,
+   "problem_id": "Goedel-Pset-772279",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "由 {a,b}={a²,b²}、a≠b、ab≠0 得 a=ω,b=ω²，a+b=-1 ✓",
+   "confidence": "high"
+  },
+  {
+   "index": 592,
+   "problem_id": "Goedel-Pset-755949",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "令 u=x+1，(u+1)⁸=Σa_k u^k ⇒ a_k=C(8,k)，Σk·a_k=8·2⁷=1024 ✓（x 为隐式全称绑定，不影响结论）",
+   "confidence": "medium"
+  },
+  {
+   "index": 563,
+   "problem_id": "Goedel-Pset-679520",
+   "verdict": "weak",
+   "error_type": "trivially_true; irrelevant_claim",
+   "evidence": "Nat.gcd n 1=1 对任意 n 恒成立，根本没有计算这些数之间的公因数；正确值 1（gcd(101,111)=1）只是巧合对上（集合还含非回文 991）",
+   "confidence": "medium"
+  },
+  {
+   "index": 499,
+   "problem_id": "Goedel-Pset-517088",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "n=512 ⇒ 511=n-1，答案 511 ✓",
+   "confidence": "medium"
+  },
+  {
+   "index": 573,
+   "problem_id": "Goedel-Pset-706068",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "10·7=70 ✓",
+   "confidence": "high"
+  },
+  {
+   "index": 678,
+   "problem_id": "Goedel-Pset-952009",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "lg 为 10 为底的对数：log₁₀2+log₁₀5=log₁₀10=1 ✓（`log` 若为 Mathlib 单参 Real.log 则可能无法 elaborate，需人工复核）",
+   "confidence": "low"
+  },
+  {
+   "index": 664,
+   "problem_id": "Goedel-Pset-904847",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "b=1/21 ⇒ a=2/21，合速 3/21=1/7 ⇒ 7 天 ✓",
+   "confidence": "high"
+  },
+  {
+   "index": 434,
+   "problem_id": "Goedel-Pset-383988",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "g 整除 (97^10+97^3+1)-(97^10+1)=97^3 且 g 与 97 互素 ⇒ g=1 ✓",
+   "confidence": "high"
+  },
+  {
+   "index": 535,
+   "problem_id": "Goedel-Pset-611647",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "若三者都<1：由 b=2-x<1 得 x>1 ⇒ x²>1 ⇒ a=x²+1/2>1，矛盾，故至少一个 ≥1 ✓",
+   "confidence": "high"
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+[
+ {"problem_id": "Goedel-Pset-1299818", "verdict": "malformed", "error_type": "encoding_bug", "evidence": "x、y、z 未在绑定中声明;三重和里 Nat.choose 8 k * Nat.choose 5 l * Nat.choose 1 m 也不是多項式系数展开,系数应为 8!/(3!1!4!)=280"},
+ {"problem_id": "Goedel-Pset-1309545", "verdict": "partial", "error_type": "partial_formalization", "evidence": "由平行得 y=2cos²x+2√3 sinx cosx,formal 只证它等于 cos2x+√3sin2x+1(等式正确);严格递增区间与第(Ⅱ)问均缺失"},
+ {"problem_id": "Goedel-Pset-1301900", "verdict": "partial", "error_type": "weak_claim", "evidence": "只证“有 6 个正因数的 n 都 ≥ 12”,没有断言 12 本身恰有 6 个正因数,缺少存在性一半"},
+ {"problem_id": "Goedel-Pset-1300591", "verdict": "aligned", "error_type": "", "evidence": "50-37=13,25 个破损是无关信息"},
+ {"problem_id": "Goedel-Pset-1303842", "verdict": "aligned", "error_type": "", "evidence": "容斥 40+25+30-10-15-12+5=63,加 6 个全不会的得 69;formal 的分项求和恰为 69"},
+ {"problem_id": "Goedel-Pset-1306130", "verdict": "misaligned", "error_type": "false_claim", "evidence": "选项 A 的方程解得 x=(150000+12000)/12=13500,formal 断言 x=25000;代回 6·25000+6·23000=288000≠150000"},
+ {"problem_id": "Goedel-Pset-1305990", "verdict": "aligned", "error_type": "", "evidence": "99 与 100 之差为 1"},
+ {"problem_id": "Goedel-Pset-1304156", "verdict": "aligned", "error_type": "", "evidence": "单位等边三角形三顶点函数值之和为 0 ⇒ f≡0;陈述与原题一致"},
+ {"problem_id": "Goedel-Pset-1307996", "verdict": "aligned", "error_type": "", "evidence": "7.5+18.75-12=14.25;2.5·(-7.5)-4.75=-18.75-4.75=-23.5"},
+ {"problem_id": "Goedel-Pset-1305098", "verdict": "misaligned", "error_type": "false_claim", "evidence": "front=1、三个 side=1、两个 top=1,六个面加起来是 6,formal 却断言等于 8;三视图信息也未真正编码"},
+ {"problem_id": "Goedel-Pset-1300237", "verdict": "aligned", "error_type": "", "evidence": "50+40+28-10-7-5+1=97,与 formal 一致"},
+ {"problem_id": "Goedel-Pset-1307095", "verdict": "partial", "error_type": "partial_formalization", "evidence": "由 h₁ 直接推 x_n=a^{2n},覆盖第(I)问;第(II)问的和式不等式未形式化"},
+ {"problem_id": "Goedel-Pset-1305192", "verdict": "misaligned", "error_type": "conclusion_mismatch", "evidence": "informal 是 15 道 AoPS 习题的合集,formal 是一条与其中任何一题都无关的 AM-GM 不等式"},
+ {"problem_id": "Goedel-Pset-1305793", "verdict": "misaligned", "error_type": "false_claim", "evidence": "左侧展开为 2ab+2ac-a²=a(2b+2c-a)=43,a=1 时 b+c=22,故 a+b+c=23;formal 断言 22"},
+ {"problem_id": "Goedel-Pset-1305099", "verdict": "aligned", "error_type": "", "evidence": "差分 d_n=2n+2、a_n=n(n+1)、T_n 的上下界三段均与题一致(求和下标 k 从 0 起恰好对应)"},
+ {"problem_id": "Goedel-Pset-1304981", "verdict": "weak", "error_type": "vacuous", "evidence": "只断言 1/2·1/2=1/4,雨与准时到达的独立性与“准时则淋不到”的逻辑完全未进入命题(答案 C 正确)"},
+ {"problem_id": "Goedel-Pset-1300351", "verdict": "misaligned", "error_type": "encoding_bug", "evidence": "formal 的代数条件无法确定 k:a=b=c=d=1 满足全部前提但 k=1≠1.5;真实几何给出 w=3√5、h=7.5、FC=1.5,该推导没有被编码"},
+ {"problem_id": "Goedel-Pset-1305038", "verdict": "misaligned", "error_type": "false_claim", "evidence": "5082=66×77 是唯一的两位数分解,较小者为 66;formal 断言 a=34,而 34 甚至不整除 5082"}
+]

@@ -1,0 +1,456 @@
+{
+ "batch": 2,
+ "n": 75,
+ "rows": [
+  {
+   "index": 112,
+   "problem_id": "Goedel-Pset-121745",
+   "informal_statement": "Isosceles, similar triangles $QPA$ and $SPB$ are constructed (outwards) on the sides of parallelogram $PQRS$ (where $PQ = AQ$ and $PS = BS$). Prove that triangles $RAB$, $QPA$ and $SPB$ are similar.",
+   "formal_statement_clean": "theorem isosceles_similar_triangles_on_parallelogram\n    (P Q R S : ℝ × ℝ)\n    (h_parallelogram : (Q.1 - P.1, Q.2 - P.2) = (S.1 - R.1, S.2 - R.2))\n    (h_isosceles_QPA : dist P Q = dist P A)\n    (h_isosceles_SPB : dist P S = dist P B)\n    (h_similar : dist P A / dist P B = dist P Q / dist S B)\n    (A B : ℝ × ℝ)\n    : dist Q P / dist P A = dist R A / dist A B := by sorry"
+  },
+  {
+   "index": 9030,
+   "problem_id": "Goedel-Pset-402589",
+   "informal_statement": "Given the hyperbola $x^2 - \\frac{y^2}{4} = 1$ whose asymptotes are tangent to the circle $(x-a)^2 + y^2 = 4$ ($a > 0$), find the value of $a$.",
+   "formal_statement_clean": "theorem lean_workbook_plus_35777  (a : ℝ)\n  (h₀ : 0 < a)\n  (h₁ : (a - 2)^2 + (0 - 0)^2 = 4)\n  (h₂ : (a + 2)^2 + (0 - 0)^2 = 4)\n  (h₃ : 0 < a - 2)\n  (h₄ : 0 < a + 2) :\n  a = Real.sqrt 5 := by sorry"
+  },
+  {
+   "index": 609,
+   "problem_id": "Goedel-Pset-784261",
+   "informal_statement": "Find the minimum possible sum of the positive integers $x$, $y$, and $z$ whose product equals $2400 = 2^5 \\cdot 3 \\cdot 5^2$.",
+   "formal_statement_clean": "theorem min_sum_with_product_2400 {x y z : ℕ}\n    (pos_x : x > 0) (pos_y : y > 0) (pos_z : z > 0)\n    (prod_eq : x * y * z = 2400) :\n    x + y + z ≥ 43 := by sorry"
+  },
+  {
+   "index": 9017,
+   "problem_id": "Goedel-Pset-1488178",
+   "informal_statement": "Prove that if a circular sequence without repetitions $\\Phi_{m}$ contains zero and consists of an odd number of elements, then the number of its elements is three.",
+   "formal_statement_clean": "theorem lean_workbook_28589  (m : ℕ)\n  (h₀ : 0 < m)\n  (h₁ : Odd m)\n  (h₂ : ∃ x y, x ∈ Finset.range m ∧ y ∈ Finset.range m ∧ x ≠ y ∧ (x + 1) % m = y ∧ (y + 1) % m = x) :\n  m = 3 := by sorry"
+  },
+  {
+   "index": 483,
+   "problem_id": "Goedel-Pset-483075",
+   "informal_statement": "In the polar coordinate system, if $\\rho > 0$, then the distance from the intersection of the curve $\\rho = 2\\theta + 1$ and $\\rho\\theta = 1$ to the pole is ______.",
+   "formal_statement_clean": "theorem polar_curves_intersection {ρ θ : ℝ} (h_pos : ρ > 0)\n    (h_eq1 : ρ = 2 * θ + 1) (h_eq2 : ρ * θ = 1) : ρ = 2 := by sorry"
+  },
+  {
+   "index": 179,
+   "problem_id": "Goedel-Pset-1352961",
+   "informal_statement": "Some beavers, working together in a constant pace, can build a dam in 8 hours. It takes 36 beavers, working at the same pace, 4 hours to build the same dam. How many beavers were in the first group?",
+   "formal_statement_clean": "theorem lean_workbook_plus_57139  (b : ℕ)\n  (h₀ : 0 < b)\n  (h₁ : b * 8 = 36 * 4) :\n  b = 18 := by sorry"
+  },
+  {
+   "index": 429,
+   "problem_id": "Goedel-Pset-375583",
+   "informal_statement": "Given \\( a = \\log_{0.1} b \\), then \\(\\lg b^{a}\\) equals:\n(A) \\(a^{2}\\).\n(B) \\(-2a\\).\n(C) \\(-a^{a}\\).\n(D) \\(-a^{2}\\).",
+   "formal_statement_clean": "theorem lean_workbook_plus_77482  (a b : ℝ)\n  (h₀ : a = Real.logb 0.1 b) :\n  Real.logb 10 (b^a) = -a^2 := by sorry"
+  },
+  {
+   "index": 50,
+   "problem_id": "Goedel-Pset-1102336",
+   "informal_statement": "Find the equation of the ellipse that passes through the point $(-\\sqrt{15}, \\frac{5}{2})$ and has the same foci as the ellipse $9x^2+4y^2=36$.",
+   "formal_statement_clean": "theorem ellipse_unique_solution :\n  let p : ℝ × ℝ := (-Real.sqrt 15, 5/2)\n  let c : ℝ := Real.sqrt 5\n  let a : ℝ := 5\n  let b : ℝ := 2 * Real.sqrt 5\n\n  (p.1)^2/20 + (p.2)^2/25 = 1 ∧\n\n  a^2 = b^2 + c^2 ∧\n\n  b^2 < a^2 := by sorry"
+  },
+  {
+   "index": 278,
+   "problem_id": "Goedel-Pset-1580338",
+   "informal_statement": "Show that the function satisfies equation (1).\n\n\\[ y = \\sqrt[3]{x - \\ln x - 1} \\]\n\n\\[ \\ln x + y^3 - 3 \\cdot x \\cdot y^2 \\cdot y' = 0 \\]",
+   "formal_statement_clean": "theorem differential_equation_verification\n  (x : ℝ)\n  (hx : x > 0)\n  (y : ℝ)\n  (y_def : y = (x - log x - 1)^(1/3))\n  (y' : ℝ)\n  (y'_def : y' = (x - 1)/(3*x*y^2)) :\n  log x + y^3 - 3*x*y^2*y' = 0 := by sorry"
+  },
+  {
+   "index": 435,
+   "problem_id": "Goedel-Pset-384575",
+   "informal_statement": "A super ball is dropped from 150 feet and rebounds one-third the distance it falls each time it bounces. How many feet will the ball have traveled when it hits the ground the sixth time?",
+   "formal_statement_clean": "theorem lean_workbook_24821 :\n  150 + (1/3) * 150 + (1/3) * (1/3) * 150 + (1/3) * (1/3) * (1/3) * 150 + (1/3) * (1/3) * (1/3) * (1/3) * 150 + (1/3) * (1/3) * (1/3) * (1/3) * (1/3) * 150 = 299.2 := by sorry"
+  },
+  {
+   "index": 381,
+   "problem_id": "Goedel-Pset-269192",
+   "informal_statement": "Calculate the limit: $\\lim_{n\\rightarrow \\infty } \\frac{3^{n}+1}{3^{n+1}+2^{n}}=$ \\_\\_\\_\\_\\_\\_.",
+   "formal_statement_clean": "theorem limit_sequence : ∀ ε > 0, ∃ N : ℕ, ∀ n ≥ N,\n    |((3:ℝ)^n + 1)/((3:ℝ)^(n+1) + 2^n) - 1/3| < ε := by sorry"
+  },
+  {
+   "index": 354,
+   "problem_id": "Goedel-Pset-197773",
+   "informal_statement": "Find the product of the nonreal roots of the equation $x^4 - 4x^3 + 6x^2 - 4x = 2010.$",
+   "formal_statement_clean": "theorem lean_workbook_37409 (x : ℂ) (hx : x^4 - 4 * x^3 + 6 * x^2 - 4 * x = 2010) : (x - 1) ^ 4 = 2011 := by sorry"
+  },
+  {
+   "index": 389,
+   "problem_id": "Goedel-Pset-288018",
+   "informal_statement": "Given that f(x+1) = x² + 1, find f(2).",
+   "formal_statement_clean": "theorem find_f_value (f : ℝ → ℝ) (h : ∀ x, f (x + 1) = x^2 + 1) : f 2 = 2 := by sorry"
+  },
+  {
+   "index": 178,
+   "problem_id": "Goedel-Pset-1350440",
+   "informal_statement": "An isosceles triangle with a $120^{\\circ}$ angle at the vertex and a side length of $a$ has an inscribed circle. Find the radius of this circle.",
+   "formal_statement_clean": "theorem isosceles_triangle_inscribed_radius\n    (a : ℝ) (ha : a > 0) :\n    let r := (a * Real.sqrt 3 * (2 - Real.sqrt 3)) / 2\n    let S := a^2 * Real.sqrt 3 / 4\n    let p := a + a * Real.sqrt 3 / 2\n    S = r * p := by sorry"
+  },
+  {
+   "index": 60,
+   "problem_id": "Goedel-Pset-1114664",
+   "informal_statement": "Compute the value of the expression: \\\\((1- \\sqrt {3})^{0}+|- \\sqrt {2}|-2\\cos 45^{\\circ}+( \\frac {1}{4})^{-1}\\\\)",
+   "formal_statement_clean": "theorem expression_equals_five :\n  (1 - Real.sqrt 3)^0 + |-(Real.sqrt 2)| - 2 * (Real.sqrt 2 / 2) + (1/4)⁻¹ = 5 := by sorry"
+  },
+  {
+   "index": 124,
+   "problem_id": "Goedel-Pset-1239388",
+   "informal_statement": "Given a random variable X that follows a normal distribution N(3, σ²), if P(X > a) = 0.2, then find P(X > 6 - a) = \\_\\_\\_\\_\\_.",
+   "formal_statement_clean": "theorem normal_distribution_symmetry\n  (σ : ℝ) (a : ℝ)\n  (h_σ : σ > 0)\n  (P : ℝ → ℝ)\n  (h_prob : ∀ x, P x ≥ 0)\n  (h_prob_total : P 0 = 1)\n  (h_symm : ∀ x, P x = P (6 - x))\n  (h_prob_greater : P a = 0.2)\n  : P (6 - a) = 0.7 := by sorry"
+  },
+  {
+   "index": 18,
+   "problem_id": "Goedel-Pset-1038443",
+   "informal_statement": "Given that the coefficient of the $x$ term in the expansion of $\\left(\\frac{\\sqrt{x}}{2}-\\frac{a}{\\sqrt{x}}\\right)^{8}$ is $-14$, find the value of $a$.",
+   "formal_statement_clean": "theorem coefficient_expansion (a : ℝ) (h : ∃ n : ℝ,\n  (choose 8 3) * (1/2)^5 * (-a)^3 = -14) : a = 2 := by sorry"
+  },
+  {
+   "index": 586,
+   "problem_id": "Goedel-Pset-742878",
+   "informal_statement": "Evaluate the infinite series \\(\\sum_{k = 1}^\\infty \\frac{k^3}{3^k}\\).",
+   "formal_statement_clean": "theorem k_cube_over_three_power_sum :\n  let f : ℕ → ℝ := fun k => (k : ℝ)^3 / 3^k\n  let S := ∑' k : ℕ, f (k + 1)\n  S = (3/2 : ℝ) := by sorry"
+  },
+  {
+   "index": 67,
+   "problem_id": "Goedel-Pset-1125852",
+   "informal_statement": " Some men can complete a piece of work in 18 days. If 108 men work on the same task, they can complete it in 6 days. How many men were in the first group? ",
+   "formal_statement_clean": "theorem lean_workbook_plus_49649  (x : ℕ)\n  (h₀ : x * 18 = 108 * 6) :\n  x = 36 := by sorry"
+  },
+  {
+   "index": 601,
+   "problem_id": "Goedel-Pset-776064",
+   "informal_statement": " Petya says that if \\(a^{5}\\) is divisible by \\(b^{2}\\), where \\(a\\) and \\(b\\) are natural numbers, then \\(a^{2}\\) is divisible by \\(b\\). Prove that he is wrong by providing a counterexample. ",
+   "formal_statement_clean": "theorem lean_workbook_plus_79786  (a b : ℕ)\n  (h₀ : 0 < a ∧ 0 < b)\n  (h₁ : a^5 % b^2 = 0) :\n  a^2 % b ≠ 0 := by sorry"
+  },
+  {
+   "index": 696,
+   "problem_id": "Goedel-Pset-981567",
+   "informal_statement": "Kiana has two older twin sisters. The product of their three ages is 144. What is the sum of their three ages?\nA) 12  \nB) 14  \nC) 16  \nD) 18   \nE) 20",
+   "formal_statement_clean": "theorem age_sum_is_sixteen {a b c : ℕ} (h1 : a > 0) (h2 : b > 0) (h3 : c > 0)\n    (h_prod : a * b * c = 144) (h_twins : b = c) (h_younger : a < b) : a + b + c = 16 := by sorry"
+  },
+  {
+   "index": 467,
+   "problem_id": "Goedel-Pset-451362",
+   "informal_statement": "The sum of all the roots of the polynomial $3x^4 - 6x^3 - 17x^2 + 6x - 2 = 0$ is:\n$\\textbf{(A)}\\ 2 \\qquad \\textbf{(B)}\\ -2 \\qquad \\textbf{(C)}\\ 6 \\qquad \\textbf{(D)}\\ -6 \\qquad \\textbf{(E)}\\ 0$",
+   "formal_statement_clean": "theorem sum_of_roots_equals_two : ∀ (r s t u : ℂ),\n\n    3 * (r^4) - 6 * (r^3) - 17 * (r^2) + 6 * r - 2 = 0 →\n    3 * (s^4) - 6 * (s^3) - 17 * (s^2) + 6 * s - 2 = 0 →\n    3 * (t^4) - 6 * (t^3) - 17 * (t^2) + 6 * t - 2 = 0 →\n    3 * (u^4) - 6 * (u^3) - 17 * (u^2) + 6 * u - 2 = 0 →\n\n    r ≠ s ∧ r ≠ t ∧ r ≠ u ∧ s ≠ t ∧ s ≠ u ∧ t ≠ u →\n\n    r + s + t + u = 2 := by sorry"
+  },
+  {
+   "index": 666,
+   "problem_id": "Goedel-Pset-910650",
+   "informal_statement": " Determine the values of \\( A \\) (where \\( A \\) is a single-digit positive integer) such that the quadratic equation \\( x^2 - (1A + 1)x + (A0 + A) = 0 \\) has positive integer solutions. ",
+   "formal_statement_clean": "theorem lean_workbook_21703 : ¬∃ A : ℕ, A ∈ Finset.Icc 1 9 ∧ ∃ p q : ℕ, p + q = 10 + A ∧ p * q = A * 10 + A := by sorry"
+  },
+  {
+   "index": 9038,
+   "problem_id": "Goedel-Pset-720350",
+   "informal_statement": "Find the value of $k$ if $3 \\cdot 2^{2001} - 3 \\cdot 2^{2000} - 2^{1999} + 2^{1998} = k \\cdot 2^{1998}$.\nA) 9  \nB) 10  \nC) 11  \nD) 13  \nE) 14",
+   "formal_statement_clean": "theorem power_two_equation_k :\n  3 * 2^2001 - 3 * 2^2000 - 2^1999 + 2^1998 = 11 * 2^1998 := by sorry"
+  },
+  {
+   "index": 271,
+   "problem_id": "Goedel-Pset-1568602",
+   "informal_statement": "Paul made 68 dollars mowing lawns and some money weed eating. If he only spent 9 dollars a week, the money would last him 9 weeks. How much money did Paul make weed eating?",
+   "formal_statement_clean": "theorem lean_workbook_plus_57640  (p m : ℝ)\n  (h₀ : p - m = 68)\n  (h₁ : p = 81)\n  (h₂ : m = 9 * 9) :\n  p - m = 13 := by sorry"
+  },
+  {
+   "index": 432,
+   "problem_id": "Goedel-Pset-378405",
+   "informal_statement": "The lengths \\(a, b, c, d\\) of four segments satisfy the inequalities \\(0<a \\leq b \\leq c<d, d<a+b+c\\). Can a trapezoid be constructed from these segments?",
+   "formal_statement_clean": "theorem trapezoid_exists (a b c d : ℝ)\n    (ha : 0 < a)\n    (hab : a ≤ b)\n    (hbc : b ≤ c)\n    (hcd : c < d)\n    (hsum : d < a + b + c) :\n    ∃ (e f g h : ℝ), e = a ∧ f = b ∧ g = c ∧ h = d ∧\n    e > 0 ∧ f > 0 ∧ g > 0 ∧ h > 0 ∧\n    h < e + f + g := by sorry"
+  },
+  {
+   "index": 521,
+   "problem_id": "Goedel-Pset-578221",
+   "informal_statement": "Determine the volume of the body obtained by cutting the ball of radius \\( R \\) by the trihedron with vertex in the center of that ball if its dihedral angles are \\( \\alpha, \\beta, \\gamma \\).",
+   "formal_statement_clean": "theorem spherical_sector_volume\n    (R : ℝ) (α β γ : ℝ)\n    (h_R : R > 0)\n    (h_angles : α + β + γ < 2 * Real.pi)\n    (h_α : α ≥ 0) (h_β : β ≥ 0) (h_γ : β ≥ 0)\n    : let V := (1/3) * R^3 * (α + β + γ - Real.pi)\n      let Va := (2/3) * R^3 * α\n      let Vb := (2/3) * R^3 * β\n      let Vc := (2/3) * R^3 * γ\n      let V_total := (4/3) * Real.pi * R^3\n      2 * (Va + Vb + Vc) = 4 * V + V_total := by sorry"
+  },
+  {
+   "index": 475,
+   "problem_id": "Goedel-Pset-465897",
+   "informal_statement": "If \\(x + y + z = 13\\) and \\(xy + xz + yz = 32,\\) then find\n\\[\nx^3 + y^3 + z^3 - 3xyz.\n\\]",
+   "formal_statement_clean": "theorem cubic_sum_formula (x y z : ℝ)\n    (h₁ : x + y + z = 13)\n    (h₂ : x*y + x*z + y*z = 32) :\n    x^3 + y^3 + z^3 - 3*x*y*z = 949 := by sorry"
+  },
+  {
+   "index": 346,
+   "problem_id": "Goedel-Pset-180041",
+   "informal_statement": "Express the linear equation $3x-2y=6$ in terms of $y$ as a function of $x$.",
+   "formal_statement_clean": "theorem linear_equation_solution {x y : ℝ} (h : 3*x - 2*y = 6) : y = (3/2)*x - 3 := by sorry"
+  },
+  {
+   "index": 428,
+   "problem_id": "Goedel-Pset-375101",
+   "informal_statement": "A rectangle with sides $15 \\mathrm{~cm}$ and $20 \\mathrm{~cm}$ is rotated around one of its diagonals. What is the volume of the resulting solid of revolution?",
+   "formal_statement_clean": "theorem rectangle_diagonal_length :\n  √((15 : ℝ)^2 + 20^2) = (25 : ℝ) := by sorry"
+  },
+  {
+   "index": 145,
+   "problem_id": "Goedel-Pset-1280853",
+   "informal_statement": "If the decimal number 26 is equal to the base-$k$ number 32, then $k$ equals \\_\\_\\_\\_\\_\\_.",
+   "formal_statement_clean": "theorem base_conversion_unique : ∀ k : ℕ,\n  k > 1 → (3 * k + 2 = 26) → k = 8 := by sorry\ntheorem verify_solution : 3 * 8 + 2 = 26 := by sorry\ntheorem complete_solution : ∃! k : ℕ, k > 1 ∧ 3 * k + 2 = 26 := by sorry"
+  },
+  {
+   "index": 170,
+   "problem_id": "Goedel-Pset-1330478",
+   "informal_statement": "n ^ ( n / 2 ) = 2 is true when n = 2 in the same way n ^ ( n / 2 ) = 12 is true when n = some value. What is the value of n that makes the equation true when the result is 12?",
+   "formal_statement_clean": "theorem exists_solution_between_three_and_four :\n  ∃ x : ℝ, x ∈ Set.Icc 3 4 ∧ x^(x/2) = 12 := by sorry\ntheorem solution_approx :\n  ∃ x : ℝ, x ∈ Set.Icc 3.464 3.465 ∧ abs (x^(x/2) - 12) < 0.001 := by sorry"
+  },
+  {
+   "index": 108,
+   "problem_id": "Goedel-Pset-1208952",
+   "informal_statement": "What is the $7$th term of the sequence $\\{-1, 4,-2, 3,-3, 2,...\\}$?\n\n(A) $ -1$  (B) $ -2$  (C) $-3$ (D)  $-4$  (E) None of the above",
+   "formal_statement_clean": "theorem sequence_seventh_term :\n  let seq : ℕ → ℤ := fun n =>\n    match n with\n    | 0 => -1\n    | 1 => 4\n    | 2 => -2\n    | 3 => 3\n    | 4 => -3\n    | 5 => 2\n    | _ => -4\n  seq 6 = -4 := by sorry"
+  },
+  {
+   "index": 9043,
+   "problem_id": "Goedel-Pset-843066",
+   "informal_statement": "in a box of 7 pencils , a total of 2 are defective . if a customer buys 3 pencils selected at random from the box , what is the probability that neither pencils will be defective ?",
+   "formal_statement_clean": "theorem defective_pencils_probability :\n  let total_pencils : ℕ := 7\n  let defective_pencils : ℕ := 2\n  let selection_size : ℕ := 3\n  let non_defective_pencils : ℕ := total_pencils - defective_pencils\n  (choose non_defective_pencils selection_size : ℚ) /\n  (choose total_pencils selection_size) = 2/7 := by sorry"
+  },
+  {
+   "index": 353,
+   "problem_id": "Goedel-Pset-196495",
+   "informal_statement": "Find the product of the solutions of: $|y|=2(|y|-1)$.",
+   "formal_statement_clean": "theorem lean_workbook_25162  (S : Finset ℝ)\n  (h₀ : ∀ (y : ℝ), y ∈ S ↔ abs y = 2 * (abs y - 1)) :\n  ∏ k in S, k = -4 := by sorry"
+  },
+  {
+   "index": 9026,
+   "problem_id": "Goedel-Pset-305579",
+   "informal_statement": "If $5x + 9 \\equiv 3 \\pmod{19}$, then what integer between $0$ and $18$, inclusive, is $3x + 15$ congruent to modulo $19$?",
+   "formal_statement_clean": "theorem lean_workbook_plus_46441  (x : ℕ)\n  (h₀ : 5 * x + 9 ≡ 3 [MOD 19]) :\n  3 * x + 15 ≡ 0 [MOD 19] := by sorry"
+  },
+  {
+   "index": 625,
+   "problem_id": "Goedel-Pset-814892",
+   "informal_statement": "A farmer used 2,586 acres of land for beans, wheat, corn, potatoes, and barley in the ratio of 7 : 3 : 6 : 2 : 5, respectively. How many acres were used for corn and potatoes combined?",
+   "formal_statement_clean": "theorem lean_workbook_49537  (x : ℕ)\n  (h₀ : 0 < x)\n  (h₁ : x = 2586)\n  (h₂ : 7 / 23 * x + 3 / 23 * x + 6 / 23 * x + 2 / 23 * x + 5 / 23 * x = 899) :\n  7 / 23 * x + 2 / 23 * x = 899 := by sorry"
+  },
+  {
+   "index": 672,
+   "problem_id": "Goedel-Pset-93368",
+   "informal_statement": "Let $f(x) = x^2 + 2x$. Find the number of distinct real numbers $c$ such that $f(f(f(f(c)))) = 0$.",
+   "formal_statement_clean": "theorem lean_workbook_55170  (f : ℝ → ℝ)\n  (h₀ : ∀ x, f x = x^2 + 2 * x)\n  (h₁ : ∀ c, f (f (f (f c))) = 0) :\n  c = 0 ∨ c = -2 := by sorry"
+  },
+  {
+   "index": 188,
+   "problem_id": "Goedel-Pset-1379172",
+   "informal_statement": "**Using a fence that is 36m long to enclose a rectangular vegetable garden, the maximum area of the garden is \\_\\_\\_\\_\\_\\_\\_\\_\\_ square meters.**",
+   "formal_statement_clean": "theorem lean_workbook_29985  (x y : ℝ)\n  (h₀ : 0 < x ∧ 0 < y)\n  (h₁ : 2 * (x + y) = 36) :\n  x * y ≤ 81 := by sorry"
+  },
+  {
+   "index": 404,
+   "problem_id": "Goedel-Pset-323774",
+   "informal_statement": "Given that $3x + y = 6$ and $x + 3y = 6$, find $3x^2 + 5xy + 3y^2$.",
+   "formal_statement_clean": "theorem lean_workbook_plus_25556  (x y : ℝ)\n  (h₀ : 3 * x + y = 6)\n  (h₁ : x + 3 * y = 6) :\n  3 * x^2 + 5 * (x * y) + 3 * y^2 = 24.75 := by sorry"
+  },
+  {
+   "index": 59,
+   "problem_id": "Goedel-Pset-111368",
+   "informal_statement": "What is the smallest positive integer \\( n \\) such that \\( 19n \\equiv 5678 \\pmod{11}? \\)",
+   "formal_statement_clean": "theorem smallest_solution_mod_eleven :\n  let n := 8\n  ∀ m : ℕ, m > 0 → m < n → ¬(19 * m ≡ 5678 [ZMOD 11]) ∧ (19 * n ≡ 5678 [ZMOD 11]) := by sorry"
+  },
+  {
+   "index": 650,
+   "problem_id": "Goedel-Pset-866060",
+   "informal_statement": "Find the integral \\(\\int \\frac{M x + N}{\\left(x^{2} + p x + q\\right)^{m}} \\, dx\\) for \\( m = 2, 3, \\ldots \\).",
+   "formal_statement_clean": "theorem quadratic_complete_square {p q : ℝ} (h : q > p^2/4) :\n  ∀ x : ℝ, x^2 + p*x + q = (x + p/2)^2 + (q - p^2/4) := by sorry\ntheorem no_real_roots {p q : ℝ} (h : q > p^2/4) :\n  ∀ x : ℝ, x^2 + p*x + q > 0 := by sorry"
+  },
+  {
+   "index": 514,
+   "problem_id": "Goedel-Pset-56758",
+   "informal_statement": " Determine the sum of the numerator and the denominator when the repeating decimal $0.\\overline{145}$ is written in its simplest fractional form.\nA) 144  \nB) 1144  \nC) 1116  \nD) 1044  \nE) 999 ",
+   "formal_statement_clean": "theorem lean_workbook_plus_66155 :\n  (0.145145145145 : ℚ).den + (0.145145145145 : ℚ).num = 1144 := by sorry"
+  },
+  {
+   "index": 496,
+   "problem_id": "Goedel-Pset-512057",
+   "informal_statement": "Prove the binomial theorem\\\\((a+b)^{n}=C\\_{n}^{0}a^{n}+C\\_{n}^{1}a^{n-1}b+C\\_{n}^{2}a^{n-2}b^{2}+…+C\\_{n}^{r}a^{n-r}b^{r}+…+C\\_{n}^{n}b^{n}\\\\) for all positive integers $n$.",
+   "formal_statement_clean": "theorem lean_workbook_20978  (a b : ℝ)\n  (n : ℕ)\n  (h₀ : 0 < n) :\n  (a + b)^n = ∑ i in Finset.range (n + 1), (Nat.choose n i) * a^(n - i) * b^i := by sorry"
+  },
+  {
+   "index": 604,
+   "problem_id": "Goedel-Pset-776988",
+   "informal_statement": "Find all positive $k$ such that product of the first $k$ odd prime numbers, reduced by 1 is exactly degree of natural number (which more than one).",
+   "formal_statement_clean": "theorem lean_workbook_plus_77664 : ¬∃ k : ℕ, k > 0 ∧ (∃ N : ℕ, N > 1 ∧ ∃ m : ℕ, m > 1 ∧ (∏ n in Finset.range k, (2 * n + 1)) - 1 = N ^ m) := by sorry"
+  },
+  {
+   "index": 331,
+   "problem_id": "Goedel-Pset-1707102",
+   "informal_statement": "How many four-digit positive integers exist, all of whose digits are 2's, 5's, or 7's?",
+   "formal_statement_clean": "theorem four_digit_count : (3 : ℕ)^4 = 81 := by sorry"
+  },
+  {
+   "index": 508,
+   "problem_id": "Goedel-Pset-539145",
+   "informal_statement": "How many zeros does the function $f(x) = \\ln x + 3x - 6$ have?",
+   "formal_statement_clean": "theorem unique_zero_of_f :\n  ∃! x : ℝ, x > 0 ∧ Real.log x + 3 * x - 6 = 0 := by sorry"
+  },
+  {
+   "index": 110,
+   "problem_id": "Goedel-Pset-1213219",
+   "informal_statement": "The coordinates of the focus of the parabola $y = 3x^2$ are _______.",
+   "formal_statement_clean": "theorem parabola_focus_location (a : ℝ) (h : a = 3) :\n  let p := 1/(4*a)\n  let focus : ℝ × ℝ := (0, p)\n  let parabola := fun (x : ℝ) ↦ a * x^2\n  p = 1/12 := by sorry"
+  },
+  {
+   "index": 5,
+   "problem_id": "Goedel-Pset-1008515",
+   "informal_statement": "Simplify completely: $$\\sqrt[3]{40^3+60^3+80^3}$$.",
+   "formal_statement_clean": "theorem cube_root_sum_cubes :\n  (40^3 + 60^3 + 80^3) ^ (1/3) = 20 * 99 ^ (1/3) := by sorry"
+  },
+  {
+   "index": 542,
+   "problem_id": "Goedel-Pset-629530",
+   "informal_statement": "Find the area of rhombus $EFGH$ given that the radii of the circles circumscribed around triangles $EFG$ and $EGH$ are $15$ and $30$, respectively.",
+   "formal_statement_clean": "theorem rhombus_area_from_circumradii :\n  ∀ (E F G H : ℝ × ℝ) (x y : ℝ),\n\n  let FH := 2 * x\n  let EG := 2 * y\n\n  let s := Real.sqrt (x^2 + y^2)\n\n  let R₁ := 15\n  let R₂ := 30\n\n  x * y = x * s / (2 * R₁) →\n\n  x * y = y * s / (2 * R₂) →\n\n  2 * x * y = 60 := by sorry"
+  },
+  {
+   "index": 109,
+   "problem_id": "Goedel-Pset-1209654",
+   "informal_statement": "Suppose $f(x) = 7 - 3x$. Find the inverse function $f^{-1}(x)$.",
+   "formal_statement_clean": "theorem inverse_function_proof (x : ℝ) :\n  let f : ℝ → ℝ := fun x ↦ 7 - 3 * x\n  let f_inv : ℝ → ℝ := fun x ↦ (7 - x) / 3\n  f (f_inv x) = x ∧ f_inv (f x) = x := by sorry"
+  },
+  {
+   "index": 557,
+   "problem_id": "Goedel-Pset-666436",
+   "informal_statement": " Determine the last three digits of $374^{2022}.$ \n\n[i]2022 CCA Math Bonanza Tiebreaker Round #2[/i] ",
+   "formal_statement_clean": "theorem lean_workbook_plus_61158 : 374 ^ 2022 ≡ 816 [MOD 1000] := by sorry"
+  },
+  {
+   "index": 350,
+   "problem_id": "Goedel-Pset-189215",
+   "informal_statement": "A merchant marks his goods up by 20% and then offers a discount of 10% on the marked price. What percentage profit does the merchant make after the discount?",
+   "formal_statement_clean": "theorem markup_discount_profit_percentage (cost : ℝ) (h : cost > 0) :\n  let markup_price := cost * (1 + 0.2)\n  let final_price := markup_price * (1 - 0.1)\n  let profit_percentage := (final_price - cost) / cost\n  profit_percentage = 0.08 := by sorry"
+  },
+  {
+   "index": 82,
+   "problem_id": "Goedel-Pset-1154774",
+   "informal_statement": "The cubic polynomial\n\\[27x^3 - 4x^2 - 4x - 1 = 0\\] has a real root of the form $\\frac{\\sqrt[3]{p} + \\sqrt[3]{q} + 1}{r},$ where $p,$ $q,$ and $r$ are positive integers. Find $p + q + r.$",
+   "formal_statement_clean": "theorem lean_workbook_28648  (x : ℝ)\n  (h₀ : 27 * x^3 - 4 * x^2 - 4 * x - 1 = 0) :\n  x = (Real.sqrt 8 + Real.sqrt 1 + 1) / 3 := by sorry"
+  },
+  {
+   "index": 200,
+   "problem_id": "Goedel-Pset-1412045",
+   "informal_statement": "Express as a common fraction in simplest form: $$\n\\sqrt[3]{17\\frac{1}{9}}\n$$",
+   "formal_statement_clean": "theorem lean_workbook_plus_28846 (h : 17 * (1 / 9) = 17 / 9) : (17 * (1 / 9))^(1 / 3) = (154:ℝ)^(1 / 3) / (9:ℝ)^(1 / 3) := by sorry"
+  },
+  {
+   "index": 34,
+   "problem_id": "Goedel-Pset-1077271",
+   "informal_statement": "Find the number of positive integer solutions to the equation $(x_1+x_2+x_3)^2(y_1+y_2) = 2548$.",
+   "formal_statement_clean": "theorem lean_workbook_plus_40693 (x : ℕ → ℕ) (y : ℕ → ℕ) : ¬ (x 1 + x 2 + x 3) ^ 2 * (y 1 + y 2) = 2548 := by sorry"
+  },
+  {
+   "index": 269,
+   "problem_id": "Goedel-Pset-1567503",
+   "informal_statement": "Given the numbers \\( x \\) and \\( y \\) satisfying the condition \\( x^{8} + y^{8} \\leq 1 \\), prove the inequality \\( x^{12} - y^{12} + 2 x^{6} y^{6} \\leq \\frac{\\pi}{2} \\).",
+   "formal_statement_clean": "theorem power_inequality (x y : ℝ) (h_nonneg_x : 0 ≤ x) (h_nonneg_y : 0 ≤ y)\n    (h_order : x ≥ y) (h_bound : x^8 + y^8 ≤ 1) :\n    x^12 - y^12 + 2*x^6*y^6 ≤ Real.pi/2 := by sorry"
+  },
+  {
+   "index": 556,
+   "problem_id": "Goedel-Pset-663919",
+   "informal_statement": "Sally had 760 quarters in her bank . She spent 418 of her quarters. She has _____ quarters now .",
+   "formal_statement_clean": "theorem sally_quarters : 760 - 418 = 342 := by sorry"
+  },
+  {
+   "index": 612,
+   "problem_id": "Goedel-Pset-791986",
+   "informal_statement": "Let $Q(z) = z^3 + Az^2 + Bz + C$, where $A$, $B$, and $C$ are real numbers. There exists a complex number $v$ such that the three roots of $Q(z)$ are $v-2i$, $v+7i$, and $3v+5$. Find $A + B + C$.",
+   "formal_statement_clean": "theorem cubic_roots_sum (A B C : ℝ) :\n  (∃ v : ℂ, ({v - 2*I, v + 7*I, 3*v + 5} = {z : ℂ | z^3 + A*z^2 + B*z + C = 0})) →\n  A + B + C = -25 := by sorry"
+  },
+  {
+   "index": 20,
+   "problem_id": "Goedel-Pset-1046804",
+   "informal_statement": "In the expansion of $(x+ \\frac {1}{ \\sqrt {x}})^{6}$, the constant term equals $\\boxed{\\text{answer}}$.",
+   "formal_statement_clean": "theorem constant_term_expansion :\n  (Nat.choose 6 2) = 15 := by sorry"
+  },
+  {
+   "index": 275,
+   "problem_id": "Goedel-Pset-1574476",
+   "informal_statement": "How many lattice points lie on the hyperbola $x^2 - y^2 = 3^4 \\cdot 17^2$?",
+   "formal_statement_clean": "theorem lean_workbook_plus_80712  (S : Finset ℤ)\n  (h₀ : ∀ (x : ℤ), x ∈ S ↔ x^2 - y^2 = 3^4 * 17^2) :\n  S.card = 30 := by sorry"
+  },
+  {
+   "index": 407,
+   "problem_id": "Goedel-Pset-327003",
+   "informal_statement": "In the function $y=\\frac{2}{\\sqrt{x-2}}$, the range of the independent variable $x$ is ____.",
+   "formal_statement_clean": "theorem domain_of_function (x : ℝ) :\n  (∃ y : ℝ, y = 2/Real.sqrt (x - 2)) ↔ x > 2 := by sorry"
+  },
+  {
+   "index": 669,
+   "problem_id": "Goedel-Pset-916458",
+   "informal_statement": "There are 27 pencils in the drawer. Nancy placed 45 more  pencils in the drawer. How many pencils are now there in total ?",
+   "formal_statement_clean": "theorem pencil_sum : 27 + 45 = 72 := by sorry"
+  },
+  {
+   "index": 23,
+   "problem_id": "Goedel-Pset-1054659",
+   "informal_statement": "Determine if the graph of the equation below is a parabola, circle, ellipse, hyperbola, point, line, two lines, or empty.\n\n\\[ x^2 - 4y^2 - 2x + 8y - 8 = 0 \\]",
+   "formal_statement_clean": "def isHyperbola (a b h k d : ℝ) : Prop :=\n  ∃ (x y : ℝ), (x - h)^2/a^2 - (y - k)^2/b^2 = d\n\ntheorem equation_is_hyperbola :\n  isHyperbola 1 2 1 1 5 := by sorry"
+  },
+  {
+   "index": 153,
+   "problem_id": "Goedel-Pset-1292224",
+   "informal_statement": "Cleo rolls 5 fair 8-sided dice. What is the probability that at least two dice show the same number?",
+   "formal_statement_clean": "theorem five_dice_same_probability :\n  let n_dice : ℕ := 5\n  let n_sides : ℕ := 8\n  let all_different : ℕ := n_sides * (n_sides - 1) * (n_sides - 2) * (n_sides - 3) * (n_sides - 4)\n  let total_outcomes : ℕ := n_sides ^ n_dice\n  (1 : ℚ) - (all_different : ℚ) / total_outcomes = 3256 / 4096 := by sorry"
+  },
+  {
+   "index": 572,
+   "problem_id": "Goedel-Pset-705181",
+   "informal_statement": "How many even three-digit numbers are there such that the sum of the tens and units digits is 12?",
+   "formal_statement_clean": "theorem lean_workbook_plus_61678  (S : Finset ℕ)\n  (h₀ : ∀ (n : ℕ), n ∈ S ↔ 100 ≤ n ∧ n ≤ 999 ∧ Even n ∧ (n % 10) + ((n / 10) % 10) = 12) :\n  S.card = 27 := by sorry"
+  },
+  {
+   "index": 45,
+   "problem_id": "Goedel-Pset-1090964",
+   "informal_statement": "The area of a parallelogram is 450 sq m and its altitude is twice the corresponding base. What is the length of the base?",
+   "formal_statement_clean": "theorem lean_workbook_plus_29580  (b h : ℝ)\n  (h₀ : 0 < b ∧ 0 < h)\n  (h₁ : h = 2 * b)\n  (h₂ : b * h = 450) :\n  b = 15 := by sorry"
+  },
+  {
+   "index": 587,
+   "problem_id": "Goedel-Pset-743032",
+   "informal_statement": "Determine all pairs of prime numbers $p$ and $q$ greater than $1$ and less than $100$, such that the following five numbers: $$p+6,p+10,q+4,q+10,p+q+1,$$ are all prime numbers.",
+   "formal_statement_clean": "theorem seven_three_is_solution :\n  Nat.Prime 7 ∧ Nat.Prime 3 ∧\n  Nat.Prime (7 + 6) ∧ Nat.Prime (7 + 10) ∧\n  Nat.Prime (3 + 4) ∧ Nat.Prime (3 + 10) ∧\n  Nat.Prime (7 + 3 + 1) := by sorry"
+  },
+  {
+   "index": 307,
+   "problem_id": "Goedel-Pset-1648582",
+   "informal_statement": " Given that the line $l$ passes through the point $P(2,-2)$ and is tangent to the curve $y= \\frac {1}{3}x^{3}-x$, determine the equation of the line $l$. ",
+   "formal_statement_clean": "theorem lean_workbook_plus_17724  (x₀ y₀ : ℝ)\n  (f : ℝ → ℝ)\n  (h₀ : ∀ x, f x = (1/3) * x^3 - x)\n  (h₁ : 0 < x₀)\n  (h₂ : ∀ x, x ≠ 0 → ∃! y, y = f x) :\n  x₀^2 * y₀ = 3 * x₀^3 - 2 * x₀^2 + 2 := by sorry"
+  },
+  {
+   "index": 633,
+   "problem_id": "Goedel-Pset-829893",
+   "informal_statement": "How many positive three-digit integers are divisible by 3, 5, and 11?",
+   "formal_statement_clean": "theorem three_digit_divisible_by_3_5_11 :\n  (Finset.filter (fun n => n ≥ 100 ∧ n ≤ 999 ∧ n % 3 = 0 ∧ n % 5 = 0 ∧ n % 11 = 0)\n    (Finset.range 1000)).card = 6 := by sorry"
+  },
+  {
+   "index": 455,
+   "problem_id": "Goedel-Pset-435339",
+   "informal_statement": "In the linear regression model, the total sum of squares of deviations is 13 and the sum of squares due to regression is 10. Find the sum of squares for residuals.",
+   "formal_statement_clean": "theorem lean_workbook_plus_25495  (sst ssr sse : ℝ)\n  (h₀ : sst = 13)\n  (h₁ : ssr = 10)\n  (h₂ : sst = ssr + sse) :\n  sse = 3 := by sorry"
+  },
+  {
+   "index": 698,
+   "problem_id": "Goedel-Pset-983149",
+   "informal_statement": "If 30% of 40% of a number is 60, what is 40% of 30% of the number?",
+   "formal_statement_clean": "theorem percentage_commutativity (x : ℝ) (h : (30/100) * (40/100) * x = 60) :\n  (40/100) * (30/100) * x = 60 := by sorry"
+  },
+  {
+   "index": 558,
+   "problem_id": "Goedel-Pset-667116",
+   "informal_statement": "A box contains 100 pairs of shoes (200 shoes in total). If two shoes are selected at random, what is the probability that they are matching shoes?",
+   "formal_statement_clean": "theorem lean_workbook_plus_63449 :\n  (1 * (1/199)) = 1/199 := by sorry"
+  },
+  {
+   "index": 46,
+   "problem_id": "Goedel-Pset-1091750",
+   "informal_statement": "Let $ABCD$ be a quadrilateral with $AB \\parallel CD$, $AB > CD$. Prove that the line passing through $AC \\cap BD$ and $AD \\cap BC$ passes through the midpoints of $AB$ and $CD$.",
+   "formal_statement_clean": "theorem lean_workbook_plus_26158  (a b c d : ℝ)\n  (h₀ : 0 < a ∧ 0 < b ∧ 0 < c ∧ 0 < d)\n  (h₁ : a ≠ c)\n  (h₂ : a ≠ d)\n  (h₃ : b ≠ c)\n  (h₄ : b ≠ d)\n  (h₅ : a + b = c + d)\n  : (a + b) / 2 = (c + d) / 2 := by sorry"
+  },
+  {
+   "index": 450,
+   "problem_id": "Goedel-Pset-414047",
+   "informal_statement": "If \\(\\log_8 (5x)=3\\), find \\(\\log_x 125\\). Express your answer in simplest fractional form.",
+   "formal_statement_clean": "theorem lean_workbook_plus_25300  (x : ℝ)\n  (h₀ : Real.logb 8 (5 * x) = 3) :\n  Real.logb x 125 = 10428 / 10000 := by sorry"
+  }
+ ]
+}

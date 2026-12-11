@@ -1,0 +1,67 @@
+{
+ "model": "microsoft/unixcoder-base",
+ "pool": "A\\data\\pool_clean.json",
+ "n_rows": 700,
+ "special_tokens": 4,
+ "informal_tokens": {
+  "p50": 44,
+  "p90": 72,
+  "p95": 81,
+  "p99": 97,
+  "p100": 111,
+  "mean": 45.9
+ },
+ "formal_tokens": {
+  "p50": 82,
+  "p90": 142,
+  "p95": 164,
+  "p99": 246,
+  "p100": 302,
+  "mean": 88.9
+ },
+ "pair_max_tokens": {
+  "p50": 83,
+  "p90": 142,
+  "p95": 164,
+  "p99": 246,
+  "p100": 302,
+  "mean": 90.3
+ },
+ "truncation_rates": {
+  "128": {
+   "informal": 0.0,
+   "formal": 0.1757,
+   "pair_either_side": 0.1757
+  },
+  "192": {
+   "informal": 0.0,
+   "formal": 0.0414,
+   "pair_either_side": 0.0414
+  },
+  "256": {
+   "informal": 0.0,
+   "formal": 0.01,
+   "pair_either_side": 0.01
+  },
+  "320": {
+   "informal": 0.0,
+   "formal": 0.0,
+   "pair_either_side": 0.0
+  },
+  "384": {
+   "informal": 0.0,
+   "formal": 0.0,
+   "pair_either_side": 0.0
+  },
+  "512": {
+   "informal": 0.0,
+   "formal": 0.0,
+   "pair_either_side": 0.0
+  }
+ },
+ "rule": "smallest candidate with pair_either_side == 0",
+ "max_truncation_allowed": 0.0,
+ "chosen_max_length": 320,
+ "chosen_pair_truncation": 0.0,
+ "note": "token counts exclude the 4 UniXcoder special tokens"
+}

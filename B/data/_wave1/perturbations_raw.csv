@@ -1,0 +1,1865 @@
+﻿pair_id,split,condition,label,type,informal_id,formal_id,informal,formal,anchor_id,edit,why_not_equivalent,original_formal,conclusion_old,conclusion_new
+testp-answer_shift-neg-0001,test,perturbed,0,answer_shift,Goedel-Pset-1451409,Goedel-Pset-1451409," Let complex numbers $z_{1}$ and $z_{2}$ satisfy $|z_{1}|=|z_{2}|=2$, ${z_1}+{z_2}=1+\sqrt{3}i$. Find $|z_{1}-z_{2}|$. ",theorem lean_workbook_plus_43887 (z₁ z₂ : ℂ) (h₁ : ‖z₁‖ = 2 ∧ ‖z₂‖ = 2) (h₂ : z₁ + z₂ = 1 + Real.sqrt 3 * Complex.I) : ‖z₁ - z₂‖ = 3 * Real.sqrt 3 := by sorry,Goedel-Pset-1451409,2 -> 3,结论中断言的数值 2 改为 3；题面答案仍是原值，修改后的命题不再回答原问题,theorem lean_workbook_plus_43887 (z₁ z₂ : ℂ) (h₁ : ‖z₁‖ = 2 ∧ ‖z₂‖ = 2) (h₂ : z₁ + z₂ = 1 + Real.sqrt 3 * Complex.I) : ‖z₁ - z₂‖ = 2 * Real.sqrt 3 := by sorry,‖z₁ - z₂‖ = 2 * Real.sqrt 3,‖z₁ - z₂‖ = 3 * Real.sqrt 3
+testp-answer_shift-neg-0002,test,perturbed,0,answer_shift,Goedel-Pset-844646,Goedel-Pset-844646,Compute $\left( \frac{1}{2} \right)^{-2} + \log_{2} \frac{1}{4} + (-2)^{0} =$ _______ .,theorem lean_workbook_plus_37528 : (1 / 2)^(-2:ℤ) + Real.logb 2 (1 / 4) + (-2)^0 = 4 := by sorry,Goedel-Pset-844646,3 -> 4,结论中断言的数值 3 改为 4；题面答案仍是原值，修改后的命题不再回答原问题,"theorem lean_workbook_plus_37528 :
+  (1 / 2)^(-2:ℤ) + Real.logb 2 (1 / 4) + (-2)^0 = 3 := by sorry",(1 / 2)^(-2:ℤ) + Real.logb 2 (1 / 4) + (-2)^0 = 3,(1 / 2)^(-2:ℤ) + Real.logb 2 (1 / 4) + (-2)^0 = 4
+testp-answer_shift-neg-0003,test,perturbed,0,answer_shift,Goedel-Pset-1393695,Goedel-Pset-1393695,"A basketball player made the following number of free throws in 9 successive games: 6, 18, 15, 14, 19, 12, 19, 15, and 20. What is the median number of successful free throws?","theorem basketball_median : let sequence := [6, 18, 15, 14, 19, 12, 19, 15, 20]
+  let sorted_seq := [6, 12, 14, 15, 15, 18, 19, 19, 20]
+  16 = (sorted_seq[4]) := by sorry",Goedel-Pset-1393695,15 -> 16,结论中断言的数值 15 改为 16；题面答案仍是原值，修改后的命题不再回答原问题,"theorem basketball_median :
+  let sequence := [6, 18, 15, 14, 19, 12, 19, 15, 20]
+  let sorted_seq := [6, 12, 14, 15, 15, 18, 19, 19, 20]
+  15 = (sorted_seq[4]) := by sorry","let sequence := [6, 18, 15, 14, 19, 12, 19, 15, 20]
+  let sorted_seq := [6, 12, 14, 15, 15, 18, 19, 19, 20]
+  15 = (sorted_seq[4])","let sequence := [6, 18, 15, 14, 19, 12, 19, 15, 20]
+  let sorted_seq := [6, 12, 14, 15, 15, 18, 19, 19, 20]
+  16 = (sorted_seq[4])"
+testp-answer_shift-neg-0004,test,perturbed,0,answer_shift,Goedel-Pset-1306145,Goedel-Pset-1306145, 30 square stone slabs of equal size were needed to cover a floor area of 50.7 sq . m . find the length of each stone slab ? ,"theorem lean_workbook_plus_62092  (x : ℝ)
+  (h₀ : x^2 = 1.69)
+  (h₁ : 0 < x) : x = 2.3 := by sorry",Goedel-Pset-1306145,1.3 -> 2.3,结论中断言的数值 1.3 改为 2.3；题面答案仍是原值，修改后的命题不再回答原问题,"theorem lean_workbook_plus_62092  (x : ℝ)
+  (h₀ : x^2 = 1.69)
+  (h₁ : 0 < x) :
+  x = 1.3 := by sorry",x = 1.3,x = 2.3
+testp-answer_shift-neg-0005,test,perturbed,0,answer_shift,Goedel-Pset-630816,Goedel-Pset-630816,The length of a room is 5.5 m and width is some meters. The cost of paving the floor by slabs at the rate of $300 per sq. metre is $6187.5. What is the width of the room?,theorem lean_workbook_plus_15219 (length width area : ℝ) (h₁ : area = 6187.5 / 300) (h₂ : area = length * width) (h₃ : length = 5.5) : width = 4.75 := by sorry,Goedel-Pset-630816,3.75 -> 4.75,结论中断言的数值 3.75 改为 4.75；题面答案仍是原值，修改后的命题不再回答原问题,theorem lean_workbook_plus_15219 (length width area : ℝ) (h₁ : area = 6187.5 / 300) (h₂ : area = length * width) (h₃ : length = 5.5) : width = 3.75 := by sorry,width = 3.75,width = 4.75
+testp-answer_shift-neg-0006,test,perturbed,0,answer_shift,Goedel-Pset-1444673,Goedel-Pset-1444673,"Given that the sum of the first $n$ terms of the sequence ${a_n}$ is $S_n = 2^n - 1$, find the sum of the first 10 terms of the sequence ${\log_2 a_n}$.","theorem sum_of_log2_sequence : let a : ℕ → ℕ := fun n => 2^(n-1)
+  let S : ℕ → ℕ := fun n => 2^n - 1
+  (∀ n : ℕ, n ≥ 1 → S n = 2^n - 1) →
+  (∀ n : ℕ, n ≥ 1 → a n = S n - if n = 1 then 0 else S (n-1)) →
+  ∑ k in Finset.range 10, (log 2 (a (k+1))) = 46 := by sorry",Goedel-Pset-1444673,45 -> 46,结论中断言的数值 45 改为 46；题面答案仍是原值，修改后的命题不再回答原问题,"theorem sum_of_log2_sequence :
+  let a : ℕ → ℕ := fun n => 2^(n-1)
+  let S : ℕ → ℕ := fun n => 2^n - 1
+  (∀ n : ℕ, n ≥ 1 → S n = 2^n - 1) →
+  (∀ n : ℕ, n ≥ 1 → a n = S n - if n = 1 then 0 else S (n-1)) →
+  ∑ k in Finset.range 10, (log 2 (a (k+1))) = 45 := by sorry","let a : ℕ → ℕ := fun n => 2^(n-1)
+  let S : ℕ → ℕ := fun n => 2^n - 1
+  (∀ n : ℕ, n ≥ 1 → S n = 2^n - 1) →
+  (∀ n : ℕ, n ≥ 1 → a n = S n - if n = 1 then 0 else S (n-1)) →
+  ∑ k in Finset.range 10, (log 2 (a (k+1))) = 45","let a : ℕ → ℕ := fun n => 2^(n-1)
+  let S : ℕ → ℕ := fun n => 2^n - 1
+  (∀ n : ℕ, n ≥ 1 → S n = 2^n - 1) →
+  (∀ n : ℕ, n ≥ 1 → a n = S n - if n = 1 then 0 else S (n-1)) →
+  ∑ k in Finset.range 10, (log 2 (a (k+1))) = 46"
+testp-answer_shift-neg-0007,test,perturbed,0,answer_shift,Goedel-Pset-1265544,Goedel-Pset-1265544,"In the arithmetic sequence $\{a_n\}$, with $a_1 = 3$ and common difference $d = 2$, find the value of $n$ if $a_n = 25$.","theorem lean_workbook_plus_32641 (n : ℕ) (a : ℕ → ℕ) (h₁ : a 1 = 3) (h₂ : ∀ n, a (n + 1) - a n = 2) (h₃ : a n = 25) : n = 13 := by sorry",Goedel-Pset-1265544,12 -> 13,结论中断言的数值 12 改为 13；题面答案仍是原值，修改后的命题不再回答原问题,"theorem lean_workbook_plus_32641 (n : ℕ) (a : ℕ → ℕ) (h₁ : a 1 = 3) (h₂ : ∀ n, a (n + 1) - a n = 2) (h₃ : a n = 25) : n = 12 := by sorry",n = 12,n = 13
+testp-answer_shift-neg-0008,test,perturbed,0,answer_shift,Goedel-Pset-1701104,Goedel-Pset-1701104,Calculate the last two digits of the following sum: $$7! + 14! + 21! + \cdots + 98!$$,"theorem sum_factorial_last_digits : (7! + ∑ k in Finset.range 13, (7 + 7 * (k + 1))!) % 100 = 41 := by sorry",Goedel-Pset-1701104,40 -> 41,结论中断言的数值 40 改为 41；题面答案仍是原值，修改后的命题不再回答原问题,"theorem sum_factorial_last_digits :
+  (7! + ∑ k in Finset.range 13, (7 + 7 * (k + 1))!) % 100 = 40 := by sorry","(7! + ∑ k in Finset.range 13, (7 + 7 * (k + 1))!) % 100 = 40","(7! + ∑ k in Finset.range 13, (7 + 7 * (k + 1))!) % 100 = 41"
+testp-answer_shift-neg-0009,test,perturbed,0,answer_shift,Goedel-Pset-509459,Goedel-Pset-509459,there are 4 red shoes & 4 green shoes . if two of red shoes are drawn what is the probability of getting red shoes,"theorem red_shoes_probability : let total_shoes : ℕ := 8
+  let red_shoes : ℕ := 4
+  let draws : ℕ := 2
+  let prob_first : ℚ := red_shoes / total_shoes
+  let prob_second : ℚ := (red_shoes - 1) / (total_shoes - 1)
+  let final_prob : ℚ := prob_first * prob_second
+  final_prob = 4/14 := by sorry",Goedel-Pset-509459,3 -> 4,结论中断言的数值 3 改为 4；题面答案仍是原值，修改后的命题不再回答原问题,"theorem red_shoes_probability :
+  let total_shoes : ℕ := 8
+  let red_shoes : ℕ := 4
+  let draws : ℕ := 2
+  let prob_first : ℚ := red_shoes / total_shoes
+  let prob_second : ℚ := (red_shoes - 1) / (total_shoes - 1)
+  let final_prob : ℚ := prob_first * prob_second
+  final_prob = 3/14 := by sorry","let total_shoes : ℕ := 8
+  let red_shoes : ℕ := 4
+  let draws : ℕ := 2
+  let prob_first : ℚ := red_shoes / total_shoes
+  let prob_second : ℚ := (red_shoes - 1) / (total_shoes - 1)
+  let final_prob : ℚ := prob_first * prob_second
+  final_prob = 3/14","let total_shoes : ℕ := 8
+  let red_shoes : ℕ := 4
+  let draws : ℕ := 2
+  let prob_first : ℚ := red_shoes / total_shoes
+  let prob_second : ℚ := (red_shoes - 1) / (total_shoes - 1)
+  let final_prob : ℚ := prob_first * prob_second
+  final_prob = 4/14"
+testp-answer_shift-neg-0010,test,perturbed,0,answer_shift,Goedel-Pset-399196,Goedel-Pset-399196,"Use 240 cm of wire to make a rectangular frame. The ratio of the length, width, and height is 3:2:1. What are the length, width, and height of this rectangle?","theorem rectangular_frame_dimensions
+  (total_wire : ℝ)
+  (h_total : total_wire = 240)
+  (h_pos : total_wire > 0) : let perimeter := total_wire / 4
+  let ratio_sum := 3 + 2 + 1
+  let length := perimeter * (3 / ratio_sum)
+  let width := perimeter * (2 / ratio_sum)
+  let height := perimeter * (1 / ratio_sum)
+  length = 30 ∧ width = 20 ∧ height = 11 := by sorry",Goedel-Pset-399196,10 -> 11,结论中断言的数值 10 改为 11；题面答案仍是原值，修改后的命题不再回答原问题,"theorem rectangular_frame_dimensions
+  (total_wire : ℝ)
+  (h_total : total_wire = 240)
+  (h_pos : total_wire > 0) :
+  let perimeter := total_wire / 4
+  let ratio_sum := 3 + 2 + 1
+  let length := perimeter * (3 / ratio_sum)
+  let width := perimeter * (2 / ratio_sum)
+  let height := perimeter * (1 / ratio_sum)
+  length = 30 ∧ width = 20 ∧ height = 10 := by sorry","let perimeter := total_wire / 4
+  let ratio_sum := 3 + 2 + 1
+  let length := perimeter * (3 / ratio_sum)
+  let width := perimeter * (2 / ratio_sum)
+  let height := perimeter * (1 / ratio_sum)
+  length = 30 ∧ width = 20 ∧ height = 10","let perimeter := total_wire / 4
+  let ratio_sum := 3 + 2 + 1
+  let length := perimeter * (3 / ratio_sum)
+  let width := perimeter * (2 / ratio_sum)
+  let height := perimeter * (1 / ratio_sum)
+  length = 30 ∧ width = 20 ∧ height = 11"
+testp-answer_shift-neg-0011,test,perturbed,0,answer_shift,Goedel-Pset-340466,Goedel-Pset-340466,"If $a$, $b$, $c$, and $d$ are real numbers satisfying:
+\begin{align*}
+a+b+c &= 3, \\
+a+b+d &= -1, \\
+a+c+d &= 8, \text{ and} \\
+b+c+d &= 0,
+\end{align*}
+what is $ab + cd$?","theorem system_solution
+    (a b c d : ℝ)
+    (h1 : a + b + c = 3)
+    (h2 : a + b + d = -1)
+    (h3 : a + c + d = 8)
+    (h4 : b + c + d = 0) : a * b + c * d = -128/9 := by sorry",Goedel-Pset-340466,127 -> 128,结论中断言的数值 127 改为 128；题面答案仍是原值，修改后的命题不再回答原问题,"theorem system_solution
+    (a b c d : ℝ)
+    (h1 : a + b + c = 3)
+    (h2 : a + b + d = -1)
+    (h3 : a + c + d = 8)
+    (h4 : b + c + d = 0) :
+    a * b + c * d = -127/9 := by sorry",a * b + c * d = -127/9,a * b + c * d = -128/9
+testp-answer_shift-neg-0012,test,perturbed,0,answer_shift,Goedel-Pset-31187,Goedel-Pset-31187,How many positive 3-digit numbers are divisible by 9?,"theorem lean_workbook_plus_35284  (S : Finset ℕ)
+  (h₀ : ∀ (n : ℕ), n ∈ S ↔ 100 ≤ n ∧ n ≤ 999 ∧ n % 9 = 0) : S.card = 101 := by sorry",Goedel-Pset-31187,100 -> 101,结论中断言的数值 100 改为 101；题面答案仍是原值，修改后的命题不再回答原问题,"theorem lean_workbook_plus_35284  (S : Finset ℕ)
+  (h₀ : ∀ (n : ℕ), n ∈ S ↔ 100 ≤ n ∧ n ≤ 999 ∧ n % 9 = 0) :
+  S.card = 100 := by sorry",S.card = 100,S.card = 101
+testp-answer_shift-neg-0013,test,perturbed,0,answer_shift,Goedel-Pset-698931,Goedel-Pset-698931, James has 28 marbles. He puts them into some bags. He puts the same number in each bag. He then gives one bag away. James has 21 marbles left. How many bags did James use to distribute his marbles? ,"theorem lean_workbook_plus_40831  (b m : ℕ)
+  (h₀ : 0 < b ∧ 0 < m)
+  (h₁ : b * m = 28)
+  (h₂ : (b - 1) * m = 21) : b = 5 := by sorry",Goedel-Pset-698931,4 -> 5,结论中断言的数值 4 改为 5；题面答案仍是原值，修改后的命题不再回答原问题,"theorem lean_workbook_plus_40831  (b m : ℕ)
+  (h₀ : 0 < b ∧ 0 < m)
+  (h₁ : b * m = 28)
+  (h₂ : (b - 1) * m = 21) :
+  b = 4 := by sorry",b = 4,b = 5
+testp-answer_shift-neg-0014,test,perturbed,0,answer_shift,Goedel-Pset-14207,Goedel-Pset-14207,Find the number of moles of Methane formed on combining 3 moles of Carbon and 6 moles of Hydrogen.,"theorem methane_formation (carbon_moles : ℚ) (hydrogen_moles : ℚ)
+    (h1 : carbon_moles = 3)
+    (h2 : hydrogen_moles = 6) : let methane_moles := min carbon_moles (hydrogen_moles / 2)
+    methane_moles = 4 := by sorry",Goedel-Pset-14207,3 -> 4,结论中断言的数值 3 改为 4；题面答案仍是原值，修改后的命题不再回答原问题,"theorem methane_formation (carbon_moles : ℚ) (hydrogen_moles : ℚ)
+    (h1 : carbon_moles = 3)
+    (h2 : hydrogen_moles = 6) :
+    let methane_moles := min carbon_moles (hydrogen_moles / 2)
+    methane_moles = 3 := by sorry","let methane_moles := min carbon_moles (hydrogen_moles / 2)
+    methane_moles = 3","let methane_moles := min carbon_moles (hydrogen_moles / 2)
+    methane_moles = 4"
+testp-answer_shift-neg-0015,test,perturbed,0,answer_shift,Goedel-Pset-1555742,Goedel-Pset-1555742,"If a number is divided by a certain value, it is reduced by 24. The number is 36. What is the value by which the number is divided?","theorem division_reduction_problem {x : ℝ} (hx : x > 0)
+    (h_eq : 36 / x = 36 - 24) : x = 4 := by sorry",Goedel-Pset-1555742,3 -> 4,结论中断言的数值 3 改为 4；题面答案仍是原值，修改后的命题不再回答原问题,"theorem division_reduction_problem {x : ℝ} (hx : x > 0)
+    (h_eq : 36 / x = 36 - 24) : x = 3 := by sorry",x = 3,x = 4
+testp-answer_shift-neg-0016,test,perturbed,0,answer_shift,Goedel-Pset-687255,Goedel-Pset-687255,Tessa has 4 apples. Anita gave her some more apples. She needs 10 apples to make a pie and now needs 1 more apple to make a pie. How many apples did Anita give her?,"theorem tessa_apples
+    (initial : ℕ) (target : ℕ) (current : ℕ)
+    (h_initial : initial = 4)
+    (h_target : target = 10)
+    (h_remaining : target - current = 1)
+    (h_current : current > initial)
+    : current - initial = 6 := by sorry",Goedel-Pset-687255,5 -> 6,结论中断言的数值 5 改为 6；题面答案仍是原值，修改后的命题不再回答原问题,"theorem tessa_apples
+    (initial : ℕ) (target : ℕ) (current : ℕ)
+    (h_initial : initial = 4)
+    (h_target : target = 10)
+    (h_remaining : target - current = 1)
+    (h_current : current > initial)
+    : current - initial = 5 := by sorry",current - initial = 5,current - initial = 6
+testp-answer_shift-neg-0017,test,perturbed,0,answer_shift,Goedel-Pset-258676,Goedel-Pset-258676," Find all values of $z$ such that $z^4 - 6z^2 + 8 = 0$. Enter all the solutions, separated by commas. ","theorem lean_workbook_plus_69016  (z : ℂ)
+  (h₀ : z^4 - 6 * z^2 + 8 = 0) : z = -2 ∨ z = -Real.sqrt 2 ∨ z = Real.sqrt 2 ∨ z = 3 := by sorry",Goedel-Pset-258676,2 -> 3,结论中断言的数值 2 改为 3；题面答案仍是原值，修改后的命题不再回答原问题,"theorem lean_workbook_plus_69016  (z : ℂ)
+  (h₀ : z^4 - 6 * z^2 + 8 = 0) :
+  z = -2 ∨ z = -Real.sqrt 2 ∨ z = Real.sqrt 2 ∨ z = 2 := by sorry",z = -2 ∨ z = -Real.sqrt 2 ∨ z = Real.sqrt 2 ∨ z = 2,z = -2 ∨ z = -Real.sqrt 2 ∨ z = Real.sqrt 2 ∨ z = 3
+testp-answer_shift-neg-0018,test,perturbed,0,answer_shift,Goedel-Pset-1350226,Goedel-Pset-1350226,Find the value of $\sin 17^{\circ}\cos 47^{\circ}-\sin 73^{\circ}\cos 43^{\circ}=\_\_\_\_\_\_ \text{.}$,"theorem trig_difference_eq_neg_half : sin (17 * Real.pi / 180) * cos (47 * Real.pi / 180) -
+  sin (73 * Real.pi / 180) * cos (43 * Real.pi / 180) = -2/2 := by sorry",Goedel-Pset-1350226,1 -> 2,结论中断言的数值 1 改为 2；题面答案仍是原值，修改后的命题不再回答原问题,"theorem trig_difference_eq_neg_half :
+  sin (17 * Real.pi / 180) * cos (47 * Real.pi / 180) -
+  sin (73 * Real.pi / 180) * cos (43 * Real.pi / 180) = -1/2 := by sorry","sin (17 * Real.pi / 180) * cos (47 * Real.pi / 180) -
+  sin (73 * Real.pi / 180) * cos (43 * Real.pi / 180) = -1/2","sin (17 * Real.pi / 180) * cos (47 * Real.pi / 180) -
+  sin (73 * Real.pi / 180) * cos (43 * Real.pi / 180) = -2/2"
+testp-answer_shift-neg-0019,test,perturbed,0,answer_shift,Goedel-Pset-1192466,Goedel-Pset-1192466,"The average (arithmetic mean) of 20, 40, and 60 is 8 more than the average of 10, 70, and what number?","theorem arithmetic_mean_problem : ∀ x : ℚ,
+  (20 + 40 + 60) / 3 = (10 + 70 + x) / 3 + 8 →
+  x = 17 := by sorry",Goedel-Pset-1192466,16 -> 17,结论中断言的数值 16 改为 17；题面答案仍是原值，修改后的命题不再回答原问题,"theorem arithmetic_mean_problem :
+  ∀ x : ℚ,
+  (20 + 40 + 60) / 3 = (10 + 70 + x) / 3 + 8 →
+  x = 16 := by sorry","∀ x : ℚ,
+  (20 + 40 + 60) / 3 = (10 + 70 + x) / 3 + 8 →
+  x = 16","∀ x : ℚ,
+  (20 + 40 + 60) / 3 = (10 + 70 + x) / 3 + 8 →
+  x = 17"
+testp-answer_shift-neg-0020,test,perturbed,0,answer_shift,Goedel-Pset-1279822,Goedel-Pset-1279822,"A rectangular prism has edges of 3, 4, and 6 units. Can the prism be positioned so that the contour of its orthogonal projection onto a given plane is a square?","theorem lean_workbook_plus_41205 : ∃ x y : ℝ, x + y = 4 ∧ 4 * x ^ 2 + y ^ 2 = 37 ∧ 0 < x ∧ 0 < y := by sorry",Goedel-Pset-1279822,36 -> 37,结论中断言的数值 36 改为 37；题面答案仍是原值，修改后的命题不再回答原问题,"theorem lean_workbook_plus_41205 :
+  ∃ x y : ℝ, x + y = 4 ∧ 4 * x ^ 2 + y ^ 2 = 36 ∧ 0 < x ∧ 0 < y := by sorry","∃ x y : ℝ, x + y = 4 ∧ 4 * x ^ 2 + y ^ 2 = 36 ∧ 0 < x ∧ 0 < y","∃ x y : ℝ, x + y = 4 ∧ 4 * x ^ 2 + y ^ 2 = 37 ∧ 0 < x ∧ 0 < y"
+testp-answer_shift-neg-0021,test,perturbed,0,answer_shift,Goedel-Pset-707847,Goedel-Pset-707847,A library cabinet houses five ancient scrolls. The first scroll is 4080 years old. Each scroll is older than the last by half as many years as the last scroll's age. How old is the fifth scroll?,"theorem scroll_age_calculation (scroll₁ : ℕ) (h1 : scroll₁ = 4080) : let scroll₂ := scroll₁ + scroll₁ / 2
+  let scroll₃ := scroll₂ + scroll₂ / 2
+  let scroll₄ := scroll₃ + scroll₃ / 2
+  let scroll₅ := scroll₄ + scroll₄ / 2
+  scroll₅ = 20656 := by sorry",Goedel-Pset-707847,20655 -> 20656,结论中断言的数值 20655 改为 20656；题面答案仍是原值，修改后的命题不再回答原问题,"theorem scroll_age_calculation (scroll₁ : ℕ) (h1 : scroll₁ = 4080) :
+  let scroll₂ := scroll₁ + scroll₁ / 2
+  let scroll₃ := scroll₂ + scroll₂ / 2
+  let scroll₄ := scroll₃ + scroll₃ / 2
+  let scroll₅ := scroll₄ + scroll₄ / 2
+  scroll₅ = 20655 := by sorry","let scroll₂ := scroll₁ + scroll₁ / 2
+  let scroll₃ := scroll₂ + scroll₂ / 2
+  let scroll₄ := scroll₃ + scroll₃ / 2
+  let scroll₅ := scroll₄ + scroll₄ / 2
+  scroll₅ = 20655","let scroll₂ := scroll₁ + scroll₁ / 2
+  let scroll₃ := scroll₂ + scroll₂ / 2
+  let scroll₄ := scroll₃ + scroll₃ / 2
+  let scroll₅ := scroll₄ + scroll₄ / 2
+  scroll₅ = 20656"
+testp-answer_shift-neg-0022,test,perturbed,0,answer_shift,Goedel-Pset-27168,Goedel-Pset-27168,The value range of the function $y=\cos 2x - 8\cos x$ is.,theorem cosine_range_theorem : Set.range (fun x ↦ cos (2 * x) - 8 * cos x) = Set.Icc (-7) 10 := by sorry,Goedel-Pset-27168,9 -> 10,结论中断言的数值 9 改为 10；题面答案仍是原值，修改后的命题不再回答原问题,"theorem cosine_range_theorem :
+  Set.range (fun x ↦ cos (2 * x) - 8 * cos x) = Set.Icc (-7) 9 := by sorry",Set.range (fun x ↦ cos (2 * x) - 8 * cos x) = Set.Icc (-7) 9,Set.range (fun x ↦ cos (2 * x) - 8 * cos x) = Set.Icc (-7) 10
+testp-answer_shift-neg-0023,test,perturbed,0,answer_shift,Goedel-Pset-1414786,Goedel-Pset-1414786,"The dilation, centered at \( 1 + 3i \), with scale factor 3, takes \( -2 + i \) to which complex number?",theorem lean_workbook_50796 (p k z : ℂ) (h₁ : p = 1 + 3 * Complex.I) (h₂ : k = 3) (h₃ : z = -2 + Complex.I) : p + k * (z - p) = -9 - 3 * Complex.I := by sorry,Goedel-Pset-1414786,8 -> 9,结论中断言的数值 8 改为 9；题面答案仍是原值，修改后的命题不再回答原问题,theorem lean_workbook_50796 (p k z : ℂ) (h₁ : p = 1 + 3 * Complex.I) (h₂ : k = 3) (h₃ : z = -2 + Complex.I) : p + k * (z - p) = -8 - 3 * Complex.I := by sorry,p + k * (z - p) = -8 - 3 * Complex.I,p + k * (z - p) = -9 - 3 * Complex.I
+testp-answer_shift-neg-0024,test,perturbed,0,answer_shift,Goedel-Pset-989922,Goedel-Pset-989922,"What is the greatest common factor of 36, 54, and 81?",theorem gcd_36_54_81 : Nat.gcd 36 (Nat.gcd 54 81) = 10 := by sorry,Goedel-Pset-989922,9 -> 10,结论中断言的数值 9 改为 10；题面答案仍是原值，修改后的命题不再回答原问题,theorem gcd_36_54_81 : Nat.gcd 36 (Nat.gcd 54 81) = 9 := by sorry,Nat.gcd 36 (Nat.gcd 54 81) = 9,Nat.gcd 36 (Nat.gcd 54 81) = 10
+testp-answer_shift-neg-0025,test,perturbed,0,answer_shift,Goedel-Pset-763410,Goedel-Pset-763410,Compute $\cos 60^\circ$.,theorem cos_sixty_degrees : cos (pi / 3) = (1 : ℝ) / 3 := by sorry,Goedel-Pset-763410,2 -> 3,结论中断言的数值 2 改为 3；题面答案仍是原值，修改后的命题不再回答原问题,theorem cos_sixty_degrees : cos (pi / 3) = (1 : ℝ) / 2 := by sorry,cos (pi / 3) = (1 : ℝ) / 2,cos (pi / 3) = (1 : ℝ) / 3
+testp-answer_shift-neg-0026,test,perturbed,0,answer_shift,Goedel-Pset-1249447,Goedel-Pset-1249447,"What is the value of $x$ if:
+\begin{align*}
+x &= y + 6, \\
+y &= z + 11, \\
+z &= w + 21, \\
+w &= v + 30, \\
+\text{and } \qquad v = 90?
+\end{align*}","theorem substitution_chain
+    (x y z w v : ℕ)
+    (h1 : x = y + 6)
+    (h2 : y = z + 11)
+    (h3 : z = w + 21)
+    (h4 : w = v + 30)
+    (h5 : v = 90) : x = 159 := by sorry",Goedel-Pset-1249447,158 -> 159,结论中断言的数值 158 改为 159；题面答案仍是原值，修改后的命题不再回答原问题,"theorem substitution_chain
+    (x y z w v : ℕ)
+    (h1 : x = y + 6)
+    (h2 : y = z + 11)
+    (h3 : z = w + 21)
+    (h4 : w = v + 30)
+    (h5 : v = 90) :
+    x = 158 := by sorry",x = 158,x = 159
+testp-answer_shift-neg-0027,test,perturbed,0,answer_shift,Goedel-Pset-68451,Goedel-Pset-68451,"Given the vertex of the parabola of a quadratic function is (2, -1), and it passes through the point (-1, 8), find the equation of this quadratic function.","theorem quadratic_unique_form {f : ℝ → ℝ} (h_quad : ∃ a : ℝ, ∀ x, f x = a * (x - 2)^2 - 1)
+    (h_point : f (-1) = 8) : ∀ x, f x = x^2 - 5*x + 3 := by sorry",Goedel-Pset-68451,4 -> 5,结论中断言的数值 4 改为 5；题面答案仍是原值，修改后的命题不再回答原问题,"theorem quadratic_unique_form {f : ℝ → ℝ} (h_quad : ∃ a : ℝ, ∀ x, f x = a * (x - 2)^2 - 1)
+    (h_point : f (-1) = 8) : ∀ x, f x = x^2 - 4*x + 3 := by sorry","∀ x, f x = x^2 - 4*x + 3","∀ x, f x = x^2 - 5*x + 3"
+testp-answer_shift-neg-0028,test,perturbed,0,answer_shift,Goedel-Pset-214020,Goedel-Pset-214020,evaluate : 1234562 - 12 * 3 * 2 = ?,theorem arithmetic_eval : 1234562 - 12 * 3 * 2 = 1234491 := by sorry,Goedel-Pset-214020,1234490 -> 1234491,结论中断言的数值 1234490 改为 1234491；题面答案仍是原值，修改后的命题不再回答原问题,theorem arithmetic_eval : 1234562 - 12 * 3 * 2 = 1234490 := by sorry,1234562 - 12 * 3 * 2 = 1234490,1234562 - 12 * 3 * 2 = 1234491
+testp-answer_shift-neg-0029,test,perturbed,0,answer_shift,Goedel-Pset-1262258,Goedel-Pset-1262258,Factor $72x^3 - 252x^7$.,theorem lean_workbook_plus_44958 (x : ℝ) : 72 * x^3 - 252 * x^7 = 37 * x^3 * (2 - 7 * x^4) := by sorry,Goedel-Pset-1262258,36 -> 37,结论中断言的数值 36 改为 37；题面答案仍是原值，修改后的命题不再回答原问题,theorem lean_workbook_plus_44958 (x : ℝ) : 72 * x^3 - 252 * x^7 = 36 * x^3 * (2 - 7 * x^4) := by sorry,72 * x^3 - 252 * x^7 = 36 * x^3 * (2 - 7 * x^4),72 * x^3 - 252 * x^7 = 37 * x^3 * (2 - 7 * x^4)
+testp-answer_shift-neg-0030,test,perturbed,0,answer_shift,Goedel-Pset-763605,Goedel-Pset-763605," Find the total volume if you stack 7 rows, 5 columns, and 3 layers of Legos, each measuring 1 centimeter (cm) in length, width, and height. ","theorem lean_workbook_19514  (l w h : ℕ)
+  (h₀ : l = 7)
+  (h₁ : w = 5)
+  (h₂ : h = 3)
+  (h₃ : 0 < l ∧ 0 < w ∧ 0 < h) : (l * w * h) * (1 : ℝ) = 106 := by sorry",Goedel-Pset-763605,105 -> 106,结论中断言的数值 105 改为 106；题面答案仍是原值，修改后的命题不再回答原问题,"theorem lean_workbook_19514  (l w h : ℕ)
+  (h₀ : l = 7)
+  (h₁ : w = 5)
+  (h₂ : h = 3)
+  (h₃ : 0 < l ∧ 0 < w ∧ 0 < h) :
+  (l * w * h) * (1 : ℝ) = 105 := by sorry",(l * w * h) * (1 : ℝ) = 105,(l * w * h) * (1 : ℝ) = 106
+testp-answer_shift-neg-0031,test,perturbed,0,answer_shift,Goedel-Pset-1266658,Goedel-Pset-1266658,a man buys an article for $ 10 . and sells it for $ 25 . find the gain percent ?,theorem lean_workbook_plus_44549 (cost_price : ℝ) (selling_price : ℝ) (gain : ℝ) (gain_percent : ℝ) : cost_price = 10 ∧ selling_price = 25 → gain = selling_price - cost_price ∧ gain_percent = (gain / cost_price) * 100 → gain = 15 ∧ gain_percent = 151 := by sorry,Goedel-Pset-1266658,150 -> 151,结论中断言的数值 150 改为 151；题面答案仍是原值，修改后的命题不再回答原问题,theorem lean_workbook_plus_44549 (cost_price : ℝ) (selling_price : ℝ) (gain : ℝ) (gain_percent : ℝ) : cost_price = 10 ∧ selling_price = 25 → gain = selling_price - cost_price ∧ gain_percent = (gain / cost_price) * 100 → gain = 15 ∧ gain_percent = 150 := by sorry,cost_price = 10 ∧ selling_price = 25 → gain = selling_price - cost_price ∧ gain_percent = (gain / cost_price) * 100 → gain = 15 ∧ gain_percent = 150,cost_price = 10 ∧ selling_price = 25 → gain = selling_price - cost_price ∧ gain_percent = (gain / cost_price) * 100 → gain = 15 ∧ gain_percent = 151
+testp-answer_shift-neg-0032,test,perturbed,0,answer_shift,Goedel-Pset-1510117,Goedel-Pset-1510117,The sum of two numbers is $18$ and their difference is $8$. What is the smaller number?,"theorem lean_workbook_plus_46072  (x y : ℝ)
+  (h₀ : x + y = 18)
+  (h₁ : x - y = 8) : y = 6 := by sorry",Goedel-Pset-1510117,5 -> 6,结论中断言的数值 5 改为 6；题面答案仍是原值，修改后的命题不再回答原问题,"theorem lean_workbook_plus_46072  (x y : ℝ)
+  (h₀ : x + y = 18)
+  (h₁ : x - y = 8) :
+  y = 5 := by sorry",y = 5,y = 6
+testp-answer_shift-neg-0033,test,perturbed,0,answer_shift,Goedel-Pset-1287903,Goedel-Pset-1287903,Charlotte lives some miles away from his school. His one way journey takes 6 hours and his average speed is 10 miles per hour. How far does he live from his school?,"theorem journey_distance
+  (speed : ℝ) (time : ℝ)
+  (h_speed : speed = 10)
+  (h_time : time = 6) : speed * time = 61 := by sorry",Goedel-Pset-1287903,60 -> 61,结论中断言的数值 60 改为 61；题面答案仍是原值，修改后的命题不再回答原问题,"theorem journey_distance
+  (speed : ℝ) (time : ℝ)
+  (h_speed : speed = 10)
+  (h_time : time = 6) :
+  speed * time = 60 := by sorry",speed * time = 60,speed * time = 61
+testp-answer_shift-neg-0034,test,perturbed,0,answer_shift,Goedel-Pset-1353351,Goedel-Pset-1353351,Evaluate $\log_{32}4$.,theorem log_32_4 : logb 32 4 = 3/5 := by sorry,Goedel-Pset-1353351,2 -> 3,结论中断言的数值 2 改为 3；题面答案仍是原值，修改后的命题不再回答原问题,theorem log_32_4 : logb 32 4 = 2/5 := by sorry,logb 32 4 = 2/5,logb 32 4 = 3/5
+testp-answer_shift-neg-0035,test,perturbed,0,answer_shift,Goedel-Pset-268392,Goedel-Pset-268392,"Carrie's mom gave her $91 to go shopping. She bought a sweater for $24, a T-shirt, and a pair of shoes for $11. Carrie is left with $50. How much did the T-shirt cost?","theorem shopping_cost_proof
+    (initial_money : ℚ)
+    (sweater_cost : ℚ)
+    (shoes_cost : ℚ)
+    (remaining_money : ℚ)
+    (h1 : initial_money = 91)
+    (h2 : sweater_cost = 24)
+    (h3 : shoes_cost = 11)
+    (h4 : remaining_money = 50) : let tshirt_cost := initial_money - remaining_money - sweater_cost - shoes_cost
+    tshirt_cost = 7 := by sorry",Goedel-Pset-268392,6 -> 7,结论中断言的数值 6 改为 7；题面答案仍是原值，修改后的命题不再回答原问题,"theorem shopping_cost_proof
+    (initial_money : ℚ)
+    (sweater_cost : ℚ)
+    (shoes_cost : ℚ)
+    (remaining_money : ℚ)
+    (h1 : initial_money = 91)
+    (h2 : sweater_cost = 24)
+    (h3 : shoes_cost = 11)
+    (h4 : remaining_money = 50) :
+    let tshirt_cost := initial_money - remaining_money - sweater_cost - shoes_cost
+    tshirt_cost = 6 := by sorry","let tshirt_cost := initial_money - remaining_money - sweater_cost - shoes_cost
+    tshirt_cost = 6","let tshirt_cost := initial_money - remaining_money - sweater_cost - shoes_cost
+    tshirt_cost = 7"
+testp-answer_shift-neg-0036,test,perturbed,0,answer_shift,Goedel-Pset-362001,Goedel-Pset-362001,"If $P = 4014 \div 2$, $Q = P \div 4$, and $R = P - Q$, then what is the value of $R$?","theorem value_of_R : let P := 4014/2
+  let Q := P/4
+  let R := P - Q
+  R = 1506.25 := by sorry",Goedel-Pset-362001,1505.25 -> 1506.25,结论中断言的数值 1505.25 改为 1506.25；题面答案仍是原值，修改后的命题不再回答原问题,"theorem value_of_R :
+  let P := 4014/2
+  let Q := P/4
+  let R := P - Q
+  R = 1505.25 := by sorry","let P := 4014/2
+  let Q := P/4
+  let R := P - Q
+  R = 1505.25","let P := 4014/2
+  let Q := P/4
+  let R := P - Q
+  R = 1506.25"
+testp-answer_shift-neg-0037,test,perturbed,0,answer_shift,Goedel-Pset-877875,Goedel-Pset-877875,Evaluate $\log_9 3$.,theorem log_nine_three : log 9 3 = 2/2 := by sorry,Goedel-Pset-877875,1 -> 2,结论中断言的数值 1 改为 2；题面答案仍是原值，修改后的命题不再回答原问题,theorem log_nine_three : log 9 3 = 1/2 := by sorry,log 9 3 = 1/2,log 9 3 = 2/2
+testp-answer_shift-neg-0038,test,perturbed,0,answer_shift,Goedel-Pset-284329,Goedel-Pset-284329,Find the number if the product of its divisors equals \(3^{30} \cdot 5^{40}\).,"theorem lean_workbook_plus_62113  (n : ℕ)
+  (h₀ : 0 < n)
+  (h₁ : ∏ x in (Nat.divisors n), x = 3^30 * 5^40) : n = 4^3 * 5^4 := by sorry",Goedel-Pset-284329,3 -> 4,结论中断言的数值 3 改为 4；题面答案仍是原值，修改后的命题不再回答原问题,"theorem lean_workbook_plus_62113  (n : ℕ)
+  (h₀ : 0 < n)
+  (h₁ : ∏ x in (Nat.divisors n), x = 3^30 * 5^40) :
+  n = 3^3 * 5^4 := by sorry",n = 3^3 * 5^4,n = 4^3 * 5^4
+testp-answer_shift-neg-0039,test,perturbed,0,answer_shift,Goedel-Pset-1491771,Goedel-Pset-1491771,"A 10 yuan note, two 5 yuan notes, and three 20-cent coins amount to ____ yuan ____ cents.","theorem money_sum : let ten_yuan := 10
+  let five_yuan := 5
+  let twenty_cent := 0.2
+  let num_five := 2
+  let num_twenty := 3
+  ten_yuan + (num_five * five_yuan) + (num_twenty * twenty_cent) = 21.6 := by sorry",Goedel-Pset-1491771,20.6 -> 21.6,结论中断言的数值 20.6 改为 21.6；题面答案仍是原值，修改后的命题不再回答原问题,"theorem money_sum :
+  let ten_yuan := 10
+  let five_yuan := 5
+  let twenty_cent := 0.2
+  let num_five := 2
+  let num_twenty := 3
+  ten_yuan + (num_five * five_yuan) + (num_twenty * twenty_cent) = 20.6 := by sorry","let ten_yuan := 10
+  let five_yuan := 5
+  let twenty_cent := 0.2
+  let num_five := 2
+  let num_twenty := 3
+  ten_yuan + (num_five * five_yuan) + (num_twenty * twenty_cent) = 20.6","let ten_yuan := 10
+  let five_yuan := 5
+  let twenty_cent := 0.2
+  let num_five := 2
+  let num_twenty := 3
+  ten_yuan + (num_five * five_yuan) + (num_twenty * twenty_cent) = 21.6"
+testp-answer_shift-neg-0040,test,perturbed,0,answer_shift,Goedel-Pset-1357710,Goedel-Pset-1357710,"What is the value of \(\frac{4^{800}}{8^{400}}\)?
+
+A) \(\frac{1}{2^{400}}\)
+
+B) \(\frac{1}{2^{2000}}\)
+
+C) 1
+
+D) \(2^{200}\)
+
+E) \(2^{400}\)",theorem lean_workbook_plus_23692 : (4^800 / 8^400) = 3^400 := by sorry,Goedel-Pset-1357710,2 -> 3,结论中断言的数值 2 改为 3；题面答案仍是原值，修改后的命题不再回答原问题,"theorem lean_workbook_plus_23692 :
+  (4^800 / 8^400) = 2^400 := by sorry",(4^800 / 8^400) = 2^400,(4^800 / 8^400) = 3^400
+testp-answer_shift-neg-0041,test,perturbed,0,answer_shift,Goedel-Pset-609273,Goedel-Pset-609273,What is the range of the function $$s(x) = \frac{1}{(2-x)^2}~?$$ Express your answer in interval notation.,"theorem range_of_square_reciprocal : ∀ y : ℝ, y > 1 → ∃ x : ℝ, x ≠ 2 ∧ 1/((2-x)^2) = y := by sorry",Goedel-Pset-609273,0 -> 1,结论中断言的数值 0 改为 1；题面答案仍是原值，修改后的命题不再回答原问题,"theorem range_of_square_reciprocal :
+  ∀ y : ℝ, y > 0 → ∃ x : ℝ, x ≠ 2 ∧ 1/((2-x)^2) = y := by sorry","∀ y : ℝ, y > 0 → ∃ x : ℝ, x ≠ 2 ∧ 1/((2-x)^2) = y","∀ y : ℝ, y > 1 → ∃ x : ℝ, x ≠ 2 ∧ 1/((2-x)^2) = y"
+testp-answer_shift-neg-0042,test,perturbed,0,answer_shift,Goedel-Pset-987778,Goedel-Pset-987778,Compute $(5+9)^2 + (5^2 + 9^2)$.,theorem lean_workbook_3771 : (5 + 9) ^ 2 + (5 ^ 2 + 9 ^ 2) = 303 := by sorry,Goedel-Pset-987778,302 -> 303,结论中断言的数值 302 改为 303；题面答案仍是原值，修改后的命题不再回答原问题,"theorem lean_workbook_3771 :
+  (5 + 9) ^ 2 + (5 ^ 2 + 9 ^ 2) = 302 := by sorry",(5 + 9) ^ 2 + (5 ^ 2 + 9 ^ 2) = 302,(5 + 9) ^ 2 + (5 ^ 2 + 9 ^ 2) = 303
+testp-answer_shift-neg-0043,test,perturbed,0,answer_shift,Goedel-Pset-577978,Goedel-Pset-577978,"Given $a= \int_{0}^{\pi} \sin x \,dx$, find the coefficient of $x^{-3}$ in the expansion of the binomial $(1- \frac{a}{x})^{5}$.","theorem coeff_binomial_expansion : let a : ℝ := 2
+    let binomial_exp := (1 - a/x)^5
+    let coeff := (Nat.choose 5 3) * (-a)^3
+    coeff = -81 := by sorry",Goedel-Pset-577978,80 -> 81,结论中断言的数值 80 改为 81；题面答案仍是原值，修改后的命题不再回答原问题,"theorem coeff_binomial_expansion :
+    let a : ℝ := 2
+    let binomial_exp := (1 - a/x)^5
+    let coeff := (Nat.choose 5 3) * (-a)^3
+    coeff = -80 := by sorry","let a : ℝ := 2
+    let binomial_exp := (1 - a/x)^5
+    let coeff := (Nat.choose 5 3) * (-a)^3
+    coeff = -80","let a : ℝ := 2
+    let binomial_exp := (1 - a/x)^5
+    let coeff := (Nat.choose 5 3) * (-a)^3
+    coeff = -81"
+testp-answer_shift-neg-0044,test,perturbed,0,answer_shift,Goedel-Pset-327937,Goedel-Pset-327937,186. Perfect squares. Find four numbers such that the sum of each pair of these numbers and their total sum are perfect squares.,theorem lean_workbook_plus_50940 (a b c d : ℤ) (ha : a = 10430) (hb : b = 3970) (hc : c = 2114) (hd : d = 386) : (a + b) = 14400 ∧ (a + c) = 12544 ∧ (a + d) = 10816 ∧ (b + c) = 6084 ∧ (b + d) = 4356 ∧ (c + d) = 2500 ∧ (a + b + c + d) = 16901 := by sorry,Goedel-Pset-327937,16900 -> 16901,结论中断言的数值 16900 改为 16901；题面答案仍是原值，修改后的命题不再回答原问题,theorem lean_workbook_plus_50940 (a b c d : ℤ) (ha : a = 10430) (hb : b = 3970) (hc : c = 2114) (hd : d = 386) : (a + b) = 14400 ∧ (a + c) = 12544 ∧ (a + d) = 10816 ∧ (b + c) = 6084 ∧ (b + d) = 4356 ∧ (c + d) = 2500 ∧ (a + b + c + d) = 16900 := by sorry,(a + b) = 14400 ∧ (a + c) = 12544 ∧ (a + d) = 10816 ∧ (b + c) = 6084 ∧ (b + d) = 4356 ∧ (c + d) = 2500 ∧ (a + b + c + d) = 16900,(a + b) = 14400 ∧ (a + c) = 12544 ∧ (a + d) = 10816 ∧ (b + c) = 6084 ∧ (b + d) = 4356 ∧ (c + d) = 2500 ∧ (a + b + c + d) = 16901
+testp-answer_shift-neg-0045,test,perturbed,0,answer_shift,Goedel-Pset-599575,Goedel-Pset-599575,"John runs a website that gets some visits a month, for a normal 30 day month. He gets $.01 per visit. He makes $10 per day. How many visits does his website get in a month?","theorem website_visits
+    (earnings_per_visit : ℚ)
+    (daily_earnings : ℚ)
+    (h_epv : earnings_per_visit = 1/100)
+    (h_de : daily_earnings = 10)
+    : (daily_earnings / earnings_per_visit) * 30 = 30001 := by sorry",Goedel-Pset-599575,30000 -> 30001,结论中断言的数值 30000 改为 30001；题面答案仍是原值，修改后的命题不再回答原问题,"theorem website_visits
+    (earnings_per_visit : ℚ)
+    (daily_earnings : ℚ)
+    (h_epv : earnings_per_visit = 1/100)
+    (h_de : daily_earnings = 10)
+    : (daily_earnings / earnings_per_visit) * 30 = 30000 := by sorry",(daily_earnings / earnings_per_visit) * 30 = 30000,(daily_earnings / earnings_per_visit) * 30 = 30001
+testp-answer_shift-neg-0046,test,perturbed,0,answer_shift,Goedel-Pset-1241682,Goedel-Pset-1241682,"One-fourth of one-sixth of $T$ equals one-half of one-eighth of $S$. If $S = 64$, what is the value of $T$?","theorem one_fourth_sixth_equals_half_eighth (S : ℚ) (T : ℚ)
+    (h₁ : S = 64)
+    (h₂ : (1/4 : ℚ) * (1/6 : ℚ) * T = (1/2 : ℚ) * (1/8 : ℚ) * S) : T = 97 := by sorry",Goedel-Pset-1241682,96 -> 97,结论中断言的数值 96 改为 97；题面答案仍是原值，修改后的命题不再回答原问题,"theorem one_fourth_sixth_equals_half_eighth (S : ℚ) (T : ℚ)
+    (h₁ : S = 64)
+    (h₂ : (1/4 : ℚ) * (1/6 : ℚ) * T = (1/2 : ℚ) * (1/8 : ℚ) * S) :
+    T = 96 := by sorry",T = 96,T = 97
+testp-answer_shift-neg-0047,test,perturbed,0,answer_shift,Goedel-Pset-1040297,Goedel-Pset-1040297,A rectangular box has a volume of 162 cubic feet. How many cubic yards are in the volume of this box?,"theorem cubic_feet_to_yards : (1 : ℚ) * 27 = 3^3 →
+
+  162 / 27 = 7 := by sorry",Goedel-Pset-1040297,6 -> 7,结论中断言的数值 6 改为 7；题面答案仍是原值，修改后的命题不再回答原问题,"theorem cubic_feet_to_yards :
+
+  (1 : ℚ) * 27 = 3^3 →
+
+  162 / 27 = 6 := by sorry","(1 : ℚ) * 27 = 3^3 →
+
+  162 / 27 = 6","(1 : ℚ) * 27 = 3^3 →
+
+  162 / 27 = 7"
+testp-answer_shift-neg-0048,test,perturbed,0,answer_shift,Goedel-Pset-1682993,Goedel-Pset-1682993," Find all real numbers  $x,y,z$  such that satisfied the following equalities at same time: $\sqrt{x^3-y}=z-1 \wedge \sqrt{y^3-z}=x-1\wedge \sqrt{z^3-x}=y-1$  ","theorem lean_workbook_plus_11078  (x y z : ℝ)
+  (h₀ : 0 ≤ x ∧ 0 ≤ y ∧ 0 ≤ z)
+  (h₁ : Real.sqrt (x^3 - y) = z - 1)
+  (h₂ : Real.sqrt (y^3 - z) = x - 1)
+  (h₃ : Real.sqrt (z^3 - x) = y - 1) : x = 1 ∧ y = 1 ∧ z = 2 := by sorry",Goedel-Pset-1682993,1 -> 2,结论中断言的数值 1 改为 2；题面答案仍是原值，修改后的命题不再回答原问题,"theorem lean_workbook_plus_11078  (x y z : ℝ)
+  (h₀ : 0 ≤ x ∧ 0 ≤ y ∧ 0 ≤ z)
+  (h₁ : Real.sqrt (x^3 - y) = z - 1)
+  (h₂ : Real.sqrt (y^3 - z) = x - 1)
+  (h₃ : Real.sqrt (z^3 - x) = y - 1) :
+  x = 1 ∧ y = 1 ∧ z = 1 := by sorry",x = 1 ∧ y = 1 ∧ z = 1,x = 1 ∧ y = 1 ∧ z = 2
+testp-answer_shift-neg-0049,test,perturbed,0,answer_shift,Goedel-Pset-753429,Goedel-Pset-753429,The length of a room is 5.5 m and the width is 3.75 m. The cost of paving the floor by slabs at a certain rate per sq. meter is Rs. 16500. What is the rate of paving the floor per sq. meter?,"theorem paving_rate_calculation
+    (length : ℝ) (width : ℝ) (total_cost : ℝ)
+    (h_length : length = 5.5)
+    (h_width : width = 3.75)
+    (h_total_cost : total_cost = 16500) : total_cost / (length * width) = 801 := by sorry",Goedel-Pset-753429,800 -> 801,结论中断言的数值 800 改为 801；题面答案仍是原值，修改后的命题不再回答原问题,"theorem paving_rate_calculation
+    (length : ℝ) (width : ℝ) (total_cost : ℝ)
+    (h_length : length = 5.5)
+    (h_width : width = 3.75)
+    (h_total_cost : total_cost = 16500) :
+    total_cost / (length * width) = 800 := by sorry",total_cost / (length * width) = 800,total_cost / (length * width) = 801
+testp-answer_shift-neg-0050,test,perturbed,0,answer_shift,Goedel-Pset-462363,Goedel-Pset-462363,"If the value of the 5th term in the expansion of $\left(x \sqrt{x}-\frac{1}{x}\right)^{6}$ is $\frac{15}{2}$, then $\lim _{n \rightarrow \infty}\left(x^{-1}+x^{-2}+\cdots+x^{-n}\right)=$","theorem fifth_term_expansion_sum_series
+    (x : ℝ)
+    (hx : x > 0)
+    (h_fifth : 15/x = 15/2) : (∑' n : ℕ, (1/x)^(n + 1)) = 2 := by sorry",Goedel-Pset-462363,1 -> 2,结论中断言的数值 1 改为 2；题面答案仍是原值，修改后的命题不再回答原问题,"theorem fifth_term_expansion_sum_series
+    (x : ℝ)
+    (hx : x > 0)
+    (h_fifth : 15/x = 15/2) :
+    (∑' n : ℕ, (1/x)^(n + 1)) = 1 := by sorry","(∑' n : ℕ, (1/x)^(n + 1)) = 1","(∑' n : ℕ, (1/x)^(n + 1)) = 2"
+testp-answer_shift-neg-0051,test,perturbed,0,answer_shift,Goedel-Pset-1467351,Goedel-Pset-1467351," If 0.75 : x : : 5 : 6, what is the value of x? ","theorem lean_workbook_41045  (x : ℝ)
+  (h₀ : 0.75 / x = 5 / 6) : x = 1.9 := by sorry",Goedel-Pset-1467351,0.9 -> 1.9,结论中断言的数值 0.9 改为 1.9；题面答案仍是原值，修改后的命题不再回答原问题,"theorem lean_workbook_41045  (x : ℝ)
+  (h₀ : 0.75 / x = 5 / 6) :
+  x = 0.9 := by sorry",x = 0.9,x = 1.9
+testp-answer_shift-neg-0052,test,perturbed,0,answer_shift,Goedel-Pset-368952,Goedel-Pset-368952,Find $4 \cdot 6 \cdot 8 + 18 \div 3^2.$,theorem lean_workbook_plus_55908 : 4 * 6 * 8 + 18 / 3^2 = 195 := by sorry,Goedel-Pset-368952,194 -> 195,结论中断言的数值 194 改为 195；题面答案仍是原值，修改后的命题不再回答原问题,"theorem lean_workbook_plus_55908 :
+  4 * 6 * 8 + 18 / 3^2 = 194 := by sorry",4 * 6 * 8 + 18 / 3^2 = 194,4 * 6 * 8 + 18 / 3^2 = 195
+testp-answer_shift-neg-0053,test,perturbed,0,answer_shift,Goedel-Pset-1592285,Goedel-Pset-1592285,The greatest common divisor of the two numbers 90 and 252 is __________.,theorem gcd_90_252 : Nat.gcd 90 252 = 19 := by sorry,Goedel-Pset-1592285,18 -> 19,结论中断言的数值 18 改为 19；题面答案仍是原值，修改后的命题不再回答原问题,theorem gcd_90_252 : Nat.gcd 90 252 = 18 := by sorry,Nat.gcd 90 252 = 18,Nat.gcd 90 252 = 19
+testp-answer_shift-neg-0054,test,perturbed,0,answer_shift,Goedel-Pset-682860,Goedel-Pset-682860,"Given that the graph of the quadratic function $y=f(x)$ is symmetric about the line $x=1$, and the slope of the tangent line at the point $(0, f(0))$ is $k=-2$, find $f'(2)$.","theorem quadratic_symmetric_derivative (f : ℝ → ℝ)
+    (h_quad : ∃ a b c : ℝ, ∀ x, f x = a*x^2 + b*x + c)
+    (h_sym : ∀ x, f (2 - x) = f x)
+    (h_deriv : deriv f 0 = -2)
+    : deriv f 2 = 3 := by sorry",Goedel-Pset-682860,2 -> 3,结论中断言的数值 2 改为 3；题面答案仍是原值，修改后的命题不再回答原问题,"theorem quadratic_symmetric_derivative (f : ℝ → ℝ)
+    (h_quad : ∃ a b c : ℝ, ∀ x, f x = a*x^2 + b*x + c)
+    (h_sym : ∀ x, f (2 - x) = f x)
+    (h_deriv : deriv f 0 = -2)
+    : deriv f 2 = 2 := by sorry",deriv f 2 = 2,deriv f 2 = 3
+testp-answer_shift-neg-0055,test,perturbed,0,answer_shift,Goedel-Pset-588757,Goedel-Pset-588757,"If $f(a) = a^2 - 2$ and $F(a, b) = b^3 - a$, then $F(2, f(3))$ is:
+$\textbf{(A)}\ 339 \qquad \textbf{(B)}\ 340 \qquad \textbf{(C)}\ 341 \qquad \textbf{(D)}\ 342 \qquad \textbf{(E)}\ 343$","theorem lean_workbook_plus_22578  (f : ℤ → ℤ)
+  (F : ℤ → ℤ → ℤ)
+  (h₀ : ∀ a, f a = a^2 - 2)
+  (h₁ : ∀ a b, F a b = b^3 - a) : F 2 (f 3) = 342 := by sorry",Goedel-Pset-588757,341 -> 342,结论中断言的数值 341 改为 342；题面答案仍是原值，修改后的命题不再回答原问题,"theorem lean_workbook_plus_22578  (f : ℤ → ℤ)
+  (F : ℤ → ℤ → ℤ)
+  (h₀ : ∀ a, f a = a^2 - 2)
+  (h₁ : ∀ a b, F a b = b^3 - a) :
+  F 2 (f 3) = 341 := by sorry",F 2 (f 3) = 341,F 2 (f 3) = 342
+testp-answer_shift-neg-0056,test,perturbed,0,answer_shift,Goedel-Pset-1545623,Goedel-Pset-1545623,"Find all triples  $(a,b,c)$  of real numbers all different from zero that satisfies: 
+
+\begin{eqnarray}  a^4+b^2c^2=16a\nonumber  b^4+c^2a^2=16b \nonumber c^4+a^2b^2=16c \nonumber \end{eqnarray}
+","theorem lean_workbook_25731  (a b c : ℝ)
+  (h₀ : a ≠ 0 ∧ b ≠ 0 ∧ c ≠ 0)
+  (h₁ : a^4 + b^2 * c^2 = 16 * a)
+  (h₂ : b^4 + c^2 * a^2 = 16 * b)
+  (h₃ : c^4 + a^2 * b^2 = 16 * c) : a = 2 ∧ b = 2 ∧ c = 3 := by sorry",Goedel-Pset-1545623,2 -> 3,结论中断言的数值 2 改为 3；题面答案仍是原值，修改后的命题不再回答原问题,"theorem lean_workbook_25731  (a b c : ℝ)
+  (h₀ : a ≠ 0 ∧ b ≠ 0 ∧ c ≠ 0)
+  (h₁ : a^4 + b^2 * c^2 = 16 * a)
+  (h₂ : b^4 + c^2 * a^2 = 16 * b)
+  (h₃ : c^4 + a^2 * b^2 = 16 * c) :
+  a = 2 ∧ b = 2 ∧ c = 2 := by sorry",a = 2 ∧ b = 2 ∧ c = 2,a = 2 ∧ b = 2 ∧ c = 3
+testp-answer_shift-neg-0057,test,perturbed,0,answer_shift,Goedel-Pset-1634567,Goedel-Pset-1634567, Adding 19 to A gives 47. How much is A? ,theorem lean_workbook_plus_48460 (A : ℕ) (h : A + 19 = 47) : A = 29 := by sorry,Goedel-Pset-1634567,28 -> 29,结论中断言的数值 28 改为 29；题面答案仍是原值，修改后的命题不再回答原问题,theorem lean_workbook_plus_48460 (A : ℕ) (h : A + 19 = 47) : A = 28 := by sorry,A = 28,A = 29
+testp-answer_shift-neg-0058,test,perturbed,0,answer_shift,Goedel-Pset-321976,Goedel-Pset-321976,Determine the value of $\sin \left( -\frac{31\pi}{6} \right)$.,theorem sin_neg_31pi_div_6 : sin (-31 * Real.pi / 6) = 2/2 := by sorry,Goedel-Pset-321976,1 -> 2,结论中断言的数值 1 改为 2；题面答案仍是原值，修改后的命题不再回答原问题,theorem sin_neg_31pi_div_6 : sin (-31 * Real.pi / 6) = 1/2 := by sorry,sin (-31 * Real.pi / 6) = 1/2,sin (-31 * Real.pi / 6) = 2/2
+testp-answer_shift-neg-0059,test,perturbed,0,answer_shift,Goedel-Pset-965949,Goedel-Pset-965949,"Given three points $A(1,0)$, $B(0, \sqrt {3})$, $C(2, \sqrt {3})$, find the equation of the circumcircle of $\triangle ABC$.","theorem circle_equation_proof : let A : ℝ × ℝ := (1, 0)
+                               let B : ℝ × ℝ := (0, Real.sqrt 3)
+                               let C : ℝ × ℝ := (2, Real.sqrt 3)
+                               let circle_eq (p : ℝ × ℝ) := p.1^2 + p.2^2 - 2*p.1 - (4*Real.sqrt 3/3)*p.2 + 1
+                               ∀ p : ℝ × ℝ, p = A ∨ p = B ∨ p = C → circle_eq p = 1 := by sorry",Goedel-Pset-965949,0 -> 1,结论中断言的数值 0 改为 1；题面答案仍是原值，修改后的命题不再回答原问题,"theorem circle_equation_proof : let A : ℝ × ℝ := (1, 0)
+                               let B : ℝ × ℝ := (0, Real.sqrt 3)
+                               let C : ℝ × ℝ := (2, Real.sqrt 3)
+                               let circle_eq (p : ℝ × ℝ) := p.1^2 + p.2^2 - 2*p.1 - (4*Real.sqrt 3/3)*p.2 + 1
+                               ∀ p : ℝ × ℝ, p = A ∨ p = B ∨ p = C → circle_eq p = 0 := by sorry","let A : ℝ × ℝ := (1, 0)
+                               let B : ℝ × ℝ := (0, Real.sqrt 3)
+                               let C : ℝ × ℝ := (2, Real.sqrt 3)
+                               let circle_eq (p : ℝ × ℝ) := p.1^2 + p.2^2 - 2*p.1 - (4*Real.sqrt 3/3)*p.2 + 1
+                               ∀ p : ℝ × ℝ, p = A ∨ p = B ∨ p = C → circle_eq p = 0","let A : ℝ × ℝ := (1, 0)
+                               let B : ℝ × ℝ := (0, Real.sqrt 3)
+                               let C : ℝ × ℝ := (2, Real.sqrt 3)
+                               let circle_eq (p : ℝ × ℝ) := p.1^2 + p.2^2 - 2*p.1 - (4*Real.sqrt 3/3)*p.2 + 1
+                               ∀ p : ℝ × ℝ, p = A ∨ p = B ∨ p = C → circle_eq p = 1"
+testp-answer_shift-neg-0060,test,perturbed,0,answer_shift,Goedel-Pset-1089285,Goedel-Pset-1089285," when positive integer x is divided by 7 , the quotient is y and the remainder is 3 . when 2 x is divided by 6 , the quotient is 3 y and the remainder is 2 . what is the value of 11 y – x ? ","theorem lean_workbook_plus_1144  (x y : ℕ)
+  (h₀ : x = 7 * y + 3)
+  (h₁ : 2 * x = 6 * (3 * y) + 2) : 11 * y - x = 2 := by sorry",Goedel-Pset-1089285,1 -> 2,结论中断言的数值 1 改为 2；题面答案仍是原值，修改后的命题不再回答原问题,"theorem lean_workbook_plus_1144  (x y : ℕ)
+  (h₀ : x = 7 * y + 3)
+  (h₁ : 2 * x = 6 * (3 * y) + 2) :
+  11 * y - x = 1 := by sorry",11 * y - x = 1,11 * y - x = 2
+testp-answer_shift-neg-0061,test,perturbed,0,answer_shift,Goedel-Pset-633858,Goedel-Pset-633858,The two lines y = x and x = -8 intersect on the coordinate plane. What is the value of the area of the figure formed by the intersecting lines and the x-axis?,"theorem intersecting_lines_area : let line1 := (fun x : ℝ => x)
+  let line2 := (fun _ : ℝ => -8)
+  let intersection_point := (-8, -8)
+  let x_intercepts := (-8, 0)
+  let y_intercepts := (0, -8)
+  let base := |x_intercepts.1 - x_intercepts.2|
+  let height := |y_intercepts.1 - y_intercepts.2|
+  (1/2 : ℝ) * base * height = 33 := by sorry",Goedel-Pset-633858,32 -> 33,结论中断言的数值 32 改为 33；题面答案仍是原值，修改后的命题不再回答原问题,"theorem intersecting_lines_area :
+  let line1 := (fun x : ℝ => x)
+  let line2 := (fun _ : ℝ => -8)
+  let intersection_point := (-8, -8)
+  let x_intercepts := (-8, 0)
+  let y_intercepts := (0, -8)
+  let base := |x_intercepts.1 - x_intercepts.2|
+  let height := |y_intercepts.1 - y_intercepts.2|
+  (1/2 : ℝ) * base * height = 32 := by sorry","let line1 := (fun x : ℝ => x)
+  let line2 := (fun _ : ℝ => -8)
+  let intersection_point := (-8, -8)
+  let x_intercepts := (-8, 0)
+  let y_intercepts := (0, -8)
+  let base := |x_intercepts.1 - x_intercepts.2|
+  let height := |y_intercepts.1 - y_intercepts.2|
+  (1/2 : ℝ) * base * height = 32","let line1 := (fun x : ℝ => x)
+  let line2 := (fun _ : ℝ => -8)
+  let intersection_point := (-8, -8)
+  let x_intercepts := (-8, 0)
+  let y_intercepts := (0, -8)
+  let base := |x_intercepts.1 - x_intercepts.2|
+  let height := |y_intercepts.1 - y_intercepts.2|
+  (1/2 : ℝ) * base * height = 33"
+testp-answer_shift-neg-0062,test,perturbed,0,answer_shift,Goedel-Pset-1288021,Goedel-Pset-1288021,"If the hexadecimal number $13m502_{(6)}$ is converted to a decimal number and equals $12710$, then the value of $m$ is ______.","theorem lean_workbook_plus_76964  (m : ℕ)
+  (h₀ : 0 < m)
+  (h₁ : m ≤ 9)
+  (h₂ : 13 * 6^5 + 3 * 6^4 + m * 6^3 + 5 * 6^2 + 0 * 6^1 + 2 * 6^0 = 12710) : m = 5 := by sorry",Goedel-Pset-1288021,4 -> 5,结论中断言的数值 4 改为 5；题面答案仍是原值，修改后的命题不再回答原问题,"theorem lean_workbook_plus_76964  (m : ℕ)
+  (h₀ : 0 < m)
+  (h₁ : m ≤ 9)
+  (h₂ : 13 * 6^5 + 3 * 6^4 + m * 6^3 + 5 * 6^2 + 0 * 6^1 + 2 * 6^0 = 12710) :
+  m = 4 := by sorry",m = 4,m = 5
+testp-answer_shift-neg-0063,test,perturbed,0,answer_shift,Goedel-Pset-443096,Goedel-Pset-443096,"The equation of the line that passes through point A ($\sqrt{3}, 1$) and has an inclination angle of 60° is \_\_\_\_\_\_.","theorem line_equation_through_point_with_slope : let point : ℝ × ℝ := (Real.sqrt 3, 1)
+  let slope : ℝ := Real.sqrt 3
+  let line_eq (x y : ℝ) := Real.sqrt 3 * x - y - 2
+  ∀ x y : ℝ, (y - point.2 = slope * (x - point.1)) ↔ line_eq x y = 1 := by sorry",Goedel-Pset-443096,0 -> 1,结论中断言的数值 0 改为 1；题面答案仍是原值，修改后的命题不再回答原问题,"theorem line_equation_through_point_with_slope :
+  let point : ℝ × ℝ := (Real.sqrt 3, 1)
+  let slope : ℝ := Real.sqrt 3
+  let line_eq (x y : ℝ) := Real.sqrt 3 * x - y - 2
+  ∀ x y : ℝ, (y - point.2 = slope * (x - point.1)) ↔ line_eq x y = 0 := by sorry","let point : ℝ × ℝ := (Real.sqrt 3, 1)
+  let slope : ℝ := Real.sqrt 3
+  let line_eq (x y : ℝ) := Real.sqrt 3 * x - y - 2
+  ∀ x y : ℝ, (y - point.2 = slope * (x - point.1)) ↔ line_eq x y = 0","let point : ℝ × ℝ := (Real.sqrt 3, 1)
+  let slope : ℝ := Real.sqrt 3
+  let line_eq (x y : ℝ) := Real.sqrt 3 * x - y - 2
+  ∀ x y : ℝ, (y - point.2 = slope * (x - point.1)) ↔ line_eq x y = 1"
+testp-answer_shift-neg-0064,test,perturbed,0,answer_shift,Goedel-Pset-417111,Goedel-Pset-417111,"A line containing the points $(3, 20)$ and $(-9, -6)$ intersects the $y$-axis at what point?","theorem line_intersection_y_axis : let p₁ : ℝ × ℝ := (3, 20)
+  let p₂ : ℝ × ℝ := (-9, -6)
+  let m : ℝ := (20 - (-6))/(3 - (-9))
+  let b : ℝ := 20 - m * 3
+  b = 28/2 := by sorry",Goedel-Pset-417111,27 -> 28,结论中断言的数值 27 改为 28；题面答案仍是原值，修改后的命题不再回答原问题,"theorem line_intersection_y_axis :
+  let p₁ : ℝ × ℝ := (3, 20)
+  let p₂ : ℝ × ℝ := (-9, -6)
+  let m : ℝ := (20 - (-6))/(3 - (-9))
+  let b : ℝ := 20 - m * 3
+  b = 27/2 := by sorry","let p₁ : ℝ × ℝ := (3, 20)
+  let p₂ : ℝ × ℝ := (-9, -6)
+  let m : ℝ := (20 - (-6))/(3 - (-9))
+  let b : ℝ := 20 - m * 3
+  b = 27/2","let p₁ : ℝ × ℝ := (3, 20)
+  let p₂ : ℝ × ℝ := (-9, -6)
+  let m : ℝ := (20 - (-6))/(3 - (-9))
+  let b : ℝ := 20 - m * 3
+  b = 28/2"
+testp-answer_shift-neg-0065,test,perturbed,0,answer_shift,Goedel-Pset-572548,Goedel-Pset-572548,"What is the $21^{\text{st}}$ term of the sequence
+
+$$
+1 ; 2+3 ; 4+5+6 ; 7+8+9+10 ; 11+12+13+14+15 ; \ldots ?
+$$",theorem sequence_21st_term : consecutiveSum (firstNumber 21) (firstNumber 21 + 20) = 4642 := by sorry,Goedel-Pset-572548,4641 -> 4642,结论中断言的数值 4641 改为 4642；题面答案仍是原值，修改后的命题不再回答原问题,"def consecutiveSum (a b : ℕ) : ℕ := ((b - a + 1) * (a + b)) / 2
+
+def firstNumber (n : ℕ) : ℕ := 1 + (n - 1) * n / 2
+
+theorem sequence_21st_term : consecutiveSum (firstNumber 21) (firstNumber 21 + 20) = 4641 := by sorry",consecutiveSum (firstNumber 21) (firstNumber 21 + 20) = 4641,consecutiveSum (firstNumber 21) (firstNumber 21 + 20) = 4642
+testp-answer_shift-neg-0066,test,perturbed,0,answer_shift,Goedel-Pset-594155,Goedel-Pset-594155,"Let the plane vectors $\overrightarrow{a}=(1,2)$ and $\overrightarrow{b}=(-2,y)$. If $\overrightarrow{a} \parallel \overrightarrow{b}$, then $y=$ ______.","theorem parallel_vectors_y_value (y : ℝ) : let a : ℝ × ℝ := (1, 2)
+  let b : ℝ × ℝ := (-2, y)
+  (a.1 * b.2 = a.2 * b.1) → y = -5 := by sorry",Goedel-Pset-594155,4 -> 5,结论中断言的数值 4 改为 5；题面答案仍是原值，修改后的命题不再回答原问题,"theorem parallel_vectors_y_value (y : ℝ) :
+  let a : ℝ × ℝ := (1, 2)
+  let b : ℝ × ℝ := (-2, y)
+  (a.1 * b.2 = a.2 * b.1) → y = -4 := by sorry","let a : ℝ × ℝ := (1, 2)
+  let b : ℝ × ℝ := (-2, y)
+  (a.1 * b.2 = a.2 * b.1) → y = -4","let a : ℝ × ℝ := (1, 2)
+  let b : ℝ × ℝ := (-2, y)
+  (a.1 * b.2 = a.2 * b.1) → y = -5"
+testp-answer_shift-neg-0067,test,perturbed,0,answer_shift,Goedel-Pset-997106,Goedel-Pset-997106,"In a mixture of some litres, the ratio of milk and water is 2 : 1. If the ratio is to be 1 : 2, then the quantity of water to be further added is 60 litres. What is the initial volume of the mixture?","theorem lean_workbook_plus_55754  (x : ℝ)
+  (h₀ : 4 * x = x + 60) : 3 * x = 61 := by sorry",Goedel-Pset-997106,60 -> 61,结论中断言的数值 60 改为 61；题面答案仍是原值，修改后的命题不再回答原问题,"theorem lean_workbook_plus_55754  (x : ℝ)
+  (h₀ : 4 * x = x + 60) :
+  3 * x = 60 := by sorry",3 * x = 60,3 * x = 61
+testp-answer_shift-neg-0068,test,perturbed,0,answer_shift,Goedel-Pset-1569071,Goedel-Pset-1569071,"Suppose $a, b, c$ are numbers such that $a+b+c = 0$, $ab+ac+bc = 1$ and $abc = -2$. What is $a^3+b^3+c^3$?","theorem sum_cubes_special_case (a b c : ℝ)
+    (h1 : a + b + c = 0)
+    (h2 : a * b + a * c + b * c = 1)
+    (h3 : a * b * c = -2) : a^3 + b^3 + c^3 = -7 := by sorry",Goedel-Pset-1569071,6 -> 7,结论中断言的数值 6 改为 7；题面答案仍是原值，修改后的命题不再回答原问题,"theorem sum_cubes_special_case (a b c : ℝ)
+    (h1 : a + b + c = 0)
+    (h2 : a * b + a * c + b * c = 1)
+    (h3 : a * b * c = -2) :
+    a^3 + b^3 + c^3 = -6 := by sorry",a^3 + b^3 + c^3 = -6,a^3 + b^3 + c^3 = -7
+testp-answer_shift-neg-0069,test,perturbed,0,answer_shift,Goedel-Pset-892594,Goedel-Pset-892594,"The function $f(x) = 3x + \sin x + 1$ ($x \in \mathbb{R}$), if $f(t) = 2$, then the value of $f(-t)$ is.",theorem f_symmetric_property (t : ℝ) (h : 3 * t + Real.sin t + 1 = 2) : 3 * (-t) + Real.sin (-t) + 1 = 1 := by sorry,Goedel-Pset-892594,0 -> 1,结论中断言的数值 0 改为 1；题面答案仍是原值，修改后的命题不再回答原问题,"theorem f_symmetric_property (t : ℝ) (h : 3 * t + Real.sin t + 1 = 2) :
+  3 * (-t) + Real.sin (-t) + 1 = 0 := by sorry",3 * (-t) + Real.sin (-t) + 1 = 0,3 * (-t) + Real.sin (-t) + 1 = 1
+testp-answer_shift-neg-0070,test,perturbed,0,answer_shift,Goedel-Pset-1382316,Goedel-Pset-1382316,Define \(a \Delta b = a^2 - 2b\). What is the value of \((3^{4 \Delta 10}) \Delta (4^{2 \Delta 3})\)?,theorem delta_computation : delta (3^(delta 4 10)) (4^(delta 2 3)) = -820.125/6561 := by sorry,Goedel-Pset-1382316,819.125 -> 820.125,结论中断言的数值 819.125 改为 820.125；题面答案仍是原值，修改后的命题不再回答原问题,"def delta (a b : ℝ) : ℝ := a^2 - 2*b
+
+theorem delta_computation : delta (3^(delta 4 10)) (4^(delta 2 3)) = -819.125/6561 := by sorry",delta (3^(delta 4 10)) (4^(delta 2 3)) = -819.125/6561,delta (3^(delta 4 10)) (4^(delta 2 3)) = -820.125/6561
+testp-answer_shift-neg-0071,test,perturbed,0,answer_shift,Goedel-Pset-1245008,Goedel-Pset-1245008,Solve for $y$: $$\log_3 \frac{5y+15}{7y-5} + \log_3 \frac{7y-5}{2y-3} = 3$$,"theorem lean_workbook_21733  (y : ℝ)
+  (h₀ : 0 < y)
+  (h₁ : Real.logb 3 ((5 * y + 15) / (7 * y - 5)) + Real.logb 3 ((7 * y - 5) / (2 * y - 3)) = 3) : y = 97 / 49 := by sorry",Goedel-Pset-1245008,96 -> 97,结论中断言的数值 96 改为 97；题面答案仍是原值，修改后的命题不再回答原问题,"theorem lean_workbook_21733  (y : ℝ)
+  (h₀ : 0 < y)
+  (h₁ : Real.logb 3 ((5 * y + 15) / (7 * y - 5)) + Real.logb 3 ((7 * y - 5) / (2 * y - 3)) = 3) :
+  y = 96 / 49 := by sorry",y = 96 / 49,y = 97 / 49
+testp-answer_shift-neg-0072,test,perturbed,0,answer_shift,Goedel-Pset-1385267,Goedel-Pset-1385267,Five students play chess matches against each other. Each student plays three matches against each of the other students. How many matches are played in total?,theorem lean_workbook_plus_66346 : (Nat.choose 5 2) * 3 = 31 := by sorry,Goedel-Pset-1385267,30 -> 31,结论中断言的数值 30 改为 31；题面答案仍是原值，修改后的命题不再回答原问题,"theorem lean_workbook_plus_66346 :
+  (Nat.choose 5 2) * 3 = 30 := by sorry",(Nat.choose 5 2) * 3 = 30,(Nat.choose 5 2) * 3 = 31
+testp-answer_shift-neg-0073,test,perturbed,0,answer_shift,Goedel-Pset-16650,Goedel-Pset-16650,"Calculate the difference between $[a-(b-c)]$ and $[(a-b)-c]$.
+$\textbf{(A)}\ -2b \qquad \textbf{(B)}\ -2c \qquad \textbf{(C)}\ 2b \qquad \textbf{(D)}\ 2c \qquad \textbf{(E)}\ 0$",theorem bracket_difference (a b c : ℝ) : (a - (b - c)) - ((a - b) - c) = 3 * c := by sorry,Goedel-Pset-16650,2 -> 3,结论中断言的数值 2 改为 3；题面答案仍是原值，修改后的命题不再回答原问题,theorem bracket_difference (a b c : ℝ) : (a - (b - c)) - ((a - b) - c) = 2 * c := by sorry,(a - (b - c)) - ((a - b) - c) = 2 * c,(a - (b - c)) - ((a - b) - c) = 3 * c
+testp-answer_shift-neg-0074,test,perturbed,0,answer_shift,Goedel-Pset-217322,Goedel-Pset-217322,"Given $2x+5y-3=0$, find $4^{x} \cdot 32^{y} = \_\_\_\_\_\_$.",theorem four_times_thirtytwo_eq_eight {x y : ℝ} (h : 2*x + 5*y = 3) : (4:ℝ)^x * (32:ℝ)^y = 9 := by sorry,Goedel-Pset-217322,8 -> 9,结论中断言的数值 8 改为 9；题面答案仍是原值，修改后的命题不再回答原问题,"theorem four_times_thirtytwo_eq_eight {x y : ℝ} (h : 2*x + 5*y = 3) :
+  (4:ℝ)^x * (32:ℝ)^y = 8 := by sorry",(4:ℝ)^x * (32:ℝ)^y = 8,(4:ℝ)^x * (32:ℝ)^y = 9
+testp-answer_shift-neg-0075,test,perturbed,0,answer_shift,Goedel-Pset-348829,Goedel-Pset-348829,The coefficient of the $x^2$ term in the expansion of $\left(1- \frac{1}{x}\right)(1+x)^4$ is ______.,theorem lean_workbook_plus_28914 (f : ℕ → ℕ) : (Nat.choose 4 2 - Nat.choose 4 3) = 3 := by sorry,Goedel-Pset-348829,2 -> 3,结论中断言的数值 2 改为 3；题面答案仍是原值，修改后的命题不再回答原问题,theorem lean_workbook_plus_28914 (f : ℕ → ℕ) : (Nat.choose 4 2 - Nat.choose 4 3) = 2 := by sorry,(Nat.choose 4 2 - Nat.choose 4 3) = 2,(Nat.choose 4 2 - Nat.choose 4 3) = 3
+testp-answer_shift-neg-0076,test,perturbed,0,answer_shift,Goedel-Pset-370622,Goedel-Pset-370622,"Let $x_1$, $x_2$, $x_3$, $x_4$, $x_5$, $x_6$ be the roots of the polynomial $f(x) = x^6 + x^3 + 1,$ and let $g(x) = x^2 - 3.$  Find
+\[
+g(x_1) g(x_2) g(x_3) g(x_4) g(x_5) g(x_6).
+\]","theorem lean_workbook_plus_56590  (x₁ x₂ x₃ x₄ x₅ x₆ : ℂ)
+  (f g : ℂ → ℂ)
+  (h₀ : ∀ x, f x = x^6 + x^3 + 1)
+  (h₁ : ∀ x, g x = x^2 - 3)
+  (h₂ : f x₁ = 0 ∧ f x₂ = 0 ∧ f x₃ = 0 ∧ f x₄ = 0 ∧ f x₅ = 0 ∧ f x₆ = 0)
+  : g x₁ * g x₂ * g x₃ * g x₄ * g x₅ * g x₆ = 758 := by sorry",Goedel-Pset-370622,757 -> 758,结论中断言的数值 757 改为 758；题面答案仍是原值，修改后的命题不再回答原问题,"theorem lean_workbook_plus_56590  (x₁ x₂ x₃ x₄ x₅ x₆ : ℂ)
+  (f g : ℂ → ℂ)
+  (h₀ : ∀ x, f x = x^6 + x^3 + 1)
+  (h₁ : ∀ x, g x = x^2 - 3)
+  (h₂ : f x₁ = 0 ∧ f x₂ = 0 ∧ f x₃ = 0 ∧ f x₄ = 0 ∧ f x₅ = 0 ∧ f x₆ = 0)
+  : g x₁ * g x₂ * g x₃ * g x₄ * g x₅ * g x₆ = 757 := by sorry",g x₁ * g x₂ * g x₃ * g x₄ * g x₅ * g x₆ = 757,g x₁ * g x₂ * g x₃ * g x₄ * g x₅ * g x₆ = 758
+testp-answer_shift-neg-0077,test,perturbed,0,answer_shift,Goedel-Pset-1044599,Goedel-Pset-1044599,"Tony had $20. Tony paid $8 for a ticket to a baseball game. At the game, Tony bought a hot dog for $3. Tony had _____ money then .",theorem money_remaining : 20 - 8 - 3 = 10 := by sorry,Goedel-Pset-1044599,9 -> 10,结论中断言的数值 9 改为 10；题面答案仍是原值，修改后的命题不再回答原问题,theorem money_remaining : 20 - 8 - 3 = 9 := by sorry,20 - 8 - 3 = 9,20 - 8 - 3 = 10
+testp-answer_shift-neg-0078,test,perturbed,0,answer_shift,Goedel-Pset-1350607,Goedel-Pset-1350607,The coefficient of $x$ in the expansion of $(x+1)(x-2)^n$ is $-128$. Find $n$.,theorem lean_workbook_plus_62501 (n : ℕ) : (n = 6) ↔ (-2 : ℤ)^n + (-2 : ℤ)^(n-1) * n = -129 := by sorry,Goedel-Pset-1350607,128 -> 129,结论中断言的数值 128 改为 129；题面答案仍是原值，修改后的命题不再回答原问题,theorem lean_workbook_plus_62501 (n : ℕ) : (n = 6) ↔ (-2 : ℤ)^n + (-2 : ℤ)^(n-1) * n = -128 := by sorry,(n = 6) ↔ (-2 : ℤ)^n + (-2 : ℤ)^(n-1) * n = -128,(n = 6) ↔ (-2 : ℤ)^n + (-2 : ℤ)^(n-1) * n = -129
+testp-answer_shift-neg-0079,test,perturbed,0,answer_shift,Goedel-Pset-870726,Goedel-Pset-870726,Find the principal on a certain sum of money at 5% per annum for 2 2/5 years if the amount being Rs. 896?,"theorem lean_workbook_41707  (p i r t a : ℝ)
+  (h₀ : 0 < r ∧ 0 < t ∧ 0 < a)
+  (h₁ : r = 5 / 100)
+  (h₂ : t = 2 + 2 / 5)
+  (h₃ : a = 896)
+  (h₄ : a = p + p * r * t) : p = 801 := by sorry",Goedel-Pset-870726,800 -> 801,结论中断言的数值 800 改为 801；题面答案仍是原值，修改后的命题不再回答原问题,"theorem lean_workbook_41707  (p i r t a : ℝ)
+  (h₀ : 0 < r ∧ 0 < t ∧ 0 < a)
+  (h₁ : r = 5 / 100)
+  (h₂ : t = 2 + 2 / 5)
+  (h₃ : a = 896)
+  (h₄ : a = p + p * r * t) :
+  p = 800 := by sorry",p = 800,p = 801
+testp-answer_shift-neg-0080,test,perturbed,0,answer_shift,Goedel-Pset-1633995,Goedel-Pset-1633995,Two real numbers \(a\) and \(b\) satisfy \(a+b=8\) and \(a^3+b^3=152\). Compute \(ab\).,theorem cube_sum_product (a b : ℝ) (h1 : a + b = 8) (h2 : a^3 + b^3 = 152) : a * b = 16 := by sorry,Goedel-Pset-1633995,15 -> 16,结论中断言的数值 15 改为 16；题面答案仍是原值，修改后的命题不再回答原问题,theorem cube_sum_product (a b : ℝ) (h1 : a + b = 8) (h2 : a^3 + b^3 = 152) : a * b = 15 := by sorry,a * b = 15,a * b = 16
+testp-answer_shift-neg-0081,test,perturbed,0,answer_shift,Goedel-Pset-1093285,Goedel-Pset-1093285,The effective annual rate of interest corresponding to a nominal rate of 8 % per annum payable at a certain frequency is 8.16%. What is the frequency of payment per annum?,"theorem interest_rate_compound_frequency
+    (nominal_rate : ℝ) (effective_rate : ℝ) (n : ℝ)
+    (h_nom : nominal_rate = 0.08)
+    (h_eff : effective_rate = 0.0816)
+    (h_eq : (1 + nominal_rate/n)^n = 1 + effective_rate) : n = 3 := by sorry",Goedel-Pset-1093285,2 -> 3,结论中断言的数值 2 改为 3；题面答案仍是原值，修改后的命题不再回答原问题,"theorem interest_rate_compound_frequency
+    (nominal_rate : ℝ) (effective_rate : ℝ) (n : ℝ)
+    (h_nom : nominal_rate = 0.08)
+    (h_eff : effective_rate = 0.0816)
+    (h_eq : (1 + nominal_rate/n)^n = 1 + effective_rate) :
+    n = 2 := by sorry",n = 2,n = 3
+testp-answer_shift-neg-0082,test,perturbed,0,answer_shift,Goedel-Pset-1616192,Goedel-Pset-1616192,Zach scored 42 points in the football game. Ben scored 21 points. How many more points did Zach score than Ben?,"theorem points_difference (zachPoints benPoints : ℕ)
+    (h1 : zachPoints = 42)
+    (h2 : benPoints = 21) : zachPoints - benPoints = 22 := by sorry",Goedel-Pset-1616192,21 -> 22,结论中断言的数值 21 改为 22；题面答案仍是原值，修改后的命题不再回答原问题,"theorem points_difference (zachPoints benPoints : ℕ)
+    (h1 : zachPoints = 42)
+    (h2 : benPoints = 21) :
+    zachPoints - benPoints = 21 := by sorry",zachPoints - benPoints = 21,zachPoints - benPoints = 22
+testp-answer_shift-neg-0083,test,perturbed,0,answer_shift,Goedel-Pset-494595,Goedel-Pset-494595, Calculate $5 \cdot 7 + 9 \cdot 4 - 36 \div 3$. ,theorem lean_workbook_57076 : 5 * 7 + 9 * 4 - 36 / 3 = 60 := by sorry,Goedel-Pset-494595,59 -> 60,结论中断言的数值 59 改为 60；题面答案仍是原值，修改后的命题不再回答原问题,"theorem lean_workbook_57076 :
+  5 * 7 + 9 * 4 - 36 / 3 = 59 := by sorry",5 * 7 + 9 * 4 - 36 / 3 = 59,5 * 7 + 9 * 4 - 36 / 3 = 60
+testp-answer_shift-neg-0084,test,perturbed,0,answer_shift,Goedel-Pset-1196384,Goedel-Pset-1196384,What is the sum of the digits of \(10^{2008} - 2008\)?,theorem lean_workbook_plus_69953 : (Nat.digits 10 ((10^2008 - 2008))).sum = 18064 := by sorry,Goedel-Pset-1196384,18063 -> 18064,结论中断言的数值 18063 改为 18064；题面答案仍是原值，修改后的命题不再回答原问题,"theorem lean_workbook_plus_69953 :
+  (Nat.digits 10 ((10^2008 - 2008))).sum = 18063 := by sorry",(Nat.digits 10 ((10^2008 - 2008))).sum = 18063,(Nat.digits 10 ((10^2008 - 2008))).sum = 18064
+testp-answer_shift-neg-0085,test,perturbed,0,answer_shift,Goedel-Pset-1248456,Goedel-Pset-1248456," When x is multiplied by 3, the result is some more than the result of subtracting x from 26. The value of x is 11. How much more is the result of the multiplication than the subtraction? ","theorem lean_workbook_plus_2625  (x : ℤ)
+  (h₀ : 3 * x = 33)
+  (h₁ : 26 - x = 15) : 3 * x - (26 - x) = 19 := by sorry",Goedel-Pset-1248456,18 -> 19,结论中断言的数值 18 改为 19；题面答案仍是原值，修改后的命题不再回答原问题,"theorem lean_workbook_plus_2625  (x : ℤ)
+  (h₀ : 3 * x = 33)
+  (h₁ : 26 - x = 15) :
+  3 * x - (26 - x) = 18 := by sorry",3 * x - (26 - x) = 18,3 * x - (26 - x) = 19
+testp-answer_shift-neg-0086,test,perturbed,0,answer_shift,Goedel-Pset-36346,Goedel-Pset-36346," Two positive integers  $m, n$  satisfy the two equations  $m^2 + n^2 = 3789$  and  $gcd (m, n) + lcm (m, n) = 633$ . Compute  $m + n$ .","theorem lean_workbook_42564  (m n : ℕ)
+  (h₀ : 0 < m ∧ 0 < n)
+  (h₁ : m^2 + n^2 = 3789)
+  (h₂ : Nat.gcd m n + Nat.lcm m n = 633) : m + n = 88 := by sorry",Goedel-Pset-36346,87 -> 88,结论中断言的数值 87 改为 88；题面答案仍是原值，修改后的命题不再回答原问题,"theorem lean_workbook_42564  (m n : ℕ)
+  (h₀ : 0 < m ∧ 0 < n)
+  (h₁ : m^2 + n^2 = 3789)
+  (h₂ : Nat.gcd m n + Nat.lcm m n = 633) :
+  m + n = 87 := by sorry",m + n = 87,m + n = 88
+testp-answer_shift-neg-0087,test,perturbed,0,answer_shift,Goedel-Pset-1468955,Goedel-Pset-1468955,"A tank is 25 m long, 12 m wide, and some meters deep. The cost of plastering its walls and bottom at the rate of 75 paise per sq. m is 558. How deep is the tank?","theorem lean_workbook_plus_26151  (d : ℝ)
+  (h₀ : 0 < d)
+  (h₁ : 0.75 * (74 * d + 300) = 558) : d = 7 := by sorry",Goedel-Pset-1468955,6 -> 7,结论中断言的数值 6 改为 7；题面答案仍是原值，修改后的命题不再回答原问题,"theorem lean_workbook_plus_26151  (d : ℝ)
+  (h₀ : 0 < d)
+  (h₁ : 0.75 * (74 * d + 300) = 558) :
+  d = 6 := by sorry",d = 6,d = 7
+testp-answer_shift-neg-0088,test,perturbed,0,answer_shift,Goedel-Pset-215477,Goedel-Pset-215477,"John bought three dozen oranges for $\$$28.20. At the same rate, how much would five dozen of these oranges cost?",theorem lean_workbook_21200  (h₀ : 3 * 9.40 = 28.20) : 5 * 9.40 = 48.00 := by sorry,Goedel-Pset-215477,47.00 -> 48.00,结论中断言的数值 47.00 改为 48.00；题面答案仍是原值，修改后的命题不再回答原问题,"theorem lean_workbook_21200  (h₀ : 3 * 9.40 = 28.20) :
+  5 * 9.40 = 47.00 := by sorry",5 * 9.40 = 47.00,5 * 9.40 = 48.00
+testp-answer_shift-neg-0089,test,perturbed,0,answer_shift,Goedel-Pset-1413189,Goedel-Pset-1413189,"Betty’s herb garden has 2 more than twice as many oregano plants as basil. If there are 5 basil plants, what is the total number of plants in the garden?","theorem herbs_garden_count
+    (basil : ℕ)
+    (oregano : ℕ)
+    (h1 : basil = 5)
+    (h2 : oregano = 2 * basil + 2)
+    : basil + oregano = 18 := by sorry",Goedel-Pset-1413189,17 -> 18,结论中断言的数值 17 改为 18；题面答案仍是原值，修改后的命题不再回答原问题,"theorem herbs_garden_count
+    (basil : ℕ)
+    (oregano : ℕ)
+    (h1 : basil = 5)
+    (h2 : oregano = 2 * basil + 2)
+    : basil + oregano = 17 := by sorry",basil + oregano = 17,basil + oregano = 18
+testp-answer_shift-neg-0090,test,perturbed,0,answer_shift,Goedel-Pset-917250,Goedel-Pset-917250,Compute $(1 + 2i)^6.$,theorem complex_power_six : (1 + 2 * I : ℂ)^6 = 118 + 44 * I := by sorry,Goedel-Pset-917250,117 -> 118,结论中断言的数值 117 改为 118；题面答案仍是原值，修改后的命题不再回答原问题,theorem complex_power_six : (1 + 2 * I : ℂ)^6 = 117 + 44 * I := by sorry,(1 + 2 * I : ℂ)^6 = 117 + 44 * I,(1 + 2 * I : ℂ)^6 = 118 + 44 * I
+testp-answer_shift-neg-0091,test,perturbed,0,answer_shift,Goedel-Pset-640957,Goedel-Pset-640957,Todd had 38 pieces of gum. Steve gave him 16 more pieces of gum. How many pieces of gum does Todd have now?,theorem todd_gum_count : 38 + 16 = 55 := by sorry,Goedel-Pset-640957,54 -> 55,结论中断言的数值 54 改为 55；题面答案仍是原值，修改后的命题不再回答原问题,theorem todd_gum_count : 38 + 16 = 54 := by sorry,38 + 16 = 54,38 + 16 = 55
+testp-answer_shift-neg-0092,test,perturbed,0,answer_shift,Goedel-Pset-305077,Goedel-Pset-305077,"A group was sitting at a lunch table. After finishing, six people left and there were five left at the table. How many people were at the table to start with?","theorem lean_workbook_plus_32552  (x : ℕ)
+  (h₀ : x - 6 = 5) : x = 12 := by sorry",Goedel-Pset-305077,11 -> 12,结论中断言的数值 11 改为 12；题面答案仍是原值，修改后的命题不再回答原问题,"theorem lean_workbook_plus_32552  (x : ℕ)
+  (h₀ : x - 6 = 5) :
+  x = 11 := by sorry",x = 11,x = 12
+testp-answer_shift-neg-0093,test,perturbed,0,answer_shift,Goedel-Pset-1029991,Goedel-Pset-1029991,"two employees x and y are paid a total of rs . 770 per week by their employer . if x is paid 120 percent of the sum paid to y , how much is y paid per week ?","theorem lean_workbook_25468  (x y : ℝ)
+  (h₀ : 0 < x ∧ 0 < y)
+  (h₁ : x + y = 770)
+  (h₂ : x = 1.2 * y) : y = 351 := by sorry",Goedel-Pset-1029991,350 -> 351,结论中断言的数值 350 改为 351；题面答案仍是原值，修改后的命题不再回答原问题,"theorem lean_workbook_25468  (x y : ℝ)
+  (h₀ : 0 < x ∧ 0 < y)
+  (h₁ : x + y = 770)
+  (h₂ : x = 1.2 * y) :
+  y = 350 := by sorry",y = 350,y = 351
+testp-answer_shift-neg-0094,test,perturbed,0,answer_shift,Goedel-Pset-1300988,Goedel-Pset-1300988,Janet makes 50 snowballs and her brother makes 150 snowballs. What percentage of the snowballs did Janet make?,"theorem janet_snowball_percentage : let janet_snowballs : ℕ := 50
+  let brother_snowballs : ℕ := 150
+  let total_snowballs := janet_snowballs + brother_snowballs
+  (janet_snowballs : ℚ) / total_snowballs = 2/4 := by sorry",Goedel-Pset-1300988,1 -> 2,结论中断言的数值 1 改为 2；题面答案仍是原值，修改后的命题不再回答原问题,"theorem janet_snowball_percentage :
+  let janet_snowballs : ℕ := 50
+  let brother_snowballs : ℕ := 150
+  let total_snowballs := janet_snowballs + brother_snowballs
+  (janet_snowballs : ℚ) / total_snowballs = 1/4 := by sorry","let janet_snowballs : ℕ := 50
+  let brother_snowballs : ℕ := 150
+  let total_snowballs := janet_snowballs + brother_snowballs
+  (janet_snowballs : ℚ) / total_snowballs = 1/4","let janet_snowballs : ℕ := 50
+  let brother_snowballs : ℕ := 150
+  let total_snowballs := janet_snowballs + brother_snowballs
+  (janet_snowballs : ℚ) / total_snowballs = 2/4"
+testp-answer_shift-neg-0095,test,perturbed,0,answer_shift,Goedel-Pset-770838,Goedel-Pset-770838,"Evaluate the sum 
+\[\binom{50}{0} - \binom{50}{1} + \binom{50}{2} - \dots + \binom{50}{50}.\]","theorem lean_workbook_plus_49049 : ∑ k in Finset.range 51, ((-1:ℤ)^(k) * (Nat.choose 50 k)) = 1 := by sorry",Goedel-Pset-770838,0 -> 1,结论中断言的数值 0 改为 1；题面答案仍是原值，修改后的命题不再回答原问题,"theorem lean_workbook_plus_49049 :
+  ∑ k in Finset.range 51, ((-1:ℤ)^(k) * (Nat.choose 50 k)) = 0 := by sorry","∑ k in Finset.range 51, ((-1:ℤ)^(k) * (Nat.choose 50 k)) = 0","∑ k in Finset.range 51, ((-1:ℤ)^(k) * (Nat.choose 50 k)) = 1"
+testp-answer_shift-neg-0096,test,perturbed,0,answer_shift,Goedel-Pset-1350329,Goedel-Pset-1350329,Mrs. Hilt had some marbles. She lost 15 of them and now has 23 marbles left. How many marbles did she have initially?,"theorem marbles_problem (remaining : ℕ) (lost : ℕ)
+    (h1 : remaining = 23)
+    (h2 : lost = 15) : remaining + lost = 39 := by sorry",Goedel-Pset-1350329,38 -> 39,结论中断言的数值 38 改为 39；题面答案仍是原值，修改后的命题不再回答原问题,"theorem marbles_problem (remaining : ℕ) (lost : ℕ)
+    (h1 : remaining = 23)
+    (h2 : lost = 15) :
+    remaining + lost = 38 := by sorry",remaining + lost = 38,remaining + lost = 39
+testp-answer_shift-neg-0097,test,perturbed,0,answer_shift,Goedel-Pset-202962,Goedel-Pset-202962,Find all solutions to the equation \( \sqrt{9 + 3z} = 12 \).,"theorem sqrt_equation_unique_solution : ∀ z : ℝ, (Real.sqrt (9 + 3 * z) = 12) ↔ z = 46 := by sorry",Goedel-Pset-202962,45 -> 46,结论中断言的数值 45 改为 46；题面答案仍是原值，修改后的命题不再回答原问题,"theorem sqrt_equation_unique_solution :
+    ∀ z : ℝ, (Real.sqrt (9 + 3 * z) = 12) ↔ z = 45 := by sorry","∀ z : ℝ, (Real.sqrt (9 + 3 * z) = 12) ↔ z = 45","∀ z : ℝ, (Real.sqrt (9 + 3 * z) = 12) ↔ z = 46"
+testp-answer_shift-neg-0098,test,perturbed,0,answer_shift,Goedel-Pset-326307,Goedel-Pset-326307,The solution set of the quadratic inequality $2x^2-3x-2\geq0$ is ______.,"theorem lean_workbook_2346  (S : Set ℝ)
+  (h₀ : ∀ x, x ∈ S ↔ 2 * x^2 - 3 * x - 2 ≥ 0) : S = Set.Iic (-1 / 2) ∪ Set.Ici 3 := by sorry",Goedel-Pset-326307,2 -> 3,结论中断言的数值 2 改为 3；题面答案仍是原值，修改后的命题不再回答原问题,"theorem lean_workbook_2346  (S : Set ℝ)
+  (h₀ : ∀ x, x ∈ S ↔ 2 * x^2 - 3 * x - 2 ≥ 0) :
+  S = Set.Iic (-1 / 2) ∪ Set.Ici 2 := by sorry",S = Set.Iic (-1 / 2) ∪ Set.Ici 2,S = Set.Iic (-1 / 2) ∪ Set.Ici 3
+testp-answer_shift-neg-0099,test,perturbed,0,answer_shift,Goedel-Pset-138744,Goedel-Pset-138744,"Let \[f(n) =
+\begin{cases}
+n^2 + 4n + 3 & \text{ if } n < 5,
+\\ 2n + 1 & \text{ if } n \geq 5.
+\end{cases}
+\]Find $f(f(f(3)))$.","theorem lean_workbook_plus_41999  (f : ℕ → ℕ)
+  (h₀ : ∀ n, n < 5 → f n = n^2 + 4 * n + 3)
+  (h₁ : ∀ n, 5 ≤ n → f n = 2 * n + 1) : f (f (f 3)) = 100 := by sorry",Goedel-Pset-138744,99 -> 100,结论中断言的数值 99 改为 100；题面答案仍是原值，修改后的命题不再回答原问题,"theorem lean_workbook_plus_41999  (f : ℕ → ℕ)
+  (h₀ : ∀ n, n < 5 → f n = n^2 + 4 * n + 3)
+  (h₁ : ∀ n, 5 ≤ n → f n = 2 * n + 1) :
+  f (f (f 3)) = 99 := by sorry",f (f (f 3)) = 99,f (f (f 3)) = 100
+testp-answer_shift-neg-0100,test,perturbed,0,answer_shift,Goedel-Pset-497779,Goedel-Pset-497779,The sum of the maximum and minimum values of the function $\frac{\sin x}{\sin x+3}$ is ____.,"theorem sin_div_plus_three_max_min_sum : let f := fun (x : ℝ) ↦ (sin x)/(sin x + 3)
+  (⨆ x, f x) + (⨅ x, f x) = -2/4 := by sorry",Goedel-Pset-497779,1 -> 2,结论中断言的数值 1 改为 2；题面答案仍是原值，修改后的命题不再回答原问题,"theorem sin_div_plus_three_max_min_sum :
+  let f := fun (x : ℝ) ↦ (sin x)/(sin x + 3)
+  (⨆ x, f x) + (⨅ x, f x) = -1/4 := by sorry","let f := fun (x : ℝ) ↦ (sin x)/(sin x + 3)
+  (⨆ x, f x) + (⨅ x, f x) = -1/4","let f := fun (x : ℝ) ↦ (sin x)/(sin x + 3)
+  (⨆ x, f x) + (⨅ x, f x) = -2/4"
+testp-answer_shift-neg-0101,test,perturbed,0,answer_shift,Goedel-Pset-1342121,Goedel-Pset-1342121,Calculate the result of $(\sqrt{23}-1)(\sqrt{23}+1)$.,"theorem lean_workbook_plus_10727  (a b : ℝ)
+  (h₀ : a = Real.sqrt 23)
+  (h₁ : b = 1) : (a - b) * (a + b) = 23 := by sorry",Goedel-Pset-1342121,22 -> 23,结论中断言的数值 22 改为 23；题面答案仍是原值，修改后的命题不再回答原问题,"theorem lean_workbook_plus_10727  (a b : ℝ)
+  (h₀ : a = Real.sqrt 23)
+  (h₁ : b = 1) :
+  (a - b) * (a + b) = 22 := by sorry",(a - b) * (a + b) = 22,(a - b) * (a + b) = 23
+testp-answer_shift-neg-0102,test,perturbed,0,answer_shift,Goedel-Pset-1135839,Goedel-Pset-1135839,Colin ran his first mile in 6 minutes.  He ran his next two miles in 5 minutes each and finished his 4th mile in 4 minutes.  What was the average time it took him to run a mile?,"theorem running_time_average : let mile1 : ℚ := 6
+  let mile2 : ℚ := 5
+  let mile3 : ℚ := 5
+  let mile4 : ℚ := 4
+  let total_miles : ℚ := 4
+  (mile1 + mile2 + mile3 + mile4) / total_miles = 6 := by sorry",Goedel-Pset-1135839,5 -> 6,结论中断言的数值 5 改为 6；题面答案仍是原值，修改后的命题不再回答原问题,"theorem running_time_average :
+  let mile1 : ℚ := 6
+  let mile2 : ℚ := 5
+  let mile3 : ℚ := 5
+  let mile4 : ℚ := 4
+  let total_miles : ℚ := 4
+  (mile1 + mile2 + mile3 + mile4) / total_miles = 5 := by sorry","let mile1 : ℚ := 6
+  let mile2 : ℚ := 5
+  let mile3 : ℚ := 5
+  let mile4 : ℚ := 4
+  let total_miles : ℚ := 4
+  (mile1 + mile2 + mile3 + mile4) / total_miles = 5","let mile1 : ℚ := 6
+  let mile2 : ℚ := 5
+  let mile3 : ℚ := 5
+  let mile4 : ℚ := 4
+  let total_miles : ℚ := 4
+  (mile1 + mile2 + mile3 + mile4) / total_miles = 6"
+testp-answer_shift-neg-0103,test,perturbed,0,answer_shift,Goedel-Pset-1349784,Goedel-Pset-1349784,The quotient of two positive integers is $\frac{7}{3}$ and their product is 441. What is the value of the larger of the two integers?,"theorem quotient_product_problem (a b : ℝ) (ha : 0 < a) (hb : 0 < b)
+    (h_quot : b/a = 7/3) (h_prod : a * b = 441) : b = 8 * Real.sqrt 21 := by sorry",Goedel-Pset-1349784,7 -> 8,结论中断言的数值 7 改为 8；题面答案仍是原值，修改后的命题不再回答原问题,"theorem quotient_product_problem (a b : ℝ) (ha : 0 < a) (hb : 0 < b)
+    (h_quot : b/a = 7/3) (h_prod : a * b = 441) :
+    b = 7 * Real.sqrt 21 := by sorry",b = 7 * Real.sqrt 21,b = 8 * Real.sqrt 21
+testp-answer_shift-neg-0104,test,perturbed,0,answer_shift,Goedel-Pset-1235357,Goedel-Pset-1235357,Evaluate $\lfloor (7.3)^2 \rfloor - \lfloor 7.3 \rfloor \cdot \lfloor 7.3 \rfloor.$,theorem floor_difference : ⌊(7.3 : ℝ)^2⌋ - ⌊(7.3 : ℝ)⌋ * ⌊(7.3 : ℝ)⌋ = 5 := by sorry,Goedel-Pset-1235357,4 -> 5,结论中断言的数值 4 改为 5；题面答案仍是原值，修改后的命题不再回答原问题,theorem floor_difference : ⌊(7.3 : ℝ)^2⌋ - ⌊(7.3 : ℝ)⌋ * ⌊(7.3 : ℝ)⌋ = 4 := by sorry,⌊(7.3 : ℝ)^2⌋ - ⌊(7.3 : ℝ)⌋ * ⌊(7.3 : ℝ)⌋ = 4,⌊(7.3 : ℝ)^2⌋ - ⌊(7.3 : ℝ)⌋ * ⌊(7.3 : ℝ)⌋ = 5
+testp-answer_shift-neg-0105,test,perturbed,0,answer_shift,Goedel-Pset-886072,Goedel-Pset-886072,"If $x \lt y \lt 0$, then the simplified result of $\frac{|x|}{x}+\frac{|xy|}{xy}$ is ______.",theorem lean_workbook_plus_34659 (x y : ℝ) (h₁ : x < y) (h₂ : y < 0) : (|x| / x) + (|x * y| / (x * y)) = 1 := by sorry,Goedel-Pset-886072,0 -> 1,结论中断言的数值 0 改为 1；题面答案仍是原值，修改后的命题不再回答原问题,theorem lean_workbook_plus_34659 (x y : ℝ) (h₁ : x < y) (h₂ : y < 0) : (|x| / x) + (|x * y| / (x * y)) = 0 := by sorry,(|x| / x) + (|x * y| / (x * y)) = 0,(|x| / x) + (|x * y| / (x * y)) = 1
+testp-answer_shift-neg-0106,test,perturbed,0,answer_shift,Goedel-Pset-1389726,Goedel-Pset-1389726,Solve the equation \((9-3x) \cdot 3^x - (x-2)\left(x^2 - 5x + 6\right) = 0\) in the set of real numbers.,"theorem lean_workbook_plus_31817  (x : ℝ)
+  (h₀ : (9 - 3 * x) * 3^x - (x - 2) * (x^2 - 5 * x + 6) = 0) : x = 4 := by sorry",Goedel-Pset-1389726,3 -> 4,结论中断言的数值 3 改为 4；题面答案仍是原值，修改后的命题不再回答原问题,"theorem lean_workbook_plus_31817  (x : ℝ)
+  (h₀ : (9 - 3 * x) * 3^x - (x - 2) * (x^2 - 5 * x + 6) = 0) :
+  x = 3 := by sorry",x = 3,x = 4
+testp-answer_shift-neg-0107,test,perturbed,0,answer_shift,Goedel-Pset-1071004,Goedel-Pset-1071004,The speed of a car is 100 km in the first hour and 80 km in the second hour. What is the average speed of the car?,"theorem car_average_speed
+    (d₁ : ℝ) (d₂ : ℝ) (t₁ : ℝ) (t₂ : ℝ)
+    (h1 : d₁ = 100)
+    (h2 : d₂ = 80)
+    (h3 : t₁ = 1)
+    (h4 : t₂ = 1)
+    : (d₁ + d₂)/(t₁ + t₂) = 91 := by sorry",Goedel-Pset-1071004,90 -> 91,结论中断言的数值 90 改为 91；题面答案仍是原值，修改后的命题不再回答原问题,"theorem car_average_speed
+    (d₁ : ℝ) (d₂ : ℝ) (t₁ : ℝ) (t₂ : ℝ)
+    (h1 : d₁ = 100)
+    (h2 : d₂ = 80)
+    (h3 : t₁ = 1)
+    (h4 : t₂ = 1)
+    : (d₁ + d₂)/(t₁ + t₂) = 90 := by sorry",(d₁ + d₂)/(t₁ + t₂) = 90,(d₁ + d₂)/(t₁ + t₂) = 91
+testp-answer_shift-neg-0108,test,perturbed,0,answer_shift,Goedel-Pset-284985,Goedel-Pset-284985,"Given that $\tan{a} = -2$, find $\tan{2a} = \_\_\_\_\_\_.$",theorem tan_double_angle_special (a : ℝ) (h : tan a = -2) : tan (2 * a) = 5/3 := by sorry,Goedel-Pset-284985,4 -> 5,结论中断言的数值 4 改为 5；题面答案仍是原值，修改后的命题不再回答原问题,theorem tan_double_angle_special (a : ℝ) (h : tan a = -2) : tan (2 * a) = 4/3 := by sorry,tan (2 * a) = 4/3,tan (2 * a) = 5/3
+testp-answer_shift-neg-0109,test,perturbed,0,answer_shift,Goedel-Pset-6661,Goedel-Pset-6661,The diagonal of a square is $2\sqrt{2}$ inches long. How many inches long is each side of the square?,"theorem square_diagonal_to_side (d : ℝ) (h_d : d = 2 * Real.sqrt 2) : let s := d / Real.sqrt 2
+  s = 3 := by sorry",Goedel-Pset-6661,2 -> 3,结论中断言的数值 2 改为 3；题面答案仍是原值，修改后的命题不再回答原问题,"theorem square_diagonal_to_side (d : ℝ) (h_d : d = 2 * Real.sqrt 2) :
+  let s := d / Real.sqrt 2
+  s = 2 := by sorry","let s := d / Real.sqrt 2
+  s = 2","let s := d / Real.sqrt 2
+  s = 3"
+testp-answer_shift-neg-0110,test,perturbed,0,answer_shift,Goedel-Pset-488516,Goedel-Pset-488516,What is the average of all the integer values of \( N \) such that \( \frac{N}{77} \) is strictly between \( \frac{5}{11} \) and \( \frac{2}{7} \)?,"theorem integer_average : (∑ n in Finset.range 12, (n + 23)) / 12 = (57 : ℚ) / 3 := by sorry",Goedel-Pset-488516,2 -> 3,结论中断言的数值 2 改为 3；题面答案仍是原值，修改后的命题不再回答原问题,"theorem integer_average : (∑ n in Finset.range 12, (n + 23)) / 12 = (57 : ℚ) / 2 := by sorry","(∑ n in Finset.range 12, (n + 23)) / 12 = (57 : ℚ) / 2","(∑ n in Finset.range 12, (n + 23)) / 12 = (57 : ℚ) / 3"
+testp-answer_shift-neg-0111,test,perturbed,0,answer_shift,Goedel-Pset-782333,Goedel-Pset-782333,"Let  $A$  be the set of positive integers of the form  $a^2 +2b^2$ , where  $a$  and  $b$  are integers and  $b \neq 0$ . Show that if  $p$  is a prime number and  $p^2 \in A$ , then  $p \in A$ .","theorem prime_square_in_set_implies_in_set
+    {p : ℕ} (hp : Nat.Prime p)
+    {u v : ℕ} (hv : v ≠ 0) (huv : p^2 = u^2 + 2*v^2) : ∃ (a b : ℕ), b ≠ 0 ∧ p = a^2 + 3*b^2 := by sorry",Goedel-Pset-782333,2 -> 3,结论中断言的数值 2 改为 3；题面答案仍是原值，修改后的命题不再回答原问题,"theorem prime_square_in_set_implies_in_set
+    {p : ℕ} (hp : Nat.Prime p)
+    {u v : ℕ} (hv : v ≠ 0) (huv : p^2 = u^2 + 2*v^2) :
+    ∃ (a b : ℕ), b ≠ 0 ∧ p = a^2 + 2*b^2 := by sorry","∃ (a b : ℕ), b ≠ 0 ∧ p = a^2 + 2*b^2","∃ (a b : ℕ), b ≠ 0 ∧ p = a^2 + 3*b^2"
+testp-answer_shift-neg-0112,test,perturbed,0,answer_shift,Goedel-Pset-1437447,Goedel-Pset-1437447,The function $y=a^{x-2}+2$ (where $a > 0$ and $a \neq 1$) always passes through the fixed point _______.,"theorem lean_workbook_plus_32595 (a : ℝ) (ha : a > 0 ∧ a ≠ 1) : ∃ x y, y = a^(x-2) + 2 ∧ x = 2 ∧ y = 4 := by sorry",Goedel-Pset-1437447,3 -> 4,结论中断言的数值 3 改为 4；题面答案仍是原值，修改后的命题不再回答原问题,"theorem lean_workbook_plus_32595 (a : ℝ) (ha : a > 0 ∧ a ≠ 1) : ∃ x y, y = a^(x-2) + 2 ∧ x = 2 ∧ y = 3 := by sorry","∃ x y, y = a^(x-2) + 2 ∧ x = 2 ∧ y = 3","∃ x y, y = a^(x-2) + 2 ∧ x = 2 ∧ y = 4"
+testp-answer_shift-neg-0113,test,perturbed,0,answer_shift,Goedel-Pset-1238180,Goedel-Pset-1238180,"If \(3^{2y} = 5\), evaluate \(9^{y+1}\).",theorem power_three_equation (y : ℝ) (h : (3 : ℝ)^(2*y) = 5) : (9 : ℝ)^(y+1) = 46 := by sorry,Goedel-Pset-1238180,45 -> 46,结论中断言的数值 45 改为 46；题面答案仍是原值，修改后的命题不再回答原问题,theorem power_three_equation (y : ℝ) (h : (3 : ℝ)^(2*y) = 5) : (9 : ℝ)^(y+1) = 45 := by sorry,(9 : ℝ)^(y+1) = 45,(9 : ℝ)^(y+1) = 46
+testp-answer_shift-neg-0114,test,perturbed,0,answer_shift,Goedel-Pset-595523,Goedel-Pset-595523,"Integers \( n \) and \( m \) satisfy the inequalities \( 3n - m < 5 \), \( n + m > 26 \), and \( 3m - 2n < 46 \). What values can \( 2n + m \) take? List all possible options.","theorem lean_workbook_plus_39326  (n m : ℤ)
+  (h₀ : 3 * n - m < 5)
+  (h₁ : n + m > 26)
+  (h₂ : 3 * m - 2 * n < 46) : 2 * n + m = 37 := by sorry",Goedel-Pset-595523,36 -> 37,结论中断言的数值 36 改为 37；题面答案仍是原值，修改后的命题不再回答原问题,"theorem lean_workbook_plus_39326  (n m : ℤ)
+  (h₀ : 3 * n - m < 5)
+  (h₁ : n + m > 26)
+  (h₂ : 3 * m - 2 * n < 46) :
+  2 * n + m = 36 := by sorry",2 * n + m = 36,2 * n + m = 37
+testp-answer_shift-neg-0115,test,perturbed,0,answer_shift,Goedel-Pset-1719404,Goedel-Pset-1719404,"In the sequence $\{a_n\}$, it is known that $a_1=2$, $a_2=3$, and for $n\geq2$, $a_{n+1}$ is the units digit of $a_n \cdot a_{n-1}$. Find the value of $a_{2010}$.","theorem lean_workbook_plus_18215  (a : ℕ → ℕ)
+  (h₀ : a 1 = 2)
+  (h₁ : a 2 = 3)
+  (h₂ : ∀ n ≥ 2, a (n + 1) = (a n * a (n - 1)) % 10) : a 2010 = 5 := by sorry",Goedel-Pset-1719404,4 -> 5,结论中断言的数值 4 改为 5；题面答案仍是原值，修改后的命题不再回答原问题,"theorem lean_workbook_plus_18215  (a : ℕ → ℕ)
+  (h₀ : a 1 = 2)
+  (h₁ : a 2 = 3)
+  (h₂ : ∀ n ≥ 2, a (n + 1) = (a n * a (n - 1)) % 10) :
+  a 2010 = 4 := by sorry",a 2010 = 4,a 2010 = 5
+testp-answer_shift-neg-0116,test,perturbed,0,answer_shift,Goedel-Pset-250865,Goedel-Pset-250865,"Let $f(x) = Ax^2 - 3B^3$ and $g(x) = Bx^2$, where $B \neq 0$. If $f(g(2)) = 0$, what is $A$ in terms of $B$?","theorem lean_workbook_plus_1620  (a b : ℝ)
+  (f g : ℝ → ℝ)
+  (h₀ : ∀ x, f x = a * x^2 - 3 * b^3)
+  (h₁ : ∀ x, g x = b * x^2)
+  (h₂ : b ≠ 0)
+  (h₃ : f (g 2) = 0) : a = 4 * b / 16 := by sorry",Goedel-Pset-250865,3 -> 4,结论中断言的数值 3 改为 4；题面答案仍是原值，修改后的命题不再回答原问题,"theorem lean_workbook_plus_1620  (a b : ℝ)
+  (f g : ℝ → ℝ)
+  (h₀ : ∀ x, f x = a * x^2 - 3 * b^3)
+  (h₁ : ∀ x, g x = b * x^2)
+  (h₂ : b ≠ 0)
+  (h₃ : f (g 2) = 0) :
+  a = 3 * b / 16 := by sorry",a = 3 * b / 16,a = 4 * b / 16
+testp-answer_shift-neg-0117,test,perturbed,0,answer_shift,Goedel-Pset-1096906,Goedel-Pset-1096906,"There were 1,250 bookshelves. Each bookshelf had 45 books. There were _____ books on the shelves.",theorem bookshelf_calculation : 1250 * 45 = 56251 := by sorry,Goedel-Pset-1096906,56250 -> 56251,结论中断言的数值 56250 改为 56251；题面答案仍是原值，修改后的命题不再回答原问题,"theorem bookshelf_calculation :
+  1250 * 45 = 56250 := by sorry",1250 * 45 = 56250,1250 * 45 = 56251
+testp-answer_shift-neg-0118,test,perturbed,0,answer_shift,Goedel-Pset-1201749,Goedel-Pset-1201749,"The purchase price of an article is $48. In order to include 35% of cost for overhead and to provide $18 of net profit, the markup should be","theorem lean_workbook_21010  (overhead net_profit : ℝ)
+  (h₀ : overhead = 0.35 * 48)
+  (h₁ : net_profit = 18) : overhead + net_profit = 35.80 := by sorry",Goedel-Pset-1201749,34.80 -> 35.80,结论中断言的数值 34.80 改为 35.80；题面答案仍是原值，修改后的命题不再回答原问题,"theorem lean_workbook_21010  (overhead net_profit : ℝ)
+  (h₀ : overhead = 0.35 * 48)
+  (h₁ : net_profit = 18) :
+  overhead + net_profit = 34.80 := by sorry",overhead + net_profit = 34.80,overhead + net_profit = 35.80
+testp-answer_shift-neg-0119,test,perturbed,0,answer_shift,Goedel-Pset-1100426,Goedel-Pset-1100426,"What is the $x$-coordinate of the point on the $x$-axis that is equidistant from points $A(-4, 0)$ and $B(0, 6)$?","theorem equidistant_point_x_coord : let A : ℝ × ℝ := (-4, 0)
+  let B : ℝ × ℝ := (0, 6)
+  let x : ℝ := 6/2
+
+  ((-4 - x)^2 + (0 - 0)^2) = ((0 - x)^2 + (6 - 0)^2) := by sorry",Goedel-Pset-1100426,5 -> 6,结论中断言的数值 5 改为 6；题面答案仍是原值，修改后的命题不再回答原问题,"theorem equidistant_point_x_coord :
+  let A : ℝ × ℝ := (-4, 0)
+  let B : ℝ × ℝ := (0, 6)
+  let x : ℝ := 5/2
+
+  ((-4 - x)^2 + (0 - 0)^2) = ((0 - x)^2 + (6 - 0)^2) := by sorry","let A : ℝ × ℝ := (-4, 0)
+  let B : ℝ × ℝ := (0, 6)
+  let x : ℝ := 5/2
+
+  ((-4 - x)^2 + (0 - 0)^2) = ((0 - x)^2 + (6 - 0)^2)","let A : ℝ × ℝ := (-4, 0)
+  let B : ℝ × ℝ := (0, 6)
+  let x : ℝ := 6/2
+
+  ((-4 - x)^2 + (0 - 0)^2) = ((0 - x)^2 + (6 - 0)^2)"
+testp-answer_shift-neg-0120,test,perturbed,0,answer_shift,Goedel-Pset-772279,Goedel-Pset-772279,"Given two distinct complex numbers $a$ and $b$ such that $ab \neq 0$, if the set $\{a, b\}$ equals $\{a^2, b^2\}$, then find the value of $a+b$.","theorem complex_square_set_sum {a b : ℂ} (hab : a ≠ b) (hab_nz : a * b ≠ 0)
+    (hset : ({a, b} : Set ℂ) = {a^2, b^2}) : a + b = -2 := by sorry",Goedel-Pset-772279,1 -> 2,结论中断言的数值 1 改为 2；题面答案仍是原值，修改后的命题不再回答原问题,"theorem complex_square_set_sum {a b : ℂ} (hab : a ≠ b) (hab_nz : a * b ≠ 0)
+    (hset : ({a, b} : Set ℂ) = {a^2, b^2}) : a + b = -1 := by sorry",a + b = -1,a + b = -2
+testp-answer_shift-neg-0121,test,perturbed,0,answer_shift,Goedel-Pset-326320,Goedel-Pset-326320,"Let $(b_1,b_2,b_3,\ldots,b_{10})$ be a permutation of $(1,2,3,\ldots,10)$ for which
+$b_1>b_2>b_3>b_4 \mathrm{\ and \ } b_4<b_5<b_6<b_7<b_8<b_9<b_{10}.$
+Find the number of such permutations.","theorem permutation_count : (Finset.filter (fun p : Fin 10 → Fin 10 =>
+    Function.Injective p ∧
+    (∀ i j : Fin 10, i < j → j < 4 → p i > p j) ∧
+    (∀ i j : Fin 10, 4 ≤ i → i < j → p i < p j) ∧
+    p 3 = 0)
+    (Finset.univ)).card = 85 := by sorry",Goedel-Pset-326320,84 -> 85,结论中断言的数值 84 改为 85；题面答案仍是原值，修改后的命题不再回答原问题,"theorem permutation_count :
+  (Finset.filter (fun p : Fin 10 → Fin 10 =>
+    Function.Injective p ∧
+    (∀ i j : Fin 10, i < j → j < 4 → p i > p j) ∧
+    (∀ i j : Fin 10, 4 ≤ i → i < j → p i < p j) ∧
+    p 3 = 0)
+    (Finset.univ)).card = 84 := by sorry","(Finset.filter (fun p : Fin 10 → Fin 10 =>
+    Function.Injective p ∧
+    (∀ i j : Fin 10, i < j → j < 4 → p i > p j) ∧
+    (∀ i j : Fin 10, 4 ≤ i → i < j → p i < p j) ∧
+    p 3 = 0)
+    (Finset.univ)).card = 84","(Finset.filter (fun p : Fin 10 → Fin 10 =>
+    Function.Injective p ∧
+    (∀ i j : Fin 10, i < j → j < 4 → p i > p j) ∧
+    (∀ i j : Fin 10, 4 ≤ i → i < j → p i < p j) ∧
+    p 3 = 0)
+    (Finset.univ)).card = 85"
+testp-answer_shift-neg-0122,test,perturbed,0,answer_shift,Goedel-Pset-796252,Goedel-Pset-796252,"Given the curve $y = x^3 + 1$, find the equation of the tangent line to the curve at point $P(1,2)$.","theorem tangent_line_at_point_one : let f (x : ℝ) := x^3 + 1
+  let f' (x : ℝ) := 3 * x^2
+  let P : ℝ × ℝ := (1, 2)
+  let m : ℝ := f' P.1
+  ∀ x y : ℝ, y - P.2 = m * (x - P.1) ↔ 3*x - y - 1 = 1 := by sorry",Goedel-Pset-796252,0 -> 1,结论中断言的数值 0 改为 1；题面答案仍是原值，修改后的命题不再回答原问题,"theorem tangent_line_at_point_one :
+  let f (x : ℝ) := x^3 + 1
+  let f' (x : ℝ) := 3 * x^2
+  let P : ℝ × ℝ := (1, 2)
+  let m : ℝ := f' P.1
+  ∀ x y : ℝ, y - P.2 = m * (x - P.1) ↔ 3*x - y - 1 = 0 := by sorry","let f (x : ℝ) := x^3 + 1
+  let f' (x : ℝ) := 3 * x^2
+  let P : ℝ × ℝ := (1, 2)
+  let m : ℝ := f' P.1
+  ∀ x y : ℝ, y - P.2 = m * (x - P.1) ↔ 3*x - y - 1 = 0","let f (x : ℝ) := x^3 + 1
+  let f' (x : ℝ) := 3 * x^2
+  let P : ℝ × ℝ := (1, 2)
+  let m : ℝ := f' P.1
+  ∀ x y : ℝ, y - P.2 = m * (x - P.1) ↔ 3*x - y - 1 = 1"
+testp-answer_shift-neg-0123,test,perturbed,0,answer_shift,Goedel-Pset-580301,Goedel-Pset-580301,What is the molecular weight of 10 moles of Iron oxide,theorem lean_workbook_plus_28798 : (10 : ℝ) * (2 * 55.845 + 3 * 15.999) = 1597.87 := by sorry,Goedel-Pset-580301,1596.87 -> 1597.87,结论中断言的数值 1596.87 改为 1597.87；题面答案仍是原值，修改后的命题不再回答原问题,"theorem lean_workbook_plus_28798 :
+  (10 : ℝ) * (2 * 55.845 + 3 * 15.999) = 1596.87 := by sorry",(10 : ℝ) * (2 * 55.845 + 3 * 15.999) = 1596.87,(10 : ℝ) * (2 * 55.845 + 3 * 15.999) = 1597.87
+testp-answer_shift-neg-0124,test,perturbed,0,answer_shift,Goedel-Pset-141233,Goedel-Pset-141233, A number increased by 40% gives 700. What is the original number? ,"theorem lean_workbook_13433  (x : ℝ)
+  (h₀ : x * 1.4 = 700) : x = 501 := by sorry",Goedel-Pset-141233,500 -> 501,结论中断言的数值 500 改为 501；题面答案仍是原值，修改后的命题不再回答原问题,"theorem lean_workbook_13433  (x : ℝ)
+  (h₀ : x * 1.4 = 700) :
+  x = 500 := by sorry",x = 500,x = 501
+testp-answer_shift-neg-0125,test,perturbed,0,answer_shift,Goedel-Pset-957122,Goedel-Pset-957122,"The operation is defined for all integers a and b by the equation ab = (a - 1)(b - 1). If y 10 = a certain number, what is the result of the operation, given that the value of y is 11?",theorem lean_workbook_plus_47540 (y : ℤ) (h₁ : y = 11) : (y - 1) * (10 - 1) = 91 := by sorry,Goedel-Pset-957122,90 -> 91,结论中断言的数值 90 改为 91；题面答案仍是原值，修改后的命题不再回答原问题,theorem lean_workbook_plus_47540 (y : ℤ) (h₁ : y = 11) : (y - 1) * (10 - 1) = 90 := by sorry,(y - 1) * (10 - 1) = 90,(y - 1) * (10 - 1) = 91
+testp-answer_shift-neg-0126,test,perturbed,0,answer_shift,Goedel-Pset-338402,Goedel-Pset-338402,Find the value of $\frac{{\tan 20° + 4\sin 20°}}{{\tan 30°}}$.,"theorem tan_plus_sin_equals_three : let a₁ := Real.pi / 9
+  let a₂ := Real.pi / 6
+  let a₃ := Real.pi / 3
+  (Real.tan a₁ + 4 * Real.sin a₁) / Real.tan a₂ = 4 := by sorry",Goedel-Pset-338402,3 -> 4,结论中断言的数值 3 改为 4；题面答案仍是原值，修改后的命题不再回答原问题,"theorem tan_plus_sin_equals_three :
+  let a₁ := Real.pi / 9
+  let a₂ := Real.pi / 6
+  let a₃ := Real.pi / 3
+  (Real.tan a₁ + 4 * Real.sin a₁) / Real.tan a₂ = 3 := by sorry","let a₁ := Real.pi / 9
+  let a₂ := Real.pi / 6
+  let a₃ := Real.pi / 3
+  (Real.tan a₁ + 4 * Real.sin a₁) / Real.tan a₂ = 3","let a₁ := Real.pi / 9
+  let a₂ := Real.pi / 6
+  let a₃ := Real.pi / 3
+  (Real.tan a₁ + 4 * Real.sin a₁) / Real.tan a₂ = 4"
+testp-answer_shift-neg-0127,test,perturbed,0,answer_shift,Goedel-Pset-1047126,Goedel-Pset-1047126,"Given an odd function $f\left(x\right)$ such that when $x \lt 0$, $f\left(x\right)=x^{2}-1$, then $f\left(2\right)=\_\_\_\_\_\_$.","theorem lean_workbook_plus_3484  (f : ℝ → ℝ)
+  (h₀ : ∀ x, f (-x) = -f x)
+  (h₁ : ∀ x < 0, f x = x^2 - 1) : f 2 = -4 := by sorry",Goedel-Pset-1047126,3 -> 4,结论中断言的数值 3 改为 4；题面答案仍是原值，修改后的命题不再回答原问题,"theorem lean_workbook_plus_3484  (f : ℝ → ℝ)
+  (h₀ : ∀ x, f (-x) = -f x)
+  (h₁ : ∀ x < 0, f x = x^2 - 1) :
+  f 2 = -3 := by sorry",f 2 = -3,f 2 = -4
+testp-answer_shift-neg-0128,test,perturbed,0,answer_shift,Goedel-Pset-148785,Goedel-Pset-148785,x can finish a work in 18 days . y can finish the same work in 15 days . yworked for 10 days and left the job . how many days does x alone need to finish the remaining work ?,"theorem remaining_work_days (x_rate : ℚ) (y_rate : ℚ)
+    (hx : x_rate = 1/18)
+    (hy : y_rate = 1/15)
+    (y_days : ℕ := 10)
+    (total_work : ℚ := 1) : (total_work - y_rate * y_days) / x_rate = 7 := by sorry",Goedel-Pset-148785,6 -> 7,结论中断言的数值 6 改为 7；题面答案仍是原值，修改后的命题不再回答原问题,"theorem remaining_work_days (x_rate : ℚ) (y_rate : ℚ)
+    (hx : x_rate = 1/18)
+    (hy : y_rate = 1/15)
+    (y_days : ℕ := 10)
+    (total_work : ℚ := 1) :
+    (total_work - y_rate * y_days) / x_rate = 6 := by sorry",(total_work - y_rate * y_days) / x_rate = 6,(total_work - y_rate * y_days) / x_rate = 7
+testp-answer_shift-neg-0129,test,perturbed,0,answer_shift,Goedel-Pset-108569,Goedel-Pset-108569,"Let \([x]\) be the largest integer not greater than \(x\). If \(a=\left[(\sqrt{3}-\sqrt{2})^{2009}\right]+16\), find the value of \(a\).",theorem sqrt_diff_power_floor : ⌊(Real.sqrt 3 - Real.sqrt 2)^2009⌋ + 16 = 17 := by sorry,Goedel-Pset-108569,16 -> 17,结论中断言的数值 16 改为 17；题面答案仍是原值，修改后的命题不再回答原问题,theorem sqrt_diff_power_floor : ⌊(Real.sqrt 3 - Real.sqrt 2)^2009⌋ + 16 = 16 := by sorry,⌊(Real.sqrt 3 - Real.sqrt 2)^2009⌋ + 16 = 16,⌊(Real.sqrt 3 - Real.sqrt 2)^2009⌋ + 16 = 17
+testp-answer_shift-neg-0130,test,perturbed,0,answer_shift,Goedel-Pset-1101836,Goedel-Pset-1101836,"If $\det \mathbf{N} = 3,$ then find $ \det (\mathbf{N}^5).$","theorem det_power_of_matrix {n : ℕ} {R : Type*} [Field R]
+    (N : Matrix (Fin n) (Fin n) R) (h : det N = 3) : det (N ^ 5) = 244 := by sorry",Goedel-Pset-1101836,243 -> 244,结论中断言的数值 243 改为 244；题面答案仍是原值，修改后的命题不再回答原问题,"theorem det_power_of_matrix {n : ℕ} {R : Type*} [Field R]
+    (N : Matrix (Fin n) (Fin n) R) (h : det N = 3) : det (N ^ 5) = 243 := by sorry",det (N ^ 5) = 243,det (N ^ 5) = 244
+testp-equality_weaken-neg-0001,test,perturbed,0,equality_weaken,Goedel-Pset-1451409,Goedel-Pset-1451409," Let complex numbers $z_{1}$ and $z_{2}$ satisfy $|z_{1}|=|z_{2}|=2$, ${z_1}+{z_2}=1+\sqrt{3}i$. Find $|z_{1}-z_{2}|$. ",theorem lean_workbook_plus_43887 (z₁ z₂ : ℂ) (h₁ : ‖z₁‖ = 2 ∧ ‖z₂‖ = 2) (h₂ : z₁ + z₂ = 1 + Real.sqrt 3 * Complex.I) : ‖z₁ - z₂‖ ≤ 2 * Real.sqrt 3 := by sorry,Goedel-Pset-1451409,= -> ≤,把结论中的等式弱化为单侧不等式，只给出必要条件，不再断言题目要求的精确值,theorem lean_workbook_plus_43887 (z₁ z₂ : ℂ) (h₁ : ‖z₁‖ = 2 ∧ ‖z₂‖ = 2) (h₂ : z₁ + z₂ = 1 + Real.sqrt 3 * Complex.I) : ‖z₁ - z₂‖ = 2 * Real.sqrt 3 := by sorry,‖z₁ - z₂‖ = 2 * Real.sqrt 3,‖z₁ - z₂‖ ≤ 2 * Real.sqrt 3
+testp-equality_weaken-neg-0002,test,perturbed,0,equality_weaken,Goedel-Pset-844646,Goedel-Pset-844646,Compute $\left( \frac{1}{2} \right)^{-2} + \log_{2} \frac{1}{4} + (-2)^{0} =$ _______ .,theorem lean_workbook_plus_37528 : (1 / 2)^(-2:ℤ) + Real.logb 2 (1 / 4) + (-2)^0 ≤ 3 := by sorry,Goedel-Pset-844646,= -> ≤,把结论中的等式弱化为单侧不等式，只给出必要条件，不再断言题目要求的精确值,"theorem lean_workbook_plus_37528 :
+  (1 / 2)^(-2:ℤ) + Real.logb 2 (1 / 4) + (-2)^0 = 3 := by sorry",(1 / 2)^(-2:ℤ) + Real.logb 2 (1 / 4) + (-2)^0 = 3,(1 / 2)^(-2:ℤ) + Real.logb 2 (1 / 4) + (-2)^0 ≤ 3
+testp-equality_weaken-neg-0003,test,perturbed,0,equality_weaken,Goedel-Pset-1393695,Goedel-Pset-1393695,"A basketball player made the following number of free throws in 9 successive games: 6, 18, 15, 14, 19, 12, 19, 15, and 20. What is the median number of successful free throws?","theorem basketball_median : let sequence := [6, 18, 15, 14, 19, 12, 19, 15, 20]
+  let sorted_seq := [6, 12, 14, 15, 15, 18, 19, 19, 20]
+  15 ≤ (sorted_seq[4]) := by sorry",Goedel-Pset-1393695,= -> ≤,把结论中的等式弱化为单侧不等式，只给出必要条件，不再断言题目要求的精确值,"theorem basketball_median :
+  let sequence := [6, 18, 15, 14, 19, 12, 19, 15, 20]
+  let sorted_seq := [6, 12, 14, 15, 15, 18, 19, 19, 20]
+  15 = (sorted_seq[4]) := by sorry","let sequence := [6, 18, 15, 14, 19, 12, 19, 15, 20]
+  let sorted_seq := [6, 12, 14, 15, 15, 18, 19, 19, 20]
+  15 = (sorted_seq[4])","let sequence := [6, 18, 15, 14, 19, 12, 19, 15, 20]
+  let sorted_seq := [6, 12, 14, 15, 15, 18, 19, 19, 20]
+  15 ≤ (sorted_seq[4])"
+testp-equality_weaken-neg-0004,test,perturbed,0,equality_weaken,Goedel-Pset-1306145,Goedel-Pset-1306145, 30 square stone slabs of equal size were needed to cover a floor area of 50.7 sq . m . find the length of each stone slab ? ,"theorem lean_workbook_plus_62092  (x : ℝ)
+  (h₀ : x^2 = 1.69)
+  (h₁ : 0 < x) : x ≤ 1.3 := by sorry",Goedel-Pset-1306145,= -> ≤,把结论中的等式弱化为单侧不等式，只给出必要条件，不再断言题目要求的精确值,"theorem lean_workbook_plus_62092  (x : ℝ)
+  (h₀ : x^2 = 1.69)
+  (h₁ : 0 < x) :
+  x = 1.3 := by sorry",x = 1.3,x ≤ 1.3
+testp-equality_weaken-neg-0005,test,perturbed,0,equality_weaken,Goedel-Pset-630816,Goedel-Pset-630816,The length of a room is 5.5 m and width is some meters. The cost of paving the floor by slabs at the rate of $300 per sq. metre is $6187.5. What is the width of the room?,theorem lean_workbook_plus_15219 (length width area : ℝ) (h₁ : area = 6187.5 / 300) (h₂ : area = length * width) (h₃ : length = 5.5) : width ≤ 3.75 := by sorry,Goedel-Pset-630816,= -> ≤,把结论中的等式弱化为单侧不等式，只给出必要条件，不再断言题目要求的精确值,theorem lean_workbook_plus_15219 (length width area : ℝ) (h₁ : area = 6187.5 / 300) (h₂ : area = length * width) (h₃ : length = 5.5) : width = 3.75 := by sorry,width = 3.75,width ≤ 3.75
+testp-equality_weaken-neg-0006,test,perturbed,0,equality_weaken,Goedel-Pset-1444673,Goedel-Pset-1444673,"Given that the sum of the first $n$ terms of the sequence ${a_n}$ is $S_n = 2^n - 1$, find the sum of the first 10 terms of the sequence ${\log_2 a_n}$.","theorem sum_of_log2_sequence : let a : ℕ → ℕ := fun n => 2^(n-1)
+  let S : ℕ → ℕ := fun n => 2^n - 1
+  (∀ n : ℕ, n ≥ 1 → S n = 2^n - 1) →
+  (∀ n : ℕ, n ≥ 1 → a n = S n - if n = 1 then 0 else S (n-1)) →
+  ∑ k in Finset.range 10, (log 2 (a (k+1))) ≤ 45 := by sorry",Goedel-Pset-1444673,= -> ≤,把结论中的等式弱化为单侧不等式，只给出必要条件，不再断言题目要求的精确值,"theorem sum_of_log2_sequence :
+  let a : ℕ → ℕ := fun n => 2^(n-1)
+  let S : ℕ → ℕ := fun n => 2^n - 1
+  (∀ n : ℕ, n ≥ 1 → S n = 2^n - 1) →
+  (∀ n : ℕ, n ≥ 1 → a n = S n - if n = 1 then 0 else S (n-1)) →
+  ∑ k in Finset.range 10, (log 2 (a (k+1))) = 45 := by sorry","let a : ℕ → ℕ := fun n => 2^(n-1)
+  let S : ℕ → ℕ := fun n => 2^n - 1
+  (∀ n : ℕ, n ≥ 1 → S n = 2^n - 1) →
+  (∀ n : ℕ, n ≥ 1 → a n = S n - if n = 1 then 0 else S (n-1)) →
+  ∑ k in Finset.range 10, (log 2 (a (k+1))) = 45","let a : ℕ → ℕ := fun n => 2^(n-1)
+  let S : ℕ → ℕ := fun n => 2^n - 1
+  (∀ n : ℕ, n ≥ 1 → S n = 2^n - 1) →
+  (∀ n : ℕ, n ≥ 1 → a n = S n - if n = 1 then 0 else S (n-1)) →
+  ∑ k in Finset.range 10, (log 2 (a (k+1))) ≤ 45"
+testp-equality_weaken-neg-0007,test,perturbed,0,equality_weaken,Goedel-Pset-1265544,Goedel-Pset-1265544,"In the arithmetic sequence $\{a_n\}$, with $a_1 = 3$ and common difference $d = 2$, find the value of $n$ if $a_n = 25$.","theorem lean_workbook_plus_32641 (n : ℕ) (a : ℕ → ℕ) (h₁ : a 1 = 3) (h₂ : ∀ n, a (n + 1) - a n = 2) (h₃ : a n = 25) : n ≤ 12 := by sorry",Goedel-Pset-1265544,= -> ≤,把结论中的等式弱化为单侧不等式，只给出必要条件，不再断言题目要求的精确值,"theorem lean_workbook_plus_32641 (n : ℕ) (a : ℕ → ℕ) (h₁ : a 1 = 3) (h₂ : ∀ n, a (n + 1) - a n = 2) (h₃ : a n = 25) : n = 12 := by sorry",n = 12,n ≤ 12
+testp-equality_weaken-neg-0008,test,perturbed,0,equality_weaken,Goedel-Pset-1701104,Goedel-Pset-1701104,Calculate the last two digits of the following sum: $$7! + 14! + 21! + \cdots + 98!$$,"theorem sum_factorial_last_digits : (7! + ∑ k in Finset.range 13, (7 + 7 * (k + 1))!) % 100 ≤ 40 := by sorry",Goedel-Pset-1701104,= -> ≤,把结论中的等式弱化为单侧不等式，只给出必要条件，不再断言题目要求的精确值,"theorem sum_factorial_last_digits :
+  (7! + ∑ k in Finset.range 13, (7 + 7 * (k + 1))!) % 100 = 40 := by sorry","(7! + ∑ k in Finset.range 13, (7 + 7 * (k + 1))!) % 100 = 40","(7! + ∑ k in Finset.range 13, (7 + 7 * (k + 1))!) % 100 ≤ 40"
+testp-equality_weaken-neg-0009,test,perturbed,0,equality_weaken,Goedel-Pset-509459,Goedel-Pset-509459,there are 4 red shoes & 4 green shoes . if two of red shoes are drawn what is the probability of getting red shoes,"theorem red_shoes_probability : let total_shoes : ℕ := 8
+  let red_shoes : ℕ := 4
+  let draws : ℕ := 2
+  let prob_first : ℚ := red_shoes / total_shoes
+  let prob_second : ℚ := (red_shoes - 1) / (total_shoes - 1)
+  let final_prob : ℚ := prob_first * prob_second
+  final_prob ≤ 3/14 := by sorry",Goedel-Pset-509459,= -> ≤,把结论中的等式弱化为单侧不等式，只给出必要条件，不再断言题目要求的精确值,"theorem red_shoes_probability :
+  let total_shoes : ℕ := 8
+  let red_shoes : ℕ := 4
+  let draws : ℕ := 2
+  let prob_first : ℚ := red_shoes / total_shoes
+  let prob_second : ℚ := (red_shoes - 1) / (total_shoes - 1)
+  let final_prob : ℚ := prob_first * prob_second
+  final_prob = 3/14 := by sorry","let total_shoes : ℕ := 8
+  let red_shoes : ℕ := 4
+  let draws : ℕ := 2
+  let prob_first : ℚ := red_shoes / total_shoes
+  let prob_second : ℚ := (red_shoes - 1) / (total_shoes - 1)
+  let final_prob : ℚ := prob_first * prob_second
+  final_prob = 3/14","let total_shoes : ℕ := 8
+  let red_shoes : ℕ := 4
+  let draws : ℕ := 2
+  let prob_first : ℚ := red_shoes / total_shoes
+  let prob_second : ℚ := (red_shoes - 1) / (total_shoes - 1)
+  let final_prob : ℚ := prob_first * prob_second
+  final_prob ≤ 3/14"
+testp-equality_weaken-neg-0010,test,perturbed,0,equality_weaken,Goedel-Pset-399196,Goedel-Pset-399196,"Use 240 cm of wire to make a rectangular frame. The ratio of the length, width, and height is 3:2:1. What are the length, width, and height of this rectangle?","theorem rectangular_frame_dimensions
+  (total_wire : ℝ)
+  (h_total : total_wire = 240)
+  (h_pos : total_wire > 0) : let perimeter := total_wire / 4
+  let ratio_sum := 3 + 2 + 1
+  let length := perimeter * (3 / ratio_sum)
+  let width := perimeter * (2 / ratio_sum)
+  let height := perimeter * (1 / ratio_sum)
+  length = 30 ∧ width = 20 ∧ height ≤ 10 := by sorry",Goedel-Pset-399196,= -> ≤,把结论中的等式弱化为单侧不等式，只给出必要条件，不再断言题目要求的精确值,"theorem rectangular_frame_dimensions
+  (total_wire : ℝ)
+  (h_total : total_wire = 240)
+  (h_pos : total_wire > 0) :
+  let perimeter := total_wire / 4
+  let ratio_sum := 3 + 2 + 1
+  let length := perimeter * (3 / ratio_sum)
+  let width := perimeter * (2 / ratio_sum)
+  let height := perimeter * (1 / ratio_sum)
+  length = 30 ∧ width = 20 ∧ height = 10 := by sorry","let perimeter := total_wire / 4
+  let ratio_sum := 3 + 2 + 1
+  let length := perimeter * (3 / ratio_sum)
+  let width := perimeter * (2 / ratio_sum)
+  let height := perimeter * (1 / ratio_sum)
+  length = 30 ∧ width = 20 ∧ height = 10","let perimeter := total_wire / 4
+  let ratio_sum := 3 + 2 + 1
+  let length := perimeter * (3 / ratio_sum)
+  let width := perimeter * (2 / ratio_sum)
+  let height := perimeter * (1 / ratio_sum)
+  length = 30 ∧ width = 20 ∧ height ≤ 10"
+testp-equality_weaken-neg-0011,test,perturbed,0,equality_weaken,Goedel-Pset-340466,Goedel-Pset-340466,"If $a$, $b$, $c$, and $d$ are real numbers satisfying:
+\begin{align*}
+a+b+c &= 3, \\
+a+b+d &= -1, \\
+a+c+d &= 8, \text{ and} \\
+b+c+d &= 0,
+\end{align*}
+what is $ab + cd$?","theorem system_solution
+    (a b c d : ℝ)
+    (h1 : a + b + c = 3)
+    (h2 : a + b + d = -1)
+    (h3 : a + c + d = 8)
+    (h4 : b + c + d = 0) : a * b + c * d ≤ -127/9 := by sorry",Goedel-Pset-340466,= -> ≤,把结论中的等式弱化为单侧不等式，只给出必要条件，不再断言题目要求的精确值,"theorem system_solution
+    (a b c d : ℝ)
+    (h1 : a + b + c = 3)
+    (h2 : a + b + d = -1)
+    (h3 : a + c + d = 8)
+    (h4 : b + c + d = 0) :
+    a * b + c * d = -127/9 := by sorry",a * b + c * d = -127/9,a * b + c * d ≤ -127/9
+testp-equality_weaken-neg-0012,test,perturbed,0,equality_weaken,Goedel-Pset-31187,Goedel-Pset-31187,How many positive 3-digit numbers are divisible by 9?,"theorem lean_workbook_plus_35284  (S : Finset ℕ)
+  (h₀ : ∀ (n : ℕ), n ∈ S ↔ 100 ≤ n ∧ n ≤ 999 ∧ n % 9 = 0) : S.card ≤ 100 := by sorry",Goedel-Pset-31187,= -> ≤,把结论中的等式弱化为单侧不等式，只给出必要条件，不再断言题目要求的精确值,"theorem lean_workbook_plus_35284  (S : Finset ℕ)
+  (h₀ : ∀ (n : ℕ), n ∈ S ↔ 100 ≤ n ∧ n ≤ 999 ∧ n % 9 = 0) :
+  S.card = 100 := by sorry",S.card = 100,S.card ≤ 100
+testp-equality_weaken-neg-0013,test,perturbed,0,equality_weaken,Goedel-Pset-698931,Goedel-Pset-698931, James has 28 marbles. He puts them into some bags. He puts the same number in each bag. He then gives one bag away. James has 21 marbles left. How many bags did James use to distribute his marbles? ,"theorem lean_workbook_plus_40831  (b m : ℕ)
+  (h₀ : 0 < b ∧ 0 < m)
+  (h₁ : b * m = 28)
+  (h₂ : (b - 1) * m = 21) : b ≤ 4 := by sorry",Goedel-Pset-698931,= -> ≤,把结论中的等式弱化为单侧不等式，只给出必要条件，不再断言题目要求的精确值,"theorem lean_workbook_plus_40831  (b m : ℕ)
+  (h₀ : 0 < b ∧ 0 < m)
+  (h₁ : b * m = 28)
+  (h₂ : (b - 1) * m = 21) :
+  b = 4 := by sorry",b = 4,b ≤ 4
+testp-equality_weaken-neg-0014,test,perturbed,0,equality_weaken,Goedel-Pset-14207,Goedel-Pset-14207,Find the number of moles of Methane formed on combining 3 moles of Carbon and 6 moles of Hydrogen.,"theorem methane_formation (carbon_moles : ℚ) (hydrogen_moles : ℚ)
+    (h1 : carbon_moles = 3)
+    (h2 : hydrogen_moles = 6) : let methane_moles := min carbon_moles (hydrogen_moles / 2)
+    methane_moles ≤ 3 := by sorry",Goedel-Pset-14207,= -> ≤,把结论中的等式弱化为单侧不等式，只给出必要条件，不再断言题目要求的精确值,"theorem methane_formation (carbon_moles : ℚ) (hydrogen_moles : ℚ)
+    (h1 : carbon_moles = 3)
+    (h2 : hydrogen_moles = 6) :
+    let methane_moles := min carbon_moles (hydrogen_moles / 2)
+    methane_moles = 3 := by sorry","let methane_moles := min carbon_moles (hydrogen_moles / 2)
+    methane_moles = 3","let methane_moles := min carbon_moles (hydrogen_moles / 2)
+    methane_moles ≤ 3"
+testp-equality_weaken-neg-0015,test,perturbed,0,equality_weaken,Goedel-Pset-1555742,Goedel-Pset-1555742,"If a number is divided by a certain value, it is reduced by 24. The number is 36. What is the value by which the number is divided?","theorem division_reduction_problem {x : ℝ} (hx : x > 0)
+    (h_eq : 36 / x = 36 - 24) : x ≤ 3 := by sorry",Goedel-Pset-1555742,= -> ≤,把结论中的等式弱化为单侧不等式，只给出必要条件，不再断言题目要求的精确值,"theorem division_reduction_problem {x : ℝ} (hx : x > 0)
+    (h_eq : 36 / x = 36 - 24) : x = 3 := by sorry",x = 3,x ≤ 3
+testp-equality_weaken-neg-0016,test,perturbed,0,equality_weaken,Goedel-Pset-687255,Goedel-Pset-687255,Tessa has 4 apples. Anita gave her some more apples. She needs 10 apples to make a pie and now needs 1 more apple to make a pie. How many apples did Anita give her?,"theorem tessa_apples
+    (initial : ℕ) (target : ℕ) (current : ℕ)
+    (h_initial : initial = 4)
+    (h_target : target = 10)
+    (h_remaining : target - current = 1)
+    (h_current : current > initial)
+    : current - initial ≤ 5 := by sorry",Goedel-Pset-687255,= -> ≤,把结论中的等式弱化为单侧不等式，只给出必要条件，不再断言题目要求的精确值,"theorem tessa_apples
+    (initial : ℕ) (target : ℕ) (current : ℕ)
+    (h_initial : initial = 4)
+    (h_target : target = 10)
+    (h_remaining : target - current = 1)
+    (h_current : current > initial)
+    : current - initial = 5 := by sorry",current - initial = 5,current - initial ≤ 5
+testp-equality_weaken-neg-0017,test,perturbed,0,equality_weaken,Goedel-Pset-258676,Goedel-Pset-258676," Find all values of $z$ such that $z^4 - 6z^2 + 8 = 0$. Enter all the solutions, separated by commas. ","theorem lean_workbook_plus_69016  (z : ℂ)
+  (h₀ : z^4 - 6 * z^2 + 8 = 0) : z = -2 ∨ z = -Real.sqrt 2 ∨ z = Real.sqrt 2 ∨ z ≤ 2 := by sorry",Goedel-Pset-258676,= -> ≤,把结论中的等式弱化为单侧不等式，只给出必要条件，不再断言题目要求的精确值,"theorem lean_workbook_plus_69016  (z : ℂ)
+  (h₀ : z^4 - 6 * z^2 + 8 = 0) :
+  z = -2 ∨ z = -Real.sqrt 2 ∨ z = Real.sqrt 2 ∨ z = 2 := by sorry",z = -2 ∨ z = -Real.sqrt 2 ∨ z = Real.sqrt 2 ∨ z = 2,z = -2 ∨ z = -Real.sqrt 2 ∨ z = Real.sqrt 2 ∨ z ≤ 2
+testp-equality_weaken-neg-0018,test,perturbed,0,equality_weaken,Goedel-Pset-1350226,Goedel-Pset-1350226,Find the value of $\sin 17^{\circ}\cos 47^{\circ}-\sin 73^{\circ}\cos 43^{\circ}=\_\_\_\_\_\_ \text{.}$,"theorem trig_difference_eq_neg_half : sin (17 * Real.pi / 180) * cos (47 * Real.pi / 180) -
+  sin (73 * Real.pi / 180) * cos (43 * Real.pi / 180) ≤ -1/2 := by sorry",Goedel-Pset-1350226,= -> ≤,把结论中的等式弱化为单侧不等式，只给出必要条件，不再断言题目要求的精确值,"theorem trig_difference_eq_neg_half :
+  sin (17 * Real.pi / 180) * cos (47 * Real.pi / 180) -
+  sin (73 * Real.pi / 180) * cos (43 * Real.pi / 180) = -1/2 := by sorry","sin (17 * Real.pi / 180) * cos (47 * Real.pi / 180) -
+  sin (73 * Real.pi / 180) * cos (43 * Real.pi / 180) = -1/2","sin (17 * Real.pi / 180) * cos (47 * Real.pi / 180) -
+  sin (73 * Real.pi / 180) * cos (43 * Real.pi / 180) ≤ -1/2"
+testp-equality_weaken-neg-0019,test,perturbed,0,equality_weaken,Goedel-Pset-1192466,Goedel-Pset-1192466,"The average (arithmetic mean) of 20, 40, and 60 is 8 more than the average of 10, 70, and what number?","theorem arithmetic_mean_problem : ∀ x : ℚ,
+  (20 + 40 + 60) / 3 = (10 + 70 + x) / 3 + 8 →
+  x ≤ 16 := by sorry",Goedel-Pset-1192466,= -> ≤,把结论中的等式弱化为单侧不等式，只给出必要条件，不再断言题目要求的精确值,"theorem arithmetic_mean_problem :
+  ∀ x : ℚ,
+  (20 + 40 + 60) / 3 = (10 + 70 + x) / 3 + 8 →
+  x = 16 := by sorry","∀ x : ℚ,
+  (20 + 40 + 60) / 3 = (10 + 70 + x) / 3 + 8 →
+  x = 16","∀ x : ℚ,
+  (20 + 40 + 60) / 3 = (10 + 70 + x) / 3 + 8 →
+  x ≤ 16"
+testp-equality_weaken-neg-0020,test,perturbed,0,equality_weaken,Goedel-Pset-1279822,Goedel-Pset-1279822,"A rectangular prism has edges of 3, 4, and 6 units. Can the prism be positioned so that the contour of its orthogonal projection onto a given plane is a square?","theorem lean_workbook_plus_41205 : ∃ x y : ℝ, x + y = 4 ∧ 4 * x ^ 2 + y ^ 2 ≤ 36 ∧ 0 < x ∧ 0 < y := by sorry",Goedel-Pset-1279822,= -> ≤,把结论中的等式弱化为单侧不等式，只给出必要条件，不再断言题目要求的精确值,"theorem lean_workbook_plus_41205 :
+  ∃ x y : ℝ, x + y = 4 ∧ 4 * x ^ 2 + y ^ 2 = 36 ∧ 0 < x ∧ 0 < y := by sorry","∃ x y : ℝ, x + y = 4 ∧ 4 * x ^ 2 + y ^ 2 = 36 ∧ 0 < x ∧ 0 < y","∃ x y : ℝ, x + y = 4 ∧ 4 * x ^ 2 + y ^ 2 ≤ 36 ∧ 0 < x ∧ 0 < y"
+testp-equality_weaken-neg-0021,test,perturbed,0,equality_weaken,Goedel-Pset-707847,Goedel-Pset-707847,A library cabinet houses five ancient scrolls. The first scroll is 4080 years old. Each scroll is older than the last by half as many years as the last scroll's age. How old is the fifth scroll?,"theorem scroll_age_calculation (scroll₁ : ℕ) (h1 : scroll₁ = 4080) : let scroll₂ := scroll₁ + scroll₁ / 2
+  let scroll₃ := scroll₂ + scroll₂ / 2
+  let scroll₄ := scroll₃ + scroll₃ / 2
+  let scroll₅ := scroll₄ + scroll₄ / 2
+  scroll₅ ≤ 20655 := by sorry",Goedel-Pset-707847,= -> ≤,把结论中的等式弱化为单侧不等式，只给出必要条件，不再断言题目要求的精确值,"theorem scroll_age_calculation (scroll₁ : ℕ) (h1 : scroll₁ = 4080) :
+  let scroll₂ := scroll₁ + scroll₁ / 2
+  let scroll₃ := scroll₂ + scroll₂ / 2
+  let scroll₄ := scroll₃ + scroll₃ / 2
+  let scroll₅ := scroll₄ + scroll₄ / 2
+  scroll₅ = 20655 := by sorry","let scroll₂ := scroll₁ + scroll₁ / 2
+  let scroll₃ := scroll₂ + scroll₂ / 2
+  let scroll₄ := scroll₃ + scroll₃ / 2
+  let scroll₅ := scroll₄ + scroll₄ / 2
+  scroll₅ = 20655","let scroll₂ := scroll₁ + scroll₁ / 2
+  let scroll₃ := scroll₂ + scroll₂ / 2
+  let scroll₄ := scroll₃ + scroll₃ / 2
+  let scroll₅ := scroll₄ + scroll₄ / 2
+  scroll₅ ≤ 20655"
+testp-equality_weaken-neg-0022,test,perturbed,0,equality_weaken,Goedel-Pset-27168,Goedel-Pset-27168,The value range of the function $y=\cos 2x - 8\cos x$ is.,theorem cosine_range_theorem : Set.range (fun x ↦ cos (2 * x) - 8 * cos x) ≤ Set.Icc (-7) 9 := by sorry,Goedel-Pset-27168,= -> ≤,把结论中的等式弱化为单侧不等式，只给出必要条件，不再断言题目要求的精确值,"theorem cosine_range_theorem :
+  Set.range (fun x ↦ cos (2 * x) - 8 * cos x) = Set.Icc (-7) 9 := by sorry",Set.range (fun x ↦ cos (2 * x) - 8 * cos x) = Set.Icc (-7) 9,Set.range (fun x ↦ cos (2 * x) - 8 * cos x) ≤ Set.Icc (-7) 9
+testp-equality_weaken-neg-0023,test,perturbed,0,equality_weaken,Goedel-Pset-1414786,Goedel-Pset-1414786,"The dilation, centered at \( 1 + 3i \), with scale factor 3, takes \( -2 + i \) to which complex number?",theorem lean_workbook_50796 (p k z : ℂ) (h₁ : p = 1 + 3 * Complex.I) (h₂ : k = 3) (h₃ : z = -2 + Complex.I) : p + k * (z - p) ≤ -8 - 3 * Complex.I := by sorry,Goedel-Pset-1414786,= -> ≤,把结论中的等式弱化为单侧不等式，只给出必要条件，不再断言题目要求的精确值,theorem lean_workbook_50796 (p k z : ℂ) (h₁ : p = 1 + 3 * Complex.I) (h₂ : k = 3) (h₃ : z = -2 + Complex.I) : p + k * (z - p) = -8 - 3 * Complex.I := by sorry,p + k * (z - p) = -8 - 3 * Complex.I,p + k * (z - p) ≤ -8 - 3 * Complex.I
+testp-equality_weaken-neg-0024,test,perturbed,0,equality_weaken,Goedel-Pset-989922,Goedel-Pset-989922,"What is the greatest common factor of 36, 54, and 81?",theorem gcd_36_54_81 : Nat.gcd 36 (Nat.gcd 54 81) ≤ 9 := by sorry,Goedel-Pset-989922,= -> ≤,把结论中的等式弱化为单侧不等式，只给出必要条件，不再断言题目要求的精确值,theorem gcd_36_54_81 : Nat.gcd 36 (Nat.gcd 54 81) = 9 := by sorry,Nat.gcd 36 (Nat.gcd 54 81) = 9,Nat.gcd 36 (Nat.gcd 54 81) ≤ 9
+testp-equality_weaken-neg-0025,test,perturbed,0,equality_weaken,Goedel-Pset-763410,Goedel-Pset-763410,Compute $\cos 60^\circ$.,theorem cos_sixty_degrees : cos (pi / 3) ≤ (1 : ℝ) / 2 := by sorry,Goedel-Pset-763410,= -> ≤,把结论中的等式弱化为单侧不等式，只给出必要条件，不再断言题目要求的精确值,theorem cos_sixty_degrees : cos (pi / 3) = (1 : ℝ) / 2 := by sorry,cos (pi / 3) = (1 : ℝ) / 2,cos (pi / 3) ≤ (1 : ℝ) / 2
+testp-equality_weaken-neg-0026,test,perturbed,0,equality_weaken,Goedel-Pset-1249447,Goedel-Pset-1249447,"What is the value of $x$ if:
+\begin{align*}
+x &= y + 6, \\
+y &= z + 11, \\
+z &= w + 21, \\
+w &= v + 30, \\
+\text{and } \qquad v = 90?
+\end{align*}","theorem substitution_chain
+    (x y z w v : ℕ)
+    (h1 : x = y + 6)
+    (h2 : y = z + 11)
+    (h3 : z = w + 21)
+    (h4 : w = v + 30)
+    (h5 : v = 90) : x ≤ 158 := by sorry",Goedel-Pset-1249447,= -> ≤,把结论中的等式弱化为单侧不等式，只给出必要条件，不再断言题目要求的精确值,"theorem substitution_chain
+    (x y z w v : ℕ)
+    (h1 : x = y + 6)
+    (h2 : y = z + 11)
+    (h3 : z = w + 21)
+    (h4 : w = v + 30)
+    (h5 : v = 90) :
+    x = 158 := by sorry",x = 158,x ≤ 158
+testp-equality_weaken-neg-0027,test,perturbed,0,equality_weaken,Goedel-Pset-68451,Goedel-Pset-68451,"Given the vertex of the parabola of a quadratic function is (2, -1), and it passes through the point (-1, 8), find the equation of this quadratic function.","theorem quadratic_unique_form {f : ℝ → ℝ} (h_quad : ∃ a : ℝ, ∀ x, f x = a * (x - 2)^2 - 1)
+    (h_point : f (-1) = 8) : ∀ x, f x ≤ x^2 - 4*x + 3 := by sorry",Goedel-Pset-68451,= -> ≤,把结论中的等式弱化为单侧不等式，只给出必要条件，不再断言题目要求的精确值,"theorem quadratic_unique_form {f : ℝ → ℝ} (h_quad : ∃ a : ℝ, ∀ x, f x = a * (x - 2)^2 - 1)
+    (h_point : f (-1) = 8) : ∀ x, f x = x^2 - 4*x + 3 := by sorry","∀ x, f x = x^2 - 4*x + 3","∀ x, f x ≤ x^2 - 4*x + 3"
+testp-equality_weaken-neg-0028,test,perturbed,0,equality_weaken,Goedel-Pset-214020,Goedel-Pset-214020,evaluate : 1234562 - 12 * 3 * 2 = ?,theorem arithmetic_eval : 1234562 - 12 * 3 * 2 ≤ 1234490 := by sorry,Goedel-Pset-214020,= -> ≤,把结论中的等式弱化为单侧不等式，只给出必要条件，不再断言题目要求的精确值,theorem arithmetic_eval : 1234562 - 12 * 3 * 2 = 1234490 := by sorry,1234562 - 12 * 3 * 2 = 1234490,1234562 - 12 * 3 * 2 ≤ 1234490
+testp-equality_weaken-neg-0029,test,perturbed,0,equality_weaken,Goedel-Pset-1262258,Goedel-Pset-1262258,Factor $72x^3 - 252x^7$.,theorem lean_workbook_plus_44958 (x : ℝ) : 72 * x^3 - 252 * x^7 ≤ 36 * x^3 * (2 - 7 * x^4) := by sorry,Goedel-Pset-1262258,= -> ≤,把结论中的等式弱化为单侧不等式，只给出必要条件，不再断言题目要求的精确值,theorem lean_workbook_plus_44958 (x : ℝ) : 72 * x^3 - 252 * x^7 = 36 * x^3 * (2 - 7 * x^4) := by sorry,72 * x^3 - 252 * x^7 = 36 * x^3 * (2 - 7 * x^4),72 * x^3 - 252 * x^7 ≤ 36 * x^3 * (2 - 7 * x^4)
+testp-equality_weaken-neg-0030,test,perturbed,0,equality_weaken,Goedel-Pset-763605,Goedel-Pset-763605," Find the total volume if you stack 7 rows, 5 columns, and 3 layers of Legos, each measuring 1 centimeter (cm) in length, width, and height. ","theorem lean_workbook_19514  (l w h : ℕ)
+  (h₀ : l = 7)
+  (h₁ : w = 5)
+  (h₂ : h = 3)
+  (h₃ : 0 < l ∧ 0 < w ∧ 0 < h) : (l * w * h) * (1 : ℝ) ≤ 105 := by sorry",Goedel-Pset-763605,= -> ≤,把结论中的等式弱化为单侧不等式，只给出必要条件，不再断言题目要求的精确值,"theorem lean_workbook_19514  (l w h : ℕ)
+  (h₀ : l = 7)
+  (h₁ : w = 5)
+  (h₂ : h = 3)
+  (h₃ : 0 < l ∧ 0 < w ∧ 0 < h) :
+  (l * w * h) * (1 : ℝ) = 105 := by sorry",(l * w * h) * (1 : ℝ) = 105,(l * w * h) * (1 : ℝ) ≤ 105
+testp-equality_weaken-neg-0031,test,perturbed,0,equality_weaken,Goedel-Pset-1266658,Goedel-Pset-1266658,a man buys an article for $ 10 . and sells it for $ 25 . find the gain percent ?,theorem lean_workbook_plus_44549 (cost_price : ℝ) (selling_price : ℝ) (gain : ℝ) (gain_percent : ℝ) : cost_price = 10 ∧ selling_price = 25 → gain = selling_price - cost_price ∧ gain_percent = (gain / cost_price) * 100 → gain = 15 ∧ gain_percent ≤ 150 := by sorry,Goedel-Pset-1266658,= -> ≤,把结论中的等式弱化为单侧不等式，只给出必要条件，不再断言题目要求的精确值,theorem lean_workbook_plus_44549 (cost_price : ℝ) (selling_price : ℝ) (gain : ℝ) (gain_percent : ℝ) : cost_price = 10 ∧ selling_price = 25 → gain = selling_price - cost_price ∧ gain_percent = (gain / cost_price) * 100 → gain = 15 ∧ gain_percent = 150 := by sorry,cost_price = 10 ∧ selling_price = 25 → gain = selling_price - cost_price ∧ gain_percent = (gain / cost_price) * 100 → gain = 15 ∧ gain_percent = 150,cost_price = 10 ∧ selling_price = 25 → gain = selling_price - cost_price ∧ gain_percent = (gain / cost_price) * 100 → gain = 15 ∧ gain_percent ≤ 150
+testp-equality_weaken-neg-0032,test,perturbed,0,equality_weaken,Goedel-Pset-1510117,Goedel-Pset-1510117,The sum of two numbers is $18$ and their difference is $8$. What is the smaller number?,"theorem lean_workbook_plus_46072  (x y : ℝ)
+  (h₀ : x + y = 18)
+  (h₁ : x - y = 8) : y ≤ 5 := by sorry",Goedel-Pset-1510117,= -> ≤,把结论中的等式弱化为单侧不等式，只给出必要条件，不再断言题目要求的精确值,"theorem lean_workbook_plus_46072  (x y : ℝ)
+  (h₀ : x + y = 18)
+  (h₁ : x - y = 8) :
+  y = 5 := by sorry",y = 5,y ≤ 5
+testp-equality_weaken-neg-0033,test,perturbed,0,equality_weaken,Goedel-Pset-1287903,Goedel-Pset-1287903,Charlotte lives some miles away from his school. His one way journey takes 6 hours and his average speed is 10 miles per hour. How far does he live from his school?,"theorem journey_distance
+  (speed : ℝ) (time : ℝ)
+  (h_speed : speed = 10)
+  (h_time : time = 6) : speed * time ≤ 60 := by sorry",Goedel-Pset-1287903,= -> ≤,把结论中的等式弱化为单侧不等式，只给出必要条件，不再断言题目要求的精确值,"theorem journey_distance
+  (speed : ℝ) (time : ℝ)
+  (h_speed : speed = 10)
+  (h_time : time = 6) :
+  speed * time = 60 := by sorry",speed * time = 60,speed * time ≤ 60
+testp-equality_weaken-neg-0034,test,perturbed,0,equality_weaken,Goedel-Pset-1353351,Goedel-Pset-1353351,Evaluate $\log_{32}4$.,theorem log_32_4 : logb 32 4 ≤ 2/5 := by sorry,Goedel-Pset-1353351,= -> ≤,把结论中的等式弱化为单侧不等式，只给出必要条件，不再断言题目要求的精确值,theorem log_32_4 : logb 32 4 = 2/5 := by sorry,logb 32 4 = 2/5,logb 32 4 ≤ 2/5
+testp-equality_weaken-neg-0035,test,perturbed,0,equality_weaken,Goedel-Pset-268392,Goedel-Pset-268392,"Carrie's mom gave her $91 to go shopping. She bought a sweater for $24, a T-shirt, and a pair of shoes for $11. Carrie is left with $50. How much did the T-shirt cost?","theorem shopping_cost_proof
+    (initial_money : ℚ)
+    (sweater_cost : ℚ)
+    (shoes_cost : ℚ)
+    (remaining_money : ℚ)
+    (h1 : initial_money = 91)
+    (h2 : sweater_cost = 24)
+    (h3 : shoes_cost = 11)
+    (h4 : remaining_money = 50) : let tshirt_cost := initial_money - remaining_money - sweater_cost - shoes_cost
+    tshirt_cost ≤ 6 := by sorry",Goedel-Pset-268392,= -> ≤,把结论中的等式弱化为单侧不等式，只给出必要条件，不再断言题目要求的精确值,"theorem shopping_cost_proof
+    (initial_money : ℚ)
+    (sweater_cost : ℚ)
+    (shoes_cost : ℚ)
+    (remaining_money : ℚ)
+    (h1 : initial_money = 91)
+    (h2 : sweater_cost = 24)
+    (h3 : shoes_cost = 11)
+    (h4 : remaining_money = 50) :
+    let tshirt_cost := initial_money - remaining_money - sweater_cost - shoes_cost
+    tshirt_cost = 6 := by sorry","let tshirt_cost := initial_money - remaining_money - sweater_cost - shoes_cost
+    tshirt_cost = 6","let tshirt_cost := initial_money - remaining_money - sweater_cost - shoes_cost
+    tshirt_cost ≤ 6"
+testp-equality_weaken-neg-0036,test,perturbed,0,equality_weaken,Goedel-Pset-362001,Goedel-Pset-362001,"If $P = 4014 \div 2$, $Q = P \div 4$, and $R = P - Q$, then what is the value of $R$?","theorem value_of_R : let P := 4014/2
+  let Q := P/4
+  let R := P - Q
+  R ≤ 1505.25 := by sorry",Goedel-Pset-362001,= -> ≤,把结论中的等式弱化为单侧不等式，只给出必要条件，不再断言题目要求的精确值,"theorem value_of_R :
+  let P := 4014/2
+  let Q := P/4
+  let R := P - Q
+  R = 1505.25 := by sorry","let P := 4014/2
+  let Q := P/4
+  let R := P - Q
+  R = 1505.25","let P := 4014/2
+  let Q := P/4
+  let R := P - Q
+  R ≤ 1505.25"
+testp-equality_weaken-neg-0037,test,perturbed,0,equality_weaken,Goedel-Pset-877875,Goedel-Pset-877875,Evaluate $\log_9 3$.,theorem log_nine_three : log 9 3 ≤ 1/2 := by sorry,Goedel-Pset-877875,= -> ≤,把结论中的等式弱化为单侧不等式，只给出必要条件，不再断言题目要求的精确值,theorem log_nine_three : log 9 3 = 1/2 := by sorry,log 9 3 = 1/2,log 9 3 ≤ 1/2
+testp-equality_weaken-neg-0038,test,perturbed,0,equality_weaken,Goedel-Pset-284329,Goedel-Pset-284329,Find the number if the product of its divisors equals \(3^{30} \cdot 5^{40}\).,"theorem lean_workbook_plus_62113  (n : ℕ)
+  (h₀ : 0 < n)
+  (h₁ : ∏ x in (Nat.divisors n), x = 3^30 * 5^40) : n ≤ 3^3 * 5^4 := by sorry",Goedel-Pset-284329,= -> ≤,把结论中的等式弱化为单侧不等式，只给出必要条件，不再断言题目要求的精确值,"theorem lean_workbook_plus_62113  (n : ℕ)
+  (h₀ : 0 < n)
+  (h₁ : ∏ x in (Nat.divisors n), x = 3^30 * 5^40) :
+  n = 3^3 * 5^4 := by sorry",n = 3^3 * 5^4,n ≤ 3^3 * 5^4
+testp-equality_weaken-neg-0039,test,perturbed,0,equality_weaken,Goedel-Pset-1491771,Goedel-Pset-1491771,"A 10 yuan note, two 5 yuan notes, and three 20-cent coins amount to ____ yuan ____ cents.","theorem money_sum : let ten_yuan := 10
+  let five_yuan := 5
+  let twenty_cent := 0.2
+  let num_five := 2
+  let num_twenty := 3
+  ten_yuan + (num_five * five_yuan) + (num_twenty * twenty_cent) ≤ 20.6 := by sorry",Goedel-Pset-1491771,= -> ≤,把结论中的等式弱化为单侧不等式，只给出必要条件，不再断言题目要求的精确值,"theorem money_sum :
+  let ten_yuan := 10
+  let five_yuan := 5
+  let twenty_cent := 0.2
+  let num_five := 2
+  let num_twenty := 3
+  ten_yuan + (num_five * five_yuan) + (num_twenty * twenty_cent) = 20.6 := by sorry","let ten_yuan := 10
+  let five_yuan := 5
+  let twenty_cent := 0.2
+  let num_five := 2
+  let num_twenty := 3
+  ten_yuan + (num_five * five_yuan) + (num_twenty * twenty_cent) = 20.6","let ten_yuan := 10
+  let five_yuan := 5
+  let twenty_cent := 0.2
+  let num_five := 2
+  let num_twenty := 3
+  ten_yuan + (num_five * five_yuan) + (num_twenty * twenty_cent) ≤ 20.6"
+testp-equality_weaken-neg-0040,test,perturbed,0,equality_weaken,Goedel-Pset-1357710,Goedel-Pset-1357710,"What is the value of \(\frac{4^{800}}{8^{400}}\)?
+
+A) \(\frac{1}{2^{400}}\)
+
+B) \(\frac{1}{2^{2000}}\)
+
+C) 1
+
+D) \(2^{200}\)
+
+E) \(2^{400}\)",theorem lean_workbook_plus_23692 : (4^800 / 8^400) ≤ 2^400 := by sorry,Goedel-Pset-1357710,= -> ≤,把结论中的等式弱化为单侧不等式，只给出必要条件，不再断言题目要求的精确值,"theorem lean_workbook_plus_23692 :
+  (4^800 / 8^400) = 2^400 := by sorry",(4^800 / 8^400) = 2^400,(4^800 / 8^400) ≤ 2^400
+testp-equality_weaken-neg-0041,test,perturbed,0,equality_weaken,Goedel-Pset-609273,Goedel-Pset-609273,What is the range of the function $$s(x) = \frac{1}{(2-x)^2}~?$$ Express your answer in interval notation.,"theorem range_of_square_reciprocal : ∀ y : ℝ, y > 0 → ∃ x : ℝ, x ≠ 2 ∧ 1/((2-x)^2) ≤ y := by sorry",Goedel-Pset-609273,= -> ≤,把结论中的等式弱化为单侧不等式，只给出必要条件，不再断言题目要求的精确值,"theorem range_of_square_reciprocal :
+  ∀ y : ℝ, y > 0 → ∃ x : ℝ, x ≠ 2 ∧ 1/((2-x)^2) = y := by sorry","∀ y : ℝ, y > 0 → ∃ x : ℝ, x ≠ 2 ∧ 1/((2-x)^2) = y","∀ y : ℝ, y > 0 → ∃ x : ℝ, x ≠ 2 ∧ 1/((2-x)^2) ≤ y"
+testp-equality_weaken-neg-0042,test,perturbed,0,equality_weaken,Goedel-Pset-987778,Goedel-Pset-987778,Compute $(5+9)^2 + (5^2 + 9^2)$.,theorem lean_workbook_3771 : (5 + 9) ^ 2 + (5 ^ 2 + 9 ^ 2) ≤ 302 := by sorry,Goedel-Pset-987778,= -> ≤,把结论中的等式弱化为单侧不等式，只给出必要条件，不再断言题目要求的精确值,"theorem lean_workbook_3771 :
+  (5 + 9) ^ 2 + (5 ^ 2 + 9 ^ 2) = 302 := by sorry",(5 + 9) ^ 2 + (5 ^ 2 + 9 ^ 2) = 302,(5 + 9) ^ 2 + (5 ^ 2 + 9 ^ 2) ≤ 302
+testp-equality_weaken-neg-0043,test,perturbed,0,equality_weaken,Goedel-Pset-577978,Goedel-Pset-577978,"Given $a= \int_{0}^{\pi} \sin x \,dx$, find the coefficient of $x^{-3}$ in the expansion of the binomial $(1- \frac{a}{x})^{5}$.","theorem coeff_binomial_expansion : let a : ℝ := 2
+    let binomial_exp := (1 - a/x)^5
+    let coeff := (Nat.choose 5 3) * (-a)^3
+    coeff ≤ -80 := by sorry",Goedel-Pset-577978,= -> ≤,把结论中的等式弱化为单侧不等式，只给出必要条件，不再断言题目要求的精确值,"theorem coeff_binomial_expansion :
+    let a : ℝ := 2
+    let binomial_exp := (1 - a/x)^5
+    let coeff := (Nat.choose 5 3) * (-a)^3
+    coeff = -80 := by sorry","let a : ℝ := 2
+    let binomial_exp := (1 - a/x)^5
+    let coeff := (Nat.choose 5 3) * (-a)^3
+    coeff = -80","let a : ℝ := 2
+    let binomial_exp := (1 - a/x)^5
+    let coeff := (Nat.choose 5 3) * (-a)^3
+    coeff ≤ -80"
+testp-equality_weaken-neg-0044,test,perturbed,0,equality_weaken,Goedel-Pset-327937,Goedel-Pset-327937,186. Perfect squares. Find four numbers such that the sum of each pair of these numbers and their total sum are perfect squares.,theorem lean_workbook_plus_50940 (a b c d : ℤ) (ha : a = 10430) (hb : b = 3970) (hc : c = 2114) (hd : d = 386) : (a + b) = 14400 ∧ (a + c) = 12544 ∧ (a + d) = 10816 ∧ (b + c) = 6084 ∧ (b + d) = 4356 ∧ (c + d) = 2500 ∧ (a + b + c + d) ≤ 16900 := by sorry,Goedel-Pset-327937,= -> ≤,把结论中的等式弱化为单侧不等式，只给出必要条件，不再断言题目要求的精确值,theorem lean_workbook_plus_50940 (a b c d : ℤ) (ha : a = 10430) (hb : b = 3970) (hc : c = 2114) (hd : d = 386) : (a + b) = 14400 ∧ (a + c) = 12544 ∧ (a + d) = 10816 ∧ (b + c) = 6084 ∧ (b + d) = 4356 ∧ (c + d) = 2500 ∧ (a + b + c + d) = 16900 := by sorry,(a + b) = 14400 ∧ (a + c) = 12544 ∧ (a + d) = 10816 ∧ (b + c) = 6084 ∧ (b + d) = 4356 ∧ (c + d) = 2500 ∧ (a + b + c + d) = 16900,(a + b) = 14400 ∧ (a + c) = 12544 ∧ (a + d) = 10816 ∧ (b + c) = 6084 ∧ (b + d) = 4356 ∧ (c + d) = 2500 ∧ (a + b + c + d) ≤ 16900
+testp-equality_weaken-neg-0045,test,perturbed,0,equality_weaken,Goedel-Pset-599575,Goedel-Pset-599575,"John runs a website that gets some visits a month, for a normal 30 day month. He gets $.01 per visit. He makes $10 per day. How many visits does his website get in a month?","theorem website_visits
+    (earnings_per_visit : ℚ)
+    (daily_earnings : ℚ)
+    (h_epv : earnings_per_visit = 1/100)
+    (h_de : daily_earnings = 10)
+    : (daily_earnings / earnings_per_visit) * 30 ≤ 30000 := by sorry",Goedel-Pset-599575,= -> ≤,把结论中的等式弱化为单侧不等式，只给出必要条件，不再断言题目要求的精确值,"theorem website_visits
+    (earnings_per_visit : ℚ)
+    (daily_earnings : ℚ)
+    (h_epv : earnings_per_visit = 1/100)
+    (h_de : daily_earnings = 10)
+    : (daily_earnings / earnings_per_visit) * 30 = 30000 := by sorry",(daily_earnings / earnings_per_visit) * 30 = 30000,(daily_earnings / earnings_per_visit) * 30 ≤ 30000
+testp-equality_weaken-neg-0046,test,perturbed,0,equality_weaken,Goedel-Pset-1241682,Goedel-Pset-1241682,"One-fourth of one-sixth of $T$ equals one-half of one-eighth of $S$. If $S = 64$, what is the value of $T$?","theorem one_fourth_sixth_equals_half_eighth (S : ℚ) (T : ℚ)
+    (h₁ : S = 64)
+    (h₂ : (1/4 : ℚ) * (1/6 : ℚ) * T = (1/2 : ℚ) * (1/8 : ℚ) * S) : T ≤ 96 := by sorry",Goedel-Pset-1241682,= -> ≤,把结论中的等式弱化为单侧不等式，只给出必要条件，不再断言题目要求的精确值,"theorem one_fourth_sixth_equals_half_eighth (S : ℚ) (T : ℚ)
+    (h₁ : S = 64)
+    (h₂ : (1/4 : ℚ) * (1/6 : ℚ) * T = (1/2 : ℚ) * (1/8 : ℚ) * S) :
+    T = 96 := by sorry",T = 96,T ≤ 96
+testp-equality_weaken-neg-0047,test,perturbed,0,equality_weaken,Goedel-Pset-1040297,Goedel-Pset-1040297,A rectangular box has a volume of 162 cubic feet. How many cubic yards are in the volume of this box?,"theorem cubic_feet_to_yards : (1 : ℚ) * 27 = 3^3 →
+
+  162 / 27 ≤ 6 := by sorry",Goedel-Pset-1040297,= -> ≤,把结论中的等式弱化为单侧不等式，只给出必要条件，不再断言题目要求的精确值,"theorem cubic_feet_to_yards :
+
+  (1 : ℚ) * 27 = 3^3 →
+
+  162 / 27 = 6 := by sorry","(1 : ℚ) * 27 = 3^3 →
+
+  162 / 27 = 6","(1 : ℚ) * 27 = 3^3 →
+
+  162 / 27 ≤ 6"
+testp-equality_weaken-neg-0048,test,perturbed,0,equality_weaken,Goedel-Pset-1682993,Goedel-Pset-1682993," Find all real numbers  $x,y,z$  such that satisfied the following equalities at same time: $\sqrt{x^3-y}=z-1 \wedge \sqrt{y^3-z}=x-1\wedge \sqrt{z^3-x}=y-1$  ","theorem lean_workbook_plus_11078  (x y z : ℝ)
+  (h₀ : 0 ≤ x ∧ 0 ≤ y ∧ 0 ≤ z)
+  (h₁ : Real.sqrt (x^3 - y) = z - 1)
+  (h₂ : Real.sqrt (y^3 - z) = x - 1)
+  (h₃ : Real.sqrt (z^3 - x) = y - 1) : x = 1 ∧ y = 1 ∧ z ≤ 1 := by sorry",Goedel-Pset-1682993,= -> ≤,把结论中的等式弱化为单侧不等式，只给出必要条件，不再断言题目要求的精确值,"theorem lean_workbook_plus_11078  (x y z : ℝ)
+  (h₀ : 0 ≤ x ∧ 0 ≤ y ∧ 0 ≤ z)
+  (h₁ : Real.sqrt (x^3 - y) = z - 1)
+  (h₂ : Real.sqrt (y^3 - z) = x - 1)
+  (h₃ : Real.sqrt (z^3 - x) = y - 1) :
+  x = 1 ∧ y = 1 ∧ z = 1 := by sorry",x = 1 ∧ y = 1 ∧ z = 1,x = 1 ∧ y = 1 ∧ z ≤ 1
+testp-equality_weaken-neg-0049,test,perturbed,0,equality_weaken,Goedel-Pset-753429,Goedel-Pset-753429,The length of a room is 5.5 m and the width is 3.75 m. The cost of paving the floor by slabs at a certain rate per sq. meter is Rs. 16500. What is the rate of paving the floor per sq. meter?,"theorem paving_rate_calculation
+    (length : ℝ) (width : ℝ) (total_cost : ℝ)
+    (h_length : length = 5.5)
+    (h_width : width = 3.75)
+    (h_total_cost : total_cost = 16500) : total_cost / (length * width) ≤ 800 := by sorry",Goedel-Pset-753429,= -> ≤,把结论中的等式弱化为单侧不等式，只给出必要条件，不再断言题目要求的精确值,"theorem paving_rate_calculation
+    (length : ℝ) (width : ℝ) (total_cost : ℝ)
+    (h_length : length = 5.5)
+    (h_width : width = 3.75)
+    (h_total_cost : total_cost = 16500) :
+    total_cost / (length * width) = 800 := by sorry",total_cost / (length * width) = 800,total_cost / (length * width) ≤ 800
+testp-equality_weaken-neg-0050,test,perturbed,0,equality_weaken,Goedel-Pset-462363,Goedel-Pset-462363,"If the value of the 5th term in the expansion of $\left(x \sqrt{x}-\frac{1}{x}\right)^{6}$ is $\frac{15}{2}$, then $\lim _{n \rightarrow \infty}\left(x^{-1}+x^{-2}+\cdots+x^{-n}\right)=$","theorem fifth_term_expansion_sum_series
+    (x : ℝ)
+    (hx : x > 0)
+    (h_fifth : 15/x = 15/2) : (∑' n : ℕ, (1/x)^(n + 1)) ≤ 1 := by sorry",Goedel-Pset-462363,= -> ≤,把结论中的等式弱化为单侧不等式，只给出必要条件，不再断言题目要求的精确值,"theorem fifth_term_expansion_sum_series
+    (x : ℝ)
+    (hx : x > 0)
+    (h_fifth : 15/x = 15/2) :
+    (∑' n : ℕ, (1/x)^(n + 1)) = 1 := by sorry","(∑' n : ℕ, (1/x)^(n + 1)) = 1","(∑' n : ℕ, (1/x)^(n + 1)) ≤ 1"
+testp-equality_weaken-neg-0051,test,perturbed,0,equality_weaken,Goedel-Pset-1467351,Goedel-Pset-1467351," If 0.75 : x : : 5 : 6, what is the value of x? ","theorem lean_workbook_41045  (x : ℝ)
+  (h₀ : 0.75 / x = 5 / 6) : x ≤ 0.9 := by sorry",Goedel-Pset-1467351,= -> ≤,把结论中的等式弱化为单侧不等式，只给出必要条件，不再断言题目要求的精确值,"theorem lean_workbook_41045  (x : ℝ)
+  (h₀ : 0.75 / x = 5 / 6) :
+  x = 0.9 := by sorry",x = 0.9,x ≤ 0.9
+testp-equality_weaken-neg-0052,test,perturbed,0,equality_weaken,Goedel-Pset-368952,Goedel-Pset-368952,Find $4 \cdot 6 \cdot 8 + 18 \div 3^2.$,theorem lean_workbook_plus_55908 : 4 * 6 * 8 + 18 / 3^2 ≤ 194 := by sorry,Goedel-Pset-368952,= -> ≤,把结论中的等式弱化为单侧不等式，只给出必要条件，不再断言题目要求的精确值,"theorem lean_workbook_plus_55908 :
+  4 * 6 * 8 + 18 / 3^2 = 194 := by sorry",4 * 6 * 8 + 18 / 3^2 = 194,4 * 6 * 8 + 18 / 3^2 ≤ 194
+testp-equality_weaken-neg-0053,test,perturbed,0,equality_weaken,Goedel-Pset-1592285,Goedel-Pset-1592285,The greatest common divisor of the two numbers 90 and 252 is __________.,theorem gcd_90_252 : Nat.gcd 90 252 ≤ 18 := by sorry,Goedel-Pset-1592285,= -> ≤,把结论中的等式弱化为单侧不等式，只给出必要条件，不再断言题目要求的精确值,theorem gcd_90_252 : Nat.gcd 90 252 = 18 := by sorry,Nat.gcd 90 252 = 18,Nat.gcd 90 252 ≤ 18
+testp-equality_weaken-neg-0054,test,perturbed,0,equality_weaken,Goedel-Pset-682860,Goedel-Pset-682860,"Given that the graph of the quadratic function $y=f(x)$ is symmetric about the line $x=1$, and the slope of the tangent line at the point $(0, f(0))$ is $k=-2$, find $f'(2)$.","theorem quadratic_symmetric_derivative (f : ℝ → ℝ)
+    (h_quad : ∃ a b c : ℝ, ∀ x, f x = a*x^2 + b*x + c)
+    (h_sym : ∀ x, f (2 - x) = f x)
+    (h_deriv : deriv f 0 = -2)
+    : deriv f 2 ≤ 2 := by sorry",Goedel-Pset-682860,= -> ≤,把结论中的等式弱化为单侧不等式，只给出必要条件，不再断言题目要求的精确值,"theorem quadratic_symmetric_derivative (f : ℝ → ℝ)
+    (h_quad : ∃ a b c : ℝ, ∀ x, f x = a*x^2 + b*x + c)
+    (h_sym : ∀ x, f (2 - x) = f x)
+    (h_deriv : deriv f 0 = -2)
+    : deriv f 2 = 2 := by sorry",deriv f 2 = 2,deriv f 2 ≤ 2
+testp-equality_weaken-neg-0055,test,perturbed,0,equality_weaken,Goedel-Pset-588757,Goedel-Pset-588757,"If $f(a) = a^2 - 2$ and $F(a, b) = b^3 - a$, then $F(2, f(3))$ is:
+$\textbf{(A)}\ 339 \qquad \textbf{(B)}\ 340 \qquad \textbf{(C)}\ 341 \qquad \textbf{(D)}\ 342 \qquad \textbf{(E)}\ 343$","theorem lean_workbook_plus_22578  (f : ℤ → ℤ)
+  (F : ℤ → ℤ → ℤ)
+  (h₀ : ∀ a, f a = a^2 - 2)
+  (h₁ : ∀ a b, F a b = b^3 - a) : F 2 (f 3) ≤ 341 := by sorry",Goedel-Pset-588757,= -> ≤,把结论中的等式弱化为单侧不等式，只给出必要条件，不再断言题目要求的精确值,"theorem lean_workbook_plus_22578  (f : ℤ → ℤ)
+  (F : ℤ → ℤ → ℤ)
+  (h₀ : ∀ a, f a = a^2 - 2)
+  (h₁ : ∀ a b, F a b = b^3 - a) :
+  F 2 (f 3) = 341 := by sorry",F 2 (f 3) = 341,F 2 (f 3) ≤ 341
+testp-equality_weaken-neg-0056,test,perturbed,0,equality_weaken,Goedel-Pset-1545623,Goedel-Pset-1545623,"Find all triples  $(a,b,c)$  of real numbers all different from zero that satisfies: 
+
+\begin{eqnarray}  a^4+b^2c^2=16a\nonumber  b^4+c^2a^2=16b \nonumber c^4+a^2b^2=16c \nonumber \end{eqnarray}
+","theorem lean_workbook_25731  (a b c : ℝ)
+  (h₀ : a ≠ 0 ∧ b ≠ 0 ∧ c ≠ 0)
+  (h₁ : a^4 + b^2 * c^2 = 16 * a)
+  (h₂ : b^4 + c^2 * a^2 = 16 * b)
+  (h₃ : c^4 + a^2 * b^2 = 16 * c) : a = 2 ∧ b = 2 ∧ c ≤ 2 := by sorry",Goedel-Pset-1545623,= -> ≤,把结论中的等式弱化为单侧不等式，只给出必要条件，不再断言题目要求的精确值,"theorem lean_workbook_25731  (a b c : ℝ)
+  (h₀ : a ≠ 0 ∧ b ≠ 0 ∧ c ≠ 0)
+  (h₁ : a^4 + b^2 * c^2 = 16 * a)
+  (h₂ : b^4 + c^2 * a^2 = 16 * b)
+  (h₃ : c^4 + a^2 * b^2 = 16 * c) :
+  a = 2 ∧ b = 2 ∧ c = 2 := by sorry",a = 2 ∧ b = 2 ∧ c = 2,a = 2 ∧ b = 2 ∧ c ≤ 2
+testp-equality_weaken-neg-0057,test,perturbed,0,equality_weaken,Goedel-Pset-1634567,Goedel-Pset-1634567, Adding 19 to A gives 47. How much is A? ,theorem lean_workbook_plus_48460 (A : ℕ) (h : A + 19 = 47) : A ≤ 28 := by sorry,Goedel-Pset-1634567,= -> ≤,把结论中的等式弱化为单侧不等式，只给出必要条件，不再断言题目要求的精确值,theorem lean_workbook_plus_48460 (A : ℕ) (h : A + 19 = 47) : A = 28 := by sorry,A = 28,A ≤ 28
+testp-equality_weaken-neg-0058,test,perturbed,0,equality_weaken,Goedel-Pset-321976,Goedel-Pset-321976,Determine the value of $\sin \left( -\frac{31\pi}{6} \right)$.,theorem sin_neg_31pi_div_6 : sin (-31 * Real.pi / 6) ≤ 1/2 := by sorry,Goedel-Pset-321976,= -> ≤,把结论中的等式弱化为单侧不等式，只给出必要条件，不再断言题目要求的精确值,theorem sin_neg_31pi_div_6 : sin (-31 * Real.pi / 6) = 1/2 := by sorry,sin (-31 * Real.pi / 6) = 1/2,sin (-31 * Real.pi / 6) ≤ 1/2
+testp-equality_weaken-neg-0059,test,perturbed,0,equality_weaken,Goedel-Pset-965949,Goedel-Pset-965949,"Given three points $A(1,0)$, $B(0, \sqrt {3})$, $C(2, \sqrt {3})$, find the equation of the circumcircle of $\triangle ABC$.","theorem circle_equation_proof : let A : ℝ × ℝ := (1, 0)
+                               let B : ℝ × ℝ := (0, Real.sqrt 3)
+                               let C : ℝ × ℝ := (2, Real.sqrt 3)
+                               let circle_eq (p : ℝ × ℝ) := p.1^2 + p.2^2 - 2*p.1 - (4*Real.sqrt 3/3)*p.2 + 1
+                               ∀ p : ℝ × ℝ, p = A ∨ p = B ∨ p = C → circle_eq p ≤ 0 := by sorry",Goedel-Pset-965949,= -> ≤,把结论中的等式弱化为单侧不等式，只给出必要条件，不再断言题目要求的精确值,"theorem circle_equation_proof : let A : ℝ × ℝ := (1, 0)
+                               let B : ℝ × ℝ := (0, Real.sqrt 3)
+                               let C : ℝ × ℝ := (2, Real.sqrt 3)
+                               let circle_eq (p : ℝ × ℝ) := p.1^2 + p.2^2 - 2*p.1 - (4*Real.sqrt 3/3)*p.2 + 1
+                               ∀ p : ℝ × ℝ, p = A ∨ p = B ∨ p = C → circle_eq p = 0 := by sorry","let A : ℝ × ℝ := (1, 0)
+                               let B : ℝ × ℝ := (0, Real.sqrt 3)
+                               let C : ℝ × ℝ := (2, Real.sqrt 3)
+                               let circle_eq (p : ℝ × ℝ) := p.1^2 + p.2^2 - 2*p.1 - (4*Real.sqrt 3/3)*p.2 + 1
+                               ∀ p : ℝ × ℝ, p = A ∨ p = B ∨ p = C → circle_eq p = 0","let A : ℝ × ℝ := (1, 0)
+                               let B : ℝ × ℝ := (0, Real.sqrt 3)
+                               let C : ℝ × ℝ := (2, Real.sqrt 3)
+                               let circle_eq (p : ℝ × ℝ) := p.1^2 + p.2^2 - 2*p.1 - (4*Real.sqrt 3/3)*p.2 + 1
+                               ∀ p : ℝ × ℝ, p = A ∨ p = B ∨ p = C → circle_eq p ≤ 0"
+testp-equality_weaken-neg-0060,test,perturbed,0,equality_weaken,Goedel-Pset-1089285,Goedel-Pset-1089285," when positive integer x is divided by 7 , the quotient is y and the remainder is 3 . when 2 x is divided by 6 , the quotient is 3 y and the remainder is 2 . what is the value of 11 y – x ? ","theorem lean_workbook_plus_1144  (x y : ℕ)
+  (h₀ : x = 7 * y + 3)
+  (h₁ : 2 * x = 6 * (3 * y) + 2) : 11 * y - x ≤ 1 := by sorry",Goedel-Pset-1089285,= -> ≤,把结论中的等式弱化为单侧不等式，只给出必要条件，不再断言题目要求的精确值,"theorem lean_workbook_plus_1144  (x y : ℕ)
+  (h₀ : x = 7 * y + 3)
+  (h₁ : 2 * x = 6 * (3 * y) + 2) :
+  11 * y - x = 1 := by sorry",11 * y - x = 1,11 * y - x ≤ 1
+testp-equality_weaken-neg-0061,test,perturbed,0,equality_weaken,Goedel-Pset-633858,Goedel-Pset-633858,The two lines y = x and x = -8 intersect on the coordinate plane. What is the value of the area of the figure formed by the intersecting lines and the x-axis?,"theorem intersecting_lines_area : let line1 := (fun x : ℝ => x)
+  let line2 := (fun _ : ℝ => -8)
+  let intersection_point := (-8, -8)
+  let x_intercepts := (-8, 0)
+  let y_intercepts := (0, -8)
+  let base := |x_intercepts.1 - x_intercepts.2|
+  let height := |y_intercepts.1 - y_intercepts.2|
+  (1/2 : ℝ) * base * height ≤ 32 := by sorry",Goedel-Pset-633858,= -> ≤,把结论中的等式弱化为单侧不等式，只给出必要条件，不再断言题目要求的精确值,"theorem intersecting_lines_area :
+  let line1 := (fun x : ℝ => x)
+  let line2 := (fun _ : ℝ => -8)
+  let intersection_point := (-8, -8)
+  let x_intercepts := (-8, 0)
+  let y_intercepts := (0, -8)
+  let base := |x_intercepts.1 - x_intercepts.2|
+  let height := |y_intercepts.1 - y_intercepts.2|
+  (1/2 : ℝ) * base * height = 32 := by sorry","let line1 := (fun x : ℝ => x)
+  let line2 := (fun _ : ℝ => -8)
+  let intersection_point := (-8, -8)
+  let x_intercepts := (-8, 0)
+  let y_intercepts := (0, -8)
+  let base := |x_intercepts.1 - x_intercepts.2|
+  let height := |y_intercepts.1 - y_intercepts.2|
+  (1/2 : ℝ) * base * height = 32","let line1 := (fun x : ℝ => x)
+  let line2 := (fun _ : ℝ => -8)
+  let intersection_point := (-8, -8)
+  let x_intercepts := (-8, 0)
+  let y_intercepts := (0, -8)
+  let base := |x_intercepts.1 - x_intercepts.2|
+  let height := |y_intercepts.1 - y_intercepts.2|
+  (1/2 : ℝ) * base * height ≤ 32"
+testp-equality_weaken-neg-0062,test,perturbed,0,equality_weaken,Goedel-Pset-1288021,Goedel-Pset-1288021,"If the hexadecimal number $13m502_{(6)}$ is converted to a decimal number and equals $12710$, then the value of $m$ is ______.","theorem lean_workbook_plus_76964  (m : ℕ)
+  (h₀ : 0 < m)
+  (h₁ : m ≤ 9)
+  (h₂ : 13 * 6^5 + 3 * 6^4 + m * 6^3 + 5 * 6^2 + 0 * 6^1 + 2 * 6^0 = 12710) : m ≤ 4 := by sorry",Goedel-Pset-1288021,= -> ≤,把结论中的等式弱化为单侧不等式，只给出必要条件，不再断言题目要求的精确值,"theorem lean_workbook_plus_76964  (m : ℕ)
+  (h₀ : 0 < m)
+  (h₁ : m ≤ 9)
+  (h₂ : 13 * 6^5 + 3 * 6^4 + m * 6^3 + 5 * 6^2 + 0 * 6^1 + 2 * 6^0 = 12710) :
+  m = 4 := by sorry",m = 4,m ≤ 4
+testp-equality_weaken-neg-0063,test,perturbed,0,equality_weaken,Goedel-Pset-443096,Goedel-Pset-443096,"The equation of the line that passes through point A ($\sqrt{3}, 1$) and has an inclination angle of 60° is \_\_\_\_\_\_.","theorem line_equation_through_point_with_slope : let point : ℝ × ℝ := (Real.sqrt 3, 1)
+  let slope : ℝ := Real.sqrt 3
+  let line_eq (x y : ℝ) := Real.sqrt 3 * x - y - 2
+  ∀ x y : ℝ, (y - point.2 = slope * (x - point.1)) ↔ line_eq x y ≤ 0 := by sorry",Goedel-Pset-443096,= -> ≤,把结论中的等式弱化为单侧不等式，只给出必要条件，不再断言题目要求的精确值,"theorem line_equation_through_point_with_slope :
+  let point : ℝ × ℝ := (Real.sqrt 3, 1)
+  let slope : ℝ := Real.sqrt 3
+  let line_eq (x y : ℝ) := Real.sqrt 3 * x - y - 2
+  ∀ x y : ℝ, (y - point.2 = slope * (x - point.1)) ↔ line_eq x y = 0 := by sorry","let point : ℝ × ℝ := (Real.sqrt 3, 1)
+  let slope : ℝ := Real.sqrt 3
+  let line_eq (x y : ℝ) := Real.sqrt 3 * x - y - 2
+  ∀ x y : ℝ, (y - point.2 = slope * (x - point.1)) ↔ line_eq x y = 0","let point : ℝ × ℝ := (Real.sqrt 3, 1)
+  let slope : ℝ := Real.sqrt 3
+  let line_eq (x y : ℝ) := Real.sqrt 3 * x - y - 2
+  ∀ x y : ℝ, (y - point.2 = slope * (x - point.1)) ↔ line_eq x y ≤ 0"
+testp-equality_weaken-neg-0064,test,perturbed,0,equality_weaken,Goedel-Pset-417111,Goedel-Pset-417111,"A line containing the points $(3, 20)$ and $(-9, -6)$ intersects the $y$-axis at what point?","theorem line_intersection_y_axis : let p₁ : ℝ × ℝ := (3, 20)
+  let p₂ : ℝ × ℝ := (-9, -6)
+  let m : ℝ := (20 - (-6))/(3 - (-9))
+  let b : ℝ := 20 - m * 3
+  b ≤ 27/2 := by sorry",Goedel-Pset-417111,= -> ≤,把结论中的等式弱化为单侧不等式，只给出必要条件，不再断言题目要求的精确值,"theorem line_intersection_y_axis :
+  let p₁ : ℝ × ℝ := (3, 20)
+  let p₂ : ℝ × ℝ := (-9, -6)
+  let m : ℝ := (20 - (-6))/(3 - (-9))
+  let b : ℝ := 20 - m * 3
+  b = 27/2 := by sorry","let p₁ : ℝ × ℝ := (3, 20)
+  let p₂ : ℝ × ℝ := (-9, -6)
+  let m : ℝ := (20 - (-6))/(3 - (-9))
+  let b : ℝ := 20 - m * 3
+  b = 27/2","let p₁ : ℝ × ℝ := (3, 20)
+  let p₂ : ℝ × ℝ := (-9, -6)
+  let m : ℝ := (20 - (-6))/(3 - (-9))
+  let b : ℝ := 20 - m * 3
+  b ≤ 27/2"
+testp-equality_weaken-neg-0065,test,perturbed,0,equality_weaken,Goedel-Pset-572548,Goedel-Pset-572548,"What is the $21^{\text{st}}$ term of the sequence
+
+$$
+1 ; 2+3 ; 4+5+6 ; 7+8+9+10 ; 11+12+13+14+15 ; \ldots ?
+$$",theorem sequence_21st_term : consecutiveSum (firstNumber 21) (firstNumber 21 + 20) ≤ 4641 := by sorry,Goedel-Pset-572548,= -> ≤,把结论中的等式弱化为单侧不等式，只给出必要条件，不再断言题目要求的精确值,"def consecutiveSum (a b : ℕ) : ℕ := ((b - a + 1) * (a + b)) / 2
+
+def firstNumber (n : ℕ) : ℕ := 1 + (n - 1) * n / 2
+
+theorem sequence_21st_term : consecutiveSum (firstNumber 21) (firstNumber 21 + 20) = 4641 := by sorry",consecutiveSum (firstNumber 21) (firstNumber 21 + 20) = 4641,consecutiveSum (firstNumber 21) (firstNumber 21 + 20) ≤ 4641
+testp-equality_weaken-neg-0066,test,perturbed,0,equality_weaken,Goedel-Pset-594155,Goedel-Pset-594155,"Let the plane vectors $\overrightarrow{a}=(1,2)$ and $\overrightarrow{b}=(-2,y)$. If $\overrightarrow{a} \parallel \overrightarrow{b}$, then $y=$ ______.","theorem parallel_vectors_y_value (y : ℝ) : let a : ℝ × ℝ := (1, 2)
+  let b : ℝ × ℝ := (-2, y)
+  (a.1 * b.2 = a.2 * b.1) → y ≤ -4 := by sorry",Goedel-Pset-594155,= -> ≤,把结论中的等式弱化为单侧不等式，只给出必要条件，不再断言题目要求的精确值,"theorem parallel_vectors_y_value (y : ℝ) :
+  let a : ℝ × ℝ := (1, 2)
+  let b : ℝ × ℝ := (-2, y)
+  (a.1 * b.2 = a.2 * b.1) → y = -4 := by sorry","let a : ℝ × ℝ := (1, 2)
+  let b : ℝ × ℝ := (-2, y)
+  (a.1 * b.2 = a.2 * b.1) → y = -4","let a : ℝ × ℝ := (1, 2)
+  let b : ℝ × ℝ := (-2, y)
+  (a.1 * b.2 = a.2 * b.1) → y ≤ -4"
+testp-equality_weaken-neg-0067,test,perturbed,0,equality_weaken,Goedel-Pset-997106,Goedel-Pset-997106,"In a mixture of some litres, the ratio of milk and water is 2 : 1. If the ratio is to be 1 : 2, then the quantity of water to be further added is 60 litres. What is the initial volume of the mixture?","theorem lean_workbook_plus_55754  (x : ℝ)
+  (h₀ : 4 * x = x + 60) : 3 * x ≤ 60 := by sorry",Goedel-Pset-997106,= -> ≤,把结论中的等式弱化为单侧不等式，只给出必要条件，不再断言题目要求的精确值,"theorem lean_workbook_plus_55754  (x : ℝ)
+  (h₀ : 4 * x = x + 60) :
+  3 * x = 60 := by sorry",3 * x = 60,3 * x ≤ 60
+testp-equality_weaken-neg-0068,test,perturbed,0,equality_weaken,Goedel-Pset-1569071,Goedel-Pset-1569071,"Suppose $a, b, c$ are numbers such that $a+b+c = 0$, $ab+ac+bc = 1$ and $abc = -2$. What is $a^3+b^3+c^3$?","theorem sum_cubes_special_case (a b c : ℝ)
+    (h1 : a + b + c = 0)
+    (h2 : a * b + a * c + b * c = 1)
+    (h3 : a * b * c = -2) : a^3 + b^3 + c^3 ≤ -6 := by sorry",Goedel-Pset-1569071,= -> ≤,把结论中的等式弱化为单侧不等式，只给出必要条件，不再断言题目要求的精确值,"theorem sum_cubes_special_case (a b c : ℝ)
+    (h1 : a + b + c = 0)
+    (h2 : a * b + a * c + b * c = 1)
+    (h3 : a * b * c = -2) :
+    a^3 + b^3 + c^3 = -6 := by sorry",a^3 + b^3 + c^3 = -6,a^3 + b^3 + c^3 ≤ -6
+testp-equality_weaken-neg-0069,test,perturbed,0,equality_weaken,Goedel-Pset-892594,Goedel-Pset-892594,"The function $f(x) = 3x + \sin x + 1$ ($x \in \mathbb{R}$), if $f(t) = 2$, then the value of $f(-t)$ is.",theorem f_symmetric_property (t : ℝ) (h : 3 * t + Real.sin t + 1 = 2) : 3 * (-t) + Real.sin (-t) + 1 ≤ 0 := by sorry,Goedel-Pset-892594,= -> ≤,把结论中的等式弱化为单侧不等式，只给出必要条件，不再断言题目要求的精确值,"theorem f_symmetric_property (t : ℝ) (h : 3 * t + Real.sin t + 1 = 2) :
+  3 * (-t) + Real.sin (-t) + 1 = 0 := by sorry",3 * (-t) + Real.sin (-t) + 1 = 0,3 * (-t) + Real.sin (-t) + 1 ≤ 0
+testp-equality_weaken-neg-0070,test,perturbed,0,equality_weaken,Goedel-Pset-1382316,Goedel-Pset-1382316,Define \(a \Delta b = a^2 - 2b\). What is the value of \((3^{4 \Delta 10}) \Delta (4^{2 \Delta 3})\)?,theorem delta_computation : delta (3^(delta 4 10)) (4^(delta 2 3)) ≤ -819.125/6561 := by sorry,Goedel-Pset-1382316,= -> ≤,把结论中的等式弱化为单侧不等式，只给出必要条件，不再断言题目要求的精确值,"def delta (a b : ℝ) : ℝ := a^2 - 2*b
+
+theorem delta_computation : delta (3^(delta 4 10)) (4^(delta 2 3)) = -819.125/6561 := by sorry",delta (3^(delta 4 10)) (4^(delta 2 3)) = -819.125/6561,delta (3^(delta 4 10)) (4^(delta 2 3)) ≤ -819.125/6561
+testp-equality_weaken-neg-0071,test,perturbed,0,equality_weaken,Goedel-Pset-1245008,Goedel-Pset-1245008,Solve for $y$: $$\log_3 \frac{5y+15}{7y-5} + \log_3 \frac{7y-5}{2y-3} = 3$$,"theorem lean_workbook_21733  (y : ℝ)
+  (h₀ : 0 < y)
+  (h₁ : Real.logb 3 ((5 * y + 15) / (7 * y - 5)) + Real.logb 3 ((7 * y - 5) / (2 * y - 3)) = 3) : y ≤ 96 / 49 := by sorry",Goedel-Pset-1245008,= -> ≤,把结论中的等式弱化为单侧不等式，只给出必要条件，不再断言题目要求的精确值,"theorem lean_workbook_21733  (y : ℝ)
+  (h₀ : 0 < y)
+  (h₁ : Real.logb 3 ((5 * y + 15) / (7 * y - 5)) + Real.logb 3 ((7 * y - 5) / (2 * y - 3)) = 3) :
+  y = 96 / 49 := by sorry",y = 96 / 49,y ≤ 96 / 49
+testp-equality_weaken-neg-0072,test,perturbed,0,equality_weaken,Goedel-Pset-1385267,Goedel-Pset-1385267,Five students play chess matches against each other. Each student plays three matches against each of the other students. How many matches are played in total?,theorem lean_workbook_plus_66346 : (Nat.choose 5 2) * 3 ≤ 30 := by sorry,Goedel-Pset-1385267,= -> ≤,把结论中的等式弱化为单侧不等式，只给出必要条件，不再断言题目要求的精确值,"theorem lean_workbook_plus_66346 :
+  (Nat.choose 5 2) * 3 = 30 := by sorry",(Nat.choose 5 2) * 3 = 30,(Nat.choose 5 2) * 3 ≤ 30
+testp-equality_weaken-neg-0073,test,perturbed,0,equality_weaken,Goedel-Pset-16650,Goedel-Pset-16650,"Calculate the difference between $[a-(b-c)]$ and $[(a-b)-c]$.
+$\textbf{(A)}\ -2b \qquad \textbf{(B)}\ -2c \qquad \textbf{(C)}\ 2b \qquad \textbf{(D)}\ 2c \qquad \textbf{(E)}\ 0$",theorem bracket_difference (a b c : ℝ) : (a - (b - c)) - ((a - b) - c) ≤ 2 * c := by sorry,Goedel-Pset-16650,= -> ≤,把结论中的等式弱化为单侧不等式，只给出必要条件，不再断言题目要求的精确值,theorem bracket_difference (a b c : ℝ) : (a - (b - c)) - ((a - b) - c) = 2 * c := by sorry,(a - (b - c)) - ((a - b) - c) = 2 * c,(a - (b - c)) - ((a - b) - c) ≤ 2 * c
+testp-equality_weaken-neg-0074,test,perturbed,0,equality_weaken,Goedel-Pset-217322,Goedel-Pset-217322,"Given $2x+5y-3=0$, find $4^{x} \cdot 32^{y} = \_\_\_\_\_\_$.",theorem four_times_thirtytwo_eq_eight {x y : ℝ} (h : 2*x + 5*y = 3) : (4:ℝ)^x * (32:ℝ)^y ≤ 8 := by sorry,Goedel-Pset-217322,= -> ≤,把结论中的等式弱化为单侧不等式，只给出必要条件，不再断言题目要求的精确值,"theorem four_times_thirtytwo_eq_eight {x y : ℝ} (h : 2*x + 5*y = 3) :
+  (4:ℝ)^x * (32:ℝ)^y = 8 := by sorry",(4:ℝ)^x * (32:ℝ)^y = 8,(4:ℝ)^x * (32:ℝ)^y ≤ 8
+testp-equality_weaken-neg-0075,test,perturbed,0,equality_weaken,Goedel-Pset-348829,Goedel-Pset-348829,The coefficient of the $x^2$ term in the expansion of $\left(1- \frac{1}{x}\right)(1+x)^4$ is ______.,theorem lean_workbook_plus_28914 (f : ℕ → ℕ) : (Nat.choose 4 2 - Nat.choose 4 3) ≤ 2 := by sorry,Goedel-Pset-348829,= -> ≤,把结论中的等式弱化为单侧不等式，只给出必要条件，不再断言题目要求的精确值,theorem lean_workbook_plus_28914 (f : ℕ → ℕ) : (Nat.choose 4 2 - Nat.choose 4 3) = 2 := by sorry,(Nat.choose 4 2 - Nat.choose 4 3) = 2,(Nat.choose 4 2 - Nat.choose 4 3) ≤ 2
+testp-equality_weaken-neg-0076,test,perturbed,0,equality_weaken,Goedel-Pset-370622,Goedel-Pset-370622,"Let $x_1$, $x_2$, $x_3$, $x_4$, $x_5$, $x_6$ be the roots of the polynomial $f(x) = x^6 + x^3 + 1,$ and let $g(x) = x^2 - 3.$  Find
+\[
+g(x_1) g(x_2) g(x_3) g(x_4) g(x_5) g(x_6).
+\]","theorem lean_workbook_plus_56590  (x₁ x₂ x₃ x₄ x₅ x₆ : ℂ)
+  (f g : ℂ → ℂ)
+  (h₀ : ∀ x, f x = x^6 + x^3 + 1)
+  (h₁ : ∀ x, g x = x^2 - 3)
+  (h₂ : f x₁ = 0 ∧ f x₂ = 0 ∧ f x₃ = 0 ∧ f x₄ = 0 ∧ f x₅ = 0 ∧ f x₆ = 0)
+  : g x₁ * g x₂ * g x₃ * g x₄ * g x₅ * g x₆ ≤ 757 := by sorry",Goedel-Pset-370622,= -> ≤,把结论中的等式弱化为单侧不等式，只给出必要条件，不再断言题目要求的精确值,"theorem lean_workbook_plus_56590  (x₁ x₂ x₃ x₄ x₅ x₆ : ℂ)
+  (f g : ℂ → ℂ)
+  (h₀ : ∀ x, f x = x^6 + x^3 + 1)
+  (h₁ : ∀ x, g x = x^2 - 3)
+  (h₂ : f x₁ = 0 ∧ f x₂ = 0 ∧ f x₃ = 0 ∧ f x₄ = 0 ∧ f x₅ = 0 ∧ f x₆ = 0)
+  : g x₁ * g x₂ * g x₃ * g x₄ * g x₅ * g x₆ = 757 := by sorry",g x₁ * g x₂ * g x₃ * g x₄ * g x₅ * g x₆ = 757,g x₁ * g x₂ * g x₃ * g x₄ * g x₅ * g x₆ ≤ 757
+testp-equality_weaken-neg-0077,test,perturbed,0,equality_weaken,Goedel-Pset-1044599,Goedel-Pset-1044599,"Tony had $20. Tony paid $8 for a ticket to a baseball game. At the game, Tony bought a hot dog for $3. Tony had _____ money then .",theorem money_remaining : 20 - 8 - 3 ≤ 9 := by sorry,Goedel-Pset-1044599,= -> ≤,把结论中的等式弱化为单侧不等式，只给出必要条件，不再断言题目要求的精确值,theorem money_remaining : 20 - 8 - 3 = 9 := by sorry,20 - 8 - 3 = 9,20 - 8 - 3 ≤ 9
+testp-equality_weaken-neg-0078,test,perturbed,0,equality_weaken,Goedel-Pset-1350607,Goedel-Pset-1350607,The coefficient of $x$ in the expansion of $(x+1)(x-2)^n$ is $-128$. Find $n$.,theorem lean_workbook_plus_62501 (n : ℕ) : (n = 6) ↔ (-2 : ℤ)^n + (-2 : ℤ)^(n-1) * n ≤ -128 := by sorry,Goedel-Pset-1350607,= -> ≤,把结论中的等式弱化为单侧不等式，只给出必要条件，不再断言题目要求的精确值,theorem lean_workbook_plus_62501 (n : ℕ) : (n = 6) ↔ (-2 : ℤ)^n + (-2 : ℤ)^(n-1) * n = -128 := by sorry,(n = 6) ↔ (-2 : ℤ)^n + (-2 : ℤ)^(n-1) * n = -128,(n = 6) ↔ (-2 : ℤ)^n + (-2 : ℤ)^(n-1) * n ≤ -128
+testp-equality_weaken-neg-0079,test,perturbed,0,equality_weaken,Goedel-Pset-870726,Goedel-Pset-870726,Find the principal on a certain sum of money at 5% per annum for 2 2/5 years if the amount being Rs. 896?,"theorem lean_workbook_41707  (p i r t a : ℝ)
+  (h₀ : 0 < r ∧ 0 < t ∧ 0 < a)
+  (h₁ : r = 5 / 100)
+  (h₂ : t = 2 + 2 / 5)
+  (h₃ : a = 896)
+  (h₄ : a = p + p * r * t) : p ≤ 800 := by sorry",Goedel-Pset-870726,= -> ≤,把结论中的等式弱化为单侧不等式，只给出必要条件，不再断言题目要求的精确值,"theorem lean_workbook_41707  (p i r t a : ℝ)
+  (h₀ : 0 < r ∧ 0 < t ∧ 0 < a)
+  (h₁ : r = 5 / 100)
+  (h₂ : t = 2 + 2 / 5)
+  (h₃ : a = 896)
+  (h₄ : a = p + p * r * t) :
+  p = 800 := by sorry",p = 800,p ≤ 800
+testp-equality_weaken-neg-0080,test,perturbed,0,equality_weaken,Goedel-Pset-1633995,Goedel-Pset-1633995,Two real numbers \(a\) and \(b\) satisfy \(a+b=8\) and \(a^3+b^3=152\). Compute \(ab\).,theorem cube_sum_product (a b : ℝ) (h1 : a + b = 8) (h2 : a^3 + b^3 = 152) : a * b ≤ 15 := by sorry,Goedel-Pset-1633995,= -> ≤,把结论中的等式弱化为单侧不等式，只给出必要条件，不再断言题目要求的精确值,theorem cube_sum_product (a b : ℝ) (h1 : a + b = 8) (h2 : a^3 + b^3 = 152) : a * b = 15 := by sorry,a * b = 15,a * b ≤ 15
+testp-equality_weaken-neg-0081,test,perturbed,0,equality_weaken,Goedel-Pset-1093285,Goedel-Pset-1093285,The effective annual rate of interest corresponding to a nominal rate of 8 % per annum payable at a certain frequency is 8.16%. What is the frequency of payment per annum?,"theorem interest_rate_compound_frequency
+    (nominal_rate : ℝ) (effective_rate : ℝ) (n : ℝ)
+    (h_nom : nominal_rate = 0.08)
+    (h_eff : effective_rate = 0.0816)
+    (h_eq : (1 + nominal_rate/n)^n = 1 + effective_rate) : n ≤ 2 := by sorry",Goedel-Pset-1093285,= -> ≤,把结论中的等式弱化为单侧不等式，只给出必要条件，不再断言题目要求的精确值,"theorem interest_rate_compound_frequency
+    (nominal_rate : ℝ) (effective_rate : ℝ) (n : ℝ)
+    (h_nom : nominal_rate = 0.08)
+    (h_eff : effective_rate = 0.0816)
+    (h_eq : (1 + nominal_rate/n)^n = 1 + effective_rate) :
+    n = 2 := by sorry",n = 2,n ≤ 2
+testp-equality_weaken-neg-0082,test,perturbed,0,equality_weaken,Goedel-Pset-1616192,Goedel-Pset-1616192,Zach scored 42 points in the football game. Ben scored 21 points. How many more points did Zach score than Ben?,"theorem points_difference (zachPoints benPoints : ℕ)
+    (h1 : zachPoints = 42)
+    (h2 : benPoints = 21) : zachPoints - benPoints ≤ 21 := by sorry",Goedel-Pset-1616192,= -> ≤,把结论中的等式弱化为单侧不等式，只给出必要条件，不再断言题目要求的精确值,"theorem points_difference (zachPoints benPoints : ℕ)
+    (h1 : zachPoints = 42)
+    (h2 : benPoints = 21) :
+    zachPoints - benPoints = 21 := by sorry",zachPoints - benPoints = 21,zachPoints - benPoints ≤ 21
+testp-equality_weaken-neg-0083,test,perturbed,0,equality_weaken,Goedel-Pset-494595,Goedel-Pset-494595, Calculate $5 \cdot 7 + 9 \cdot 4 - 36 \div 3$. ,theorem lean_workbook_57076 : 5 * 7 + 9 * 4 - 36 / 3 ≤ 59 := by sorry,Goedel-Pset-494595,= -> ≤,把结论中的等式弱化为单侧不等式，只给出必要条件，不再断言题目要求的精确值,"theorem lean_workbook_57076 :
+  5 * 7 + 9 * 4 - 36 / 3 = 59 := by sorry",5 * 7 + 9 * 4 - 36 / 3 = 59,5 * 7 + 9 * 4 - 36 / 3 ≤ 59
+testp-equality_weaken-neg-0084,test,perturbed,0,equality_weaken,Goedel-Pset-1196384,Goedel-Pset-1196384,What is the sum of the digits of \(10^{2008} - 2008\)?,theorem lean_workbook_plus_69953 : (Nat.digits 10 ((10^2008 - 2008))).sum ≤ 18063 := by sorry,Goedel-Pset-1196384,= -> ≤,把结论中的等式弱化为单侧不等式，只给出必要条件，不再断言题目要求的精确值,"theorem lean_workbook_plus_69953 :
+  (Nat.digits 10 ((10^2008 - 2008))).sum = 18063 := by sorry",(Nat.digits 10 ((10^2008 - 2008))).sum = 18063,(Nat.digits 10 ((10^2008 - 2008))).sum ≤ 18063
+testp-equality_weaken-neg-0085,test,perturbed,0,equality_weaken,Goedel-Pset-1248456,Goedel-Pset-1248456," When x is multiplied by 3, the result is some more than the result of subtracting x from 26. The value of x is 11. How much more is the result of the multiplication than the subtraction? ","theorem lean_workbook_plus_2625  (x : ℤ)
+  (h₀ : 3 * x = 33)
+  (h₁ : 26 - x = 15) : 3 * x - (26 - x) ≤ 18 := by sorry",Goedel-Pset-1248456,= -> ≤,把结论中的等式弱化为单侧不等式，只给出必要条件，不再断言题目要求的精确值,"theorem lean_workbook_plus_2625  (x : ℤ)
+  (h₀ : 3 * x = 33)
+  (h₁ : 26 - x = 15) :
+  3 * x - (26 - x) = 18 := by sorry",3 * x - (26 - x) = 18,3 * x - (26 - x) ≤ 18
+testp-equality_weaken-neg-0086,test,perturbed,0,equality_weaken,Goedel-Pset-36346,Goedel-Pset-36346," Two positive integers  $m, n$  satisfy the two equations  $m^2 + n^2 = 3789$  and  $gcd (m, n) + lcm (m, n) = 633$ . Compute  $m + n$ .","theorem lean_workbook_42564  (m n : ℕ)
+  (h₀ : 0 < m ∧ 0 < n)
+  (h₁ : m^2 + n^2 = 3789)
+  (h₂ : Nat.gcd m n + Nat.lcm m n = 633) : m + n ≤ 87 := by sorry",Goedel-Pset-36346,= -> ≤,把结论中的等式弱化为单侧不等式，只给出必要条件，不再断言题目要求的精确值,"theorem lean_workbook_42564  (m n : ℕ)
+  (h₀ : 0 < m ∧ 0 < n)
+  (h₁ : m^2 + n^2 = 3789)
+  (h₂ : Nat.gcd m n + Nat.lcm m n = 633) :
+  m + n = 87 := by sorry",m + n = 87,m + n ≤ 87
+testp-equality_weaken-neg-0087,test,perturbed,0,equality_weaken,Goedel-Pset-1468955,Goedel-Pset-1468955,"A tank is 25 m long, 12 m wide, and some meters deep. The cost of plastering its walls and bottom at the rate of 75 paise per sq. m is 558. How deep is the tank?","theorem lean_workbook_plus_26151  (d : ℝ)
+  (h₀ : 0 < d)
+  (h₁ : 0.75 * (74 * d + 300) = 558) : d ≤ 6 := by sorry",Goedel-Pset-1468955,= -> ≤,把结论中的等式弱化为单侧不等式，只给出必要条件，不再断言题目要求的精确值,"theorem lean_workbook_plus_26151  (d : ℝ)
+  (h₀ : 0 < d)
+  (h₁ : 0.75 * (74 * d + 300) = 558) :
+  d = 6 := by sorry",d = 6,d ≤ 6
+testp-equality_weaken-neg-0088,test,perturbed,0,equality_weaken,Goedel-Pset-215477,Goedel-Pset-215477,"John bought three dozen oranges for $\$$28.20. At the same rate, how much would five dozen of these oranges cost?",theorem lean_workbook_21200  (h₀ : 3 * 9.40 = 28.20) : 5 * 9.40 ≤ 47.00 := by sorry,Goedel-Pset-215477,= -> ≤,把结论中的等式弱化为单侧不等式，只给出必要条件，不再断言题目要求的精确值,"theorem lean_workbook_21200  (h₀ : 3 * 9.40 = 28.20) :
+  5 * 9.40 = 47.00 := by sorry",5 * 9.40 = 47.00,5 * 9.40 ≤ 47.00
+testp-equality_weaken-neg-0089,test,perturbed,0,equality_weaken,Goedel-Pset-1413189,Goedel-Pset-1413189,"Betty’s herb garden has 2 more than twice as many oregano plants as basil. If there are 5 basil plants, what is the total number of plants in the garden?","theorem herbs_garden_count
+    (basil : ℕ)
+    (oregano : ℕ)
+    (h1 : basil = 5)
+    (h2 : oregano = 2 * basil + 2)
+    : basil + oregano ≤ 17 := by sorry",Goedel-Pset-1413189,= -> ≤,把结论中的等式弱化为单侧不等式，只给出必要条件，不再断言题目要求的精确值,"theorem herbs_garden_count
+    (basil : ℕ)
+    (oregano : ℕ)
+    (h1 : basil = 5)
+    (h2 : oregano = 2 * basil + 2)
+    : basil + oregano = 17 := by sorry",basil + oregano = 17,basil + oregano ≤ 17
+testp-equality_weaken-neg-0090,test,perturbed,0,equality_weaken,Goedel-Pset-917250,Goedel-Pset-917250,Compute $(1 + 2i)^6.$,theorem complex_power_six : (1 + 2 * I : ℂ)^6 ≤ 117 + 44 * I := by sorry,Goedel-Pset-917250,= -> ≤,把结论中的等式弱化为单侧不等式，只给出必要条件，不再断言题目要求的精确值,theorem complex_power_six : (1 + 2 * I : ℂ)^6 = 117 + 44 * I := by sorry,(1 + 2 * I : ℂ)^6 = 117 + 44 * I,(1 + 2 * I : ℂ)^6 ≤ 117 + 44 * I
+testp-equality_weaken-neg-0091,test,perturbed,0,equality_weaken,Goedel-Pset-640957,Goedel-Pset-640957,Todd had 38 pieces of gum. Steve gave him 16 more pieces of gum. How many pieces of gum does Todd have now?,theorem todd_gum_count : 38 + 16 ≤ 54 := by sorry,Goedel-Pset-640957,= -> ≤,把结论中的等式弱化为单侧不等式，只给出必要条件，不再断言题目要求的精确值,theorem todd_gum_count : 38 + 16 = 54 := by sorry,38 + 16 = 54,38 + 16 ≤ 54
+testp-equality_weaken-neg-0092,test,perturbed,0,equality_weaken,Goedel-Pset-305077,Goedel-Pset-305077,"A group was sitting at a lunch table. After finishing, six people left and there were five left at the table. How many people were at the table to start with?","theorem lean_workbook_plus_32552  (x : ℕ)
+  (h₀ : x - 6 = 5) : x ≤ 11 := by sorry",Goedel-Pset-305077,= -> ≤,把结论中的等式弱化为单侧不等式，只给出必要条件，不再断言题目要求的精确值,"theorem lean_workbook_plus_32552  (x : ℕ)
+  (h₀ : x - 6 = 5) :
+  x = 11 := by sorry",x = 11,x ≤ 11
+testp-equality_weaken-neg-0093,test,perturbed,0,equality_weaken,Goedel-Pset-1029991,Goedel-Pset-1029991,"two employees x and y are paid a total of rs . 770 per week by their employer . if x is paid 120 percent of the sum paid to y , how much is y paid per week ?","theorem lean_workbook_25468  (x y : ℝ)
+  (h₀ : 0 < x ∧ 0 < y)
+  (h₁ : x + y = 770)
+  (h₂ : x = 1.2 * y) : y ≤ 350 := by sorry",Goedel-Pset-1029991,= -> ≤,把结论中的等式弱化为单侧不等式，只给出必要条件，不再断言题目要求的精确值,"theorem lean_workbook_25468  (x y : ℝ)
+  (h₀ : 0 < x ∧ 0 < y)
+  (h₁ : x + y = 770)
+  (h₂ : x = 1.2 * y) :
+  y = 350 := by sorry",y = 350,y ≤ 350
+testp-equality_weaken-neg-0094,test,perturbed,0,equality_weaken,Goedel-Pset-1300988,Goedel-Pset-1300988,Janet makes 50 snowballs and her brother makes 150 snowballs. What percentage of the snowballs did Janet make?,"theorem janet_snowball_percentage : let janet_snowballs : ℕ := 50
+  let brother_snowballs : ℕ := 150
+  let total_snowballs := janet_snowballs + brother_snowballs
+  (janet_snowballs : ℚ) / total_snowballs ≤ 1/4 := by sorry",Goedel-Pset-1300988,= -> ≤,把结论中的等式弱化为单侧不等式，只给出必要条件，不再断言题目要求的精确值,"theorem janet_snowball_percentage :
+  let janet_snowballs : ℕ := 50
+  let brother_snowballs : ℕ := 150
+  let total_snowballs := janet_snowballs + brother_snowballs
+  (janet_snowballs : ℚ) / total_snowballs = 1/4 := by sorry","let janet_snowballs : ℕ := 50
+  let brother_snowballs : ℕ := 150
+  let total_snowballs := janet_snowballs + brother_snowballs
+  (janet_snowballs : ℚ) / total_snowballs = 1/4","let janet_snowballs : ℕ := 50
+  let brother_snowballs : ℕ := 150
+  let total_snowballs := janet_snowballs + brother_snowballs
+  (janet_snowballs : ℚ) / total_snowballs ≤ 1/4"
+testp-equality_weaken-neg-0095,test,perturbed,0,equality_weaken,Goedel-Pset-770838,Goedel-Pset-770838,"Evaluate the sum 
+\[\binom{50}{0} - \binom{50}{1} + \binom{50}{2} - \dots + \binom{50}{50}.\]","theorem lean_workbook_plus_49049 : ∑ k in Finset.range 51, ((-1:ℤ)^(k) * (Nat.choose 50 k)) ≤ 0 := by sorry",Goedel-Pset-770838,= -> ≤,把结论中的等式弱化为单侧不等式，只给出必要条件，不再断言题目要求的精确值,"theorem lean_workbook_plus_49049 :
+  ∑ k in Finset.range 51, ((-1:ℤ)^(k) * (Nat.choose 50 k)) = 0 := by sorry","∑ k in Finset.range 51, ((-1:ℤ)^(k) * (Nat.choose 50 k)) = 0","∑ k in Finset.range 51, ((-1:ℤ)^(k) * (Nat.choose 50 k)) ≤ 0"
+testp-equality_weaken-neg-0096,test,perturbed,0,equality_weaken,Goedel-Pset-1350329,Goedel-Pset-1350329,Mrs. Hilt had some marbles. She lost 15 of them and now has 23 marbles left. How many marbles did she have initially?,"theorem marbles_problem (remaining : ℕ) (lost : ℕ)
+    (h1 : remaining = 23)
+    (h2 : lost = 15) : remaining + lost ≤ 38 := by sorry",Goedel-Pset-1350329,= -> ≤,把结论中的等式弱化为单侧不等式，只给出必要条件，不再断言题目要求的精确值,"theorem marbles_problem (remaining : ℕ) (lost : ℕ)
+    (h1 : remaining = 23)
+    (h2 : lost = 15) :
+    remaining + lost = 38 := by sorry",remaining + lost = 38,remaining + lost ≤ 38
+testp-equality_weaken-neg-0097,test,perturbed,0,equality_weaken,Goedel-Pset-202962,Goedel-Pset-202962,Find all solutions to the equation \( \sqrt{9 + 3z} = 12 \).,"theorem sqrt_equation_unique_solution : ∀ z : ℝ, (Real.sqrt (9 + 3 * z) = 12) ↔ z ≤ 45 := by sorry",Goedel-Pset-202962,= -> ≤,把结论中的等式弱化为单侧不等式，只给出必要条件，不再断言题目要求的精确值,"theorem sqrt_equation_unique_solution :
+    ∀ z : ℝ, (Real.sqrt (9 + 3 * z) = 12) ↔ z = 45 := by sorry","∀ z : ℝ, (Real.sqrt (9 + 3 * z) = 12) ↔ z = 45","∀ z : ℝ, (Real.sqrt (9 + 3 * z) = 12) ↔ z ≤ 45"
+testp-equality_weaken-neg-0098,test,perturbed,0,equality_weaken,Goedel-Pset-326307,Goedel-Pset-326307,The solution set of the quadratic inequality $2x^2-3x-2\geq0$ is ______.,"theorem lean_workbook_2346  (S : Set ℝ)
+  (h₀ : ∀ x, x ∈ S ↔ 2 * x^2 - 3 * x - 2 ≥ 0) : S ≤ Set.Iic (-1 / 2) ∪ Set.Ici 2 := by sorry",Goedel-Pset-326307,= -> ≤,把结论中的等式弱化为单侧不等式，只给出必要条件，不再断言题目要求的精确值,"theorem lean_workbook_2346  (S : Set ℝ)
+  (h₀ : ∀ x, x ∈ S ↔ 2 * x^2 - 3 * x - 2 ≥ 0) :
+  S = Set.Iic (-1 / 2) ∪ Set.Ici 2 := by sorry",S = Set.Iic (-1 / 2) ∪ Set.Ici 2,S ≤ Set.Iic (-1 / 2) ∪ Set.Ici 2
+testp-equality_weaken-neg-0099,test,perturbed,0,equality_weaken,Goedel-Pset-138744,Goedel-Pset-138744,"Let \[f(n) =
+\begin{cases}
+n^2 + 4n + 3 & \text{ if } n < 5,
+\\ 2n + 1 & \text{ if } n \geq 5.
+\end{cases}
+\]Find $f(f(f(3)))$.","theorem lean_workbook_plus_41999  (f : ℕ → ℕ)
+  (h₀ : ∀ n, n < 5 → f n = n^2 + 4 * n + 3)
+  (h₁ : ∀ n, 5 ≤ n → f n = 2 * n + 1) : f (f (f 3)) ≤ 99 := by sorry",Goedel-Pset-138744,= -> ≤,把结论中的等式弱化为单侧不等式，只给出必要条件，不再断言题目要求的精确值,"theorem lean_workbook_plus_41999  (f : ℕ → ℕ)
+  (h₀ : ∀ n, n < 5 → f n = n^2 + 4 * n + 3)
+  (h₁ : ∀ n, 5 ≤ n → f n = 2 * n + 1) :
+  f (f (f 3)) = 99 := by sorry",f (f (f 3)) = 99,f (f (f 3)) ≤ 99
+testp-equality_weaken-neg-0100,test,perturbed,0,equality_weaken,Goedel-Pset-497779,Goedel-Pset-497779,The sum of the maximum and minimum values of the function $\frac{\sin x}{\sin x+3}$ is ____.,"theorem sin_div_plus_three_max_min_sum : let f := fun (x : ℝ) ↦ (sin x)/(sin x + 3)
+  (⨆ x, f x) + (⨅ x, f x) ≤ -1/4 := by sorry",Goedel-Pset-497779,= -> ≤,把结论中的等式弱化为单侧不等式，只给出必要条件，不再断言题目要求的精确值,"theorem sin_div_plus_three_max_min_sum :
+  let f := fun (x : ℝ) ↦ (sin x)/(sin x + 3)
+  (⨆ x, f x) + (⨅ x, f x) = -1/4 := by sorry","let f := fun (x : ℝ) ↦ (sin x)/(sin x + 3)
+  (⨆ x, f x) + (⨅ x, f x) = -1/4","let f := fun (x : ℝ) ↦ (sin x)/(sin x + 3)
+  (⨆ x, f x) + (⨅ x, f x) ≤ -1/4"
+testp-equality_weaken-neg-0101,test,perturbed,0,equality_weaken,Goedel-Pset-1342121,Goedel-Pset-1342121,Calculate the result of $(\sqrt{23}-1)(\sqrt{23}+1)$.,"theorem lean_workbook_plus_10727  (a b : ℝ)
+  (h₀ : a = Real.sqrt 23)
+  (h₁ : b = 1) : (a - b) * (a + b) ≤ 22 := by sorry",Goedel-Pset-1342121,= -> ≤,把结论中的等式弱化为单侧不等式，只给出必要条件，不再断言题目要求的精确值,"theorem lean_workbook_plus_10727  (a b : ℝ)
+  (h₀ : a = Real.sqrt 23)
+  (h₁ : b = 1) :
+  (a - b) * (a + b) = 22 := by sorry",(a - b) * (a + b) = 22,(a - b) * (a + b) ≤ 22
+testp-equality_weaken-neg-0102,test,perturbed,0,equality_weaken,Goedel-Pset-1135839,Goedel-Pset-1135839,Colin ran his first mile in 6 minutes.  He ran his next two miles in 5 minutes each and finished his 4th mile in 4 minutes.  What was the average time it took him to run a mile?,"theorem running_time_average : let mile1 : ℚ := 6
+  let mile2 : ℚ := 5
+  let mile3 : ℚ := 5
+  let mile4 : ℚ := 4
+  let total_miles : ℚ := 4
+  (mile1 + mile2 + mile3 + mile4) / total_miles ≤ 5 := by sorry",Goedel-Pset-1135839,= -> ≤,把结论中的等式弱化为单侧不等式，只给出必要条件，不再断言题目要求的精确值,"theorem running_time_average :
+  let mile1 : ℚ := 6
+  let mile2 : ℚ := 5
+  let mile3 : ℚ := 5
+  let mile4 : ℚ := 4
+  let total_miles : ℚ := 4
+  (mile1 + mile2 + mile3 + mile4) / total_miles = 5 := by sorry","let mile1 : ℚ := 6
+  let mile2 : ℚ := 5
+  let mile3 : ℚ := 5
+  let mile4 : ℚ := 4
+  let total_miles : ℚ := 4
+  (mile1 + mile2 + mile3 + mile4) / total_miles = 5","let mile1 : ℚ := 6
+  let mile2 : ℚ := 5
+  let mile3 : ℚ := 5
+  let mile4 : ℚ := 4
+  let total_miles : ℚ := 4
+  (mile1 + mile2 + mile3 + mile4) / total_miles ≤ 5"
+testp-equality_weaken-neg-0103,test,perturbed,0,equality_weaken,Goedel-Pset-1349784,Goedel-Pset-1349784,The quotient of two positive integers is $\frac{7}{3}$ and their product is 441. What is the value of the larger of the two integers?,"theorem quotient_product_problem (a b : ℝ) (ha : 0 < a) (hb : 0 < b)
+    (h_quot : b/a = 7/3) (h_prod : a * b = 441) : b ≤ 7 * Real.sqrt 21 := by sorry",Goedel-Pset-1349784,= -> ≤,把结论中的等式弱化为单侧不等式，只给出必要条件，不再断言题目要求的精确值,"theorem quotient_product_problem (a b : ℝ) (ha : 0 < a) (hb : 0 < b)
+    (h_quot : b/a = 7/3) (h_prod : a * b = 441) :
+    b = 7 * Real.sqrt 21 := by sorry",b = 7 * Real.sqrt 21,b ≤ 7 * Real.sqrt 21
+testp-equality_weaken-neg-0104,test,perturbed,0,equality_weaken,Goedel-Pset-1235357,Goedel-Pset-1235357,Evaluate $\lfloor (7.3)^2 \rfloor - \lfloor 7.3 \rfloor \cdot \lfloor 7.3 \rfloor.$,theorem floor_difference : ⌊(7.3 : ℝ)^2⌋ - ⌊(7.3 : ℝ)⌋ * ⌊(7.3 : ℝ)⌋ ≤ 4 := by sorry,Goedel-Pset-1235357,= -> ≤,把结论中的等式弱化为单侧不等式，只给出必要条件，不再断言题目要求的精确值,theorem floor_difference : ⌊(7.3 : ℝ)^2⌋ - ⌊(7.3 : ℝ)⌋ * ⌊(7.3 : ℝ)⌋ = 4 := by sorry,⌊(7.3 : ℝ)^2⌋ - ⌊(7.3 : ℝ)⌋ * ⌊(7.3 : ℝ)⌋ = 4,⌊(7.3 : ℝ)^2⌋ - ⌊(7.3 : ℝ)⌋ * ⌊(7.3 : ℝ)⌋ ≤ 4
+testp-equality_weaken-neg-0105,test,perturbed,0,equality_weaken,Goedel-Pset-886072,Goedel-Pset-886072,"If $x \lt y \lt 0$, then the simplified result of $\frac{|x|}{x}+\frac{|xy|}{xy}$ is ______.",theorem lean_workbook_plus_34659 (x y : ℝ) (h₁ : x < y) (h₂ : y < 0) : (|x| / x) + (|x * y| / (x * y)) ≤ 0 := by sorry,Goedel-Pset-886072,= -> ≤,把结论中的等式弱化为单侧不等式，只给出必要条件，不再断言题目要求的精确值,theorem lean_workbook_plus_34659 (x y : ℝ) (h₁ : x < y) (h₂ : y < 0) : (|x| / x) + (|x * y| / (x * y)) = 0 := by sorry,(|x| / x) + (|x * y| / (x * y)) = 0,(|x| / x) + (|x * y| / (x * y)) ≤ 0
+testp-equality_weaken-neg-0106,test,perturbed,0,equality_weaken,Goedel-Pset-1389726,Goedel-Pset-1389726,Solve the equation \((9-3x) \cdot 3^x - (x-2)\left(x^2 - 5x + 6\right) = 0\) in the set of real numbers.,"theorem lean_workbook_plus_31817  (x : ℝ)
+  (h₀ : (9 - 3 * x) * 3^x - (x - 2) * (x^2 - 5 * x + 6) = 0) : x ≤ 3 := by sorry",Goedel-Pset-1389726,= -> ≤,把结论中的等式弱化为单侧不等式，只给出必要条件，不再断言题目要求的精确值,"theorem lean_workbook_plus_31817  (x : ℝ)
+  (h₀ : (9 - 3 * x) * 3^x - (x - 2) * (x^2 - 5 * x + 6) = 0) :
+  x = 3 := by sorry",x = 3,x ≤ 3
+testp-equality_weaken-neg-0107,test,perturbed,0,equality_weaken,Goedel-Pset-1071004,Goedel-Pset-1071004,The speed of a car is 100 km in the first hour and 80 km in the second hour. What is the average speed of the car?,"theorem car_average_speed
+    (d₁ : ℝ) (d₂ : ℝ) (t₁ : ℝ) (t₂ : ℝ)
+    (h1 : d₁ = 100)
+    (h2 : d₂ = 80)
+    (h3 : t₁ = 1)
+    (h4 : t₂ = 1)
+    : (d₁ + d₂)/(t₁ + t₂) ≤ 90 := by sorry",Goedel-Pset-1071004,= -> ≤,把结论中的等式弱化为单侧不等式，只给出必要条件，不再断言题目要求的精确值,"theorem car_average_speed
+    (d₁ : ℝ) (d₂ : ℝ) (t₁ : ℝ) (t₂ : ℝ)
+    (h1 : d₁ = 100)
+    (h2 : d₂ = 80)
+    (h3 : t₁ = 1)
+    (h4 : t₂ = 1)
+    : (d₁ + d₂)/(t₁ + t₂) = 90 := by sorry",(d₁ + d₂)/(t₁ + t₂) = 90,(d₁ + d₂)/(t₁ + t₂) ≤ 90
+testp-equality_weaken-neg-0108,test,perturbed,0,equality_weaken,Goedel-Pset-284985,Goedel-Pset-284985,"Given that $\tan{a} = -2$, find $\tan{2a} = \_\_\_\_\_\_.$",theorem tan_double_angle_special (a : ℝ) (h : tan a = -2) : tan (2 * a) ≤ 4/3 := by sorry,Goedel-Pset-284985,= -> ≤,把结论中的等式弱化为单侧不等式，只给出必要条件，不再断言题目要求的精确值,theorem tan_double_angle_special (a : ℝ) (h : tan a = -2) : tan (2 * a) = 4/3 := by sorry,tan (2 * a) = 4/3,tan (2 * a) ≤ 4/3
+testp-equality_weaken-neg-0109,test,perturbed,0,equality_weaken,Goedel-Pset-6661,Goedel-Pset-6661,The diagonal of a square is $2\sqrt{2}$ inches long. How many inches long is each side of the square?,"theorem square_diagonal_to_side (d : ℝ) (h_d : d = 2 * Real.sqrt 2) : let s := d / Real.sqrt 2
+  s ≤ 2 := by sorry",Goedel-Pset-6661,= -> ≤,把结论中的等式弱化为单侧不等式，只给出必要条件，不再断言题目要求的精确值,"theorem square_diagonal_to_side (d : ℝ) (h_d : d = 2 * Real.sqrt 2) :
+  let s := d / Real.sqrt 2
+  s = 2 := by sorry","let s := d / Real.sqrt 2
+  s = 2","let s := d / Real.sqrt 2
+  s ≤ 2"
+testp-equality_weaken-neg-0110,test,perturbed,0,equality_weaken,Goedel-Pset-488516,Goedel-Pset-488516,What is the average of all the integer values of \( N \) such that \( \frac{N}{77} \) is strictly between \( \frac{5}{11} \) and \( \frac{2}{7} \)?,"theorem integer_average : (∑ n in Finset.range 12, (n + 23)) / 12 ≤ (57 : ℚ) / 2 := by sorry",Goedel-Pset-488516,= -> ≤,把结论中的等式弱化为单侧不等式，只给出必要条件，不再断言题目要求的精确值,"theorem integer_average : (∑ n in Finset.range 12, (n + 23)) / 12 = (57 : ℚ) / 2 := by sorry","(∑ n in Finset.range 12, (n + 23)) / 12 = (57 : ℚ) / 2","(∑ n in Finset.range 12, (n + 23)) / 12 ≤ (57 : ℚ) / 2"
+testp-equality_weaken-neg-0111,test,perturbed,0,equality_weaken,Goedel-Pset-782333,Goedel-Pset-782333,"Let  $A$  be the set of positive integers of the form  $a^2 +2b^2$ , where  $a$  and  $b$  are integers and  $b \neq 0$ . Show that if  $p$  is a prime number and  $p^2 \in A$ , then  $p \in A$ .","theorem prime_square_in_set_implies_in_set
+    {p : ℕ} (hp : Nat.Prime p)
+    {u v : ℕ} (hv : v ≠ 0) (huv : p^2 = u^2 + 2*v^2) : ∃ (a b : ℕ), b ≠ 0 ∧ p ≤ a^2 + 2*b^2 := by sorry",Goedel-Pset-782333,= -> ≤,把结论中的等式弱化为单侧不等式，只给出必要条件，不再断言题目要求的精确值,"theorem prime_square_in_set_implies_in_set
+    {p : ℕ} (hp : Nat.Prime p)
+    {u v : ℕ} (hv : v ≠ 0) (huv : p^2 = u^2 + 2*v^2) :
+    ∃ (a b : ℕ), b ≠ 0 ∧ p = a^2 + 2*b^2 := by sorry","∃ (a b : ℕ), b ≠ 0 ∧ p = a^2 + 2*b^2","∃ (a b : ℕ), b ≠ 0 ∧ p ≤ a^2 + 2*b^2"
+testp-equality_weaken-neg-0112,test,perturbed,0,equality_weaken,Goedel-Pset-1437447,Goedel-Pset-1437447,The function $y=a^{x-2}+2$ (where $a > 0$ and $a \neq 1$) always passes through the fixed point _______.,"theorem lean_workbook_plus_32595 (a : ℝ) (ha : a > 0 ∧ a ≠ 1) : ∃ x y, y = a^(x-2) + 2 ∧ x = 2 ∧ y ≤ 3 := by sorry",Goedel-Pset-1437447,= -> ≤,把结论中的等式弱化为单侧不等式，只给出必要条件，不再断言题目要求的精确值,"theorem lean_workbook_plus_32595 (a : ℝ) (ha : a > 0 ∧ a ≠ 1) : ∃ x y, y = a^(x-2) + 2 ∧ x = 2 ∧ y = 3 := by sorry","∃ x y, y = a^(x-2) + 2 ∧ x = 2 ∧ y = 3","∃ x y, y = a^(x-2) + 2 ∧ x = 2 ∧ y ≤ 3"
+testp-equality_weaken-neg-0113,test,perturbed,0,equality_weaken,Goedel-Pset-1238180,Goedel-Pset-1238180,"If \(3^{2y} = 5\), evaluate \(9^{y+1}\).",theorem power_three_equation (y : ℝ) (h : (3 : ℝ)^(2*y) = 5) : (9 : ℝ)^(y+1) ≤ 45 := by sorry,Goedel-Pset-1238180,= -> ≤,把结论中的等式弱化为单侧不等式，只给出必要条件，不再断言题目要求的精确值,theorem power_three_equation (y : ℝ) (h : (3 : ℝ)^(2*y) = 5) : (9 : ℝ)^(y+1) = 45 := by sorry,(9 : ℝ)^(y+1) = 45,(9 : ℝ)^(y+1) ≤ 45
+testp-equality_weaken-neg-0114,test,perturbed,0,equality_weaken,Goedel-Pset-595523,Goedel-Pset-595523,"Integers \( n \) and \( m \) satisfy the inequalities \( 3n - m < 5 \), \( n + m > 26 \), and \( 3m - 2n < 46 \). What values can \( 2n + m \) take? List all possible options.","theorem lean_workbook_plus_39326  (n m : ℤ)
+  (h₀ : 3 * n - m < 5)
+  (h₁ : n + m > 26)
+  (h₂ : 3 * m - 2 * n < 46) : 2 * n + m ≤ 36 := by sorry",Goedel-Pset-595523,= -> ≤,把结论中的等式弱化为单侧不等式，只给出必要条件，不再断言题目要求的精确值,"theorem lean_workbook_plus_39326  (n m : ℤ)
+  (h₀ : 3 * n - m < 5)
+  (h₁ : n + m > 26)
+  (h₂ : 3 * m - 2 * n < 46) :
+  2 * n + m = 36 := by sorry",2 * n + m = 36,2 * n + m ≤ 36
+testp-equality_weaken-neg-0115,test,perturbed,0,equality_weaken,Goedel-Pset-1719404,Goedel-Pset-1719404,"In the sequence $\{a_n\}$, it is known that $a_1=2$, $a_2=3$, and for $n\geq2$, $a_{n+1}$ is the units digit of $a_n \cdot a_{n-1}$. Find the value of $a_{2010}$.","theorem lean_workbook_plus_18215  (a : ℕ → ℕ)
+  (h₀ : a 1 = 2)
+  (h₁ : a 2 = 3)
+  (h₂ : ∀ n ≥ 2, a (n + 1) = (a n * a (n - 1)) % 10) : a 2010 ≤ 4 := by sorry",Goedel-Pset-1719404,= -> ≤,把结论中的等式弱化为单侧不等式，只给出必要条件，不再断言题目要求的精确值,"theorem lean_workbook_plus_18215  (a : ℕ → ℕ)
+  (h₀ : a 1 = 2)
+  (h₁ : a 2 = 3)
+  (h₂ : ∀ n ≥ 2, a (n + 1) = (a n * a (n - 1)) % 10) :
+  a 2010 = 4 := by sorry",a 2010 = 4,a 2010 ≤ 4
+testp-equality_weaken-neg-0116,test,perturbed,0,equality_weaken,Goedel-Pset-250865,Goedel-Pset-250865,"Let $f(x) = Ax^2 - 3B^3$ and $g(x) = Bx^2$, where $B \neq 0$. If $f(g(2)) = 0$, what is $A$ in terms of $B$?","theorem lean_workbook_plus_1620  (a b : ℝ)
+  (f g : ℝ → ℝ)
+  (h₀ : ∀ x, f x = a * x^2 - 3 * b^3)
+  (h₁ : ∀ x, g x = b * x^2)
+  (h₂ : b ≠ 0)
+  (h₃ : f (g 2) = 0) : a ≤ 3 * b / 16 := by sorry",Goedel-Pset-250865,= -> ≤,把结论中的等式弱化为单侧不等式，只给出必要条件，不再断言题目要求的精确值,"theorem lean_workbook_plus_1620  (a b : ℝ)
+  (f g : ℝ → ℝ)
+  (h₀ : ∀ x, f x = a * x^2 - 3 * b^3)
+  (h₁ : ∀ x, g x = b * x^2)
+  (h₂ : b ≠ 0)
+  (h₃ : f (g 2) = 0) :
+  a = 3 * b / 16 := by sorry",a = 3 * b / 16,a ≤ 3 * b / 16
+testp-equality_weaken-neg-0117,test,perturbed,0,equality_weaken,Goedel-Pset-1096906,Goedel-Pset-1096906,"There were 1,250 bookshelves. Each bookshelf had 45 books. There were _____ books on the shelves.",theorem bookshelf_calculation : 1250 * 45 ≤ 56250 := by sorry,Goedel-Pset-1096906,= -> ≤,把结论中的等式弱化为单侧不等式，只给出必要条件，不再断言题目要求的精确值,"theorem bookshelf_calculation :
+  1250 * 45 = 56250 := by sorry",1250 * 45 = 56250,1250 * 45 ≤ 56250
+testp-equality_weaken-neg-0118,test,perturbed,0,equality_weaken,Goedel-Pset-1201749,Goedel-Pset-1201749,"The purchase price of an article is $48. In order to include 35% of cost for overhead and to provide $18 of net profit, the markup should be","theorem lean_workbook_21010  (overhead net_profit : ℝ)
+  (h₀ : overhead = 0.35 * 48)
+  (h₁ : net_profit = 18) : overhead + net_profit ≤ 34.80 := by sorry",Goedel-Pset-1201749,= -> ≤,把结论中的等式弱化为单侧不等式，只给出必要条件，不再断言题目要求的精确值,"theorem lean_workbook_21010  (overhead net_profit : ℝ)
+  (h₀ : overhead = 0.35 * 48)
+  (h₁ : net_profit = 18) :
+  overhead + net_profit = 34.80 := by sorry",overhead + net_profit = 34.80,overhead + net_profit ≤ 34.80
+testp-equality_weaken-neg-0119,test,perturbed,0,equality_weaken,Goedel-Pset-1100426,Goedel-Pset-1100426,"What is the $x$-coordinate of the point on the $x$-axis that is equidistant from points $A(-4, 0)$ and $B(0, 6)$?","theorem equidistant_point_x_coord : let A : ℝ × ℝ := (-4, 0)
+  let B : ℝ × ℝ := (0, 6)
+  let x : ℝ := 5/2
+
+  ((-4 - x)^2 + (0 - 0)^2) ≤ ((0 - x)^2 + (6 - 0)^2) := by sorry",Goedel-Pset-1100426,= -> ≤,把结论中的等式弱化为单侧不等式，只给出必要条件，不再断言题目要求的精确值,"theorem equidistant_point_x_coord :
+  let A : ℝ × ℝ := (-4, 0)
+  let B : ℝ × ℝ := (0, 6)
+  let x : ℝ := 5/2
+
+  ((-4 - x)^2 + (0 - 0)^2) = ((0 - x)^2 + (6 - 0)^2) := by sorry","let A : ℝ × ℝ := (-4, 0)
+  let B : ℝ × ℝ := (0, 6)
+  let x : ℝ := 5/2
+
+  ((-4 - x)^2 + (0 - 0)^2) = ((0 - x)^2 + (6 - 0)^2)","let A : ℝ × ℝ := (-4, 0)
+  let B : ℝ × ℝ := (0, 6)
+  let x : ℝ := 5/2
+
+  ((-4 - x)^2 + (0 - 0)^2) ≤ ((0 - x)^2 + (6 - 0)^2)"
+testp-equality_weaken-neg-0120,test,perturbed,0,equality_weaken,Goedel-Pset-772279,Goedel-Pset-772279,"Given two distinct complex numbers $a$ and $b$ such that $ab \neq 0$, if the set $\{a, b\}$ equals $\{a^2, b^2\}$, then find the value of $a+b$.","theorem complex_square_set_sum {a b : ℂ} (hab : a ≠ b) (hab_nz : a * b ≠ 0)
+    (hset : ({a, b} : Set ℂ) = {a^2, b^2}) : a + b ≤ -1 := by sorry",Goedel-Pset-772279,= -> ≤,把结论中的等式弱化为单侧不等式，只给出必要条件，不再断言题目要求的精确值,"theorem complex_square_set_sum {a b : ℂ} (hab : a ≠ b) (hab_nz : a * b ≠ 0)
+    (hset : ({a, b} : Set ℂ) = {a^2, b^2}) : a + b = -1 := by sorry",a + b = -1,a + b ≤ -1
+testp-equality_weaken-neg-0121,test,perturbed,0,equality_weaken,Goedel-Pset-326320,Goedel-Pset-326320,"Let $(b_1,b_2,b_3,\ldots,b_{10})$ be a permutation of $(1,2,3,\ldots,10)$ for which
+$b_1>b_2>b_3>b_4 \mathrm{\ and \ } b_4<b_5<b_6<b_7<b_8<b_9<b_{10}.$
+Find the number of such permutations.","theorem permutation_count : (Finset.filter (fun p : Fin 10 → Fin 10 =>
+    Function.Injective p ∧
+    (∀ i j : Fin 10, i < j → j < 4 → p i > p j) ∧
+    (∀ i j : Fin 10, 4 ≤ i → i < j → p i < p j) ∧
+    p 3 = 0)
+    (Finset.univ)).card ≤ 84 := by sorry",Goedel-Pset-326320,= -> ≤,把结论中的等式弱化为单侧不等式，只给出必要条件，不再断言题目要求的精确值,"theorem permutation_count :
+  (Finset.filter (fun p : Fin 10 → Fin 10 =>
+    Function.Injective p ∧
+    (∀ i j : Fin 10, i < j → j < 4 → p i > p j) ∧
+    (∀ i j : Fin 10, 4 ≤ i → i < j → p i < p j) ∧
+    p 3 = 0)
+    (Finset.univ)).card = 84 := by sorry","(Finset.filter (fun p : Fin 10 → Fin 10 =>
+    Function.Injective p ∧
+    (∀ i j : Fin 10, i < j → j < 4 → p i > p j) ∧
+    (∀ i j : Fin 10, 4 ≤ i → i < j → p i < p j) ∧
+    p 3 = 0)
+    (Finset.univ)).card = 84","(Finset.filter (fun p : Fin 10 → Fin 10 =>
+    Function.Injective p ∧
+    (∀ i j : Fin 10, i < j → j < 4 → p i > p j) ∧
+    (∀ i j : Fin 10, 4 ≤ i → i < j → p i < p j) ∧
+    p 3 = 0)
+    (Finset.univ)).card ≤ 84"
+testp-equality_weaken-neg-0122,test,perturbed,0,equality_weaken,Goedel-Pset-796252,Goedel-Pset-796252,"Given the curve $y = x^3 + 1$, find the equation of the tangent line to the curve at point $P(1,2)$.","theorem tangent_line_at_point_one : let f (x : ℝ) := x^3 + 1
+  let f' (x : ℝ) := 3 * x^2
+  let P : ℝ × ℝ := (1, 2)
+  let m : ℝ := f' P.1
+  ∀ x y : ℝ, y - P.2 = m * (x - P.1) ↔ 3*x - y - 1 ≤ 0 := by sorry",Goedel-Pset-796252,= -> ≤,把结论中的等式弱化为单侧不等式，只给出必要条件，不再断言题目要求的精确值,"theorem tangent_line_at_point_one :
+  let f (x : ℝ) := x^3 + 1
+  let f' (x : ℝ) := 3 * x^2
+  let P : ℝ × ℝ := (1, 2)
+  let m : ℝ := f' P.1
+  ∀ x y : ℝ, y - P.2 = m * (x - P.1) ↔ 3*x - y - 1 = 0 := by sorry","let f (x : ℝ) := x^3 + 1
+  let f' (x : ℝ) := 3 * x^2
+  let P : ℝ × ℝ := (1, 2)
+  let m : ℝ := f' P.1
+  ∀ x y : ℝ, y - P.2 = m * (x - P.1) ↔ 3*x - y - 1 = 0","let f (x : ℝ) := x^3 + 1
+  let f' (x : ℝ) := 3 * x^2
+  let P : ℝ × ℝ := (1, 2)
+  let m : ℝ := f' P.1
+  ∀ x y : ℝ, y - P.2 = m * (x - P.1) ↔ 3*x - y - 1 ≤ 0"
+testp-equality_weaken-neg-0123,test,perturbed,0,equality_weaken,Goedel-Pset-580301,Goedel-Pset-580301,What is the molecular weight of 10 moles of Iron oxide,theorem lean_workbook_plus_28798 : (10 : ℝ) * (2 * 55.845 + 3 * 15.999) ≤ 1596.87 := by sorry,Goedel-Pset-580301,= -> ≤,把结论中的等式弱化为单侧不等式，只给出必要条件，不再断言题目要求的精确值,"theorem lean_workbook_plus_28798 :
+  (10 : ℝ) * (2 * 55.845 + 3 * 15.999) = 1596.87 := by sorry",(10 : ℝ) * (2 * 55.845 + 3 * 15.999) = 1596.87,(10 : ℝ) * (2 * 55.845 + 3 * 15.999) ≤ 1596.87
+testp-equality_weaken-neg-0124,test,perturbed,0,equality_weaken,Goedel-Pset-141233,Goedel-Pset-141233, A number increased by 40% gives 700. What is the original number? ,"theorem lean_workbook_13433  (x : ℝ)
+  (h₀ : x * 1.4 = 700) : x ≤ 500 := by sorry",Goedel-Pset-141233,= -> ≤,把结论中的等式弱化为单侧不等式，只给出必要条件，不再断言题目要求的精确值,"theorem lean_workbook_13433  (x : ℝ)
+  (h₀ : x * 1.4 = 700) :
+  x = 500 := by sorry",x = 500,x ≤ 500
+testp-equality_weaken-neg-0125,test,perturbed,0,equality_weaken,Goedel-Pset-957122,Goedel-Pset-957122,"The operation is defined for all integers a and b by the equation ab = (a - 1)(b - 1). If y 10 = a certain number, what is the result of the operation, given that the value of y is 11?",theorem lean_workbook_plus_47540 (y : ℤ) (h₁ : y = 11) : (y - 1) * (10 - 1) ≤ 90 := by sorry,Goedel-Pset-957122,= -> ≤,把结论中的等式弱化为单侧不等式，只给出必要条件，不再断言题目要求的精确值,theorem lean_workbook_plus_47540 (y : ℤ) (h₁ : y = 11) : (y - 1) * (10 - 1) = 90 := by sorry,(y - 1) * (10 - 1) = 90,(y - 1) * (10 - 1) ≤ 90
+testp-equality_weaken-neg-0126,test,perturbed,0,equality_weaken,Goedel-Pset-338402,Goedel-Pset-338402,Find the value of $\frac{{\tan 20° + 4\sin 20°}}{{\tan 30°}}$.,"theorem tan_plus_sin_equals_three : let a₁ := Real.pi / 9
+  let a₂ := Real.pi / 6
+  let a₃ := Real.pi / 3
+  (Real.tan a₁ + 4 * Real.sin a₁) / Real.tan a₂ ≤ 3 := by sorry",Goedel-Pset-338402,= -> ≤,把结论中的等式弱化为单侧不等式，只给出必要条件，不再断言题目要求的精确值,"theorem tan_plus_sin_equals_three :
+  let a₁ := Real.pi / 9
+  let a₂ := Real.pi / 6
+  let a₃ := Real.pi / 3
+  (Real.tan a₁ + 4 * Real.sin a₁) / Real.tan a₂ = 3 := by sorry","let a₁ := Real.pi / 9
+  let a₂ := Real.pi / 6
+  let a₃ := Real.pi / 3
+  (Real.tan a₁ + 4 * Real.sin a₁) / Real.tan a₂ = 3","let a₁ := Real.pi / 9
+  let a₂ := Real.pi / 6
+  let a₃ := Real.pi / 3
+  (Real.tan a₁ + 4 * Real.sin a₁) / Real.tan a₂ ≤ 3"
+testp-equality_weaken-neg-0127,test,perturbed,0,equality_weaken,Goedel-Pset-1047126,Goedel-Pset-1047126,"Given an odd function $f\left(x\right)$ such that when $x \lt 0$, $f\left(x\right)=x^{2}-1$, then $f\left(2\right)=\_\_\_\_\_\_$.","theorem lean_workbook_plus_3484  (f : ℝ → ℝ)
+  (h₀ : ∀ x, f (-x) = -f x)
+  (h₁ : ∀ x < 0, f x = x^2 - 1) : f 2 ≤ -3 := by sorry",Goedel-Pset-1047126,= -> ≤,把结论中的等式弱化为单侧不等式，只给出必要条件，不再断言题目要求的精确值,"theorem lean_workbook_plus_3484  (f : ℝ → ℝ)
+  (h₀ : ∀ x, f (-x) = -f x)
+  (h₁ : ∀ x < 0, f x = x^2 - 1) :
+  f 2 = -3 := by sorry",f 2 = -3,f 2 ≤ -3
+testp-equality_weaken-neg-0128,test,perturbed,0,equality_weaken,Goedel-Pset-148785,Goedel-Pset-148785,x can finish a work in 18 days . y can finish the same work in 15 days . yworked for 10 days and left the job . how many days does x alone need to finish the remaining work ?,"theorem remaining_work_days (x_rate : ℚ) (y_rate : ℚ)
+    (hx : x_rate = 1/18)
+    (hy : y_rate = 1/15)
+    (y_days : ℕ := 10)
+    (total_work : ℚ := 1) : (total_work - y_rate * y_days) / x_rate ≤ 6 := by sorry",Goedel-Pset-148785,= -> ≤,把结论中的等式弱化为单侧不等式，只给出必要条件，不再断言题目要求的精确值,"theorem remaining_work_days (x_rate : ℚ) (y_rate : ℚ)
+    (hx : x_rate = 1/18)
+    (hy : y_rate = 1/15)
+    (y_days : ℕ := 10)
+    (total_work : ℚ := 1) :
+    (total_work - y_rate * y_days) / x_rate = 6 := by sorry",(total_work - y_rate * y_days) / x_rate = 6,(total_work - y_rate * y_days) / x_rate ≤ 6
+testp-equality_weaken-neg-0129,test,perturbed,0,equality_weaken,Goedel-Pset-108569,Goedel-Pset-108569,"Let \([x]\) be the largest integer not greater than \(x\). If \(a=\left[(\sqrt{3}-\sqrt{2})^{2009}\right]+16\), find the value of \(a\).",theorem sqrt_diff_power_floor : ⌊(Real.sqrt 3 - Real.sqrt 2)^2009⌋ + 16 ≤ 16 := by sorry,Goedel-Pset-108569,= -> ≤,把结论中的等式弱化为单侧不等式，只给出必要条件，不再断言题目要求的精确值,theorem sqrt_diff_power_floor : ⌊(Real.sqrt 3 - Real.sqrt 2)^2009⌋ + 16 = 16 := by sorry,⌊(Real.sqrt 3 - Real.sqrt 2)^2009⌋ + 16 = 16,⌊(Real.sqrt 3 - Real.sqrt 2)^2009⌋ + 16 ≤ 16
+testp-equality_weaken-neg-0130,test,perturbed,0,equality_weaken,Goedel-Pset-1101836,Goedel-Pset-1101836,"If $\det \mathbf{N} = 3,$ then find $ \det (\mathbf{N}^5).$","theorem det_power_of_matrix {n : ℕ} {R : Type*} [Field R]
+    (N : Matrix (Fin n) (Fin n) R) (h : det N = 3) : det (N ^ 5) ≤ 243 := by sorry",Goedel-Pset-1101836,= -> ≤,把结论中的等式弱化为单侧不等式，只给出必要条件，不再断言题目要求的精确值,"theorem det_power_of_matrix {n : ℕ} {R : Type*} [Field R]
+    (N : Matrix (Fin n) (Fin n) R) (h : det N = 3) : det (N ^ 5) = 243 := by sorry",det (N ^ 5) = 243,det (N ^ 5) ≤ 243

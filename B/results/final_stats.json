@@ -1,0 +1,68 @@
+{
+ "types": [
+  "answer_shift",
+  "equality_weaken"
+ ],
+ "design": "two sampling waves; wave 2 is test-only so the enlarged test set is out-of-sample for the model trained on wave 1",
+ "waves": {
+  "wave1": {
+   "anchors": 120,
+   "test_random": 240,
+   "test_perturbed": 480,
+   "source": "B/data/_wave1/"
+  },
+  "wave2": {
+   "anchors": 285,
+   "test_random": 570,
+   "test_perturbed": 1140,
+   "candidate_anchors": 292,
+   "lean_verification": {
+    "n": 584,
+    "both_ok": 570,
+    "per_type": {
+     "answer_shift": {
+      "n": 292,
+      "original_ok": 285,
+      "perturbed_ok": 285,
+      "both_ok": 285
+     },
+     "equality_weaken": {
+      "n": 292,
+      "original_ok": 285,
+      "perturbed_ok": 285,
+      "both_ok": 285
+     }
+    },
+    "jobs": 6,
+    "wall_seconds": 35.5
+   }
+  }
+ },
+ "n_anchors": 405,
+ "test_random": {
+  "n": 810,
+  "positives": 405,
+  "negatives": 405
+ },
+ "test_perturbed": {
+  "n": 1620,
+  "per_type": {
+   "answer_shift": {
+    "positives": 405,
+    "negatives": 405
+   },
+   "equality_weaken": {
+    "positives": 405,
+    "negatives": 405
+   }
+  }
+ },
+ "reserve_positives": 7,
+ "checks": {
+  "anchor_overlap_between_waves": 0,
+  "train_overlap_with_test": {
+   "train__test": 0,
+   "val__test": 0
+  }
+ }
+}

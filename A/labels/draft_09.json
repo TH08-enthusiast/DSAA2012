@@ -1,0 +1,565 @@
+{
+ "batch": 9,
+ "rows": [
+  {
+   "index": 398,
+   "problem_id": "Goedel-Pset-304832",
+   "verdict": "misaligned",
+   "error_type": "false_claim;encoding_bug",
+   "evidence": "结论 B−A = B₁−A₁ 并不成立：取 a=b=(1,0,0)、k=1，A=0、B=a、A₁=2a、B₁=4a，α/α₁ 恒真，则 B−A=a 而 B₁−A₁=2a；且假设令 B、A₁、B₁ 共线，未编码‘两平面分别截两平行线’的构型。",
+   "confidence": "high"
+  },
+  {
+   "index": 2,
+   "problem_id": "Goedel-Pset-1007882",
+   "verdict": "misaligned",
+   "error_type": "false_claim;encoding_bug",
+   "evidence": "前提与题目不符：正确交点的 x 和为 8√3/5、y 和为 −2√3/5（此时 |AB|=8/5）；按 Lean 的 hAB=4√3/5、hAB'=8/5 仍可找到椭圆上 A≈(−0.206,0.995)、B≈(1.592,0.605)，其差向量范数约 1.80–1.84，不等于 8/5。",
+   "confidence": "high"
+  },
+  {
+   "index": 57,
+   "problem_id": "Goedel-Pset-1117414",
+   "verdict": "partial",
+   "error_type": "weak_claim",
+   "evidence": "只断言所有满足 n%35=n%11=1 的 n ≥ 386，未断言 386 本身满足同余条件（最小性/可达性），只是下界。",
+   "confidence": "high"
+  },
+  {
+   "index": 130,
+   "problem_id": "Goedel-Pset-1287571",
+   "verdict": "misaligned",
+   "error_type": "false_claim",
+   "evidence": "第 300 个非质数（含 1）是 374（374−π(374)=300），不是 609；609−π(609)=609−111=498，故 300+111≠609。",
+   "confidence": "high"
+  },
+  {
+   "index": 563,
+   "problem_id": "Goedel-Pset-68451",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "high"
+  },
+  {
+   "index": 221,
+   "problem_id": "Goedel-Pset-148151",
+   "verdict": "partial",
+   "error_type": "missing_answer;weak_claim",
+   "evidence": "题目问常数，Lean 把常数 2 直接写进前提 h₁，只推出题面已给的 x=0.4，从未断言‘常数为 2’；属于验证而非回答。",
+   "confidence": "medium"
+  },
+  {
+   "index": 17,
+   "problem_id": "Goedel-Pset-1043258",
+   "verdict": "misaligned",
+   "error_type": "false_claim",
+   "evidence": "2021 的数字和是 5，不是 7；2020 之后数字和为 7 的第一年是 2023（2+0+2+3=7）。",
+   "confidence": "high"
+  },
+  {
+   "index": 366,
+   "problem_id": "Goedel-Pset-243718",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "high"
+  },
+  {
+   "index": 165,
+   "problem_id": "Goedel-Pset-1363326",
+   "verdict": "misaligned",
+   "error_type": "false_claim",
+   "evidence": "5^2023 mod 17 = 5^7 mod 17（2023≡7 mod 16）=10，不是 2。",
+   "confidence": "high"
+  },
+  {
+   "index": 160,
+   "problem_id": "Goedel-Pset-1353351",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "high"
+  },
+  {
+   "index": 586,
+   "problem_id": "Goedel-Pset-728820",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "high"
+  },
+  {
+   "index": 271,
+   "problem_id": "Goedel-Pset-1621589",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "high"
+  },
+  {
+   "index": 596,
+   "problem_id": "Goedel-Pset-765028",
+   "verdict": "partial",
+   "error_type": "extra_assumption;weak_claim",
+   "evidence": "额外加入题面没有的前提 0<a、a≠2，且结论 ¬Nat.Prime 允许 0/1，弱于‘存在合数’。",
+   "confidence": "medium"
+  },
+  {
+   "index": 430,
+   "problem_id": "Goedel-Pset-353120",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "high"
+  },
+  {
+   "index": 266,
+   "problem_id": "Goedel-Pset-1606112",
+   "verdict": "misaligned",
+   "error_type": "false_claim;encoding_bug",
+   "evidence": "默认 ℕ 下减法截断：((1010²−990²)−1005²)=40000−1010025=0，左边=995²=990025≠20000；正确值 20000 需在 ℤ/ℝ 中计算。",
+   "confidence": "high"
+  },
+  {
+   "index": 472,
+   "problem_id": "Goedel-Pset-460183",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "high"
+  },
+  {
+   "index": 372,
+   "problem_id": "Goedel-Pset-250865",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "high"
+  },
+  {
+   "index": 425,
+   "problem_id": "Goedel-Pset-340466",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "high"
+  },
+  {
+   "index": 22,
+   "problem_id": "Goedel-Pset-1047126",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "high"
+  },
+  {
+   "index": 680,
+   "problem_id": "Goedel-Pset-944870",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "medium"
+  },
+  {
+   "index": 698,
+   "problem_id": "Goedel-Pset-993770",
+   "verdict": "misaligned",
+   "error_type": "false_claim",
+   "evidence": "非零数字且数字和为 20 的三位数共有 36 个（171−3·45=36），不是 4。",
+   "confidence": "high"
+  },
+  {
+   "index": 625,
+   "problem_id": "Goedel-Pset-844646",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "high"
+  },
+  {
+   "index": 534,
+   "problem_id": "Goedel-Pset-606736",
+   "verdict": "partial",
+   "error_type": "encoding_bug;weak_claim",
+   "evidence": "Nat.factors.length 是带重数的质因子个数 Ω，不是不同质因子个数；n..n+9 中总有 8 的倍数使 Ω≥3，故结论并不蕴含题面要的 3 个不同质因子。",
+   "confidence": "medium"
+  },
+  {
+   "index": 523,
+   "problem_id": "Goedel-Pset-58568",
+   "verdict": "weak",
+   "error_type": "encoding_bug;vacuous",
+   "evidence": "默认 ℕ 下 (60−15)/60 = 0 而 3/4 = 0，命题退化为 0=0，未表达正确答案 3/4。",
+   "confidence": "high"
+  },
+  {
+   "index": 48,
+   "problem_id": "Goedel-Pset-1093285",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "medium"
+  },
+  {
+   "index": 259,
+   "problem_id": "Goedel-Pset-1588333",
+   "verdict": "misaligned",
+   "error_type": "false_claim;encoding_bug",
+   "evidence": "缺 a≠b（正差）条件：a=b=0、p=0 满足三个前提（0=0、0=0），但 p=0 既非 6 也非 18。",
+   "confidence": "high"
+  },
+  {
+   "index": 128,
+   "problem_id": "Goedel-Pset-1280255",
+   "verdict": "partial",
+   "error_type": "weak_claim",
+   "evidence": "只证表达式 ≤ 4；最大值确为 4（取值 (1,1,1,1,1,−1,−1,1,1)），但未断言可达，缺最优性/存在性。",
+   "confidence": "high"
+  },
+  {
+   "index": 302,
+   "problem_id": "Goedel-Pset-1682197",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "high"
+  },
+  {
+   "index": 11,
+   "problem_id": "Goedel-Pset-1029991",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "high"
+  },
+  {
+   "index": 448,
+   "problem_id": "Goedel-Pset-391673",
+   "verdict": "misaligned",
+   "error_type": "false_claim",
+   "evidence": "按题设比值链算得 abcd/(hife)=243/160000≈0.001519，不是 17.28。",
+   "confidence": "high"
+  },
+  {
+   "index": 469,
+   "problem_id": "Goedel-Pset-452193",
+   "verdict": "misaligned",
+   "error_type": "false_claim;encoding_bug",
+   "evidence": "Real.tan 45 是 45 弧度≈1.6198（应传 π/4）；由此解得 b/a≈0.558、a/b≈1.793≠√2+1。",
+   "confidence": "high"
+  },
+  {
+   "index": 481,
+   "problem_id": "Goedel-Pset-476091",
+   "verdict": "weak",
+   "error_type": "extra_assumption;weak_claim",
+   "evidence": "额外假定 g 为常函数（h1: ∀x, g x = g 5），结论 g 21=25 一步即得；题面只给 g(f(2))=g(5)=25，推不出 g(f(−2))=g(21)=25。",
+   "confidence": "medium"
+  },
+  {
+   "index": 332,
+   "problem_id": "Goedel-Pset-183121",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "medium"
+  },
+  {
+   "index": 564,
+   "problem_id": "Goedel-Pset-686329",
+   "verdict": "misaligned",
+   "error_type": "false_claim",
+   "evidence": "前提含 A=90（且 B=C=45，和为 180），结论却断言 A=45，与前提矛盾，命题为假；题面缺图形本身也无法确定角 A。",
+   "confidence": "high"
+  },
+  {
+   "index": 473,
+   "problem_id": "Goedel-Pset-462363",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "medium"
+  },
+  {
+   "index": 428,
+   "problem_id": "Goedel-Pset-350739",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "high"
+  },
+  {
+   "index": 139,
+   "problem_id": "Goedel-Pset-1311050",
+   "verdict": "misaligned",
+   "error_type": "wrong_value",
+   "evidence": "车速 400/30 m/s，45 s 走 600 m，站台长 600−400=200 m；199.85 是 13.33 截断后的舍入，|200−199.85|=0.15>0.01。",
+   "confidence": "high"
+  },
+  {
+   "index": 401,
+   "problem_id": "Goedel-Pset-305579",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "high"
+  },
+  {
+   "index": 461,
+   "problem_id": "Goedel-Pset-423606",
+   "verdict": "weak",
+   "error_type": "vacuous;encoding_bug",
+   "evidence": "h₀(nail_cost=0.05) 与 h₂: 4(21+nail_cost)=88（即 nail_cost=1）矛盾，前提不可满足；正确答案是 20 根钉子（4(21+0.05·20)=88），而结论 4(21+0.05)=84.2≠88。",
+   "confidence": "high"
+  },
+  {
+   "index": 345,
+   "problem_id": "Goedel-Pset-204620",
+   "verdict": "weak",
+   "error_type": "conclusion_in_premise",
+   "evidence": "结论 x²=400 与前提 h: x²=400 完全相同，hx: x=20 未被使用；命题循环，未真正表达‘正方形面积=20²’。",
+   "confidence": "high"
+  },
+  {
+   "index": 685,
+   "problem_id": "Goedel-Pset-965949",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "medium"
+  },
+  {
+   "index": 561,
+   "problem_id": "Goedel-Pset-683980",
+   "verdict": "partial",
+   "error_type": "weak_claim",
+   "evidence": "只证 ∀x, 7/9 ≤ g ≤ 7/8（界正确：min=7/9 于 f=4/9，max=7/8 于 f=3/8），但未断言两端可达，缺最优性/存在性。",
+   "confidence": "high"
+  },
+  {
+   "index": 600,
+   "problem_id": "Goedel-Pset-772279",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "high"
+  },
+  {
+   "index": 312,
+   "problem_id": "Goedel-Pset-1696475",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "high"
+  },
+  {
+   "index": 498,
+   "problem_id": "Goedel-Pset-513453",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "medium"
+  },
+  {
+   "index": 645,
+   "problem_id": "Goedel-Pset-878936",
+   "verdict": "partial",
+   "error_type": "weak_claim",
+   "evidence": "只断言存在 m∈(−2,−1) 使两点异侧，并未给出/断言完整范围 −2<m<−1；按题面（求 m 的范围）只算存在性。",
+   "confidence": "low"
+  },
+  {
+   "index": 509,
+   "problem_id": "Goedel-Pset-556580",
+   "verdict": "weak",
+   "error_type": "vacuous;encoding_bug",
+   "evidence": "x=5 时 h₂ 变成 1=(3−3)/(5−5)=0/0=0（Lean 除零为 0），前提 1=0 不可满足；答案 y=−2 只是空转。",
+   "confidence": "high"
+  },
+  {
+   "index": 39,
+   "problem_id": "Goedel-Pset-1082184",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "high"
+  },
+  {
+   "index": 696,
+   "problem_id": "Goedel-Pset-987778",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "high"
+  },
+  {
+   "index": 103,
+   "problem_id": "Goedel-Pset-1238180",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "high"
+  },
+  {
+   "index": 318,
+   "problem_id": "Goedel-Pset-1708052",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "high"
+  },
+  {
+   "index": 35,
+   "problem_id": "Goedel-Pset-1076379",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "high"
+  },
+  {
+   "index": 521,
+   "problem_id": "Goedel-Pset-581534",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "high"
+  },
+  {
+   "index": 691,
+   "problem_id": "Goedel-Pset-982974",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "high"
+  },
+  {
+   "index": 655,
+   "problem_id": "Goedel-Pset-893942",
+   "verdict": "misaligned",
+   "error_type": "false_claim",
+   "evidence": "a+b=15、a−b=26 解得 a=41/2、b=−11/2，不是 11/2（符号错）。",
+   "confidence": "high"
+  },
+  {
+   "index": 376,
+   "problem_id": "Goedel-Pset-258676",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "high"
+  },
+  {
+   "index": 156,
+   "problem_id": "Goedel-Pset-1349784",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "medium"
+  },
+  {
+   "index": 415,
+   "problem_id": "Goedel-Pset-326320",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "high"
+  },
+  {
+   "index": 114,
+   "problem_id": "Goedel-Pset-125741",
+   "verdict": "weak",
+   "error_type": "conclusion_in_premise",
+   "evidence": "结论与前提 h₀ 逐字相同，命题循环，未真正做化简证明。",
+   "confidence": "high"
+  },
+  {
+   "index": 541,
+   "problem_id": "Goedel-Pset-631956",
+   "verdict": "partial",
+   "error_type": "weak_claim",
+   "evidence": "只证 y ≤ −4；最大值确为 −4（x=1 时取到），但未断言可达/等号成立，缺最优性。",
+   "confidence": "high"
+  },
+  {
+   "index": 530,
+   "problem_id": "Goedel-Pset-597805",
+   "verdict": "weak",
+   "error_type": "encoding_bug;vacuous",
+   "evidence": "默认 ℕ 下 18/42=0、3/8=0、3/56=0，命题退化为 0=0；正确值 3/56 未被表达。",
+   "confidence": "high"
+  },
+  {
+   "index": 157,
+   "problem_id": "Goedel-Pset-1350226",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "high"
+  },
+  {
+   "index": 75,
+   "problem_id": "Goedel-Pset-1179666",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "high"
+  },
+  {
+   "index": 121,
+   "problem_id": "Goedel-Pset-1266658",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "high"
+  },
+  {
+   "index": 614,
+   "problem_id": "Goedel-Pset-812136",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "high"
+  },
+  {
+   "index": 635,
+   "problem_id": "Goedel-Pset-858482",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "high"
+  },
+  {
+   "index": 468,
+   "problem_id": "Goedel-Pset-44741",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "medium"
+  },
+  {
+   "index": 258,
+   "problem_id": "Goedel-Pset-1587108",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "high"
+  },
+  {
+   "index": 354,
+   "problem_id": "Goedel-Pset-216043",
+   "verdict": "misaligned",
+   "error_type": "false_claim;encoding_bug",
+   "evidence": "结论等式写成 a*b*c*d*e = a*b*c*d*e²，并未表达‘乘积为完全平方’；且 a=0,b=1,c=2,d=3,e=4 满足全部前提（0=0），故整个否定式为假。",
+   "confidence": "high"
+  },
+  {
+   "index": 496,
+   "problem_id": "Goedel-Pset-509459",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "medium"
+  }
+ ]
+}

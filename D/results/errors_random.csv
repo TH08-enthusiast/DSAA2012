@@ -1,0 +1,295 @@
+﻿pair_id,origin,condition,type,label,prob,informal_id,formal_id,informal,formal,edit
+test-final-rand-0100,wave1,random_mismatch,,0,8.0976,Goedel-Pset-682860,Goedel-Pset-796252,"Given that the graph of the quadratic function $y=f(x)$ is symmetric about the line $x=1$, and the slope of the tangent line at the point $(0, f(0))$ is $k=-2$, find $f'(2)$.","theorem tangent_line_at_point_one :
+  let f (x : ℝ) := x^3 + 1
+  let f' (x : ℝ) := 3 * x^2
+  let P : ℝ × ℝ := (1, 2)
+  let m : ℝ := f' P.1
+  ∀ x y : ℝ, y - P.2 = m * (x - P.1) ↔ 3*x - y - 1 = 0 := by sorry",
+test-final-pos-0077,wave1,positive,,1,-7.1904,Goedel-Pset-348829,Goedel-Pset-348829,The coefficient of the $x^2$ term in the expansion of $\left(1- \frac{1}{x}\right)(1+x)^4$ is ______.,theorem lean_workbook_plus_28914 (f : ℕ → ℕ) : (Nat.choose 4 2 - Nat.choose 4 3) = 2 := by sorry,
+w2-final-rand-0067,wave2,random_mismatch,,0,6.5756,Goedel-Pset-1265283,Goedel-Pset-674720,"Calculate $\frac{(4!)!}{4!}$.
+A) $18!$
+B) $20!$
+C) $23!$
+D) $25!$
+E) $22!$","theorem compute_f_17 (f : ℕ → ℤ)
+  (h1 : f 1 = 0)
+  (h2 : ∀ m n : ℕ, m > 0 → n > 0 → f (m + n) = f m + f n + 4 * (9 * m * n - 1)) :
+  f 17 = 4832 := by sorry",
+test-final-pos-0074,wave1,positive,,1,-5.7881,Goedel-Pset-327937,Goedel-Pset-327937,186. Perfect squares. Find four numbers such that the sum of each pair of these numbers and their total sum are perfect squares.,theorem lean_workbook_plus_50940 (a b c d : ℤ) (ha : a = 10430) (hb : b = 3970) (hc : c = 2114) (hd : d = 386) : (a + b) = 14400 ∧ (a + c) = 12544 ∧ (a + d) = 10816 ∧ (b + c) = 6084 ∧ (b + d) = 4356 ∧ (c + d) = 2500 ∧ (a + b + c + d) = 16900 := by sorry,
+w2-final-pos-0070,wave2,positive,,1,-4.6053,Goedel-Pset-133025,Goedel-Pset-133025,The area of a circle of a certain radius is numerically 250 percent of its circumference. What is the radius of the circle?,"theorem lean_workbook_14531  (r : ℝ)
+  (h₀ : 0 < r)
+  (h₁ : Real.pi * r^2 = 2.5 * (2 * Real.pi * r)) :
+  r = 5 := by sorry",
+w2-final-pos-0211,wave2,positive,,1,-4.5724,Goedel-Pset-513988,Goedel-Pset-513988,"Among Jungkook, Jimin, Yoongi, Yuna, and Taehyung, the class president, vice president, and public relations officer will be selected. What is the total number of possible cases?","theorem selection_from_five_to_three :
+  (5 : ℕ) * 4 * 3 = 60 := by sorry",
+w2-final-rand-0247,wave2,random_mismatch,,0,4.351,Goedel-Pset-719557,Goedel-Pset-706068,Girl Scout cookies come packed in some boxes to a case. Scout Deborah sold 31 boxes of Lemon Chalet Cremes and there will be 7 boxes not packed to a case. How many boxes are packed to a case?,theorem lean_workbook_2276 : 10 * 7 = 70 := by sorry,
+w2-final-pos-0155,wave2,positive,,1,-4.3375,Goedel-Pset-245055,Goedel-Pset-245055,In how many different orders can the characters $P  \ U  \ M  \ \alpha \ C$ be arranged such that the $M$ is to the left of the $\alpha$ and the $\alpha$ is to the left of the $C?$,"theorem permutation_with_fixed_subsequence :
+  (5 * 4 * 3 * 2 * 1) / 6 = 20 := by sorry",
+w2-final-rand-0155,wave2,random_mismatch,,0,4.2382,Goedel-Pset-1707102,Goedel-Pset-829893,"How many four-digit positive integers exist, all of whose digits are 2's, 5's, or 7's?","theorem three_digit_divisible_by_3_5_11 :
+  (Finset.filter (fun n => n ≥ 100 ∧ n ≤ 999 ∧ n % 3 = 0 ∧ n % 5 = 0 ∧ n % 11 = 0)
+    (Finset.range 1000)).card = 6 := by sorry",
+w2-final-rand-0271,wave2,random_mismatch,,0,4.194,Goedel-Pset-870930,Goedel-Pset-1194794,Six fair coins are to be flipped. What is the probability that all six will be heads or at least five will be tails? Express your answer as a common fraction.,"theorem lean_workbook_plus_44451  (z : ℝ)
+  (h₀ : 0 < z)
+  (h₁ : (10 - 2) * (z - 5) = 64) :
+  z = 13 := by sorry",
+w2-final-pos-0195,wave2,positive,,1,-3.9987,Goedel-Pset-448238,Goedel-Pset-448238," Consider two fractions, $\frac{1}{3}$ and $\frac{1}{4}$. First, add these two fractions and then find what fraction the result is of $\frac{1}{2}$. ","theorem lean_workbook_plus_53612 :
+  (1 / 3 + 1 / 4) / (1 / 2) = 7 / 6 := by sorry",
+w2-final-rand-0260,wave2,random_mismatch,,0,3.9639,Goedel-Pset-824361,Goedel-Pset-1228107,"What is the sum of the prime factors of $2310$?
+A) 20
+B) 28
+C) 30
+D) 35
+E) 50","theorem lean_workbook_plus_21231  (x : ℝ)
+  (h₀ : 0 < x)
+  (h₁ : 70 / 100 * x = 60 / 100 * 80 + 22) :
+  x = 100 := by sorry",
+w2-final-rand-0075,wave2,random_mismatch,,0,3.9014,Goedel-Pset-1292224,Goedel-Pset-1032290,Cleo rolls 5 fair 8-sided dice. What is the probability that at least two dice show the same number?,"theorem lean_workbook_plus_15514 :
+  824777405 / 82519 = 9995 := by sorry",
+w2-final-rand-0132,wave2,random_mismatch,,0,3.8253,Goedel-Pset-1594715,Goedel-Pset-1179214," (4 points) Given $f(x) = ax^5 + bx^3 + cx + 1$ (where $a$, $b$, $c$ are all non-zero), if $f(3) = 11$, then $f(-3) = \boxed{-9}$. ","theorem ab_minus_cd_divisibility {a b c d : ℤ}
+    (ha : (a % (a * b - c * d)) = 0)
+    (hb : (b % (a * b - c * d)) = 0)
+    (hc : (c % (a * b - c * d)) = 0)
+    (hd : (d % (a * b - c * d)) = 0)
+    (h_nonzero : a * b - c * d ≠ 0) :
+    a * b - c * d = 1 ∨ a * b - c * d = -1 := by sorry",
+test-final-rand-0048,wave1,random_mismatch,,0,3.7972,Goedel-Pset-1491771,Goedel-Pset-1350329,"A 10 yuan note, two 5 yuan notes, and three 20-cent coins amount to ____ yuan ____ cents.","theorem marbles_problem (remaining : ℕ) (lost : ℕ)
+    (h1 : remaining = 23)
+    (h2 : lost = 15) :
+    remaining + lost = 38 := by sorry",
+w2-final-rand-0281,wave2,random_mismatch,,0,3.616,Goedel-Pset-953341,Goedel-Pset-1718362,Solve the inequality \\(ax^{2} - (a + 1)x + 1 < 0 (a > 0)\\).,"theorem lean_workbook_plus_38923  (m : ℝ)
+  (f : ℝ → ℝ)
+  (h₀ : ∀ x, f x = (m + 1) * x^(m^2 - 2) + 2 * x - 1)
+  (h₁ : m^2 - 2 = 2)
+  (h₂ : m + 1 < 0) :
+  m = -2 := by sorry",
+test-final-rand-0031,wave1,random_mismatch,,0,3.498,Goedel-Pset-1350329,Goedel-Pset-698931,Mrs. Hilt had some marbles. She lost 15 of them and now has 23 marbles left. How many marbles did she have initially?,"theorem lean_workbook_plus_40831  (b m : ℕ)
+  (h₀ : 0 < b ∧ 0 < m)
+  (h₁ : b * m = 28)
+  (h₂ : (b - 1) * m = 21) :
+  b = 4 := by sorry",
+test-final-rand-0072,wave1,random_mismatch,,0,3.492,Goedel-Pset-326307,Goedel-Pset-1306145,The solution set of the quadratic inequality $2x^2-3x-2\geq0$ is ______.,"theorem lean_workbook_plus_62092  (x : ℝ)
+  (h₀ : x^2 = 1.69)
+  (h₁ : 0 < x) :
+  x = 1.3 := by sorry",
+w2-final-rand-0024,wave2,random_mismatch,,0,3.3478,Goedel-Pset-1125688,Goedel-Pset-1705226,"The sum of the real values of $x$ satisfying the equation $|x-1| = 3|x+3|$ is:
+(A) $-7$
+(B) $-5$
+(C) $-3$
+(D) $ -2$","theorem triangle_area_example : let A : ℝ × ℝ := (2, -3)
+                               let B : ℝ × ℝ := (1, 4)
+                               let C : ℝ × ℝ := (-3, -2)
+                               let v : ℝ × ℝ := (A.1 - C.1, A.2 - C.2)
+                               let w : ℝ × ℝ := (B.1 - C.1, B.2 - C.2)
+                               abs (v.1 * w.2 - v.2 * w.1) / 2 = 17 := by sorry",
+w2-final-rand-0158,wave2,random_mismatch,,0,3.2875,Goedel-Pset-171056,Goedel-Pset-408151,For what value of $x$ does $3^{3x^2 - 8x + 3} = 3^{3x^2 + 4x - 5}$? Express your answer as a common fraction.,"theorem lean_workbook_plus_78451  (x : ℝ)
+  (h₀ : x = 14.00) :
+  2 * x = 28.00 := by sorry",
+test-final-rand-0046,wave1,random_mismatch,,0,3.253,Goedel-Pset-1468955,Goedel-Pset-753429,"A tank is 25 m long, 12 m wide, and some meters deep. The cost of plastering its walls and bottom at the rate of 75 paise per sq. m is 558. How deep is the tank?","theorem paving_rate_calculation
+    (length : ℝ) (width : ℝ) (total_cost : ℝ)
+    (h_length : length = 5.5)
+    (h_width : width = 3.75)
+    (h_total_cost : total_cost = 16500) :
+    total_cost / (length * width) = 800 := by sorry",
+w2-final-pos-0053,wave2,positive,,1,-3.1554,Goedel-Pset-1250133,Goedel-Pset-1250133,"If $g(x) = -\dfrac{1}{x^2}$, what is $g(g(g(g(g(3)))))$?","theorem g_five_times_three :
+  let g (x : ℝ) : ℝ := -1/(x^2)
+  g (g (g (g (g 3)))) = -1/1853020188851841 := by sorry",
+w2-final-pos-0231,wave2,positive,,1,-2.7573,Goedel-Pset-641925,Goedel-Pset-641925," Bob runs at a certain speed. His friend Jim runs at 9 miles per hour. If Bob has a 1 mile head-start, it takes 20 minutes before Jim catches him. How fast does Bob run? ","theorem lean_workbook_plus_19893  (x : ℝ)
+  (h₀ : 0 < x)
+  (h₁ : x * (1 / 3) = 2) :
+  x = 6 := by sorry",
+w2-final-rand-0147,wave2,random_mismatch,,0,2.5856,Goedel-Pset-1665190,Goedel-Pset-702825,"If $a$ is a solution of the equation $x^{2}-2x-1=0$, then the value of the algebraic expression $2a^{2}-4a+2023$ is ______.","theorem lean_workbook_plus_30564  (x : ℝ)
+  (h₀ : 2 * x^2 - 4 * x + 1 = 0) :
+  x = 1 + Real.sqrt 2 / 2 ∨ x = 1 - Real.sqrt 2 / 2 := by sorry",
+w2-final-rand-0272,wave2,random_mismatch,,0,2.5202,Goedel-Pset-870930,Goedel-Pset-1489824,Six fair coins are to be flipped. What is the probability that all six will be heads or at least five will be tails? Express your answer as a common fraction.,"theorem school_time_problem {T : ℝ} (hT_pos : T > 0)
+    (h_early : T * 1 = (T - 4) * (4/3)) : T = 16 := by sorry",
+w2-final-rand-0091,wave2,random_mismatch,,0,2.4883,Goedel-Pset-1344566,Goedel-Pset-1228107,15% of 40 is greater than a percentage of 16 by 2. What is the percentage?,"theorem lean_workbook_plus_21231  (x : ℝ)
+  (h₀ : 0 < x)
+  (h₁ : 70 / 100 * x = 60 / 100 * 80 + 22) :
+  x = 100 := by sorry",
+w2-final-rand-0250,wave2,random_mismatch,,0,2.4557,Goedel-Pset-758592,Goedel-Pset-8195, Write $\sqrt{\frac{25}{36} + \frac{16}{9}}$ as a common fraction. ,"theorem lean_workbook_53243  (p q r : ℝ)
+  (h₀ : 9 * (p + q + r) = 1620)
+  (h₁ : 5 * (p + r) = 600)
+  (h₂ : 7 * (q + r) = 910) :
+  r = 70 := by sorry",
+w2-final-rand-0191,wave2,random_mismatch,,0,2.3931,Goedel-Pset-409930,Goedel-Pset-448238,Tony paid $7 for 2 dozen apples and 1 bunch of bananas. Arnold paid $5 for 1 dozen apples and 1 bunch of bananas. How much does a bunch of bananas cost?,"theorem lean_workbook_plus_53612 :
+  (1 / 3 + 1 / 4) / (1 / 2) = 7 / 6 := by sorry",
+w2-final-rand-0255,wave2,random_mismatch,,0,2.2414,Goedel-Pset-80716,Goedel-Pset-1187701,Find the sum of all integers $x$ satisfying $1 + 8x \le 358 - 2x \le 6x + 94$.,"theorem lean_workbook_plus_27811  (x : ℝ)
+  (h₀ : x = 55)
+  (h₁ : 0 < x) :
+  x / 0.10 - x = 495 := by sorry",
+w2-final-pos-0213,wave2,positive,,1,-2.0404,Goedel-Pset-517088,Goedel-Pset-517088," In a single-elimination tournament, each match results in the elimination of one player. If there are 512 players in the tournament, how many matches are needed to determine the winner? ","theorem lean_workbook_plus_80878  (n : ℕ)
+  (h₀ : 0 < n) :
+  n = 512 → 511 = n - 1 := by sorry",
+w2-final-pos-0094,wave2,positive,,1,-2.017,Goedel-Pset-1475930,Goedel-Pset-1475930,Determine how many out of the 30 different complex numbers $z$ such that $z^{30} = 1$ have the property that $z^5$ is a real number.,"theorem lean_workbook_plus_62168  (S : Finset ℂ)
+  (h₀ : ∀ z : ℂ, z ∈ S ↔ z^30 = 1) :
+  Finset.card (Finset.filter (fun z : ℂ => (z^5).im = 0) S) = 10 := by sorry",
+w2-final-rand-0201,wave2,random_mismatch,,0,1.9427,Goedel-Pset-445965,Goedel-Pset-1114664,"If $|x|=5$, $|y|=9$, and $x \lt y$, then the value of $y-x$ is ______.","theorem expression_equals_five :
+  (1 - Real.sqrt 3)^0 + |-(Real.sqrt 2)| - 2 * (Real.sqrt 2 / 2) + (1/4)⁻¹ = 5 := by sorry",
+w2-final-pos-0019,wave2,positive,,1,-1.791,Goedel-Pset-1106270,Goedel-Pset-1106270, Mary had 7 nickels in her bank. Her dad gave her some nickels. Mary now has 12 nickels. How many nickels did her dad give her? ,"theorem lean_workbook_plus_54631  (a b c : ℕ)
+  (h₀ : a = 7)
+  (h₁ : b = 12)
+  (h₂ : c = b - a) :
+  c = 5 := by sorry",
+w2-final-pos-0167,wave2,positive,,1,-1.7811,Goedel-Pset-307817,Goedel-Pset-307817,"Given the sets $A=\{(x, y) \mid y = 2x + 1\}$ and $B=\{(x, y) \mid y = x + 3\}$, if $a \in A$ and $a \in B$, then the value of $a$ is __________.","theorem intersection_of_line_sets (x y : ℝ)
+    (h1 : y = 2*x + 1)
+    (h2 : y = x + 3)
+    : x = 2 ∧ y = 5 := by sorry",
+w2-final-pos-0021,wave2,positive,,1,-1.7428,Goedel-Pset-1114664,Goedel-Pset-1114664,Compute the value of the expression: \\((1- \sqrt {3})^{0}+|- \sqrt {2}|-2\cos 45^{\circ}+( \frac {1}{4})^{-1}\\),"theorem expression_equals_five :
+  (1 - Real.sqrt 3)^0 + |-(Real.sqrt 2)| - 2 * (Real.sqrt 2 / 2) + (1/4)⁻¹ = 5 := by sorry",
+w2-final-rand-0153,wave2,random_mismatch,,0,1.712,Goedel-Pset-1699674,Goedel-Pset-1107152, Find all $t$ such that $x-t$ is a factor of $10x^2 + 23x - 7$. ,"theorem lean_workbook_plus_19847  (a b c x : ℝ)
+  (f : ℝ → ℝ)
+  (h₀ : ∀ x, f x = a * x^2 + b * x + c)
+  (h₁ : ∀ x, f (x^3 - x) ≥ f (x^2 - 1)) :
+  a * x^2 + c = f x → b = 0 := by sorry",
+w2-final-rand-0141,wave2,random_mismatch,,0,1.6567,Goedel-Pset-1624250,Goedel-Pset-393283,Simplify $\frac{x+2}{4} + \frac{3-4x}{5} + \frac{7x-1}{10}$. Express your answer as a single fraction.,"theorem smallest_three_digit_multiple :
+  (∀ n : ℕ, 100 ≤ n ∧ n < 120 → ¬(n % 5 = 0 ∧ n % 8 = 0)) ∧
+  120 % 5 = 0 ∧
+  120 % 8 = 0 := by sorry",
+test-final-rand-0002,wave1,random_mismatch,,0,1.6544,Goedel-Pset-1040297,Goedel-Pset-595523,A rectangular box has a volume of 162 cubic feet. How many cubic yards are in the volume of this box?,"theorem lean_workbook_plus_39326  (n m : ℤ)
+  (h₀ : 3 * n - m < 5)
+  (h₁ : n + m > 26)
+  (h₂ : 3 * m - 2 * n < 46) :
+  2 * n + m = 36 := by sorry",
+test-final-pos-0107,wave1,positive,,1,-1.6252,Goedel-Pset-763605,Goedel-Pset-763605," Find the total volume if you stack 7 rows, 5 columns, and 3 layers of Legos, each measuring 1 centimeter (cm) in length, width, and height. ","theorem lean_workbook_19514  (l w h : ℕ)
+  (h₀ : l = 7)
+  (h₁ : w = 5)
+  (h₂ : h = 3)
+  (h₃ : 0 < l ∧ 0 < w ∧ 0 < h) :
+  (l * w * h) * (1 : ℝ) = 105 := by sorry",
+w2-final-rand-0035,wave2,random_mismatch,,0,1.5893,Goedel-Pset-1187701,Goedel-Pset-1318492," If a 10 percent deposit that has been paid toward the purchase of a certain product is $ 55, how much more remains to be paid? ","theorem lean_workbook_2910  (a : ℕ → ℝ)
+  (h₀ : ∃ q, ∀ n, a (n + 1) = a n * q)
+  (h₁ : a 5 * a 8 = 6)
+  (h₂ : a 3 + a 10 = 5) :
+  a 20 / a 13 = 3 / 2 ∨ a 20 / a 13 = 2 / 3 := by sorry",
+test-final-pos-0049,wave1,positive,,1,-1.5336,Goedel-Pset-1510117,Goedel-Pset-1510117,The sum of two numbers is $18$ and their difference is $8$. What is the smaller number?,"theorem lean_workbook_plus_46072  (x y : ℝ)
+  (h₀ : x + y = 18)
+  (h₁ : x - y = 8) :
+  y = 5 := by sorry",
+w2-final-rand-0076,wave2,random_mismatch,,0,1.4834,Goedel-Pset-1292224,Goedel-Pset-104222,Cleo rolls 5 fair 8-sided dice. What is the probability that at least two dice show the same number?,"theorem lean_workbook_plus_13452  (w : ℝ)
+  (h₀ : 6.5 * (2 * (w + 10 + w)) = 1170) :
+  2 * (w + 10 + w) = 180 := by sorry",
+w2-final-rand-0031,wave2,random_mismatch,,0,1.4574,Goedel-Pset-114166,Goedel-Pset-1194794,"The area of the circle in the adjacent figure measures $20 \mathrm{~cm}^{2}$. If $\widehat{A O B}=60^{\circ}$ and $\widehat{C O D}=30^{\circ}$, what is the area of the shaded region of the circle?","theorem lean_workbook_plus_44451  (z : ℝ)
+  (h₀ : 0 < z)
+  (h₁ : (10 - 2) * (z - 5) = 64) :
+  z = 13 := by sorry",
+test-final-rand-0011,wave1,random_mismatch,,0,1.4382,Goedel-Pset-1135839,Goedel-Pset-1300988,Colin ran his first mile in 6 minutes.  He ran his next two miles in 5 minutes each and finished his 4th mile in 4 minutes.  What was the average time it took him to run a mile?,"theorem janet_snowball_percentage :
+  let janet_snowballs : ℕ := 50
+  let brother_snowballs : ℕ := 150
+  let total_snowballs := janet_snowballs + brother_snowballs
+  (janet_snowballs : ℚ) / total_snowballs = 1/4 := by sorry",
+w2-final-pos-0114,wave2,positive,,1,-1.3142,Goedel-Pset-1577983,Goedel-Pset-1577983,Emily sprinted to Timothy's house at a speed of 5 miles per hour. It took her 2 hours to get there. How far is it from Emily's house to Timothy's house?,"theorem distance_equals_speed_times_time
+    (speed : ℝ) (time : ℝ)
+    (h_speed : speed = 5)
+    (h_time : time = 2) :
+    speed * time = 10 := by sorry",
+w2-final-rand-0173,wave2,random_mismatch,,0,1.31,Goedel-Pset-288018,Goedel-Pset-1228107,"Given that f(x+1) = x² + 1, find f(2).","theorem lean_workbook_plus_21231  (x : ℝ)
+  (h₀ : 0 < x)
+  (h₁ : 70 / 100 * x = 60 / 100 * 80 + 22) :
+  x = 100 := by sorry",
+test-final-rand-0102,wave1,random_mismatch,,0,1.3028,Goedel-Pset-687255,Goedel-Pset-1385267,Tessa has 4 apples. Anita gave her some more apples. She needs 10 apples to make a pie and now needs 1 more apple to make a pie. How many apples did Anita give her?,"theorem lean_workbook_plus_66346 :
+  (Nat.choose 5 2) * 3 = 30 := by sorry",
+w2-final-pos-0055,wave2,positive,,1,-1.2382,Goedel-Pset-1253644,Goedel-Pset-1253644,Determine the discriminant of the quadratic equation $5x^2 - 9x + 4$.,"theorem lean_workbook_plus_16313  (a b c : ℝ)
+  (h₀ : a = 5)
+  (h₁ : b = -9)
+  (h₂ : c = 4) :
+  b^2 - 4 * a * c = 1 := by sorry",
+test-final-pos-0101,wave1,positive,,1,-1.2364,Goedel-Pset-68451,Goedel-Pset-68451,"Given the vertex of the parabola of a quadratic function is (2, -1), and it passes through the point (-1, 8), find the equation of this quadratic function.","theorem quadratic_unique_form {f : ℝ → ℝ} (h_quad : ∃ a : ℝ, ∀ x, f x = a * (x - 2)^2 - 1)
+    (h_point : f (-1) = 8) : ∀ x, f x = x^2 - 4*x + 3 := by sorry",
+w2-final-pos-0189,wave2,positive,,1,-1.1812,Goedel-Pset-435339,Goedel-Pset-435339,"In the linear regression model, the total sum of squares of deviations is 13 and the sum of squares due to regression is 10. Find the sum of squares for residuals.","theorem lean_workbook_plus_25495  (sst ssr sse : ℝ)
+  (h₀ : sst = 13)
+  (h₁ : ssr = 10)
+  (h₂ : sst = ssr + sse) :
+  sse = 3 := by sorry",
+w2-final-rand-0086,wave2,random_mismatch,,0,1.1577,Goedel-Pset-1327119,Goedel-Pset-1024897,The circles given by the equations \(x^2 + y^2 - 6x + 4y - 20 = 0\) and \(x^2 + y^2 - 8x + 18y + 40 = 0\) intersect at points \(C\) and \(D\). Determine the slope of \(\overline{CD}\).,"theorem circle_equation_radius_seven :
+    let k : ℝ := 29
+    let eq := fun (x y : ℝ) ↦ x^2 + 8*x + y^2 + 4*y - k
+    let circle := fun (x y : ℝ) ↦ (x + 4)^2 + (y + 2)^2
+    ∀ x y : ℝ, eq x y = 0 ↔ circle x y = 49 := by sorry",
+w2-final-pos-0025,wave2,positive,,1,-1.1347,Goedel-Pset-1133695,Goedel-Pset-1133695,Calculate the value of $\lg\left(\frac{1}{4}\right)-\lg{25}+\ln\left(\sqrt{e}\right)+2^{1+\log_2{3}}$.,"theorem lean_workbook_plus_65838 :
+  Real.logb 10 (1 / 4) - Real.logb 10 25 + Real.log (Real.sqrt e) + 2^(1 + Real.logb 2 3) = 9 / 2 := by sorry",
+w2-final-rand-0208,wave2,random_mismatch,,0,1.1163,Goedel-Pset-465897,Goedel-Pset-1527819,"If \(x + y + z = 13\) and \(xy + xz + yz = 32,\) then find
+\[
+x^3 + y^3 + z^3 - 3xyz.
+\]",theorem lean_workbook_plus_37014 (x : ℚ) (hx : x = 45 / (8 - 3 / 4)) : x = 180 / 29 := by sorry,
+w2-final-rand-0195,wave2,random_mismatch,,0,1.089,Goedel-Pset-435339,Goedel-Pset-475225,"In the linear regression model, the total sum of squares of deviations is 13 and the sum of squares due to regression is 10. Find the sum of squares for residuals.","theorem number_2013_repeated_div_9 : ∃ n : ℕ, n = 201320132013 ∧ 9 ∣ n := by sorry",
+w2-final-pos-0208,wave2,positive,,1,-1.0842,Goedel-Pset-492259,Goedel-Pset-492259,"Given the complex number $z= \frac{3+i}{1-i}$, find the value of $|z|$.",theorem complex_modulus_example : abs ((3 + I) / (1 - I)) = Real.sqrt 5 := by sorry,
+w2-final-rand-0134,wave2,random_mismatch,,0,1.0452,Goedel-Pset-1598853,Goedel-Pset-1244214,Solve the equation \[\frac{x^2 + 2x + 3}{x+2} = x + 3.\],"theorem function_value_at_two
+    (f : ℝ → ℝ)
+    (h_f : ∀ x > 0, f (log 2 x) = 2^x) :
+    f 2 = 16 := by sorry",
+test-final-rand-0096,wave1,random_mismatch,,0,1.0116,Goedel-Pset-630816,Goedel-Pset-1248456,The length of a room is 5.5 m and width is some meters. The cost of paving the floor by slabs at the rate of $300 per sq. metre is $6187.5. What is the width of the room?,"theorem lean_workbook_plus_2625  (x : ℤ)
+  (h₀ : 3 * x = 33)
+  (h₁ : 26 - x = 15) :
+  3 * x - (26 - x) = 18 := by sorry",
+w2-final-rand-0277,wave2,random_mismatch,,0,1.0002,Goedel-Pset-907637,Goedel-Pset-674720,Simplify $16^{\frac{1}{2}}-625^{\frac{1}{2}}$.,"theorem compute_f_17 (f : ℕ → ℤ)
+  (h1 : f 1 = 0)
+  (h2 : ∀ m n : ℕ, m > 0 → n > 0 → f (m + n) = f m + f n + 4 * (9 * m * n - 1)) :
+  f 17 = 4832 := by sorry",
+w2-final-rand-0016,wave2,random_mismatch,,0,0.9497,Goedel-Pset-1038443,Goedel-Pset-877581,"Given that the coefficient of the $x$ term in the expansion of $\left(\frac{\sqrt{x}}{2}-\frac{a}{\sqrt{x}}\right)^{8}$ is $-14$, find the value of $a$.",theorem log3_9_minus_4_neg_half : logb 3 9 - 4 ^ (-1/2 : ℝ) = 3/2 := by sorry,
+test-final-rand-0112,wave1,random_mismatch,,0,0.8618,Goedel-Pset-870726,Goedel-Pset-494595,Find the principal on a certain sum of money at 5% per annum for 2 2/5 years if the amount being Rs. 896?,"theorem lean_workbook_57076 :
+  5 * 7 + 9 * 4 - 36 / 3 = 59 := by sorry",
+w2-final-pos-0016,wave2,positive,,1,-0.8169,Goedel-Pset-1090964,Goedel-Pset-1090964,The area of a parallelogram is 450 sq m and its altitude is twice the corresponding base. What is the length of the base?,"theorem lean_workbook_plus_29580  (b h : ℝ)
+  (h₀ : 0 < b ∧ 0 < h)
+  (h₁ : h = 2 * b)
+  (h₂ : b * h = 450) :
+  b = 15 := by sorry",
+w2-final-rand-0198,wave2,random_mismatch,,0,0.7741,Goedel-Pset-440870,Goedel-Pset-1693627,"The length of the bridge, which a train 130 meters long and traveling at 54 km/hr can cross in 30 seconds, is:","theorem lean_workbook_plus_20831  (x y t : ℕ)
+  (h₀ : 0 < x ∧ 0 < y)
+  (h₁ : x + y + x * y = 54)
+  (h₂ : t = x + y) :
+  t = 14 := by sorry",
+w2-final-rand-0227,wave2,random_mismatch,,0,0.7623,Goedel-Pset-581643,Goedel-Pset-796340,Compute the dot product of the vectors $\begin{pmatrix} 3 \\ -2 \\ 4 \end{pmatrix}$ and $\begin{pmatrix} -1 \\ 5 \\ -3 \end{pmatrix}$.,"theorem lean_workbook_plus_22414 :
+  2 - (-3) - 4 - (-5) - 6 - (-7) - 8 = -1 := by sorry",
+w2-final-rand-0236,wave2,random_mismatch,,0,0.7312,Goedel-Pset-63296,Goedel-Pset-465897,What is the three-digit (integer) number that is 12 times the sum of its digits?,"theorem cubic_sum_formula (x y z : ℝ)
+    (h₁ : x + y + z = 13)
+    (h₂ : x*y + x*z + y*z = 32) :
+    x^3 + y^3 + z^3 - 3*x*y*z = 949 := by sorry",
+w2-final-rand-0190,wave2,random_mismatch,,0,0.6729,Goedel-Pset-393707,Goedel-Pset-1570543,"The arithmetic mean of seven numbers is 72. If two numbers $x$ and $y$ are added to the list, the mean of the nine-member list becomes 80. What is the mean of $x$ and $y$?",theorem lean_workbook_plus_35769 (h₁ : 96 = 100 - 4) (h₂ : 104 = 100 + 4) : 96 * 104 = 9984 := by sorry,
+w2-final-rand-0112,wave2,random_mismatch,,0,0.668,Goedel-Pset-1489824,Goedel-Pset-529446,"Walking at 4/3 of his usual rate, a boy reaches his school 4 minutes early. What is his usual time to reach the school?",theorem value_of_n {n : ℕ} (h : (n * (n + 1) + 1)^(n + 1) = 343) : n = 2 := by sorry,
+test-final-rand-0080,wave1,random_mismatch,,0,0.4698,Goedel-Pset-368952,Goedel-Pset-494595,Find $4 \cdot 6 \cdot 8 + 18 \div 3^2.$,"theorem lean_workbook_57076 :
+  5 * 7 + 9 * 4 - 36 / 3 = 59 := by sorry",
+test-final-rand-0054,wave1,random_mismatch,,0,0.4475,Goedel-Pset-1616192,Goedel-Pset-1437447,Zach scored 42 points in the football game. Ben scored 21 points. How many more points did Zach score than Ben?,"theorem lean_workbook_plus_32595 (a : ℝ) (ha : a > 0 ∧ a ≠ 1) : ∃ x y, y = a^(x-2) + 2 ∧ x = 2 ∧ y = 3 := by sorry",
+test-final-rand-0017,wave1,random_mismatch,,0,0.4427,Goedel-Pset-1241682,Goedel-Pset-917250,"One-fourth of one-sixth of $T$ equals one-half of one-eighth of $S$. If $S = 64$, what is the value of $T$?",theorem complex_power_six : (1 + 2 * I : ℂ)^6 = 117 + 44 * I := by sorry,
+w2-final-rand-0176,wave2,random_mismatch,,0,0.4343,Goedel-Pset-338763,Goedel-Pset-1318492,"When Jiyoung opened the fairy tale book, the sum of the pages on the two pages she opened was 217. What is the product of the number of pages unfolded?","theorem lean_workbook_2910  (a : ℕ → ℝ)
+  (h₀ : ∃ q, ∀ n, a (n + 1) = a n * q)
+  (h₁ : a 5 * a 8 = 6)
+  (h₂ : a 3 + a 10 = 5) :
+  a 20 / a 13 = 3 / 2 ∨ a 20 / a 13 = 2 / 3 := by sorry",
+w2-final-rand-0249,wave2,random_mismatch,,0,0.425,Goedel-Pset-75644,Goedel-Pset-104222,"If $8a + 3b = 0$ and $a$ is three less than $b$, what is $7b$?","theorem lean_workbook_plus_13452  (w : ℝ)
+  (h₀ : 6.5 * (2 * (w + 10 + w)) = 1170) :
+  2 * (w + 10 + w) = 180 := by sorry",
+test-final-rand-0094,wave1,random_mismatch,,0,0.4182,Goedel-Pset-599575,Goedel-Pset-494595,"John runs a website that gets some visits a month, for a normal 30 day month. He gets $.01 per visit. He makes $10 per day. How many visits does his website get in a month?","theorem lean_workbook_57076 :
+  5 * 7 + 9 * 4 - 36 / 3 = 59 := by sorry",
+test-final-rand-0003,wave1,random_mismatch,,0,0.2666,Goedel-Pset-1044599,Goedel-Pset-1719404,"Tony had $20. Tony paid $8 for a ticket to a baseball game. At the game, Tony bought a hot dog for $3. Tony had _____ money then .","theorem lean_workbook_plus_18215  (a : ℕ → ℕ)
+  (h₀ : a 1 = 2)
+  (h₁ : a 2 = 3)
+  (h₂ : ∀ n ≥ 2, a (n + 1) = (a n * a (n - 1)) % 10) :
+  a 2010 = 4 := by sorry",
+w2-final-pos-0130,wave2,positive,,1,-0.2354,Goedel-Pset-167159,Goedel-Pset-167159,"When each edge of a cube is increased by $30\%$, by what percent is the surface area of the cube increased?","theorem lean_workbook_plus_67984  (s : ℝ)
+  (h₀ : 0 < s) :
+  6 * (1.3 * s)^2 = 10.14 * s^2 := by sorry",
+w2-final-pos-0143,wave2,positive,,1,-0.1788,Goedel-Pset-1716315,Goedel-Pset-1716315,Find the positive value of $t$ that satisfies $ab = t-3i$ given $|a|=3$ and $|b|=5$.,"theorem complex_product_value (a b : ℂ) (t : ℝ)
+    (h1 : abs a = 3)
+    (h2 : abs b = 5)
+    (h3 : a * b = Complex.mk t (-3)) :
+    t = 6 * Real.sqrt 6 := by sorry",
+w2-final-pos-0253,wave2,positive,,1,-0.1565,Goedel-Pset-806992,Goedel-Pset-806992,"What is the sum of the number of faces, edges, and vertices of a square pyramid?","theorem lean_workbook_plus_64189 :
+  (5 : ℕ) + 8 + 5 = 18 := by sorry",
+test-final-pos-0103,wave1,positive,,1,-0.0381,Goedel-Pset-698931,Goedel-Pset-698931, James has 28 marbles. He puts them into some bags. He puts the same number in each bag. He then gives one bag away. James has 21 marbles left. How many bags did James use to distribute his marbles? ,"theorem lean_workbook_plus_40831  (b m : ℕ)
+  (h₀ : 0 < b ∧ 0 < m)
+  (h₁ : b * m = 28)
+  (h₂ : (b - 1) * m = 21) :
+  b = 4 := by sorry",
+test-final-pos-0069,wave1,positive,,1,0.0197,Goedel-Pset-305077,Goedel-Pset-305077,"A group was sitting at a lunch table. After finishing, six people left and there were five left at the table. How many people were at the table to start with?","theorem lean_workbook_plus_32552  (x : ℕ)
+  (h₀ : x - 6 = 5) :
+  x = 11 := by sorry",
+test-final-pos-0112,wave1,positive,,1,0.076,Goedel-Pset-870726,Goedel-Pset-870726,Find the principal on a certain sum of money at 5% per annum for 2 2/5 years if the amount being Rs. 896?,"theorem lean_workbook_41707  (p i r t a : ℝ)
+  (h₀ : 0 < r ∧ 0 < t ∧ 0 < a)
+  (h₁ : r = 5 / 100)
+  (h₂ : t = 2 + 2 / 5)
+  (h₃ : a = 896)
+  (h₄ : a = p + p * r * t) :
+  p = 800 := by sorry",
+test-final-pos-0106,wave1,positive,,1,0.0764,Goedel-Pset-763410,Goedel-Pset-763410,Compute $\cos 60^\circ$.,theorem cos_sixty_degrees : cos (pi / 3) = (1 : ℝ) / 2 := by sorry,
+w2-final-pos-0202,wave2,positive,,1,0.1647,Goedel-Pset-471130,Goedel-Pset-471130,Evaluate the product \[(n-1) \cdot n \cdot (n+1) \cdot (n+2) \cdot (n+3) \cdot (n^2 + 1)\] where $n=3$.,"theorem product_eval_at_three :
+  (3 - 1) * 3 * (3 + 1) * (3 + 2) * (3 + 3) * (3^2 + 1) = 7200 := by sorry",

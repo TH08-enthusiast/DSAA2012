@@ -1,0 +1,426 @@
+{
+ "batch": 1,
+ "n": 70,
+ "rows": [
+  {
+   "index": 102,
+   "problem_id": "Goedel-Pset-1235357",
+   "informal_statement": "Evaluate $\\lfloor (7.3)^2 \\rfloor - \\lfloor 7.3 \\rfloor \\cdot \\lfloor 7.3 \\rfloor.$",
+   "formal_statement_clean": "theorem floor_difference : ⌊(7.3 : ℝ)^2⌋ - ⌊(7.3 : ℝ)⌋ * ⌊(7.3 : ℝ)⌋ = 4 := by sorry"
+  },
+  {
+   "index": 296,
+   "problem_id": "Goedel-Pset-1668917",
+   "informal_statement": "Let $x_1$, ... , $x_{n+1} \\in [0,1] $ and $x_1=x_{n+1} $. Prove that \\[ \\prod_{i=1}^{n} (1-x_ix_{i+1}+x_i^2)\\ge 1. \\]\n\n\nA. Khrabrov,  F. Petrov",
+   "formal_statement_clean": "theorem lean_workbook_plus_10575  (x : ℕ → NNReal)\n  (n : ℕ)\n  (h₀ : 0 < n)\n  (h₁ : ∀ i, x i ∈ Set.Icc 0 1)\n  (h₂ : x 0 = x (n + 1)) :\n  1 ≤ ∏ i in Finset.range (n + 1), (1 - x i * x (i + 1) + (x i)^2) := by sorry"
+  },
+  {
+   "index": 122,
+   "problem_id": "Goedel-Pset-1267252",
+   "informal_statement": " Let $p$ and $q$ be the roots of the equation $$(x-3)(3x+8) = x^2 - 17x + 56.$$ Find the value of $(p+2)(q+2)$. ",
+   "formal_statement_clean": "theorem lean_workbook_plus_14393  (p q : ℝ)\n  (h₀ : (p - 3) * (3 * p + 8) = p^2 - 17 * p + 56)\n  (h₁ : (q - 3) * (3 * q + 8) = q^2 - 17 * q + 56)\n  (h₂ : p ≠ q) :\n  (p + 2) * (q + 2) = -60 := by sorry"
+  },
+  {
+   "index": 429,
+   "problem_id": "Goedel-Pset-352253",
+   "informal_statement": "Prove that \\( r_{\\mathrm{a}} + r_{\\mathrm{b}} + r_{\\mathrm{c}} = 4R + r \\).",
+   "formal_statement_clean": "theorem lean_workbook_plus_64322 (a b c R r : ℝ) (hx: a > 0 ∧ b > 0 ∧ c > 0) (hab : a + b > c) (hbc : b + c > a) (hca : a + c > b) : r_a + r_b + r_c = 4 * R + r := by sorry"
+  },
+  {
+   "index": 169,
+   "problem_id": "Goedel-Pset-1377204",
+   "informal_statement": "Which of the following, when rounded to the nearest tenth, does not round to 34.6?\nA) 34.56\nB) 34.65\nC) 34.649999\nD) 34.64\nE) 34.55",
+   "formal_statement_clean": "def rounds_to_346 (x : ℝ) : Prop :=\n  let rounded := (x * 10 + 0.5) / 10\n  rounded = 34.6\n\ntheorem rounding_346_check :\n\n  (rounds_to_346 34.56) ∧\n  (rounds_to_346 34.64) ∧\n  (rounds_to_346 34.55) ∧\n\n  ¬(rounds_to_346 34.65) ∧\n  ¬(rounds_to_346 34.649999) := by sorry"
+  },
+  {
+   "index": 45,
+   "problem_id": "Goedel-Pset-1089285",
+   "informal_statement": " when positive integer x is divided by 7 , the quotient is y and the remainder is 3 . when 2 x is divided by 6 , the quotient is 3 y and the remainder is 2 . what is the value of 11 y – x ? ",
+   "formal_statement_clean": "theorem lean_workbook_plus_1144  (x y : ℕ)\n  (h₀ : x = 7 * y + 3)\n  (h₁ : 2 * x = 6 * (3 * y) + 2) :\n  11 * y - x = 1 := by sorry"
+  },
+  {
+   "index": 201,
+   "problem_id": "Goedel-Pset-1437447",
+   "informal_statement": "The function $y=a^{x-2}+2$ (where $a > 0$ and $a \\neq 1$) always passes through the fixed point _______.",
+   "formal_statement_clean": "theorem lean_workbook_plus_32595 (a : ℝ) (ha : a > 0 ∧ a ≠ 1) : ∃ x y, y = a^(x-2) + 2 ∧ x = 2 ∧ y = 3 := by sorry"
+  },
+  {
+   "index": 687,
+   "problem_id": "Goedel-Pset-973098",
+   "informal_statement": "In a rectangle of size $3 \\times 4$, 4 points are chosen. Find the smallest number $C$ such that the distance between some two of these points does not exceed $C$.",
+   "formal_statement_clean": "theorem lean_workbook_13128  (a b c d : ℝ)\n  (h₀ : 0 < a ∧ 0 < b ∧ 0 < c ∧ 0 < d)\n  (h₁ : a + b + c + d = 4)\n  (h₂ : 0 < a ∧ 0 < b ∧ 0 < c ∧ 0 < d)\n  (h₃ : a + b + c + d = 4)\n  : ∃ x y z w : ℝ, (x^2 + y^2 + z^2 + w^2 = 3^2 + 4^2 ∧ (x + y + z + w = 4 ∧ (x + y = 2 * z ∧ x + z = 2 * y ∧ y + z = 2 * x ∧ (x + y + z = 4 ∧ (x + y = 2 * z ∧ x + z = 2 * y ∧ y + z = 2 * x))))) := by sorry"
+  },
+  {
+   "index": 442,
+   "problem_id": "Goedel-Pset-379464",
+   "informal_statement": "Let $n>1$ be an integer and $k$ be the number of distinct prime factors of $n$. Prove that there exists an integer $a$ such that $1<a<\\frac{n}{k}+1$ and $n$ divides $(a^2 - a)$.",
+   "formal_statement_clean": "theorem lean_workbook_32731  (n : ℕ)\n  (h₀ : 1 < n)\n  (h₁ : 0 < n.factorization.support.card) :\n  ∃ a, 1 < a ∧ a < (n / n.factorization.support.card) + 1 ∧ n ∣ (a^2 - a) := by sorry"
+  },
+  {
+   "index": 31,
+   "problem_id": "Goedel-Pset-107344",
+   "informal_statement": "What is the largest whole number value of $x$ that makes the following inequality true? \n$$\\frac{1}{4} + \\frac{x}{5} < 2$$",
+   "formal_statement_clean": "theorem largest_integer_solution :\n  (∀ n : ℤ, n > 23 → ¬(1/4 + n/5 < 2)) ∧ (1/4 + 23/5 < 2) := by sorry"
+  },
+  {
+   "index": 93,
+   "problem_id": "Goedel-Pset-1218196",
+   "informal_statement": "In Mrs. Smith's art class, the ratio of boys to girls is 3:4. If Mrs. Smith has 35 students in her class, what percent of the students are girls?\nA) 42.86%\nB) 50.00%\nC) 57.14%\nD) 66.67%",
+   "formal_statement_clean": "theorem art_class_ratio\n    (total : ℕ) (boys girls : ℕ)\n    (h_total : total = 35)\n    (h_ratio : boys * 4 = girls * 3)\n    (h_sum : boys + girls = total) :\n    (girls : ℚ) / total * 100 = 400/7 := by sorry"
+  },
+  {
+   "index": 76,
+   "problem_id": "Goedel-Pset-1181241",
+   "informal_statement": "When you multiply a number by 2, subtract it by 37, and then add it by 25 before dividing it by 8 equals 5. What is the number?",
+   "formal_statement_clean": "theorem lean_workbook_plus_31019 (x : ℝ) : ((2 * x - 37 + 25) / 8) = 5 ↔ x = 26 := by sorry"
+  },
+  {
+   "index": 58,
+   "problem_id": "Goedel-Pset-1121766",
+   "informal_statement": " Let \\(2^a\\) be the greatest power of 2 that is a factor of 300, and let \\(3^b\\) be the greatest power of 3 that is a factor of 300. Evaluate the expression: \n$$\\left(\\frac12\\right)^{b - a + 1}$$ ",
+   "formal_statement_clean": "theorem lean_workbook_plus_19340 :\n  ((1 / 2)^(1 - 2 + 1)) = 1 := by sorry"
+  },
+  {
+   "index": 407,
+   "problem_id": "Goedel-Pset-314017",
+   "informal_statement": "Find the number of positive integers $n$, such that $\\sqrt{n} + \\sqrt{n + 1} < 11$.",
+   "formal_statement_clean": "theorem no_solutions : ¬∃ n : ℕ+, Real.sqrt n + Real.sqrt (n + 1) < 11 := by sorry"
+  },
+  {
+   "index": 369,
+   "problem_id": "Goedel-Pset-247170",
+   "informal_statement": " Alice and Bob each arrive at a gathering at a random time between 12:00 noon and 1:00 PM. If Alice arrives after Bob, what is the probability that Bob arrived before 12:45 PM? ",
+   "formal_statement_clean": "theorem lean_workbook_plus_63843 :\n  (1012.5 : ℝ) / 1800 = 0.5625 := by sorry"
+  },
+  {
+   "index": 78,
+   "problem_id": "Goedel-Pset-1185347",
+   "informal_statement": " Calculate: $-1^{4}+16\\div \\left(-2\\right)^{3}\\times |-3-1|$. ",
+   "formal_statement_clean": "theorem lean_workbook_10843 :\n  -1^4 + 16 / (-2)^3 * |(-3 - 1)| = -9 := by sorry"
+  },
+  {
+   "index": 136,
+   "problem_id": "Goedel-Pset-1300988",
+   "informal_statement": "Janet makes 50 snowballs and her brother makes 150 snowballs. What percentage of the snowballs did Janet make?",
+   "formal_statement_clean": "theorem janet_snowball_percentage :\n  let janet_snowballs : ℕ := 50\n  let brother_snowballs : ℕ := 150\n  let total_snowballs := janet_snowballs + brother_snowballs\n  (janet_snowballs : ℚ) / total_snowballs = 1/4 := by sorry"
+  },
+  {
+   "index": 439,
+   "problem_id": "Goedel-Pset-376487",
+   "informal_statement": "In a dance class, there are 3 girls for every 4 boys. If there are 35 students in total in the class, how many boys are there?",
+   "formal_statement_clean": "theorem dance_class_boys\n    (k : ℕ)\n    (h1 : 4 * k + 3 * k = 35)\n    : 4 * k = 20 := by sorry"
+  },
+  {
+   "index": 675,
+   "problem_id": "Goedel-Pset-934467",
+   "informal_statement": "Solve the following system of equations:\n\\[\n4x - 3y = -3,\n\\]\n\\[\n8x + 5y = 11 + x^2.\n\\]\nExpress your answer as an ordered pair $(x, y)$.",
+   "formal_statement_clean": "theorem system_solution_exists : ∃ (x₁ y₁ x₂ y₂ : ℝ),\n\n  (4 * x₁ - 3 * y₁ = -3 ∧\n   8 * x₁ + 5 * y₁ = 11 + x₁^2) ∧\n\n  (4 * x₂ - 3 * y₂ = -3 ∧\n   8 * x₂ + 5 * y₂ = 11 + x₂^2) ∧\n\n  x₁ ≠ x₂ := by sorry"
+  },
+  {
+   "index": 23,
+   "problem_id": "Goedel-Pset-1047347",
+   "informal_statement": " The ratio of pens to pencils is 5 to 6. There are some more pencils than pens. There are 36 pencils. How many more pencils are there than pens? ",
+   "formal_statement_clean": "theorem lean_workbook_plus_64797  (pens pencils : ℕ)\n  (h₀ : 0 < pens ∧ 0 < pencils)\n  (h₁ : pens / pencils = 5 / 6)\n  (h₂ : pencils = 36) :\n  36 - 30 = 6 := by sorry"
+  },
+  {
+   "index": 488,
+   "problem_id": "Goedel-Pset-497798",
+   "informal_statement": "In order to obtain an income of Rs. 900 from a certain percentage of stock at Rs. 102, one must make an investment of Rs. 4590. What is the percentage of the stock?",
+   "formal_statement_clean": "theorem lean_workbook_plus_10373  (x : ℝ)\n  (h₀ : x * 102 = 4590)\n  (h₁ : x * 20 = 900) :\n  x = 0.1961 := by sorry"
+  },
+  {
+   "index": 613,
+   "problem_id": "Goedel-Pset-807505",
+   "informal_statement": "Given that the derivative of the differentiable function $f(x)$ ($x \\in \\mathbb{R}$) satisfies $f′(x) > f(x)$, the solution set of the inequality $ef(x) > f(1)e^{x}$ is _______.",
+   "formal_statement_clean": "theorem lean_workbook_plus_66087 (f : ℝ → ℝ) (hf: ∀ x, f x > 0) (h : ∀ x, f x > f 1) : ∃ x, e * f x > f 1 * e ^ x := by sorry"
+  },
+  {
+   "index": 516,
+   "problem_id": "Goedel-Pset-575348",
+   "informal_statement": "A book with 61 pages numbered 1 to 61 has its pages renumbered in reverse, from 61 to 1. For how many pages do the new page number and old page number share the same units digit?",
+   "formal_statement_clean": "theorem page_numbering_units_digit :\n  let original_numbers := Finset.range 62 \\ {0}\n  let reversed_number (x : ℕ) := 62 - x\n  (original_numbers.filter (fun x => x % 10 = (reversed_number x) % 10)).card = 12 := by sorry"
+  },
+  {
+   "index": 663,
+   "problem_id": "Goedel-Pset-906343",
+   "informal_statement": "Compute the smallest positive integer $n$ such that $n - i,$ $(n - i)^2,$ and $(n - i)^3$ are the vertices of a triangle in the complex plane whose area is greater than 1000.",
+   "formal_statement_clean": "theorem lean_workbook_plus_54980  (n : ℕ)\n  (h₀ : 0 < n)\n  (h₁ : ((n:ℝ)^4 + 2 * (n:ℝ)^3 + 3 * (n:ℝ)^2 + 2 * (n:ℝ) + 2) / 2 > 1000) :\n  n ≥ 7 := by sorry"
+  },
+  {
+   "index": 344,
+   "problem_id": "Goedel-Pset-204036",
+   "informal_statement": "The negation of the universal proposition: $\\forall x \\in \\mathbb{R}$, $x^{2} > 1$ is _______.",
+   "formal_statement_clean": "theorem negation_forall_square_gt_one :\n  ¬(∀ x : ℝ, x^2 > 1) ↔ ∃ x : ℝ, x^2 ≤ 1 := by sorry"
+  },
+  {
+   "index": 391,
+   "problem_id": "Goedel-Pset-286886",
+   "informal_statement": "Find the range of $ f(A)=\\frac{\\sin A(3\\cos^{2}A+\\cos^{4}A+3\\sin^{2}A+\\sin^{2}A\\cos^{2}A)}{\\tan A (\\sec A-\\sin A\\tan A)} $ if $A\\neq \\dfrac{n\\pi}{2}$.",
+   "formal_statement_clean": "theorem function_simplification (A : ℝ) (h1 : tan A ≠ 0) (h2 : sin A ≠ 0) :\n  (sin A * (3 * cos A ^ 2 + cos A ^ 4 + 3 * sin A ^ 2 + sin A ^ 2 * cos A ^ 2)) /\n  (tan A * (1 / cos A - sin A * tan A)) = sin A * cos A := by sorry"
+  },
+  {
+   "index": 400,
+   "problem_id": "Goedel-Pset-305462",
+   "informal_statement": "If starting from a vertex of a certain polygon, at most $6$ diagonals can be drawn, then the sum of the interior angles of this polygon is ______.",
+   "formal_statement_clean": "theorem lean_workbook_plus_36201  (n : ℕ)\n  (h₀ : 0 < n)\n  (h₁ : n - 3 = 6) :\n  180 * (n - 2) = 1260 := by sorry"
+  },
+  {
+   "index": 21,
+   "problem_id": "Goedel-Pset-104644",
+   "informal_statement": "what is the smallest number which when diminished by 12 , is divisible 8 , 12 , 22 and 24 ?",
+   "formal_statement_clean": "theorem smallest_number_with_divisibility :\n  IsLeast {n : ℕ | (8 ∣ (n + 12)) ∧ (12 ∣ (n + 12)) ∧ (22 ∣ (n + 12)) ∧ (24 ∣ (n + 12))} 252 := by sorry"
+  },
+  {
+   "index": 634,
+   "problem_id": "Goedel-Pset-856258",
+   "informal_statement": "Let \\( x, y, z \\) be positive numbers such that \\( xy + yz + zx = 1 \\). Prove that:\n\\[ x y z (x + y)(y + z)(x + z) \\geq (1 - x^2)(1 - y^2)(1 - z^2) \\]",
+   "formal_statement_clean": "theorem product_inequality {x y z : ℝ} (hx : 0 < x) (hy : 0 < y) (hz : 0 < z)\n    (h_sum : x*y + y*z + z*x = 1) :\n    x*y*z*(x+y)*(y+z)*(x+z) ≥ (1-x^2)*(1-y^2)*(1-z^2) := by sorry"
+  },
+  {
+   "index": 460,
+   "problem_id": "Goedel-Pset-421328",
+   "informal_statement": "A fellow borrowed a certain sum of money at 4% per annum at simple interest and in 4 years the interest amounted to Rs. 1260 less than the sum lent. What was the sum lent?",
+   "formal_statement_clean": "theorem loan_principal_determination\n    (P : ℝ)\n    (h_positive : P > 0)\n    (h_interest : P * (4/100) * 4 = P - 1260)\n    : P = 1500 := by sorry"
+  },
+  {
+   "index": 44,
+   "problem_id": "Goedel-Pset-1087104",
+   "informal_statement": "The motion equation of an object is $s=- \\frac {1}{3}t^{3}+2t^{2}-5$, then the instantaneous velocity of the object at $t=3$ is ______.",
+   "formal_statement_clean": "theorem lean_workbook_plus_77111  (s : ℝ → ℝ)\n  (h₀ : ∀ t, s t = -(1 / 3 * t^3 + 2 * t^2 - 5)) :\n  s 3 = 3 := by sorry"
+  },
+  {
+   "index": 7,
+   "problem_id": "Goedel-Pset-1026346",
+   "informal_statement": "What is the degree measure of angle $MLO$ when polygon $LMNOPQ$ forms a regular hexagon?",
+   "formal_statement_clean": "theorem lean_workbook_plus_19357  (m l p : ℕ)\n  (h₀ : 0 < m ∧ 0 < l ∧ 0 < p)\n  (h₁ : m + l + p = 180)\n  (h₂ : m = 120)\n  (h₃ : p = 120)\n  (h₄ : l = 180 - 120)\n  (h₅ : m + p + l = 360)\n  : l = 60 := by sorry"
+  },
+  {
+   "index": 253,
+   "problem_id": "Goedel-Pset-1566028",
+   "informal_statement": "What is the greatest integer m for which the number 40 ! / n ^ m is an integer, if n is 14 and m is 5?",
+   "formal_statement_clean": "theorem lean_workbook_30131  (n : ℕ)\n  (h₀ : 0 < n)\n  (h₁ : n ≤ 40!) :\n  (40! / n^5 : ℚ).den = 1 := by sorry"
+  },
+  {
+   "index": 604,
+   "problem_id": "Goedel-Pset-782333",
+   "informal_statement": "Let  $A$  be the set of positive integers of the form  $a^2 +2b^2$ , where  $a$  and  $b$  are integers and  $b \\neq 0$ . Show that if  $p$  is a prime number and  $p^2 \\in A$ , then  $p \\in A$ .",
+   "formal_statement_clean": "theorem prime_square_in_set_implies_in_set\n    {p : ℕ} (hp : Nat.Prime p)\n    {u v : ℕ} (hv : v ≠ 0) (huv : p^2 = u^2 + 2*v^2) :\n    ∃ (a b : ℕ), b ≠ 0 ∧ p = a^2 + 2*b^2 := by sorry"
+  },
+  {
+   "index": 630,
+   "problem_id": "Goedel-Pset-853817",
+   "informal_statement": "If $993\\,487\\,2B7$ is divisible by $8,$ where $B$ represents a single digit, what is the sum of the possible values of $B?$",
+   "formal_statement_clean": "theorem divisible_by_eight_digit_sum (B : ℕ) (h1 : B < 10) :\n    (993487200 + B * 10 + 7) % 8 = 0 → B = 3 ∨ B = 6 := by sorry"
+  },
+  {
+   "index": 286,
+   "problem_id": "Goedel-Pset-1654867",
+   "informal_statement": "Find all positive integers $n$ such that the product of all positive divisors of $n$ is $24^{240}$.",
+   "formal_statement_clean": "theorem lean_workbook_43641  (n : ℕ)\n  (h₀ : 0 < n)\n  (h₁ : ∏ k in (Nat.divisors n), k = 24^240) :\n  n = 24^5 := by sorry"
+  },
+  {
+   "index": 575,
+   "problem_id": "Goedel-Pset-707337",
+   "informal_statement": "A group of boys decided to play a game of poker. They kept some cards away and played with 50 cards. How many cards did they keep away?",
+   "formal_statement_clean": "theorem poker_cards_kept : 52 - 50 = 2 := by sorry"
+  },
+  {
+   "index": 361,
+   "problem_id": "Goedel-Pset-221605",
+   "informal_statement": "What is the greatest common divisor of 1729 and 587?",
+   "formal_statement_clean": "theorem lean_workbook_24305 :\n  Nat.gcd 1729 587 = 1 := by sorry"
+  },
+  {
+   "index": 69,
+   "problem_id": "Goedel-Pset-1156756",
+   "informal_statement": "If n is a positive integer and n^2 is divisible by some number, then the largest positive integer w that must divide n is 12. What is the number that n^2 is divisible by?",
+   "formal_statement_clean": "theorem lean_workbook_14063  (n : ℕ)\n  (h₀ : 0 < n)\n  (h₁ : 12∣n)\n  (h₂ : ∃ w, w ∣ n) :\n  144∣n^2 := by sorry"
+  },
+  {
+   "index": 256,
+   "problem_id": "Goedel-Pset-1580047",
+   "informal_statement": "For what positive value of $t$ is $|8 + 3ti| = 13$?",
+   "formal_statement_clean": "theorem complex_magnitude_equals_13 {t : ℝ} (ht : t > 0) :\n  Complex.abs (8 + 3 * t * Complex.I) = 13 → t = Real.sqrt 105 / 3 := by sorry"
+  },
+  {
+   "index": 140,
+   "problem_id": "Goedel-Pset-1312547",
+   "informal_statement": "Consider 4 complex numbers $2a+bi$, $c+2di$, $e+fi$, and $g+2hi$. Given that $b = 6$, $g = -2a - c - e$, and the sum of these complex numbers is $8i$, find the value of $d+f+h$.",
+   "formal_statement_clean": "theorem complex_sum_problem (a c d e f h : ℝ)\n    (h1 : (2 * a + 6 * I) + (c + 2 * d * I) + (e + f * I) +\n          (-2 * a - c - e + 2 * h * I) = 8 * I) :\n    d + f + h = 3/2 := by sorry"
+  },
+  {
+   "index": 642,
+   "problem_id": "Goedel-Pset-870802",
+   "informal_statement": "Let $M$ be the number of positive integers that are less than or equal to $5000$ and whose base-$2$ representation has more $1$'s than $0$'s. Find the remainder when $M$ is divided by $1000$.",
+   "formal_statement_clean": "theorem lean_workbook_plus_75317  (m : ℕ)\n  (h₀ : m = 4733) :\n  m % 1000 = 733 := by sorry"
+  },
+  {
+   "index": 248,
+   "problem_id": "Goedel-Pset-1555742",
+   "informal_statement": "If a number is divided by a certain value, it is reduced by 24. The number is 36. What is the value by which the number is divided?",
+   "formal_statement_clean": "theorem division_reduction_problem {x : ℝ} (hx : x > 0)\n    (h_eq : 36 / x = 36 - 24) : x = 3 := by sorry"
+  },
+  {
+   "index": 25,
+   "problem_id": "Goedel-Pset-1055401",
+   "informal_statement": " a train , 140 meters long travels at a speed of 45 km / hr crosses a bridge in 30 seconds . the length of the bridge is ",
+   "formal_statement_clean": "theorem lean_workbook_plus_54632 :\n  (45 * (1000 / 3600)) * 30 = 375 ∧ 375 - 140 = 235 := by sorry"
+  },
+  {
+   "index": 82,
+   "problem_id": "Goedel-Pset-1196384",
+   "informal_statement": "What is the sum of the digits of \\(10^{2008} - 2008\\)?",
+   "formal_statement_clean": "theorem lean_workbook_plus_69953 :\n  (Nat.digits 10 ((10^2008 - 2008))).sum = 18063 := by sorry"
+  },
+  {
+   "index": 232,
+   "problem_id": "Goedel-Pset-1504280",
+   "informal_statement": "Given \\( f(x)=x^{2}+(\\lg a+2) x+\\lg b \\), and \\( f(-1)=-2 \\). Also, \\( f(x) \\geqslant 2 x \\) for all \\( x \\in \\mathbb{R} \\), find \\( a+b \\).",
+   "formal_statement_clean": "theorem function_conditions_imply_sum (a b : ℝ)\n    (ha : a > 0) (hb : b > 0)\n    (h1 : (-1)^2 + (log a + 2)*(-1) + log b = -2)\n    (h2 : ∀ x : ℝ, x^2 + (log a + 2)*x + log b ≥ 2*x) :\n    a + b = 110 := by sorry"
+  },
+  {
+   "index": 593,
+   "problem_id": "Goedel-Pset-762104",
+   "informal_statement": "What is the sum of all positive integers \\( n \\) that satisfy\n\\[\n\\mathop{\\text{lcm}}[n,100] = \\gcd(n,100) + 300~?\n\\]",
+   "formal_statement_clean": "theorem lean_workbook_plus_31180  (S : Finset ℕ)\n  (h₀ : ∀ (n : ℕ), n ∈ S ↔ 0 < n ∧ Nat.gcd n 100 = 50 ∧ Nat.lcm n 100 = 350) :\n  ∑ k in S, k = 350 := by sorry"
+  },
+  {
+   "index": 390,
+   "problem_id": "Goedel-Pset-284985",
+   "informal_statement": "Given that $\\tan{a} = -2$, find $\\tan{2a} = \\_\\_\\_\\_\\_\\_.$",
+   "formal_statement_clean": "theorem tan_double_angle_special (a : ℝ) (h : tan a = -2) : tan (2 * a) = 4/3 := by sorry"
+  },
+  {
+   "index": 627,
+   "problem_id": "Goedel-Pset-846738",
+   "informal_statement": "Find the least positive integer  $n$  such that \\[ \\frac 1{\\sin 45^\\circ\\sin 46^\\circ}+\\frac 1{\\sin 47^\\circ\\sin 48^\\circ}+\\cdots+\\frac 1{\\sin 133^\\circ\\sin 134^\\circ}=\\frac 1{\\sin n^\\circ}. \\]",
+   "formal_statement_clean": "theorem lean_workbook_29200  (n : ℝ)\n  (h₀ : 0 < n)\n  (h₁ : ∑ k in Finset.Icc (1 : ℕ) 44, (1 / (Real.sin k * Real.sin (k + 1))) = 1 / Real.sin n) :\n  n = 1 := by sorry"
+  },
+  {
+   "index": 145,
+   "problem_id": "Goedel-Pset-1330775",
+   "informal_statement": "Jay notices that there are $n$ primes that form an arithmetic sequence with common difference $12$. What is the maximum possible value for $n$?\n\n[i]Proposed by James Lin[/i]",
+   "formal_statement_clean": "theorem lean_workbook_plus_8917 (n : ℕ) (hn: n = 5) : ∃ (a : ℕ), a.Prime ∧ ∃ (d : ℕ), d = 12 ∧ ∃ (k : ℕ), k.Prime ∧ a + (k * d) = n := by sorry"
+  },
+  {
+   "index": 273,
+   "problem_id": "Goedel-Pset-1626543",
+   "informal_statement": "Evaluate \\( |(7 - 4i)(5 + 12i)| \\).",
+   "formal_statement_clean": "theorem complex_abs_product : abs ((7 - 4*I) * (5 + 12*I)) = 13 * Real.sqrt 65 := by sorry"
+  },
+  {
+   "index": 217,
+   "problem_id": "Goedel-Pset-1470941",
+   "informal_statement": "The tangents of the angles of a triangle are integers. What can they be equal to?",
+   "formal_statement_clean": "theorem triangle_tangent_values (m n k : ℤ)\n  (hm : m > 0) (hn : n > 0) (hk : k > 0)\n  (h_order : m ≤ n ∧ n ≤ k)\n  (h_triangle : (m - 1) * (n - 1) = 2)\n  : m = 1 ∧ n = 2 ∧ k = 3 := by sorry"
+  },
+  {
+   "index": 101,
+   "problem_id": "Goedel-Pset-1230906",
+   "informal_statement": " The ratio of $3$ to the positive number $n$ is the same as the ratio of $n$ to $192.$ Find $n.$ ",
+   "formal_statement_clean": "theorem lean_workbook_plus_8939 (n : ℝ) : n ≠ 0 ∧ 3 / n = n / 192 → n = 6 := by sorry"
+  },
+  {
+   "index": 382,
+   "problem_id": "Goedel-Pset-27168",
+   "informal_statement": "The value range of the function $y=\\cos 2x - 8\\cos x$ is.",
+   "formal_statement_clean": "theorem cosine_range_theorem :\n  Set.range (fun x ↦ cos (2 * x) - 8 * cos x) = Set.Icc (-7) 9 := by sorry"
+  },
+  {
+   "index": 487,
+   "problem_id": "Goedel-Pset-497779",
+   "informal_statement": "The sum of the maximum and minimum values of the function $\\frac{\\sin x}{\\sin x+3}$ is ____.",
+   "formal_statement_clean": "theorem sin_div_plus_three_max_min_sum :\n  let f := fun (x : ℝ) ↦ (sin x)/(sin x + 3)\n  (⨆ x, f x) + (⨅ x, f x) = -1/4 := by sorry"
+  },
+  {
+   "index": 479,
+   "problem_id": "Goedel-Pset-466985",
+   "informal_statement": " The solution set of the inequality $|x^{2}-5x+6| < x^{2}-4$ is __________. ",
+   "formal_statement_clean": "theorem lean_workbook_35369 (x : ℝ) : |x^2 - 5*x + 6| < x^2 - 4 ↔ x > 2 := by sorry"
+  },
+  {
+   "index": 274,
+   "problem_id": "Goedel-Pset-1628407",
+   "informal_statement": "A circle inscribed in triangle \\(ABC\\) divides the median \\(BM\\) into three equal parts. Find the ratio of the side lengths \\(|BC| : |CA| : |AB|\\).",
+   "formal_statement_clean": "theorem inscribed_circle_median_ratio\n  (a b c : ℝ)\n  (m : ℝ)\n  (h_pos_a : a > 0)\n  (h_pos_b : b > 0)\n  (h_pos_c : c > 0)\n  (h_triangle : a + b > c ∧ b + c > a ∧ c + a > b)\n  (h_median : m = (1/2) * Real.sqrt (2*b^2 + 2*c^2 - a^2))\n  (h_divided : ∃ x : ℝ, x > 0 ∧\n    m = 3*x ∧\n    x = (a * Real.sqrt 2)/4)\n  : ∃ k : ℝ, k > 0 ∧ a = 10*k ∧ b = 5*k ∧ c = 13*k := by sorry"
+  },
+  {
+   "index": 314,
+   "problem_id": "Goedel-Pset-1701104",
+   "informal_statement": "Calculate the last two digits of the following sum: $$7! + 14! + 21! + \\cdots + 98!$$",
+   "formal_statement_clean": "theorem sum_factorial_last_digits :\n  (7! + ∑ k in Finset.range 13, (7 + 7 * (k + 1))!) % 100 = 40 := by sorry"
+  },
+  {
+   "index": 288,
+   "problem_id": "Goedel-Pset-1656183",
+   "informal_statement": "A triangle has side lengths \\(a\\), \\(b\\), and \\(c\\). Prove that \\(\\sqrt{a + b - c} + \\sqrt{b + c - a} + \\sqrt{c + a - b} \\leq \\sqrt{a} + \\sqrt{b} + \\sqrt{c}\\). When do you have equality?",
+   "formal_statement_clean": "theorem lean_workbook_plus_37132  (a b c : ℝ)\n  (h₀ : 0 < a ∧ 0 < b ∧ 0 < c)\n  (h₁ : c < a + b)\n  (h₂ : b < a + c)\n  (h₃ : a < b + c) :\n  Real.sqrt (a + b - c) + Real.sqrt (b + c - a) + Real.sqrt (c + a - b) ≤ Real.sqrt a + Real.sqrt b + Real.sqrt c := by sorry"
+  },
+  {
+   "index": 164,
+   "problem_id": "Goedel-Pset-1361655",
+   "informal_statement": " Bobby ate 26 pieces of candy. Then, he ate 17 more. How many pieces of candy did Bobby eat in total? ",
+   "formal_statement_clean": "theorem lean_workbook_plus_50232  (bobby_ate : ℕ)\n  (h₀ : bobby_ate = 26)\n  (h₁ : bobby_ate + 17 = 43) :\n  bobby_ate = 43 := by sorry"
+  },
+  {
+   "index": 153,
+   "problem_id": "Goedel-Pset-1343417",
+   "informal_statement": "Represent the fractions \\(\\frac{2}{x^{2} - 1}\\) and \\(\\frac{2x}{x^{2} - 1}\\) as the sum of fractions \\(\\frac{a}{x - 1} + \\frac{b}{x + 1}\\), where \\(a\\) and \\(b\\) are real numbers.",
+   "formal_statement_clean": "theorem partial_fraction_decomp (x : ℝ) (h₁ : x ≠ 1) (h₂ : x ≠ -1) :\n    let f₁ := 2/(x^2 - 1)\n    let f₂ := 2*x/(x^2 - 1)\n    (f₁ = 1/(x-1) - 1/(x+1)) ∧ (f₂ = 1/(x-1) + 1/(x+1)) := by sorry"
+  },
+  {
+   "index": 200,
+   "problem_id": "Goedel-Pset-143025",
+   "informal_statement": "For a certain value of k, the pair of equations 4 ( 3 x + 4 y ) = d and kx + 12 y = 30 does not have a unique solution. What is the value of d?",
+   "formal_statement_clean": "theorem linear_system_value :\n  ∃ d : ℚ, d = 40 ∧\n  (∃ x₁ y₁ x₂ y₂ : ℚ,\n    (12 * x₁ + 16 * y₁ = d ∧ 16 * x₁ + 12 * y₁ = 30) ∧\n    (12 * x₂ + 16 * y₂ = d ∧ 16 * x₂ + 12 * y₂ = 30) ∧\n    (x₁ ≠ x₂ ∨ y₁ ≠ y₂)) := by sorry"
+  },
+  {
+   "index": 549,
+   "problem_id": "Goedel-Pset-652495",
+   "informal_statement": "What is the units digit of $7^{1023}$?",
+   "formal_statement_clean": "theorem units_digit_seven_1023 : 7^1023 % 10 = 3 := by sorry"
+  },
+  {
+   "index": 612,
+   "problem_id": "Goedel-Pset-8071",
+   "informal_statement": "In triangle $XYZ,$ $\\angle Y = 45^\\circ,$ $XY = 100,$ and $XZ = 50 \\sqrt{2}.$  Find the sum of all possible values of $YZ.$",
+   "formal_statement_clean": "theorem triangle_yz_length\n    (X Y Z : ℝ)\n    (XY XZ : ℝ)\n    (h_angleY : Y = Real.pi / 4)\n    (h_XY : XY = 100)\n    (h_XZ : XZ = 50 * Real.sqrt 2)\n    (h_triangle : XY > 0 ∧ XZ > 0)\n    : Real.sqrt (XY^2 + XZ^2) = 50 * Real.sqrt 6 := by sorry"
+  },
+  {
+   "index": 669,
+   "problem_id": "Goedel-Pset-917033",
+   "informal_statement": "Find the number of unordered pairs  $\\{ A,B \\}$  of subsets of an n-element set  $X$  that satisfies the following:\r\n(a)  $A \\not= B$ \r\n(b)  $A \\cup B = X$ ",
+   "formal_statement_clean": "theorem lean_workbook_plus_2446 (n : ℕ) : (3^n - 1)/2 = (Finset.filter (λ x => x ≠ ∅) (Finset.powerset (Finset.range n))).card := by sorry"
+  },
+  {
+   "index": 289,
+   "problem_id": "Goedel-Pset-1657131",
+   "informal_statement": "Let set \\( A = \\{2,0,1,3\\} \\), set \\( B = \\left\\{ x \\mid -x \\in A, 2 - x^2 \\notin A \\right\\} \\). Find the sum of all elements in set \\( B \\).",
+   "formal_statement_clean": "theorem lean_workbook_plus_20354  (a b : Finset ℤ)\n  (h₀ : a = {2, 0, 1, 3})\n  (h₁ : b = {x | -x ∈ a ∧ 2 - x^2 ∉ a}) :\n  ∑ k in b, k = -5 := by sorry"
+  },
+  {
+   "index": 68,
+   "problem_id": "Goedel-Pset-1156411",
+   "informal_statement": "If the quadratic function $y=x^{2}-4x-7$ passes through the points $(x_{1}$,$0)$ and $(x_{2}$,$0)$, then the value of $\\frac{1}{x_{1}}+\\frac{1}{x_{2}}$ is ____.",
+   "formal_statement_clean": "theorem quadratic_roots_reciprocal_sum\n    (x₁ x₂ : ℝ)\n    (h1 : x₁ * x₁ - 4 * x₁ - 7 = 0)\n    (h2 : x₂ * x₂ - 4 * x₂ - 7 = 0)\n    (h3 : x₁ ≠ 0)\n    (h4 : x₂ ≠ 0) :\n    1/x₁ + 1/x₂ = -4/7 := by sorry"
+  },
+  {
+   "index": 648,
+   "problem_id": "Goedel-Pset-884575",
+   "informal_statement": "What is the remainder when $5^0 + 5^1 + 5^2 + \\cdots + 5^{999}$ is divided by 7?\nA) 1\nB) 2\nC) 3\nD) 4",
+   "formal_statement_clean": "theorem power_five_sum_mod_seven : (∑ k in Finset.range 1000, 5^k) % 7 = 2 := by sorry"
+  },
+  {
+   "index": 375,
+   "problem_id": "Goedel-Pset-25792",
+   "informal_statement": "Let there be values $A$ and $B$ such that\n\\[\\frac{Bx - 15}{x^2 - 9x + 20} = \\frac{A}{x - 4} + \\frac{4}{x - 5}.\\]\nFind $A + B$.",
+   "formal_statement_clean": "theorem fraction_sum_proof :\n    ∃ (A B : ℚ),\n    (fun x => (B * x - 15) / ((x - 4) * (x - 5))) =\n    (fun x => A / (x - 4) + 4 / (x - 5)) ∧\n    A + B = -5/2 := by sorry"
+  },
+  {
+   "index": 503,
+   "problem_id": "Goedel-Pset-546099",
+   "informal_statement": "The operation $\\#$ is defined as $a \\# b = a + \\frac{a}{b}$. What is the value of $8 \\# 4$?",
+   "formal_statement_clean": "def hash (a b : ℚ) : ℚ := a + a/b\n\ntheorem hash_eight_four : hash 8 4 = 10 := by sorry"
+  }
+ ]
+}

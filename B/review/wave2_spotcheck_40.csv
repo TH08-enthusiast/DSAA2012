@@ -1,0 +1,205 @@
+﻿item_id,kind,type,problem_id,pair_id,edit,expected,verdict,note,informal,formal_original,formal_variant,why_not_equivalent
+P01,perturbation,answer_shift,Goedel-Pset-1238785,w2-answer_shift-neg-0049,1 -> 2,OK,OK,checked by the author 2026-12-11,"Simplify first, then evaluate: $(\frac{{x}^{2}-1}{{x}^{2}-2x+1}-\frac{1}{x-1})÷\frac{x+2}{x-1}$, where $x=\sqrt{27}+|-2|-3\tan 60^{\circ}$.","theorem expression_eval_at_two :
+  let x : ℝ := 2
+  let expr := (((x^2 - 1)/(x^2 - 2*x + 1) - 1/(x - 1)))/(((x + 2)/(x - 1)))
+  expr = 1/2 := by sorry","theorem expression_eval_at_two : let x : ℝ := 2
+  let expr := (((x^2 - 1)/(x^2 - 2*x + 1) - 1/(x - 1)))/(((x + 2)/(x - 1)))
+  expr = 2/2 := by sorry",结论中断言的数值 1 改为 2；题面答案仍是原值，修改后的命题不再回答原问题
+P02,perturbation,answer_shift,Goedel-Pset-249708,w2-answer_shift-neg-0161,1 -> 2,OK,OK,checked by the author 2026-12-11,"Given circle $A$: $x^{2}+y^{2}=1$, after the stretch transformation $\begin{cases} x'=2x \\ y'=3y \end{cases}$, the circle turns into curve $C$. Find the equation of curve $C$.","theorem circle_stretch_transformation {x y x' y' : ℝ}
+    (h_circle : x^2 + y^2 = 1)
+    (h_transform_x : x' = 2*x)
+    (h_transform_y : y' = 3*y) :
+    x'^2/4 + y'^2/9 = 1 := by sorry","theorem circle_stretch_transformation {x y x' y' : ℝ}
+    (h_circle : x^2 + y^2 = 1)
+    (h_transform_x : x' = 2*x)
+    (h_transform_y : y' = 3*y) : x'^2/4 + y'^2/9 = 2 := by sorry",结论中断言的数值 1 改为 2；题面答案仍是原值，修改后的命题不再回答原问题
+P03,perturbation,answer_shift,Goedel-Pset-372608,w2-answer_shift-neg-0181,1003 -> 1004,OK,OK,checked by the author 2026-12-11,"Anthony initially has 245 pencils. Kathryn gives him 758 more pencils. In all, Anthony has _____ pencils.",theorem pencils_sum : 245 + 758 = 1003 := by sorry,theorem pencils_sum : 245 + 758 = 1004 := by sorry,结论中断言的数值 1003 改为 1004；题面答案仍是原值，修改后的命题不再回答原问题
+P04,perturbation,answer_shift,Goedel-Pset-1203289,w2-answer_shift-neg-0039,1020 -> 1021,OK,OK,checked by the author 2026-12-11,Tim buys a cabinet for $1200 and gets a 15% discount. How much did he pay?,"theorem cabinet_discount_proof (original_price : ℝ) (discount_rate : ℝ)
+    (h1 : original_price = 1200)
+    (h2 : discount_rate = 0.15) :
+    original_price * (1 - discount_rate) = 1020 := by sorry","theorem cabinet_discount_proof (original_price : ℝ) (discount_rate : ℝ)
+    (h1 : original_price = 1200)
+    (h2 : discount_rate = 0.15) : original_price * (1 - discount_rate) = 1021 := by sorry",结论中断言的数值 1020 改为 1021；题面答案仍是原值，修改后的命题不再回答原问题
+P05,perturbation,answer_shift,Goedel-Pset-1107152,w2-answer_shift-neg-0021,0 -> 1,OK,OK,checked by the author 2026-12-11,"The quadratic polynomial \(Q(x)\), with real coefficients, satisfies
+\[Q(x^3 - x) \ge Q(x^2 - 1)\] for all real numbers \(x\). Find the sum of the roots of \(Q(x)\).","theorem lean_workbook_plus_19847  (a b c x : ℝ)
+  (f : ℝ → ℝ)
+  (h₀ : ∀ x, f x = a * x^2 + b * x + c)
+  (h₁ : ∀ x, f (x^3 - x) ≥ f (x^2 - 1)) :
+  a * x^2 + c = f x → b = 0 := by sorry","theorem lean_workbook_plus_19847  (a b c x : ℝ)
+  (f : ℝ → ℝ)
+  (h₀ : ∀ x, f x = a * x^2 + b * x + c)
+  (h₁ : ∀ x, f (x^3 - x) ≥ f (x^2 - 1)) : a * x^2 + c = f x → b = 1 := by sorry",结论中断言的数值 0 改为 1；题面答案仍是原值，修改后的命题不再回答原问题
+P06,perturbation,answer_shift,Goedel-Pset-1632862,w2-answer_shift-neg-0124,60 -> 61,OK,OK,checked by the author 2026-12-11,"The sum of three numbers \(a\), \(b\), and \(c\) is 120. If we increase \(a\) by 4, decrease \(b\) by 12, and multiply \(c\) by 3, the three resulting numbers are equal. What is the value of \(b\)?","theorem lean_workbook_plus_14266  (a b c : ℝ)
+  (h₀ : a + b + c = 120)
+  (h₁ : a + 4 = b - 12)
+  (h₂ : b - 12 = 3 * c) :
+  b = 60 := by sorry","theorem lean_workbook_plus_14266  (a b c : ℝ)
+  (h₀ : a + b + c = 120)
+  (h₁ : a + 4 = b - 12)
+  (h₂ : b - 12 = 3 * c) : b = 61 := by sorry",结论中断言的数值 60 改为 61；题面答案仍是原值，修改后的命题不再回答原问题
+P07,perturbation,answer_shift,Goedel-Pset-1425921,w2-answer_shift-neg-0086,0 -> 1,OK,OK,checked by the author 2026-12-11,Real numbers $a$ and $b$ satisfy the equations $2^a = 2^{2(b+1)}$ and $7^b = 7^{a-2}$. What is $ab$?,"theorem equation_system_solution {a b : ℝ}
+    (h1 : (2 : ℝ)^a = (2 : ℝ)^(2*(b+1)))
+    (h2 : (7 : ℝ)^b = (7 : ℝ)^(a-2)) :
+    a * b = 0 := by sorry","theorem equation_system_solution {a b : ℝ}
+    (h1 : (2 : ℝ)^a = (2 : ℝ)^(2*(b+1)))
+    (h2 : (7 : ℝ)^b = (7 : ℝ)^(a-2)) : a * b = 1 := by sorry",结论中断言的数值 0 改为 1；题面答案仍是原值，修改后的命题不再回答原问题
+P08,perturbation,answer_shift,Goedel-Pset-1213219,w2-answer_shift-neg-0043,1 -> 2,OK,OK,checked by the author 2026-12-11,The coordinates of the focus of the parabola $y = 3x^2$ are _______.,"theorem parabola_focus_location (a : ℝ) (h : a = 3) :
+  let p := 1/(4*a)
+  let focus : ℝ × ℝ := (0, p)
+  let parabola := fun (x : ℝ) ↦ a * x^2
+  p = 1/12 := by sorry","theorem parabola_focus_location (a : ℝ) (h : a = 3) : let p := 1/(4*a)
+  let focus : ℝ × ℝ := (0, p)
+  let parabola := fun (x : ℝ) ↦ a * x^2
+  p = 2/12 := by sorry",结论中断言的数值 1 改为 2；题面答案仍是原值，修改后的命题不再回答原问题
+P09,perturbation,answer_shift,Goedel-Pset-239880,w2-answer_shift-neg-0158,12 -> 13,OK,OK,checked by the author 2026-12-11,"In a geometric sequence with a common ratio of 2, if $a_1 + a_2 = 3$, then the value of $a_3 + a_4$ is \_\_\_\_\_\_.","theorem geometric_seq_sum (a : ℕ → ℝ)
+    (h_geom : ∀ n : ℕ, a (n + 1) = 2 * a n)
+    (h_sum : a 1 + a 2 = 3) :
+    a 3 + a 4 = 12 := by sorry","theorem geometric_seq_sum (a : ℕ → ℝ)
+    (h_geom : ∀ n : ℕ, a (n + 1) = 2 * a n)
+    (h_sum : a 1 + a 2 = 3) : a 3 + a 4 = 13 := by sorry",结论中断言的数值 12 改为 13；题面答案仍是原值，修改后的命题不再回答原问题
+P10,perturbation,answer_shift,Goedel-Pset-983130,w2-answer_shift-neg-0291,0 -> 1,OK,OK,checked by the author 2026-12-11,the units digit of ( 53 ) ^ ( 107 ) + ( 97 ) ^ ( 59 ) is:,"theorem lean_workbook_25570 :
+  (53^107 + 97^59) % 10 = 0 := by sorry",theorem lean_workbook_25570 : (53^107 + 97^59) % 10 = 1 := by sorry,结论中断言的数值 0 改为 1；题面答案仍是原值，修改后的命题不再回答原问题
+P11,perturbation,answer_shift,Goedel-Pset-1179214,w2-answer_shift-neg-0033,1 -> 2,OK,OK,checked by the author 2026-12-11,"It is known that each of the integers \(a, b, c,\) and \(d\) is divisible by \(ab - cd\). Prove that \(ab - cd\) is either 1 or -1.","theorem ab_minus_cd_divisibility {a b c d : ℤ}
+    (ha : (a % (a * b - c * d)) = 0)
+    (hb : (b % (a * b - c * d)) = 0)
+    (hc : (c % (a * b - c * d)) = 0)
+    (hd : (d % (a * b - c * d)) = 0)
+    (h_nonzero : a * b - c * d ≠ 0) :
+    a * b - c * d = 1 ∨ a * b - c * d = -1 := by sorry","theorem ab_minus_cd_divisibility {a b c d : ℤ}
+    (ha : (a % (a * b - c * d)) = 0)
+    (hb : (b % (a * b - c * d)) = 0)
+    (hc : (c % (a * b - c * d)) = 0)
+    (hd : (d % (a * b - c * d)) = 0)
+    (h_nonzero : a * b - c * d ≠ 0) : a * b - c * d = 1 ∨ a * b - c * d = -2 := by sorry",结论中断言的数值 1 改为 2；题面答案仍是原值，修改后的命题不再回答原问题
+P12,perturbation,answer_shift,Goedel-Pset-96322,w2-answer_shift-neg-0288,3 -> 4,OK,OK,checked by the author 2026-12-11,"If $(x + 2)(3x^2 - x + 5) = Ax^3 + Bx^2 + Cx + D$, what is the value of $A + B + C + D$?","theorem polynomial_coefficient_sum :
+  let p (x : ℚ) := (x + 2) * (3*x^2 - x + 5)
+  let q (x : ℚ) := 3*x^3 + 5*x^2 + 3*x + 10
+  ∀ x, p x = q x ∧ (3 + 5 + 3 + 10 = 21) := by sorry","theorem polynomial_coefficient_sum : let p (x : ℚ) := (x + 2) * (3*x^2 - x + 5)
+  let q (x : ℚ) := 4*x^3 + 5*x^2 + 3*x + 10
+  ∀ x, p x = q x ∧ (3 + 5 + 3 + 10 = 21) := by sorry",结论中断言的数值 3 改为 4；题面答案仍是原值，修改后的命题不再回答原问题
+P13,perturbation,equality_weaken,Goedel-Pset-1079676,w2-equality_weaken-neg-0013,= -> ≤,OK,OK,checked by the author 2026-12-11,Jeff had 300 pencils and donated 30% of them. Vicki had twice as many pencils as Jeff and donated 3/4 of his pencils. How many pencils are there remaining altogether?,"theorem pencil_donation :
+  let jeff_initial : ℕ := 300
+  let jeff_donation_rate : ℚ := 30/100
+  let vicki_multiplier : ℕ := 2
+  let vicki_donation_rate : ℚ := 3/4
+  let jeff_remaining := jeff_initial - (jeff_donation_rate * jeff_initial)
+  let vicki_initial := vicki_multiplier * jeff_initial
+  let vicki_remaining := vicki_initial - (vicki_donation_rate * vicki_initial)
+  (jeff_remaining + vicki_remaining : ℚ) = 360 := by sorry","theorem pencil_donation : let jeff_initial : ℕ := 300
+  let jeff_donation_rate : ℚ := 30/100
+  let vicki_multiplier : ℕ := 2
+  let vicki_donation_rate : ℚ := 3/4
+  let jeff_remaining := jeff_initial - (jeff_donation_rate * jeff_initial)
+  let vicki_initial := vicki_multiplier * jeff_initial
+  let vicki_remaining := vicki_initial - (vicki_donation_rate * vicki_initial)
+  (jeff_remaining + vicki_remaining : ℚ) ≤ 360 := by sorry",把结论中的等式弱化为单侧不等式，只给出必要条件，不再断言题目要求的精确值
+P14,perturbation,equality_weaken,Goedel-Pset-1290540,w2-equality_weaken-neg-0062,= -> ≤,OK,OK,checked by the author 2026-12-11,"In a three-dimensional Cartesian coordinate system, given the points A(1, 0, 2) and B(2, $$\sqrt{6}$$, -1), find the distance between points A and B.","theorem lean_workbook_plus_59776 (A B : ℝ × ℝ × ℝ) (hA : A = (1, 0, 2)) (hB : B = (2, Real.sqrt 6, -1)) : dist A B = 4 := by sorry","theorem lean_workbook_plus_59776 (A B : ℝ × ℝ × ℝ) (hA : A = (1, 0, 2)) (hB : B = (2, Real.sqrt 6, -1)) : dist A B ≤ 4 := by sorry",把结论中的等式弱化为单侧不等式，只给出必要条件，不再断言题目要求的精确值
+P15,perturbation,equality_weaken,Goedel-Pset-1271444,w2-equality_weaken-neg-0060,= -> ≤,OK,OK,checked by the author 2026-12-11,"Two positive integers \( x \) and \( y \) are such that:
+
+\[ \frac{2010}{2011} < \frac{x}{y} < \frac{2011}{2012} \]
+
+Find the smallest possible value for the sum \( x + y \).","theorem min_sum_with_fraction_bounds {x y : ℕ} (hx : x > 0) (hy : y > 0)
+    (h_lower : (2010 : ℚ)/2011 < x/y) (h_upper : x/y < (2011 : ℚ)/2012) :
+    x + y ≥ 8044 ∧ ∃ x₀ y₀ : ℕ,
+      x₀ > 0 ∧ y₀ > 0 ∧
+      (2010 : ℚ)/2011 < x₀/y₀ ∧ x₀/y₀ < (2011 : ℚ)/2012 ∧
+      x₀ + y₀ = 8044 := by sorry","theorem min_sum_with_fraction_bounds {x y : ℕ} (hx : x > 0) (hy : y > 0)
+    (h_lower : (2010 : ℚ)/2011 < x/y) (h_upper : x/y < (2011 : ℚ)/2012) : x + y ≥ 8044 ∧ ∃ x₀ y₀ : ℕ,
+      x₀ > 0 ∧ y₀ > 0 ∧
+      (2010 : ℚ)/2011 < x₀/y₀ ∧ x₀/y₀ < (2011 : ℚ)/2012 ∧
+      x₀ + y₀ ≤ 8044 := by sorry",把结论中的等式弱化为单侧不等式，只给出必要条件，不再断言题目要求的精确值
+P16,perturbation,equality_weaken,Goedel-Pset-1102588,w2-equality_weaken-neg-0018,= -> ≤,OK,OK,checked by the author 2026-12-11,"Given that $f\left(x+\frac{1}{x}\right)=x^2+\frac{1}{x^2}$, determine the analytical expression of $f(x)$.","theorem function_identity (f : ℝ → ℝ) (h : ∀ x : ℝ, x ≠ 0 →
+  f (x + 1/x) = x^2 + 1/x^2) :
+  ∀ x : ℝ, (x ≥ 2 ∨ x ≤ -2) → f x = x^2 - 2 := by sorry","theorem function_identity (f : ℝ → ℝ) (h : ∀ x : ℝ, x ≠ 0 →
+  f (x + 1/x) = x^2 + 1/x^2) : ∀ x : ℝ, (x ≥ 2 ∨ x ≤ -2) → f x ≤ x^2 - 2 := by sorry",把结论中的等式弱化为单侧不等式，只给出必要条件，不再断言题目要求的精确值
+P17,perturbation,equality_weaken,Goedel-Pset-858626,w2-equality_weaken-neg-0272,= -> ≤,OK,OK,checked by the author 2026-12-11,"Compute the following expression:
+\[ 2(1+2(1+2(1+2(1+2(1+2(1+2(1+2))))))) \]","theorem nested_expression_sum :
+  2 + 2^2 + 2^3 + 2^4 + 2^5 + 2^6 + 2^7 + 2^8 = 510 := by sorry",theorem nested_expression_sum : 2 + 2^2 + 2^3 + 2^4 + 2^5 + 2^6 + 2^7 + 2^8 ≤ 510 := by sorry,把结论中的等式弱化为单侧不等式，只给出必要条件，不再断言题目要求的精确值
+P18,perturbation,equality_weaken,Goedel-Pset-504582,w2-equality_weaken-neg-0214,= -> ≤,OK,OK,checked by the author 2026-12-11,"Calculate the distance between the two points in space, P<sub>1</sub>(2, 3, 5) and P<sub>2</sub>(3, 1, 4), denoted as |P<sub>1</sub>P<sub>2</sub>|.","theorem distance_p1_p2 :
+  Real.sqrt ((3 - 2)^2 + (1 - 3)^2 + (4 - 5)^2) = Real.sqrt 6 := by sorry",theorem distance_p1_p2 : Real.sqrt ((3 - 2)^2 + (1 - 3)^2 + (4 - 5)^2) ≤ Real.sqrt 6 := by sorry,把结论中的等式弱化为单侧不等式，只给出必要条件，不再断言题目要求的精确值
+P19,perturbation,equality_weaken,Goedel-Pset-1481893,w2-equality_weaken-neg-0096,= -> ≤,OK,OK,checked by the author 2026-12-11,"Find all prime numbers of the form \( a^{2} - 1 \), where \( a \geqslant 2 \) is a natural number.","theorem square_minus_one_prime_iff_three {a : ℕ} (ha : 2 ≤ a) :
+  Nat.Prime (a^2 - 1) ↔ a = 2 := by sorry",theorem square_minus_one_prime_iff_three {a : ℕ} (ha : 2 ≤ a) : Nat.Prime (a^2 - 1) ↔ a ≤ 2 := by sorry,把结论中的等式弱化为单侧不等式，只给出必要条件，不再断言题目要求的精确值
+P20,perturbation,equality_weaken,Goedel-Pset-1187701,w2-equality_weaken-neg-0035,= -> ≤,OK,OK,checked by the author 2026-12-11," If a 10 percent deposit that has been paid toward the purchase of a certain product is $ 55, how much more remains to be paid? ","theorem lean_workbook_plus_27811  (x : ℝ)
+  (h₀ : x = 55)
+  (h₁ : 0 < x) :
+  x / 0.10 - x = 495 := by sorry","theorem lean_workbook_plus_27811  (x : ℝ)
+  (h₀ : x = 55)
+  (h₁ : 0 < x) : x / 0.10 - x ≤ 495 := by sorry",把结论中的等式弱化为单侧不等式，只给出必要条件，不再断言题目要求的精确值
+P21,perturbation,equality_weaken,Goedel-Pset-1443834,w2-equality_weaken-neg-0089,= -> ≤,OK,OK,checked by the author 2026-12-11,How many multiples of 15 are between 12 and 152?,"theorem multiples_count : (Finset.filter (fun n =>
+  n * 15 ≤ 152 ∧ n * 15 ≥ 12 ∧ 15 ∣ (n * 15)) (Finset.range 11)).card = 10 := by sorry","theorem multiples_count : (Finset.filter (fun n =>
+  n * 15 ≤ 152 ∧ n * 15 ≥ 12 ∧ 15 ∣ (n * 15)) (Finset.range 11)).card ≤ 10 := by sorry",把结论中的等式弱化为单侧不等式，只给出必要条件，不再断言题目要求的精确值
+P22,perturbation,equality_weaken,Goedel-Pset-1253644,w2-equality_weaken-neg-0056,= -> ≤,OK,OK,checked by the author 2026-12-11,Determine the discriminant of the quadratic equation $5x^2 - 9x + 4$.,"theorem lean_workbook_plus_16313  (a b c : ℝ)
+  (h₀ : a = 5)
+  (h₁ : b = -9)
+  (h₂ : c = 4) :
+  b^2 - 4 * a * c = 1 := by sorry","theorem lean_workbook_plus_16313  (a b c : ℝ)
+  (h₀ : a = 5)
+  (h₁ : b = -9)
+  (h₂ : c = 4) : b^2 - 4 * a * c ≤ 1 := by sorry",把结论中的等式弱化为单侧不等式，只给出必要条件，不再断言题目要求的精确值
+P23,perturbation,equality_weaken,Goedel-Pset-1483425,w2-equality_weaken-neg-0097,= -> ≤,OK,OK,checked by the author 2026-12-11, Find the base of a parallelogram with a certain height and an area of 576 square cm. The height of the parallelogram is 48 cm. What is the base length? ,theorem lean_workbook_plus_72575 (base height area : ℝ) (h₁ : area = base * height) (h₂ : height = 48) (h₃ : area = 576) : base = 12 := by sorry,theorem lean_workbook_plus_72575 (base height area : ℝ) (h₁ : area = base * height) (h₂ : height = 48) (h₃ : area = 576) : base ≤ 12 := by sorry,把结论中的等式弱化为单侧不等式，只给出必要条件，不再断言题目要求的精确值
+P24,perturbation,equality_weaken,Goedel-Pset-1090964,w2-equality_weaken-neg-0016,= -> ≤,OK,OK,checked by the author 2026-12-11,The area of a parallelogram is 450 sq m and its altitude is twice the corresponding base. What is the length of the base?,"theorem lean_workbook_plus_29580  (b h : ℝ)
+  (h₀ : 0 < b ∧ 0 < h)
+  (h₁ : h = 2 * b)
+  (h₂ : b * h = 450) :
+  b = 15 := by sorry","theorem lean_workbook_plus_29580  (b h : ℝ)
+  (h₀ : 0 < b ∧ 0 < h)
+  (h₁ : h = 2 * b)
+  (h₂ : b * h = 450) : b ≤ 15 := by sorry",把结论中的等式弱化为单侧不等式，只给出必要条件，不再断言题目要求的精确值
+A01,aligned_positive,,Goedel-Pset-870930,w2-final-pos-0268,,aligned,aligned,checked by the author 2026-12-11,Six fair coins are to be flipped. What is the probability that all six will be heads or at least five will be tails? Express your answer as a common fraction.,"theorem six_coins_probability :
+  let total_outcomes : ℕ := 2^6
+  let all_heads : ℕ := 1
+  let five_tails : ℕ := 6
+  let all_tails : ℕ := 1
+  let favorable_outcomes : ℕ := all_heads + five_tails + all_tails
+  (favorable_outcomes : ℚ) / total_outcomes = 1/8 := by sorry",,
+A02,aligned_positive,,Goedel-Pset-1179214,w2-final-pos-0032,,aligned,aligned,checked by the author 2026-12-11,"It is known that each of the integers \(a, b, c,\) and \(d\) is divisible by \(ab - cd\). Prove that \(ab - cd\) is either 1 or -1.","theorem ab_minus_cd_divisibility {a b c d : ℤ}
+    (ha : (a % (a * b - c * d)) = 0)
+    (hb : (b % (a * b - c * d)) = 0)
+    (hc : (c % (a * b - c * d)) = 0)
+    (hd : (d % (a * b - c * d)) = 0)
+    (h_nonzero : a * b - c * d ≠ 0) :
+    a * b - c * d = 1 ∨ a * b - c * d = -1 := by sorry",,
+A03,aligned_positive,,Goedel-Pset-1570543,w2-final-pos-0111,,aligned,aligned,checked by the author 2026-12-11,Compute: $96 \times 104$.,theorem lean_workbook_plus_35769 (h₁ : 96 = 100 - 4) (h₂ : 104 = 100 + 4) : 96 * 104 = 9984 := by sorry,,
+A04,aligned_positive,,Goedel-Pset-153883,w2-final-pos-0103,,aligned,aligned,checked by the author 2026-12-11,"Given the sets $A=\{x \,|\, \log_2{x} < 1\}$ and $B=\{x \,|\, 0 < x < c,\, \text{where } c > 0\}$, if $A=B$, then find $c$.","theorem lean_workbook_plus_30035  (c : ℝ)
+  (h₀ : 0 < c)
+  (h₁ : A = {x | 0 < x ∧ x < 2})
+  (h₂ : B = {x | 0 < x ∧ x < c})
+  (h₃ : A = B) :
+  c = 2 := by sorry",,
+A05,aligned_positive,,Goedel-Pset-1268273,w2-final-pos-0057,,aligned,aligned,checked by the author 2026-12-11,The real part of the complex number $i\left(1+i\right)$ is ____.,"theorem complex_i_one_plus_i_real_part :
+  (Complex.I * (1 + Complex.I)).re = -1 := by sorry",,
+A06,aligned_positive,,Goedel-Pset-275710,w2-final-pos-0161,,aligned,aligned,checked by the author 2026-12-11,"The distance from point $P(3m+1,2m-5)$ to both coordinate axes is equal. Find the value of $m$.","theorem point_equal_distance_from_axes {m : ℝ}
+  (h : abs (3*m + 1) = abs (2*m - 5)) : m = -6 ∨ m = 4/5 := by sorry",,
+A07,aligned_positive,,Goedel-Pset-663919,w2-final-pos-0232,,aligned,aligned,checked by the author 2026-12-11,Sally had 760 quarters in her bank . She spent 418 of her quarters. She has _____ quarters now .,theorem sally_quarters : 760 - 418 = 342 := by sorry,,
+A08,aligned_positive,,Goedel-Pset-1483425,w2-final-pos-0096,,aligned,aligned,checked by the author 2026-12-11, Find the base of a parallelogram with a certain height and an area of 576 square cm. The height of the parallelogram is 48 cm. What is the base length? ,theorem lean_workbook_plus_72575 (base height area : ℝ) (h₁ : area = base * height) (h₂ : height = 48) (h₃ : area = 576) : base = 12 := by sorry,,
+A09,aligned_positive,,Goedel-Pset-209266,w2-final-pos-0151,,aligned,aligned,checked by the author 2026-12-11," If $x + y + z = 8$ and $xy + yz + zx = 20,$ then find
+\[
+x^3 + y^3 + z^3 - 3xyz.
+\] ","theorem lean_workbook_plus_81195  (x y z : ℝ)
+  (h₀ : x + y + z = 8)
+  (h₁ : x * y + y * z + z * x = 20) :
+  x^3 + y^3 + z^3 - 3 * x * y * z = 32 := by sorry",,
+A10,aligned_positive,,Goedel-Pset-1139461,w2-final-pos-0028,,aligned,aligned,checked by the author 2026-12-11,In how many ways can you choose 4 members from a club of 15 members if two specific members cannot be chosen together?,"theorem lean_workbook_plus_41984 :
+  (Nat.choose 15 4) - (Nat.choose 13 2) = 1287 := by sorry",,
+A11,aligned_positive,,Goedel-Pset-245189,w2-final-pos-0156,,aligned,aligned,checked by the author 2026-12-11,"Find the remainder when the product $1024 \cdot 1455 \cdot 1776 \cdot 2018 \cdot 2222$ is divided by 5.
+A) 0  
+B) 1  
+C) 2  
+D) 3  
+E) 4",theorem product_divisible_by_five : 1024 * 1455 * 1776 * 2018 * 2222 % 5 = 0 := by sorry,,
+A12,aligned_positive,,Goedel-Pset-445971,w2-final-pos-0194,,aligned,aligned,checked by the author 2026-12-11," Calculate the expression $(-1)^{6^{2}}+1^{3^{3}}$.
+A) 1
+B) 0
+C) -1
+D) 2
+E) 3 ","theorem lean_workbook_plus_75678 :
+  (-1)^(6^2) + 1^(3^3) = 2 := by sorry",,
+A13,aligned_positive,,Goedel-Pset-1555292,w2-final-pos-0107,,aligned,aligned,checked by the author 2026-12-11,Calculate $\sin \frac {\pi}{12}\cos \frac {\pi}{12}$.,theorem sin_pi_12_cos_pi_12 : sin (Real.pi / 12) * cos (Real.pi / 12) = 1/4 := by sorry,,
+A14,aligned_positive,,Goedel-Pset-359452,w2-final-pos-0173,,aligned,aligned,checked by the author 2026-12-11,"Consider five consecutive integers: $n-2$, $n-1$, $n$, $n+1$, $n+2$. Find a simplified expression for the sum of these five consecutive integers.",theorem lean_workbook_47278 (n : ℤ) : (n - 2 + (n - 1) + n + (n + 1) + (n + 2)) = 5 * n := by sorry,,
+A15,aligned_positive,,Goedel-Pset-1445318,w2-final-pos-0089,,aligned,aligned,checked by the author 2026-12-11,Solve the system of equations: $\left\{\begin{array}{l}{2x+5y=8①}\\{3x-5y=-13②}\end{array}\right.$.,"theorem lean_workbook_36719  (x y : ℝ)
+  (h₀ : 2 * x + 5 * y = 8)
+  (h₁ : 3 * x - 5 * y = -13) :
+  x = -1 ∧ y = 2 := by sorry",,
+A16,aligned_positive,,Goedel-Pset-829893,w2-final-pos-0261,,aligned,aligned,checked by the author 2026-12-11,"How many positive three-digit integers are divisible by 3, 5, and 11?","theorem three_digit_divisible_by_3_5_11 :
+  (Finset.filter (fun n => n ≥ 100 ∧ n ≤ 999 ∧ n % 3 = 0 ∧ n % 5 = 0 ∧ n % 11 = 0)
+    (Finset.range 1000)).card = 6 := by sorry",,

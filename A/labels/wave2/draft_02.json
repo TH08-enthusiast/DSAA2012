@@ -1,0 +1,605 @@
+{
+ "batch": 2,
+ "rows": [
+  {
+   "index": 112,
+   "problem_id": "Goedel-Pset-121745",
+   "verdict": "partial",
+   "error_type": "weak_claim; extra_premise",
+   "evidence": "结论只断言一个边长比 dist QP/dist PA = dist RA/dist AB，并未断言 RAB、QPA、SPB 三三角形相似；h_isosceles_QPA 写成 PQ=PA（题意为 PQ=AQ），h_similar 也是题面没有的额外前提。",
+   "confidence": "low"
+  },
+  {
+   "index": 9030,
+   "problem_id": "Goedel-Pset-402589",
+   "verdict": "weak",
+   "error_type": "vacuous",
+   "evidence": "h1、h2 分别给出 a=4 与 a=0，h3/h4 又各排除其一，前提自相矛盾；正确值由渐近线 y=±2x 到圆心 (a,0) 的距离 |2a|/√5=2 得 a=√5。",
+   "confidence": "high"
+  },
+  {
+   "index": 609,
+   "problem_id": "Goedel-Pset-784261",
+   "verdict": "misaligned",
+   "error_type": "false_claim; weak_claim",
+   "evidence": "最小和实际是 41（x,y,z=10,15,16，10·15·16=2400），故 x+y+z≥43 为假；且只给单侧下界、未断言 43 可达。",
+   "confidence": "high"
+  },
+  {
+   "index": 9017,
+   "problem_id": "Goedel-Pset-1488178",
+   "verdict": "weak",
+   "error_type": "vacuous; encoding_bug",
+   "evidence": "h2 要求 x+1≡y 且 y+1≡x (mod m)，迫使 2≡0 (mod m)，m 为奇数且 >1 时不可满足，命题空转。",
+   "confidence": "high"
+  },
+  {
+   "index": 483,
+   "problem_id": "Goedel-Pset-483075",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "high"
+  },
+  {
+   "index": 179,
+   "problem_id": "Goedel-Pset-1352961",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "high"
+  },
+  {
+   "index": 429,
+   "problem_id": "Goedel-Pset-375583",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "high"
+  },
+  {
+   "index": 50,
+   "problem_id": "Goedel-Pset-1102336",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "medium"
+  },
+  {
+   "index": 278,
+   "problem_id": "Goedel-Pset-1580338",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "medium"
+  },
+  {
+   "index": 435,
+   "problem_id": "Goedel-Pset-384575",
+   "verdict": "misaligned",
+   "error_type": "false_claim",
+   "evidence": "第六次落地总路程=150+100(1+1/3+1/9+1/27+1/81)=150+100·121/81≈299.38；式中和=150(1+1/3+…+1/243)≈224.69，也不等于 299.2。",
+   "confidence": "high"
+  },
+  {
+   "index": 381,
+   "problem_id": "Goedel-Pset-269192",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "high"
+  },
+  {
+   "index": 354,
+   "problem_id": "Goedel-Pset-197773",
+   "verdict": "partial",
+   "error_type": "missing_answer",
+   "evidence": "只把方程改写为 (x-1)^4=2011，未求非实根之积；正确值为 (1+2011^(1/4)i)(1-2011^(1/4)i)=1+√2011。",
+   "confidence": "high"
+  },
+  {
+   "index": 389,
+   "problem_id": "Goedel-Pset-288018",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "high"
+  },
+  {
+   "index": 178,
+   "problem_id": "Goedel-Pset-1350440",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "medium"
+  },
+  {
+   "index": 60,
+   "problem_id": "Goedel-Pset-1114664",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "high"
+  },
+  {
+   "index": 124,
+   "problem_id": "Goedel-Pset-1239388",
+   "verdict": "misaligned",
+   "error_type": "false_claim; encoding_bug",
+   "evidence": "正确答案是 P(X>6-a)=P(X<a)=1-0.2=0.8，不是 0.7；由 h_symm 只有 P(6-a)=P(a)=0.2，形式化也没有任何 CDF/概率公理。",
+   "confidence": "high"
+  },
+  {
+   "index": 18,
+   "problem_id": "Goedel-Pset-1038443",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "medium"
+  },
+  {
+   "index": 586,
+   "problem_id": "Goedel-Pset-742878",
+   "verdict": "misaligned",
+   "error_type": "false_claim",
+   "evidence": "Σ_{k≥1} k^3/3^k = 33/8 = 4.125（如 k=1..4 部分和 1/3+8/9+1+256/81 已远超 1.5），不是 3/2。",
+   "confidence": "high"
+  },
+  {
+   "index": 67,
+   "problem_id": "Goedel-Pset-1125852",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "high"
+  },
+  {
+   "index": 601,
+   "problem_id": "Goedel-Pset-776064",
+   "verdict": "misaligned",
+   "error_type": "false_claim",
+   "evidence": "命题断言所有满足 a^5≡0 (mod b^2) 的 a,b 都有 a^2≢0 (mod b)，但 a=1,b=1（或 a=4,b=32）即反例；题目只要求举出一个反例，不是全称否定。",
+   "confidence": "high"
+  },
+  {
+   "index": 696,
+   "problem_id": "Goedel-Pset-981567",
+   "verdict": "misaligned",
+   "error_type": "false_claim",
+   "evidence": "a=1,b=c=12 满足 a>0、b=c、a<b、abc=144，但和为 25≠16；题给条件推不出 16（另有 4,6,6 得 16）。",
+   "confidence": "medium"
+  },
+  {
+   "index": 467,
+   "problem_id": "Goedel-Pset-451362",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "high"
+  },
+  {
+   "index": 666,
+   "problem_id": "Goedel-Pset-910650",
+   "verdict": "misaligned",
+   "error_type": "encoding_bug; false_claim",
+   "evidence": "1A=10+A，故一次项系数为 11+A、常数项为 11A，方程即 (x-11)(x-A)=0，任一 A∈{1..9} 都有正整数解；形式化把 p+q 写成 10+A 并断言无解。",
+   "confidence": "medium"
+  },
+  {
+   "index": 9038,
+   "problem_id": "Goedel-Pset-720350",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "high"
+  },
+  {
+   "index": 271,
+   "problem_id": "Goedel-Pset-1568602",
+   "verdict": "weak",
+   "error_type": "vacuous",
+   "evidence": "h1 p=81 与 h2 m=81 推出 p-m=0，与 h0 p-m=68 矛盾，前提不可满足（正确：p=81，m=13）。",
+   "confidence": "high"
+  },
+  {
+   "index": 432,
+   "problem_id": "Goedel-Pset-378405",
+   "verdict": "weak",
+   "error_type": "trivial; conclusion_restates_premise",
+   "evidence": "结论 ∃e f g h 只是重复前提 a,b,c,d 及 d<a+b+c，完全没有断言能构成梯形。",
+   "confidence": "high"
+  },
+  {
+   "index": 521,
+   "problem_id": "Goedel-Pset-578221",
+   "verdict": "weak",
+   "error_type": "tautology",
+   "evidence": "结论 2(Va+Vb+Vc)=4V+V_total 对定义的 V 恒成立（两边都等于 (4/3)R^3(α+β+γ)），并未断言该体积就是所求几何体的体积。",
+   "confidence": "high"
+  },
+  {
+   "index": 475,
+   "problem_id": "Goedel-Pset-465897",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "high"
+  },
+  {
+   "index": 346,
+   "problem_id": "Goedel-Pset-180041",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "high"
+  },
+  {
+   "index": 428,
+   "problem_id": "Goedel-Pset-375101",
+   "verdict": "partial",
+   "error_type": "missing_answer",
+   "evidence": "只算出对角线 √(15^2+20^2)=25，没有求绕该对角线旋转所得旋转体的体积。",
+   "confidence": "high"
+  },
+  {
+   "index": 145,
+   "problem_id": "Goedel-Pset-1280853",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "high"
+  },
+  {
+   "index": 170,
+   "problem_id": "Goedel-Pset-1330478",
+   "verdict": "partial",
+   "error_type": "weak_claim",
+   "evidence": "只断言 ∃x∈[3,4], x^(x/2)=12（真但无数值）；实际解 x≈3.7557，第二个定理给出的区间 [3.464,3.465] 根本不含解。",
+   "confidence": "medium"
+  },
+  {
+   "index": 108,
+   "problem_id": "Goedel-Pset-1208952",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "high"
+  },
+  {
+   "index": 9043,
+   "problem_id": "Goedel-Pset-843066",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "high"
+  },
+  {
+   "index": 353,
+   "problem_id": "Goedel-Pset-196495",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "high"
+  },
+  {
+   "index": 9026,
+   "problem_id": "Goedel-Pset-305579",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "high"
+  },
+  {
+   "index": 625,
+   "problem_id": "Goedel-Pset-814892",
+   "verdict": "weak",
+   "error_type": "vacuous; encoding_bug",
+   "evidence": "x:ℕ 下 7/23=0，故 7/23*x+…=0=899，前提为假、命题空转；玉米+土豆应为 8·2586/23=20688/23≈899.48，也不是 899。",
+   "confidence": "high"
+  },
+  {
+   "index": 672,
+   "problem_id": "Goedel-Pset-93368",
+   "verdict": "weak",
+   "error_type": "vacuous; encoding_bug",
+   "evidence": "h1 断言 ∀c, f^4(c)=0，而 f=x^2+2x 时（如 c=1）不成立，前提不可满足；题目问的是不同 c 的个数 2，结论中的 c 也不在 h1 的辖域内。",
+   "confidence": "medium"
+  },
+  {
+   "index": 188,
+   "problem_id": "Goedel-Pset-1379172",
+   "verdict": "partial",
+   "error_type": "weak_claim",
+   "evidence": "只证 xy≤81，未断言 x=y=9 时面积 81 可达，缺最优性/存在性。",
+   "confidence": "high"
+  },
+  {
+   "index": 404,
+   "problem_id": "Goedel-Pset-323774",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "high"
+  },
+  {
+   "index": 59,
+   "problem_id": "Goedel-Pset-111368",
+   "verdict": "misaligned",
+   "error_type": "false_claim",
+   "evidence": "19n≡5678 (mod 11) 即 8n≡2，最小 n=3（19·3=57≡2），不是 8（19·8=152≡9）。",
+   "confidence": "high"
+  },
+  {
+   "index": 650,
+   "problem_id": "Goedel-Pset-866060",
+   "verdict": "partial",
+   "error_type": "missing_answer",
+   "evidence": "只证明了配方与无实根两个引理，完全没有给出题面所求 ∫(Mx+N)/(x^2+px+q)^m dx 的公式。",
+   "confidence": "high"
+  },
+  {
+   "index": 514,
+   "problem_id": "Goedel-Pset-56758",
+   "verdict": "misaligned",
+   "error_type": "encoding_bug; false_claim",
+   "evidence": "0.145145145145 是有限小数 145145145145/10^12=29029029029/200000000000，num+den=229029029029≠1144；1144 对应循环小数 0.145145…=145/999。",
+   "confidence": "high"
+  },
+  {
+   "index": 496,
+   "problem_id": "Goedel-Pset-512057",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "high"
+  },
+  {
+   "index": 604,
+   "problem_id": "Goedel-Pset-776988",
+   "verdict": "misaligned",
+   "error_type": "encoding_bug",
+   "evidence": "∏_{n<k}(2n+1) 是前 k 个奇数之积（3·5·7·9…），不是前 k 个奇素数之积：k=3 时为 15 而非 105，故并非题面所问。",
+   "confidence": "medium"
+  },
+  {
+   "index": 331,
+   "problem_id": "Goedel-Pset-1707102",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "high"
+  },
+  {
+   "index": 508,
+   "problem_id": "Goedel-Pset-539145",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "high"
+  },
+  {
+   "index": 110,
+   "problem_id": "Goedel-Pset-1213219",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "low"
+  },
+  {
+   "index": 5,
+   "problem_id": "Goedel-Pset-1008515",
+   "verdict": "misaligned",
+   "error_type": "encoding_bug; false_claim",
+   "evidence": "无 ℝ 标注时按 ℕ 语义（已在 Lean 中确认）：1/3=0，左式=792000^0=1，右式=20·99^0=20，命题为假；正确值为 20∛99。",
+   "confidence": "high"
+  },
+  {
+   "index": 542,
+   "problem_id": "Goedel-Pset-629530",
+   "verdict": "misaligned",
+   "error_type": "false_claim; encoding_bug",
+   "evidence": "取 x=y=0 时两条前提均为 0=0，但结论 2xy=60 不成立；非退化时两条件又互相矛盾，两个外接圆半径的几何完全没有被编码。",
+   "confidence": "medium"
+  },
+  {
+   "index": 109,
+   "problem_id": "Goedel-Pset-1209654",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "high"
+  },
+  {
+   "index": 557,
+   "problem_id": "Goedel-Pset-666436",
+   "verdict": "misaligned",
+   "error_type": "false_claim",
+   "evidence": "374^2022 mod 1000：374^2≡876、^3≡624、^4≡376（此后偶数次为 376），故末三位是 376，不是 816。",
+   "confidence": "high"
+  },
+  {
+   "index": 350,
+   "problem_id": "Goedel-Pset-189215",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "high"
+  },
+  {
+   "index": 82,
+   "problem_id": "Goedel-Pset-1154774",
+   "verdict": "misaligned",
+   "error_type": "false_claim; encoding_bug",
+   "evidence": "(√8+√1+1)/3≈1.6095 不是根（代入约 95），实根≈0.5448；题面要求立方根形式 (∛p+∛q+1)/r 并求 p+q+r。",
+   "confidence": "high"
+  },
+  {
+   "index": 200,
+   "problem_id": "Goedel-Pset-1412045",
+   "verdict": "misaligned",
+   "error_type": "encoding_bug; false_claim",
+   "evidence": "17 又 1/9 = 154/9，形式化写成 17·(1/9)=17/9，两边立方根 ∛(17/9) 与 ∛(154/9) 不相等。",
+   "confidence": "high"
+  },
+  {
+   "index": 34,
+   "problem_id": "Goedel-Pset-1077271",
+   "verdict": "misaligned",
+   "error_type": "false_claim",
+   "evidence": "(x1+x2+x3)^2(y1+y2)=2548 有解：S=7,T=52（15·51=765 组）与 S=14,T=13（78·12=936 组），共 1701 组；命题却断言无解。",
+   "confidence": "high"
+  },
+  {
+   "index": 269,
+   "problem_id": "Goedel-Pset-1567503",
+   "verdict": "partial",
+   "error_type": "weak_claim; extra_premise",
+   "evidence": "题面对任意满足 x^8+y^8≤1 的实数 x,y 证明；形式化额外加了 x≥0、y≥0、x≥y（题面没有），只覆盖一个子集。",
+   "confidence": "medium"
+  },
+  {
+   "index": 556,
+   "problem_id": "Goedel-Pset-663919",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "high"
+  },
+  {
+   "index": 612,
+   "problem_id": "Goedel-Pset-791986",
+   "verdict": "weak",
+   "error_type": "vacuous",
+   "evidence": "A,B,C∈ℝ 要求三根共轭封闭：v-2i 与 v+7i 共轭需 Im v=-5/2，此时 3v+5 虚部非零且无法配对，故不存在这样的 v，前提不可满足、结论空转。",
+   "confidence": "medium"
+  },
+  {
+   "index": 20,
+   "problem_id": "Goedel-Pset-1046804",
+   "verdict": "weak",
+   "error_type": "tautology; missing_answer",
+   "evidence": "结论只是算术恒等式 C(6,2)=15，与 (x+1/√x)^6 的常数项无关（常数项来自 k=4，系数为 C(6,4)=15），未断言常数项是 15。",
+   "confidence": "low"
+  },
+  {
+   "index": 275,
+   "problem_id": "Goedel-Pset-1574476",
+   "verdict": "misaligned",
+   "error_type": "encoding_bug; false_claim",
+   "evidence": "y 未绑定（autoImplicit 会将其隐含全称），且 S 是整数集而非格点集：对任意 y，S={x | x^2-y^2=N} 至多 2 元，card=30 为假；30 本身才是原题答案。",
+   "confidence": "medium"
+  },
+  {
+   "index": 407,
+   "problem_id": "Goedel-Pset-327003",
+   "verdict": "misaligned",
+   "error_type": "false_claim; encoding_bug",
+   "evidence": "Lean 中 Real.sqrt(负数)=0 且 a/0=0：取 x=0 得 2/√(-2)=0，故 ∃y 成立而 x>2 不成立，双条件为假；正确定义域是 x>2。",
+   "confidence": "high"
+  },
+  {
+   "index": 669,
+   "problem_id": "Goedel-Pset-916458",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "high"
+  },
+  {
+   "index": 23,
+   "problem_id": "Goedel-Pset-1054659",
+   "verdict": "weak",
+   "error_type": "trivial; encoding_bug",
+   "evidence": "isHyperbola 定义为 ∃x y, (x-h)^2/a^2-(y-k)^2/b^2=d，对任何 d>0 都可满足（如 x=1+√6,y=1），证明的是恒真命题；且 b=2 与配方结果 (x-1)^2-4(y-1)^2=5 不符。",
+   "confidence": "medium"
+  },
+  {
+   "index": 153,
+   "problem_id": "Goedel-Pset-1292224",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "high"
+  },
+  {
+   "index": 572,
+   "problem_id": "Goedel-Pset-705181",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "high"
+  },
+  {
+   "index": 45,
+   "problem_id": "Goedel-Pset-1090964",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "high"
+  },
+  {
+   "index": 587,
+   "problem_id": "Goedel-Pset-743032",
+   "verdict": "partial",
+   "error_type": "missing_answer",
+   "evidence": "只验证 (p,q)=(7,3) 这一组解（13,17,7,13,11 均为素数），没有求出或断言全部满足条件的素数对。",
+   "confidence": "high"
+  },
+  {
+   "index": 307,
+   "problem_id": "Goedel-Pset-1648582",
+   "verdict": "misaligned",
+   "error_type": "false_claim; encoding_bug",
+   "evidence": "h2 恒真（∀x,∃!y,y=f x），取 x0=1,y0=0 满足全部前提但 0≠3-2+2=3；切线条件根本没编码，正确切线为 y=-x 与 y=8x-22。",
+   "confidence": "high"
+  },
+  {
+   "index": 633,
+   "problem_id": "Goedel-Pset-829893",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "high"
+  },
+  {
+   "index": 455,
+   "problem_id": "Goedel-Pset-435339",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "high"
+  },
+  {
+   "index": 698,
+   "problem_id": "Goedel-Pset-983149",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "high"
+  },
+  {
+   "index": 558,
+   "problem_id": "Goedel-Pset-667116",
+   "verdict": "weak",
+   "error_type": "tautology",
+   "evidence": "结论 1·(1/199)=1/199 是恒真算术式，未断言所求概率 100/C(200,2)=1/199。",
+   "confidence": "medium"
+  },
+  {
+   "index": 46,
+   "problem_id": "Goedel-Pset-1091750",
+   "verdict": "weak",
+   "error_type": "trivial; conclusion_restates_premise",
+   "evidence": "结论 (a+b)/2=(c+d)/2 直接由 h5 a+b=c+d 得到，与四边形、交点连线、中点都无关。",
+   "confidence": "high"
+  },
+  {
+   "index": 450,
+   "problem_id": "Goedel-Pset-414047",
+   "verdict": "partial",
+   "error_type": "weak_claim",
+   "evidence": "log8(5x)=3 得 x=512/5，精确值 log_x125=3ln5/(9ln2-ln5)≈1.043083，而 10428/10000=1.0428 只是近似值。",
+   "confidence": "medium"
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+[
+ {"problem_id": "Goedel-Pset-1308849", "verdict": "misaligned", "error_type": "semantic_drift", "evidence": "formal 把条件换成 x=⌊x⌋+(x-⌊x⌋)/2(即小数部分为 1/2),与上取整/下取整的原方程无关;该集合平方和约 41.25,也不等于 85"},
+ {"problem_id": "Goedel-Pset-1303817", "verdict": "misaligned", "error_type": "encoding_bug", "evidence": "h₀ 只描述“个位不是 5 且后四位不全为 5”,既不限制用 1-5 不重复也不是五位数,该集合远大于 36;答案 36 本身正确但未被表达"},
+ {"problem_id": "Goedel-Pset-1301052", "verdict": "aligned", "error_type": "", "evidence": "3x-15=9^{5/2}=243 ⇒ x=86"},
+ {"problem_id": "Goedel-Pset-1307772", "verdict": "misaligned", "error_type": "false_claim", "evidence": "四次平方末值应为 164833-354144i,formal 断言 165633-112896i;且实值分支(-z²)从未被使用"},
+ {"problem_id": "Goedel-Pset-1305743", "verdict": "weak", "error_type": "vacuous", "evidence": "只算 60-40=20,没有表达“至多 20 个不含任何配料”的最优性(需要证明其余三组可全部并入 40 个葡萄干饼干)"},
+ {"problem_id": "Goedel-Pset-1306448", "verdict": "aligned", "error_type": "", "evidence": "整除条件与最终周期性的表述与原题一致"},
+ {"problem_id": "Goedel-Pset-1300418", "verdict": "misaligned", "error_type": "semantic_drift", "evidence": "formal 只断言 C(10,3)=120,完全没有展开式;系数 120 是巧合(实际为 80+40=120)"},
+ {"problem_id": "Goedel-Pset-1302569", "verdict": "malformed", "error_type": "encoding_bug", "evidence": "h₃ 中的 s 未在绑定中声明,语句无法编译;数值 58.18 对应 120×108=6s² 的 s³/1728,本身正确"},
+ {"problem_id": "Goedel-Pset-1307124", "verdict": "aligned", "error_type": "", "evidence": "原题答案是不存在,formal 由正性与递推推出 False"},
+ {"problem_id": "Goedel-Pset-1307768", "verdict": "misaligned", "error_type": "conclusion_mismatch", "evidence": "formal 只有六个相等正实数与 a+c+e=b+d+f,结论是 a+d=b+e 等代数等式,与六边形 AD、BE、CF 共点无任何对应"},
+ {"problem_id": "Goedel-Pset-1303798", "verdict": "aligned", "error_type": "", "evidence": "36km/h=10m/s,40s 走 400m,减去车长 175m 得站台 225m"},
+ {"problem_id": "Goedel-Pset-1307493", "verdict": "aligned", "error_type": "", "evidence": "0.0707...=7/99,7*99=693"},
+ {"problem_id": "Goedel-Pset-1307862", "verdict": "aligned", "error_type": "", "evidence": "选项 D 即三角不等式,dist A B ≤ dist A P + dist P B"},
+ {"problem_id": "Goedel-Pset-1303320", "verdict": "misaligned", "error_type": "semantic_drift;condition_loss", "evidence": "所谓“共圆条件” (D₁-A₁)(C₂-B₂)=(C₁-B₁)(D₂-A₂) 实为 AD∥BC(梯形),不是四点共圆;“内接于圆”这一前提被替换成另一条件"},
+ {"problem_id": "Goedel-Pset-1308426", "verdict": "aligned", "error_type": "", "evidence": "E、F 捆绑后 5!×2=240"},
+ {"problem_id": "Goedel-Pset-1302329", "verdict": "misaligned", "error_type": "false_claim", "evidence": "¬(r→p∨q) 与 (¬r→¬p∧¬q) 并不等价(取 r=p=真,q=假,左假右真);且真正的否定 r∧¬p∧¬q 不在选项中"},
+ {"problem_id": "Goedel-Pset-1301841", "verdict": "weak", "error_type": "vacuous", "evidence": "a,b,c,d 被直接假定为 -9,0,0,27/4,结论只是 -9+6.75=-2.25;三个弓形的几何完全未出现,且面积为负不合常理"},
+ {"problem_id": "Goedel-Pset-1306270", "verdict": "aligned", "error_type": "", "evidence": "C、D 到原点的对称即 180° 旋转,对应选项 E;formal 用 cos π、sin π 验证 (-x,-y)"}
+]

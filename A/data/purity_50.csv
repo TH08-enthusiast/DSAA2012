@@ -1,0 +1,213 @@
+﻿index,problem_id,verdict,error_type,evidence,informal_chars,formal_chars_clean,informal_statement,formal_statement_clean
+1,Goedel-Pset-1003219,aligned,,速度 30、时间 38 作前提，结论距离 1140 正确,118,197,An airplane flies some miles in 38 hours. Its average speed is 30 miles per hour. How many miles did the airplane fly?,"theorem airplane_distance_calculation
+    (speed : ℝ) (time : ℝ)
+    (h_speed : speed = 30)
+    (h_time : time = 38) :
+    speed * time = 1140 := by sorry
+example : (30 : ℝ) * 38 = 1140 := by sorry"
+2,Goedel-Pset-1020418,aligned,,"导数 ≤0 on (0,1) 蕴含 a≤-4，与题目答案一致",137,249,"If the function $f(x)=x^{2}+2x+a\ln x$ is monotonically decreasing on $(0,1)$, then the range of values for the real number $a$ is _____.","theorem monotone_decreasing_implies_a_bound
+  (a : ℝ)
+  (h_monotone : ∀ x ∈ Set.Ioo 0 1,
+    HasDerivAt (fun x => x^2 + 2*x + a * Real.log x)
+      (2*x + 2 + a/x) x)
+  (h_decreasing : ∀ x ∈ Set.Ioo 0 1,
+    2*x + 2 + a/x ≤ 0) :
+  a ≤ -4 := by sorry"
+3,Goedel-Pset-1026346,weak,vacuous,"前提 m=120,p=120,l=60 与 m+l+p=180、m+p+l=360 矛盾，命题空转；且未建模正六边形",88,206,What is the degree measure of angle $MLO$ when polygon $LMNOPQ$ forms a regular hexagon?,"theorem lean_workbook_plus_19357  (m l p : ℕ)
+  (h₀ : 0 < m ∧ 0 < l ∧ 0 < p)
+  (h₁ : m + l + p = 180)
+  (h₂ : m = 120)
+  (h₃ : p = 120)
+  (h₄ : l = 180 - 120)
+  (h₅ : m + p + l = 360)
+  : l = 60 := by sorry"
+4,Goedel-Pset-104450,misaligned,false_claim;encoding_bug,把角度当弧度用（cos(90-3x) 在 Lean 中是弧度），另有 0<x<90、0<3x<90 时存在多个解；x=45 甚至使 sin5x<0，不是答案,195,164,"The sides of an isosceles triangle are $\sin x$, $\sin x$, and $\sin 5x$. Its vertex angle is $3x$. (All angle measurements are in degrees.) Enter all possible values of $x$, separated by commas.","theorem lean_workbook_plus_78055  (x : ℝ)
+  (h₀ : 0 < x ∧ x < 90)
+  (h₁ : Real.sin x = Real.cos (90 - 3 * x))
+  (h₂ : 0 < 3 * x ∧ 3 * x < 90) :
+  x = 45 := by sorry"
+5,Goedel-Pset-1048962,partial,partial_formalization,只验算前 12 项，未断言第 614 项（应为 89）,174,242,The first term of a sequence is $3107$. Each succeeding term is the sum of the squares of the digits of the previous term. What is the $614^{\text{th}}$ term of the sequence?,"theorem lean_workbook_plus_81988 :
+  (3107, 3^2 + 1^2 + 0^2 + 7^2, 3^2 + 9^2, 3^2 + 7^2, 5^2 + 8^2, 5^2 + 9^2, 8^2 + 9^2, 1^2 + 4^2 + 5^2, 4^2 + 2^2, 2^2 + 0^2, 4^2, 1^2 + 6^2) = (3107, 59, 106, 37, 58, 89, 145, 42, 20, 4, 16, 37) := by sorry"
+6,Goedel-Pset-1070011,aligned,,面积 2∫₀ᵃ x√((a-x)/(a+x))dx = (a²/2)(4-π)，计算正确,121,183,"On the coordinate plane, find the area of the part enclosed by the curve  $C: (a+x)y^2=(a-x)x^2\ (x\geq 0)$  for  $a>0$ .","theorem curve_area (a : ℝ) (ha : a > 0) :
+  let f (x : ℝ) := (a - x) * x^2 / (a + x)
+  let curve_area := 2 * ∫ x in (0)..(a), √(f x)
+  curve_area = (a^2/2) * (4 - Real.pi) := by sorry"
+7,Goedel-Pset-1086737,aligned,,"由 x-y=9 与 3^x4^y=3^9 得 y=0,x=9，答案正确",51,106,"if 3 ^ x * 4 ^ y = 19683 and x – y = 9 , then x = ?","theorem lean_workbook_52725  (x y : ℕ)
+  (h₀ : 3^x * 4^y = 19683)
+  (h₁ : x - y = 9) :
+  x = 9 := by sorry"
+8,Goedel-Pset-1092311,aligned,,双曲线需分母异号：m+2>0 且 m-2<0，即 -2<m<2,121,109,The equation $$\frac{x^2}{m+2} + \frac{y^2}{m-2} = 1$$ represents a hyperbola. The range of values for $m$ is __________.,"theorem lean_workbook_35394  (m : ℝ)
+  (h₀ : 0 < m + 2)
+  (h₁ : m - 2 < 0) :
+  m ∈ Set.Ioo (-2) 2 := by sorry"
+9,Goedel-Pset-1110845,aligned,,∀x 不等式 <0 的充要范围为 m≤-1 或 m>5/3，与结论一致,153,135,"If the solution set of the inequality $(1-m^2)x^2-(1+m)x-1<0$ with respect to $x$ is $\mathbb{R}$, then the range of the real number $m$ is \_\_\_\_\_\_.","theorem quadratic_inequality_solution_set (m : ℝ) :
+  (∀ x : ℝ, (1 - m^2) * x^2 - (1 + m) * x - 1 < 0) →
+  m ≤ -1 ∨ m > 5/3 := by sorry"
+10,Goedel-Pset-1123012,misaligned,false_claim,n=8 满足全部前提但 8≤7 不成立；结论的上界 7 无依据,99,257,For how many integers \( n \) is it true that \( \sqrt{n + 2} \le \sqrt{3n + 1} < \sqrt{5n - 8} \)?,"theorem lean_workbook_plus_32175  (n : ℕ)
+  (h₀ : 1 ≤ n)
+  (h₁ : 0 < n + 2)
+  (h₂ : 0 < 3 * n + 1)
+  (h₃ : 0 < 5 * n - 8)
+  (h₄ : Real.sqrt (n + 2) ≤ Real.sqrt (3 * n + 1))
+  (h₅ : Real.sqrt (3 * n + 1) < Real.sqrt (5 * n - 8)) :
+  5 ≤ n ∧ n ≤ 7 := by sorry"
+11,Goedel-Pset-1192466,aligned,,平均数等式解出 x=16，正确,102,112,"The average (arithmetic mean) of 20, 40, and 60 is 8 more than the average of 10, 70, and what number?","theorem arithmetic_mean_problem :
+  ∀ x : ℚ,
+  (20 + 40 + 60) / 3 = (10 + 70 + x) / 3 + 8 →
+  x = 16 := by sorry"
+12,Goedel-Pset-1215014,weak,vacuous,只断言 1/7*(7/2)=1/2 的常数算术，未形式化混合物的比例关系,153,72," if a mixture is 1 ⁄ 7 alcohol by volume and 2 ⁄ 7 water by volume , what is the ratio of the volume of alcohol to the volume of water in this mixture ? ","theorem lean_workbook_plus_73114 :
+  1 / 7 * (7 / 2) = 1 / 2 := by sorry"
+13,Goedel-Pset-1336237,weak,vacuous,只断言 5*(10-4)+2*(10-6)=38 的常数算术,185,81," If the normal hours of operation of Jean's business are 4 pm to 10p every day Monday through Friday, and from 6 pm to 10 pm on weekends, how many hours is the business open in a week? ","theorem lean_workbook_plus_49807 :
+  5 * (10 - 4) + 2 * (10 - 6) = 38 := by sorry"
+14,Goedel-Pset-1355207,misaligned,false_claim,枚举验证满足周长 20、三角不等式的整数边四元组共 33 个（按循环排列 75 个），124 错误；三个辅助定理与计数无关,105,443,How many different convex cyclic quadrilaterals are there with integer sides and a perimeter equal to 20?,"theorem binom_19_3 : Nat.choose 19 3 = 969 := by sorry
+theorem binom_10_3 : Nat.choose 10 3 = 120 := by sorry
+theorem cyclic_quad_count :
+  let total_partitions := Nat.choose 19 3
+  let invalid_cases := 4 * Nat.choose 10 3
+  let square_count := 1
+  let rectangle_count := 3
+  let remaining_cases := (total_partitions - invalid_cases - square_count - 2 * rectangle_count) / 4
+  square_count + rectangle_count + remaining_cases = 124 := by sorry"
+15,Goedel-Pset-1358114,misaligned,false_claim;condition_loss,三角形不等式被写成 m+1+m+2>m+1（即 m+2>0），m=0.5 满足前提却违反 1<m，命题为假,125,192," Given that $m$, $m+1$, and $m+2$ are the lengths of the sides of an obtuse triangle, find the range of the real number $m$. ","theorem lean_workbook_plus_39362  (m : ℝ)
+  (h₀ : 0 < m)
+  (h₁ : m + 1 + m + 2 > m + 1)
+  (h₂ : m + 2 > m + 1)
+  (h₃ : (m + 2)^2 > m^2 + (m + 1)^2)
+  (h₄ : m < 3) :
+  1 < m ∧ m < 3 := by sorry"
+16,Goedel-Pset-1429751,misaligned,encoding_bug;false_claim,1101 与 111 是二进制写法却按十进制解释：1101*111=122211≠1001111；正确答案 1011011₂,75,67,Find the product of $1101_2 \cdot 111_2$ and express your answer in base 2.,theorem lean_workbook_plus_55964 : 1101 * 111 = 1001111 := by sorry
+17,Goedel-Pset-1488178,weak,vacuous,前提要求 (x+1)%m=y 且 (y+1)%m=x，仅 m=2 可行，与 Odd m 矛盾，前提不可满足；未编码循环序列,163,188,"Prove that if a circular sequence without repetitions $\Phi_{m}$ contains zero and consists of an odd number of elements, then the number of its elements is three.","theorem lean_workbook_28589  (m : ℕ)
+  (h₀ : 0 < m)
+  (h₁ : Odd m)
+  (h₂ : ∃ x y, x ∈ Finset.range m ∧ y ∈ Finset.range m ∧ x ≠ y ∧ (x + 1) % m = y ∧ (y + 1) % m = x) :
+  m = 3 := by sorry"
+18,Goedel-Pset-1542644,aligned,,代入 sin(x+π/3)=1/3 得 -1/3-(-7/9)=4/9，正确,157,133,"Given that $\sin\left(x + \frac{\pi}{3}\right) = \frac{1}{3}$, find the value of $\sin\left(\frac{5\pi}{3} - x\right) - \cos\left(2x - \frac{\pi}{3}\right)$.","theorem sin_cos_value
+  (x : ℝ)
+  (h : sin (x + Real.pi/3) = 1/3) :
+  sin (5*Real.pi/3 - x) - cos (2*x - Real.pi/3) = 4/9 := by sorry"
+19,Goedel-Pset-1543389,weak,vacuous;condition_loss,等比数列条件被替换为“被 3 整除”；7n+1≡3a 与 8n+1≡3b 推出 n≡0 与 n≡2 mod 3，前提矛盾，命题空转,187,150,"If both \( 7n+1 \) and \( 8n+1 \) can be represented as the sum of three distinct positive integers in a geometric progression, what is the smallest value of the positive integer \( n \)?","theorem lean_workbook_plus_60506  (n : ℕ)
+  (h₀ : 0 < n)
+  (h₁ : ∃ a : ℕ, 7 * n + 1 = 3 * a)
+  (h₂ : ∃ b : ℕ, 8 * n + 1 = 3 * b) :
+  6 ≤ n := by sorry"
+20,Goedel-Pset-1555742,aligned,,36/x=12 → x=3，正确,131,105,"If a number is divided by a certain value, it is reduced by 24. The number is 36. What is the value by which the number is divided?","theorem division_reduction_problem {x : ℝ} (hx : x > 0)
+    (h_eq : 36 / x = 36 - 24) : x = 3 := by sorry"
+21,Goedel-Pset-1677080,partial,weak_claim,"只断言 ≤(√5+2)/4，未断言可取到（极值需最优性+存在性）；且额外加入 a,b>0",119,155," Given that $a, b \in \mathbb{R}$, and $a + b = 4$, find the maximum value of $\frac{1}{a^2 + 1} + \frac{1}{b^2 + 1}$. ","theorem lean_workbook_plus_39267  (a b : ℝ)
+  (h₀ : 0 < a ∧ 0 < b)
+  (h₁ : a + b = 4) :
+  1 / (a^2 + 1) + 1 / (b^2 + 1) ≤ (Real.sqrt 5 + 2) / 4 := by sorry"
+22,Goedel-Pset-1682321,misaligned,false_claim;semantic_drift,"“交点不超过 2”应为 {1/3,3,-6}（过交点或平行），Lean 却用“三线共点”并给出 {-3,-6}；a=1/3 时等价式两边矛盾",192,158,"If the number of intersection points among the three lines $x + y + 1 = 0$, $2x - y + 8 = 0$, and $ax + 3y - 5 = 0$ does not exceed 2, then the set of all possible values of $a$ is __________.","theorem lean_workbook_plus_48659 (a : ℝ) : (a ∈ ({-3, -6} : Finset ℝ) ↔ (∃! x : ℝ, ∃! y : ℝ, x + y + 1 = 0 ∧ 2*x - y + 8 = 0 ∧ a*x + 3*y - 5 = 0)) := by sorry"
+23,Goedel-Pset-1701104,aligned,,14! 起均被 100 整除，7!≡40 mod 100，正确,85,110,Calculate the last two digits of the following sum: $$7! + 14! + 21! + \cdots + 98!$$,"theorem sum_factorial_last_digits :
+  (7! + ∑ k in Finset.range 13, (7 + 7 * (k + 1))!) % 100 = 40 := by sorry"
+24,Goedel-Pset-217322,aligned,,2x+5y=3 → 4^x32^y=2^(2x+5y)=8，正确,60,106,"Given $2x+5y-3=0$, find $4^{x} \cdot 32^{y} = \_\_\_\_\_\_$.","theorem four_times_thirtytwo_eq_eight {x y : ℝ} (h : 2*x + 5*y = 3) :
+  (4:ℝ)^x * (32:ℝ)^y = 8 := by sorry"
+25,Goedel-Pset-283595,aligned,,由 a+b+g=360-BHG、c+d+e+f=360-JHD、BHG+JHD=180 得 540；依赖未给出的图形假设，代数自洽,130,346,"In Figure 1, \(BD\), \(FC\), \(GC\), and \(FE\) are straight lines. If \(z = a + b + c + d + e + f + g\), find the value of \(z\).","theorem angle_sum_in_configuration
+    (a b c d e f g : ℝ)
+    (quad_ABHG : a + b + g + angle_BHG = 360)
+    (ext_angle_CFJ : c + f = angle_CJE)
+    (quad_JHDE : c + f + e + d + angle_JHD = 360)
+    (straight_line : angle_BHG + angle_JHD = 180)
+    (angle_CJE : ℝ) (angle_BHG : ℝ) (angle_JHD : ℝ)
+    : a + b + c + d + e + f + g = 540 := by sorry"
+26,Goedel-Pset-305579,aligned,,x≡14 mod 19 → 3x+15≡57≡0 mod 19，正确,121,113,"If $5x + 9 \equiv 3 \pmod{19}$, then what integer between $0$ and $18$, inclusive, is $3x + 15$ congruent to modulo $19$?","theorem lean_workbook_plus_46441  (x : ℕ)
+  (h₀ : 5 * x + 9 ≡ 3 [MOD 19]) :
+  3 * x + 15 ≡ 0 [MOD 19] := by sorry"
+27,Goedel-Pset-312118,misaligned,encoding_bug;condition_loss,a 0 未被约束却计入 ∑_{k=0}^n a k（应为 a1..an），取 a0=1 时 n=0 即反例；和式差一项,183,221,"If the geometric sequence $\{a_n\}$ satisfies $a_2 + a_4 = 20$ and $a_3 + a_5 = 40$, then the common ratio $q = \boxed{2}$; the sum of the first $n$ terms $S_n = \boxed{2^{n+1} - 2}$.","theorem lean_workbook_plus_20336  (q : ℝ)
+  (a : ℕ → ℝ)
+  (h₀ : ∀ n, a (n + 2) = a (n + 1) * q)
+  (h₁ : a 2 + a 4 = 20)
+  (h₂ : a 3 + a 5 = 40) :
+  q = 2 ∧ ∀ n, ∑ k in Finset.range (n + 1), a k = 2^(n + 1) - 2 := by sorry"
+28,Goedel-Pset-36346,aligned,,"枚举验证仅 (42,45)/(45,42) 满足，m+n=87 正确",136,155," Two positive integers  $m, n$  satisfy the two equations  $m^2 + n^2 = 3789$  and  $gcd (m, n) + lcm (m, n) = 633$ . Compute  $m + n$ .","theorem lean_workbook_42564  (m n : ℕ)
+  (h₀ : 0 < m ∧ 0 < n)
+  (h₁ : m^2 + n^2 = 3789)
+  (h₂ : Nat.gcd m n + Nat.lcm m n = 633) :
+  m + n = 87 := by sorry"
+29,Goedel-Pset-391673,misaligned,false_claim,由比例链得 abcd/hife = 243/160000 ≈ 0.00152，不是 17.28,152,281,"if a / b = 1 / 3, b / c = 2, c / d = 1 / 2, d / e = 3, e / f = 1 / 10, f / g = 3 / 4, g / h = 1/5, and h / i = 5, then what is the value of abcd / hife?","theorem lean_workbook_25663  (a b c d e f g h i : ℝ)
+  (h₀ : a / b = 1 / 3)
+  (h₁ : b / c = 2)
+  (h₂ : c / d = 1 / 2)
+  (h₃ : d / e = 3)
+  (h₄ : e / f = 1 / 10)
+  (h₅ : f / g = 3 / 4)
+  (h₆ : g / h = 1 / 5)
+  (h₇ : h / i = 5) :
+  a * b * c * d / (h * i * f * e) = 17.28 := by sorry"
+30,Goedel-Pset-402589,weak,vacuous;encoding_bug,h1 得 a=4 或 0（h3 取 4）、h2 得 a=0 或 -4（h4 取 0），前提矛盾；切点条件被写成 (a±2)²=4，未编码相切,142,196,"Given the hyperbola $x^2 - \frac{y^2}{4} = 1$ whose asymptotes are tangent to the circle $(x-a)^2 + y^2 = 4$ ($a > 0$), find the value of $a$.","theorem lean_workbook_plus_35777  (a : ℝ)
+  (h₀ : 0 < a)
+  (h₁ : (a - 2)^2 + (0 - 0)^2 = 4)
+  (h₂ : (a + 2)^2 + (0 - 0)^2 = 4)
+  (h₃ : 0 < a - 2)
+  (h₄ : 0 < a + 2) :
+  a = Real.sqrt 5 := by sorry"
+31,Goedel-Pset-49725,aligned,,"n 偶数时 C(n,2)=n(n-1)/2=(n/2)(n-1)，正确",105,100, How many ways can you choose 2 objects from a set of $n$ objects where $n$ is an even positive integer? ,theorem lean_workbook_plus_23325 (n : ℕ) (h : Even n) : (n.choose 2) = (n / 2) * (n - 1) := by sorry
+32,Goedel-Pset-509447,aligned,,线性方程组解 x=28，正确,77,87,"If x + y = 20 and x - y = 36 for integers of x and y, what is the value of x?",theorem solve_system (x y : ℤ) (h1 : x + y = 20) (h2 : x - y = 36) : x = 28 := by sorry
+33,Goedel-Pset-547735,misaligned,encoding_bug;false_claim,1.9999999999999998 在 ℝ 中是精确有理数，解出 x/y=0.6666666666666666≠2/3，命题为假,175,151, The compounded ratio of some ratios including ( 6 : 11 ) and ( 11 : 2 ) is 1.9999999999999998. What is the missing ratio if it is known that it is the first in the sequence? ,"theorem lean_workbook_11599  (x y : ℝ)
+  (h₀ : 0 < x ∧ 0 < y)
+  (h₁ : (x / y) * (6 / 11) * (11 / 2) = 1.9999999999999998) :
+  x / y = 2 / 3 := by sorry"
+34,Goedel-Pset-570048,weak,vacuous,6*30*120=21600 只是常数算术，前提也是同样的常数等式,194,117,An athlete's heart beats an average of 120 times per minute while running. How many times does the athlete's heart beat during a 30-mile race if the athlete runs at a pace of 6 minutes per mile?,"theorem lean_workbook_plus_62778  (h₀ : 6 * 30 = 180)
+  (h₁ : 180 * 120 = 21600) :
+  6 * 30 * 120 = 21600 := by sorry"
+35,Goedel-Pset-595523,aligned,,"不等式组唯一整数解 n=8,m=20，2n+m=36，正确",175,145,"Integers \( n \) and \( m \) satisfy the inequalities \( 3n - m < 5 \), \( n + m > 26 \), and \( 3m - 2n < 46 \). What values can \( 2n + m \) take? List all possible options.","theorem lean_workbook_plus_39326  (n m : ℤ)
+  (h₀ : 3 * n - m < 5)
+  (h₁ : n + m > 26)
+  (h₂ : 3 * m - 2 * n < 46) :
+  2 * n + m = 36 := by sorry"
+36,Goedel-Pset-635581,weak,vacuous;encoding_bug,"∀x 在 x=6、-3 处因分母为 0（Lean 中 a/0=0）迫使 b=0、a=0，进而前提不可满足；未加 x≠6,x≠-3",141,156,"Find constants \(A\) and \(B\) such that
+\[\frac{4x-3}{x^2-3x-18} = \frac{A}{x-6} + \frac{B}{x+3}.\]
+Write your answer in the form \((A,B)\).","theorem lean_workbook_plus_79707  (a b : ℝ)
+  (h₀ : ∀ x, (4 * x - 3) / (x^2 - 3 * x - 18) = a / (x - 6) + b / (x + 3)) :
+  a = 7 / 3 ∧ b = 5 / 3 := by sorry"
+37,Goedel-Pset-68451,aligned,,"顶点式 a(x-2)²-1 过 (-1,8) 得 a=1，f=x²-4x+3，正确",155,156,"Given the vertex of the parabola of a quadratic function is (2, -1), and it passes through the point (-1, 8), find the equation of this quadratic function.","theorem quadratic_unique_form {f : ℝ → ℝ} (h_quad : ∃ a : ℝ, ∀ x, f x = a * (x - 2)^2 - 1)
+    (h_point : f (-1) = 8) : ∀ x, f x = x^2 - 4*x + 3 := by sorry"
+38,Goedel-Pset-720350,aligned,,提取 2^1998 得 11，对应选项 C；选择题格式 A) 未被 has_options 正则识别,141,100,"Find the value of $k$ if $3 \cdot 2^{2001} - 3 \cdot 2^{2000} - 2^{1999} + 2^{1998} = k \cdot 2^{1998}$.
+A) 9  
+B) 10  
+C) 11  
+D) 13  
+E) 14","theorem power_two_equation_k :
+  3 * 2^2001 - 3 * 2^2000 - 2^1999 + 2^1998 = 11 * 2^1998 := by sorry"
+39,Goedel-Pset-722118,aligned,,"虚部为 0 得 b(3a²-b²)=107 → a=6,b=1，实部 c=a³-3ab²=198，正确",113,138,"If \( a, b, c \) are positive integers and satisfy \( c=(a+b i)^{3}-107 i \), where \( i^{2}=-1 \), find \( c \).","theorem complex_cube_minus_107i :
+  ∀ (a b : ℕ), a > 0 → b > 0 →
+  (3 * a^2 * b - b^3 - 107 = 0) →
+  (a^3 - 3 * a * b^2 = 198) := by sorry"
+40,Goedel-Pset-727431,misaligned,false_claim,x=±2 联立得 5f(4)=-3，即 f(4)=-3/5，不是 -3,112,113,"The function $f(x)$ satisfies the equation   
+\[f(2^x) + xf(2^{-x}) = 3\] for all real numbers $x$. Find $f(4)$.","theorem function_value_at_four (f : ℝ → ℝ)
+    (h : ∀ x : ℝ, f (2^x) + x * f (2^(-x)) = 3) : f 4 = -3 := by sorry"
+41,Goedel-Pset-772279,aligned,,"由 {a,b}={a²,b²} 且 a≠b、ab≠0 得 a,b 为三次单位根，a+b=-1，正确",144,143,"Given two distinct complex numbers $a$ and $b$ such that $ab \neq 0$, if the set $\{a, b\}$ equals $\{a^2, b^2\}$, then find the value of $a+b$.","theorem complex_square_set_sum {a b : ℂ} (hab : a ≠ b) (hab_nz : a * b ≠ 0)
+    (hset : ({a, b} : Set ℂ) = {a^2, b^2}) : a + b = -1 := by sorry"
+42,Goedel-Pset-828148,misaligned,false_claim,"tan x∈{1,1/3} 在 [0,2π] 内共 4 个解，不是 6 个",115,254,"Determine the number of solutions to
+\[3\sin^2 x - 4\sin x \cos x + \cos^2 x = 0\]
+in the range $0 \le x \le 2\pi$.","theorem trig_equation_solutions (x : ℝ) (h_range : 0 ≤ x ∧ x ≤ 2 * Real.pi) :
+  let f := fun x => 3 * Real.sin x ^ 2 - 4 * Real.sin x * Real.cos x + Real.cos x ^ 2
+  ∃! (s : Finset ℝ), (∀ x ∈ s, f x = 0 ∧ 0 ≤ x ∧ x ≤ 2 * Real.pi) ∧ s.card = 6 := by sorry"
+43,Goedel-Pset-843066,aligned,,"C(5,3)/C(7,3)=10/35=2/7，正确",180,312,"in a box of 7 pencils , a total of 2 are defective . if a customer buys 3 pencils selected at random from the box , what is the probability that neither pencils will be defective ?","theorem defective_pencils_probability :
+  let total_pencils : ℕ := 7
+  let defective_pencils : ℕ := 2
+  let selection_size : ℕ := 3
+  let non_defective_pencils : ℕ := total_pencils - defective_pencils
+  (choose non_defective_pencils selection_size : ℚ) /
+  (choose total_pencils selection_size) = 2/7 := by sorry"
+44,Goedel-Pset-853817,weak,vacuous,末三位 2B7 均不被 8 整除，前提不可满足，故 B=3∨B=6 空转；题目实际无可行 B,123,125,"If $993\,487\,2B7$ is divisible by $8,$ where $B$ represents a single digit, what is the sum of the possible values of $B?$","theorem divisible_by_eight_digit_sum (B : ℕ) (h1 : B < 10) :
+    (993487200 + B * 10 + 7) % 8 = 0 → B = 3 ∨ B = 6 := by sorry"
+45,Goedel-Pset-853852,weak,vacuous;encoding_bug,f x=18 在 ℤ 上无解（(x-1)²=17），前提不可满足；结论化简为 f x=56 亦无整数解，整个表达式未被计算,118,192,Let $f(x) = x^2 - 2x + 2$ for integers $x$. Evaluate $f^{-1}\left(\frac{f^{-1}(122)}{f^{-1}(18)} + f^{-1}(50)\right)$.,"theorem lean_workbook_plus_76359  (f : ℤ → ℤ)
+  (h₀ : ∀ x, f x = x^2 - 2 * x + 2)
+  (h₁ : ∃ x, f x = 122)
+  (h₂ : ∃ x, f x = 18)
+  (h₃ : ∃ x, f x = 50)
+  : ∃ x, f x = 122 / 18 + 50 := by sorry"
+46,Goedel-Pset-858482,aligned,,20 以下素数和 77 乘 2 得 154，正确,72,125,"What is the sum of the prime numbers less than 20, each multiplied by 2?","theorem lean_workbook_plus_46218 :
+  ∑ k in (Finset.filter (λ p => Nat.Prime p) (Finset.range 20)), (k * 2) = 154 := by sorry"
+47,Goedel-Pset-870726,aligned,,896=p(1+0.05*2.4)=1.12p → p=800，正确,105,187,Find the principal on a certain sum of money at 5% per annum for 2 2/5 years if the amount being Rs. 896?,"theorem lean_workbook_41707  (p i r t a : ℝ)
+  (h₀ : 0 < r ∧ 0 < t ∧ 0 < a)
+  (h₁ : r = 5 / 100)
+  (h₂ : t = 2 + 2 / 5)
+  (h₃ : a = 896)
+  (h₄ : a = p + p * r * t) :
+  p = 800 := by sorry"
+48,Goedel-Pset-894509,weak,vacuous,结论与前提 h2 完全相同（循环）；题目信息不足（“some fewer”无具体数），无法确定答案,125,97,Jake has some fewer peaches than Steven and 9 more peaches than Jill. Steven has 16 peaches. How many peaches does Jake have?,theorem lean_workbook_plus_64210 (J L : ℕ) (h₁ : J < 16) (h₂ : J = L + 9) : J = L + 9 := by sorry
+49,Goedel-Pset-917033,misaligned,false_claim,正确计数 (3^n-1)/2，Lean 右边只数了非空子集 2^n-1；n=2 时 4≠3，命题为假,156,138,"Find the number of unordered pairs  $\{ A,B \}$  of subsets of an n-element set  $X$  that satisfies the following:
+(a)  $A \not= B$ 
+(b)  $A \cup B = X$ ",theorem lean_workbook_plus_2446 (n : ℕ) : (3^n - 1)/2 = (Finset.filter (λ x => x ≠ ∅) (Finset.powerset (Finset.range n))).card := by sorry
+50,Goedel-Pset-97685,aligned,,(2x+y)(2z+w)=N+2(xw+yz)=N+12=15 → N=3，正确,141,137,"If 4xz + yw = some number and xw + yz = 6, the value of the expression ( 2x + y ) ( 2z + w ) is 15. What is the result of the first equation?",theorem lean_workbook_plus_47771 (x y z w : ℝ) (N : ℝ) : (4*x*z + y*w = N ∧ x*w + y*z = 6 ∧ (2*x + y)*(2*z + w) = 15) → N = 3 := by sorry

@@ -1,0 +1,565 @@
+{
+ "batch": 8,
+ "rows": [
+  {
+   "index": 672,
+   "problem_id": "Goedel-Pset-919553",
+   "verdict": "malformed",
+   "error_type": "encoding_bug",
+   "evidence": "左端 (a+b, a^n+b^n) 是 ℕ×ℕ，右端 if ... then a+b else Nat.gcd 2 (a+b) 是 ℕ，类型不匹配无法 elaboration；数学内容（n 奇时 gcd=a+b，n 偶时 gcd=gcd(2,a+b)）本身正确。",
+   "confidence": "high"
+  },
+  {
+   "index": 463,
+   "problem_id": "Goedel-Pset-429436",
+   "verdict": "partial",
+   "error_type": "weak_claim",
+   "evidence": "令 u=f(x)，u²+u=20 得 u=4 或 -5，对应 x=0 与 x=9/5，故最大值 9/5；Lean 只断言 ∀x, x≤9/5，未断言 9/5 可达（x=9/5 时确实成立），缺存在性。",
+   "confidence": "high"
+  },
+  {
+   "index": 467,
+   "problem_id": "Goedel-Pset-44694",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "high"
+  },
+  {
+   "index": 416,
+   "problem_id": "Goedel-Pset-327937",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "显式见证正确：10430+3970=120²、+2114=112²、+386=104²、3970+2114=78²、3970+386=66²、2114+386=50²，总和 16900=130²。",
+   "confidence": "medium"
+  },
+  {
+   "index": 54,
+   "problem_id": "Goedel-Pset-1105134",
+   "verdict": "weak",
+   "error_type": "vacuous",
+   "evidence": "h₄ : a+b+c = 2*(a+b+c) 迫使 a+b+c=0，与 h₀ : 0<a∧0<b∧0<c 矛盾，前提不可满足，命题空转。",
+   "confidence": "high"
+  },
+  {
+   "index": 42,
+   "problem_id": "Goedel-Pset-108569",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "√3-√2≈0.3178，(√3-√2)^2009∈(0,1)，故 floor=0，a=16，与结论一致。",
+   "confidence": "high"
+  },
+  {
+   "index": 324,
+   "problem_id": "Goedel-Pset-1728412",
+   "verdict": "misaligned",
+   "error_type": "false_claim;encoding_bug",
+   "evidence": "实算 ∠BAC=60°（B=45°、BP:PC=1:2、∠CPA=60° 定出 s=(3+√3)t/2，余弦定理得 A=60°、C=75°），非 75；且 h₃ 把长度比 BP:PC 写成角度比 b/p=1/2、h₄ 令 p=120，前提与题面不符。",
+   "confidence": "high"
+  },
+  {
+   "index": 313,
+   "problem_id": "Goedel-Pset-169659",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "",
+   "confidence": "high"
+  },
+  {
+   "index": 234,
+   "problem_id": "Goedel-Pset-1509239",
+   "verdict": "weak",
+   "error_type": "vacuous;encoding_bug",
+   "evidence": "h₁ 把 a_{n+m}=a_n+a_m+nm 写成 a(n+m)=a n+m+n，自相矛盾：a 2=a 1+1+1=3，而 a 3 同时为 a 1+2+1=4 与 a 2+1+2=6，前提不可满足。",
+   "confidence": "high"
+  },
+  {
+   "index": 304,
+   "problem_id": "Goedel-Pset-1682670",
+   "verdict": "misaligned",
+   "error_type": "false_claim",
+   "evidence": "取所有 ≡1、≡2 (mod 5) 的数外加 5，共 20+20+1=41 个即满足条件（已程序验证），故 S.card ≤ 40 为假；正确答案 41。",
+   "confidence": "high"
+  },
+  {
+   "index": 566,
+   "problem_id": "Goedel-Pset-687390",
+   "verdict": "malformed",
+   "error_type": "encoding_bug",
+   "evidence": "h₀ 中的 x 未绑定（自由变量），无法 elaboration；次数 3*5+2*4+4*3=35 本身正确（选项 C）。",
+   "confidence": "medium"
+  },
+  {
+   "index": 547,
+   "problem_id": "Goedel-Pset-647039",
+   "verdict": "misaligned",
+   "error_type": "false_claim;encoding_bug",
+   "evidence": "x=1∈(0,3) 时 x²-2x+1=0，Lean 中 1/0=0 使 f(1)=1-2+0=-1<1，命题为假；正确最小值为 1（x=2 处取到），但必须排除极点 x=1。",
+   "confidence": "high"
+  },
+  {
+   "index": 43,
+   "problem_id": "Goedel-Pset-1086737",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "19683=3^9，故 4^y=1 得 y=0、x=9，与结论一致。",
+   "confidence": "high"
+  },
+  {
+   "index": 223,
+   "problem_id": "Goedel-Pset-148785",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "剩余工作 1-10/15=1/3，(1/3)/(1/18)=6，与结论一致。",
+   "confidence": "high"
+  },
+  {
+   "index": 404,
+   "problem_id": "Goedel-Pset-31187",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "108..999 步长 9：（999-108)/9+1=100，与结论一致。",
+   "confidence": "high"
+  },
+  {
+   "index": 414,
+   "problem_id": "Goedel-Pset-326307",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "2x²-3x-2=(2x+1)(x-2)≥0 的解集正是 (-∞,-1/2]∪[2,∞)。",
+   "confidence": "high"
+  },
+  {
+   "index": 237,
+   "problem_id": "Goedel-Pset-1512634",
+   "verdict": "partial",
+   "error_type": "incomplete",
+   "evidence": "x=1 代入得 p+5q=97，素数解只有 p=2,q=19，故 p²-q=-15；Lean 只断言 p=2∧q=19，未断言题目所问的 p²-q。",
+   "confidence": "medium"
+  },
+  {
+   "index": 66,
+   "problem_id": "Goedel-Pset-1148360",
+   "verdict": "partial",
+   "error_type": "weak_claim",
+   "evidence": "两不同实根需 Δ=-3k²-16k-16>0 即 k∈(-4,-4/3)，此时 x²+y²=-k²-10k-6 单调递减，上确界 18（k→-4）不可达，故最大值不存在（选 D）；Lean 只给 x²+y²≤19，既非答案也非紧界。",
+   "confidence": "medium"
+  },
+  {
+   "index": 329,
+   "problem_id": "Goedel-Pset-179063",
+   "verdict": "malformed",
+   "error_type": "encoding_bug",
+   "evidence": "hf : f x = ... 中的 x 是自由变量（f : ℝ→ℝ 但 x 从未绑定），无法 elaboration；m+b=3-10=-7 数值本身正确。",
+   "confidence": "medium"
+  },
+  {
+   "index": 483,
+   "problem_id": "Goedel-Pset-488516",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "N/77∈(2/7,5/11) 得 N=23..34 共 12 个，平均 (23+34)/2=57/2，Lean 的 342/12 一致。",
+   "confidence": "high"
+  },
+  {
+   "index": 133,
+   "problem_id": "Goedel-Pset-1288021",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "按 6 进制展开：7776+3888+216m+180+2=12710 得 m=4，与结论一致。",
+   "confidence": "high"
+  },
+  {
+   "index": 236,
+   "problem_id": "Goedel-Pset-1510117",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "x=13,y=5，较小者为 5，与结论一致。",
+   "confidence": "high"
+  },
+  {
+   "index": 474,
+   "problem_id": "Goedel-Pset-463462",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "半径² = 9²+9² = 162，面积 162π，与结论一致。",
+   "confidence": "high"
+  },
+  {
+   "index": 285,
+   "problem_id": "Goedel-Pset-1650289",
+   "verdict": "weak",
+   "error_type": "weak_claim",
+   "evidence": "r₂=r₁、h₂=2h₁ 使 v₂=2v₁ 由定义即真，属恒真验算；题面缺圆柱图形与 (A)-(D) 选项，无法核对究竟哪个圆柱（低置信）。",
+   "confidence": "low"
+  },
+  {
+   "index": 90,
+   "problem_id": "Goedel-Pset-1215014",
+   "verdict": "weak",
+   "error_type": "encoding_bug",
+   "evidence": "字面量无类型标注时默认 ℕ：1/7=0、7/2=3、1/2=0，命题退化为 0=0；正确的比为 (1/7)/(2/7)=1/2，但未在 ℚ/ℝ 上表达。",
+   "confidence": "low"
+  },
+  {
+   "index": 618,
+   "problem_id": "Goedel-Pset-829295",
+   "verdict": "weak",
+   "error_type": "vacuous",
+   "evidence": "h₁ : 0<Re z 与 h₃ : Re z=0 直接矛盾，前提不可满足；且题设下 Im z 可取 0 或 -2，并不唯一。",
+   "confidence": "high"
+  },
+  {
+   "index": 335,
+   "problem_id": "Goedel-Pset-187952",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "等比且正：a3=a4+2a5 得 2r²+r-1=0，r=1/2，a1=16，五项和 16+8+4+2+1=31，与结论一致。",
+   "confidence": "high"
+  },
+  {
+   "index": 294,
+   "problem_id": "Goedel-Pset-1666380",
+   "verdict": "misaligned",
+   "error_type": "false_claim",
+   "evidence": "左端只对交点 (-2,2) 成立，右端是整个直线 4x+3y+2=0（如 (0,-2/3) 满足右端却不满足左端），双条件为假；直线方程 4x+3y+2=0 本身正确。",
+   "confidence": "high"
+  },
+  {
+   "index": 350,
+   "problem_id": "Goedel-Pset-214020",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "1234562-72=1234490，与结论一致。",
+   "confidence": "high"
+  },
+  {
+   "index": 598,
+   "problem_id": "Goedel-Pset-766351",
+   "verdict": "weak",
+   "error_type": "circular",
+   "evidence": "答案 40 直接写在 markup_percent 定义里，结论只是把它代回算出 profit=12，属于验算而非求解（也未断言 40 的唯一性）；正确值确为 40。",
+   "confidence": "medium"
+  },
+  {
+   "index": 27,
+   "problem_id": "Goedel-Pset-1066531",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "化简得 (x+2)/x，x=4 时 6/4=3/2，两条定理与题面一致。",
+   "confidence": "high"
+  },
+  {
+   "index": 24,
+   "problem_id": "Goedel-Pset-1048962",
+   "verdict": "partial",
+   "error_type": "incomplete;weak_claim",
+   "evidence": "只列出并验算前 12 项（3107→59→…→37）；自 a₄=37 起周期 8，(614-4) mod 8=2，第 614 项应为 89，Lean 从未断言。",
+   "confidence": "high"
+  },
+  {
+   "index": 543,
+   "problem_id": "Goedel-Pset-635581",
+   "verdict": "weak",
+   "error_type": "vacuous",
+   "evidence": "∀x 含两个极点：x=6 处 Lean 中 a/0=0 迫使 b=0，x=-3 处迫使 a=0，与 a=7/3∧b=5/3 冲突，前提不可满足。",
+   "confidence": "high"
+  },
+  {
+   "index": 502,
+   "problem_id": "Goedel-Pset-536881",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "f(x)=ax³+x 不单射 ⟺ a<0（a≥0 时严格单调），与“恰三个单调区间”等价，结论 a<0 正确。",
+   "confidence": "medium"
+  },
+  {
+   "index": 79,
+   "problem_id": "Goedel-Pset-1185853",
+   "verdict": "misaligned",
+   "error_type": "false_claim",
+   "evidence": "命题对任意 d₁,d₂,s,A 全称：取 d₁=d₂=2、s=√2、A=2 满足前提但 A=2≠360；且题给 40、18 与边长 25 本身矛盾（40²+18²=1924≠2500），正确面积 360 未被推出。",
+   "confidence": "high"
+  },
+  {
+   "index": 225,
+   "problem_id": "Goedel-Pset-1489032",
+   "verdict": "misaligned",
+   "error_type": "false_claim",
+   "evidence": "结论要求 m/n 等于调和数和 H_k=1+1/2+…+1/k：取 m=2,n=3 时 H₁=1、H₂=3/2、H₃=11/6，无解，故命题为假；也未表达“两两不同”。",
+   "confidence": "high"
+  },
+  {
+   "index": 264,
+   "problem_id": "Goedel-Pset-159280",
+   "verdict": "misaligned",
+   "error_type": "false_claim",
+   "evidence": "h_connected/h_planar 等前提全为 True，命题退化为 ∀n m l:ℕ, n-m+l=2（取 n=m=l=1 得 1），为假。",
+   "confidence": "high"
+  },
+  {
+   "index": 501,
+   "problem_id": "Goedel-Pset-535547",
+   "verdict": "misaligned",
+   "error_type": "false_claim",
+   "evidence": "存在正整数解 (14,27)：2·196+5·729=4037=11·(378-11)，故 ¬∃x y:ℤ 为假。",
+   "confidence": "high"
+  },
+  {
+   "index": 15,
+   "problem_id": "Goedel-Pset-1040519",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "7·70+9·55=490+495=985，与结论一致。",
+   "confidence": "high"
+  },
+  {
+   "index": 141,
+   "problem_id": "Goedel-Pset-1314503",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "a=b=c=1/√3 取等且 ab/c+bc/a+ca/b≥√3 成立，主定理与题面一致（辅助定理无关但为真）。",
+   "confidence": "high"
+  },
+  {
+   "index": 177,
+   "problem_id": "Goedel-Pset-1390311",
+   "verdict": "malformed",
+   "error_type": "encoding_bug",
+   "evidence": "结论中的 x'、y'、z' 从未绑定（自由变量），无法 elaboration；答案 (-3,-5,-2) 本身正确。",
+   "confidence": "high"
+  },
+  {
+   "index": 38,
+   "problem_id": "Goedel-Pset-1081360",
+   "verdict": "misaligned",
+   "error_type": "false_claim;encoding_bug",
+   "evidence": "x,y 声明为 ℚ，而 ℚ 中每个元素都有 x=num/den（den≠0），故 ¬∃p q, q≠0∧x=p/q 恒假，整个 ∃ 命题为假；且完全没用到 √69、√96，应把 x,y 设为无理实数。",
+   "confidence": "high"
+  },
+  {
+   "index": 686,
+   "problem_id": "Goedel-Pset-971429",
+   "verdict": "misaligned",
+   "error_type": "false_claim",
+   "evidence": "由 a²+ab+b²=0 得 (a/b)=-ω、ω³=1，ω⁶=1、(ω+1)⁶=1，故 (a⁶+b⁶)/(a+b)⁶=2（取 a=ω,b=1 复数验算得 2），非 18。",
+   "confidence": "high"
+  },
+  {
+   "index": 514,
+   "problem_id": "Goedel-Pset-570048",
+   "verdict": "weak",
+   "error_type": "circular",
+   "evidence": "结论 6*30*120=21600 只是把前提 h₁ : 180*120=21600 用 h₀ : 6*30=180 改写，答案 21600 已在前提中，形式化空转（数值本身正确）。",
+   "confidence": "medium"
+  },
+  {
+   "index": 417,
+   "problem_id": "Goedel-Pset-330383",
+   "verdict": "misaligned",
+   "error_type": "wrong_answer;weak_claim",
+   "evidence": "穷举 1..8 全排列，最大值为 √(3.5⁸·6/2)≈259.92（a=7,b=2,c=6,d=8,e=1），Lean 只给“≤117”与写死的 √(4⁷/(6/5))≥116，既不是最大值也不含存在性/最优性；range 9 还允许 0，与题面“1..8”不符。",
+   "confidence": "medium"
+  },
+  {
+   "index": 272,
+   "problem_id": "Goedel-Pset-1622104",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "n·40=360 得 n=9，(9-2)·180=1260，与结论一致。",
+   "confidence": "high"
+  },
+  {
+   "index": 355,
+   "problem_id": "Goedel-Pset-216349",
+   "verdict": "partial",
+   "error_type": "incomplete",
+   "evidence": "x⁸+20x⁴+100=(x⁴+10)²，故原式=x⁴+10，x=3 时应为 91；Lean 只证恒等式，未代入 x=3 给出题目所求数值。",
+   "confidence": "medium"
+  },
+  {
+   "index": 582,
+   "problem_id": "Goedel-Pset-725000",
+   "verdict": "misaligned",
+   "error_type": "false_claim",
+   "evidence": "方程即 (x-2)²+(y-3)²=1，x-y=-1+cos t-sin t，最大值为 √2-1≈0.414；M=1+√2≈2.414 不可达，存在性断言为假。",
+   "confidence": "high"
+  },
+  {
+   "index": 653,
+   "problem_id": "Goedel-Pset-889584",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "x+15≡75≡30 (mod 45) 得 x≡15，1≤x<150 内为 15,60,105 共 3 个，与结论一致。",
+   "confidence": "high"
+  },
+  {
+   "index": 265,
+   "problem_id": "Goedel-Pset-1605300",
+   "verdict": "misaligned",
+   "error_type": "false_claim;encoding_bug",
+   "evidence": "mpmath 实算 (5^1001+1)^(5/3) 的小数部分为 0.11127…，前三位是 111 而非 333；且 5/3 在 ℕ 下截断为 1，x 退化成整数 5^1001+1 使 frac=0，双重错误。",
+   "confidence": "medium"
+  },
+  {
+   "index": 230,
+   "problem_id": "Goedel-Pset-1502582",
+   "verdict": "malformed",
+   "error_type": "encoding_bug",
+   "evidence": "h₂ 与结论中的 y 是自由变量（从未绑定），无法 elaboration；且结论 ∃x,(...)∧x=x 恒真，与“交点个数”无关（正确为 4 个，选 B）。",
+   "confidence": "high"
+  },
+  {
+   "index": 96,
+   "problem_id": "Goedel-Pset-1222362",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "52..300 中 4 的倍数共 (300-52)/4+1=63 个，与结论一致。",
+   "confidence": "high"
+  },
+  {
+   "index": 347,
+   "problem_id": "Goedel-Pset-20917",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "pq=30·4=120，q=5.5 时 p=120/5.5=240/11，与结论一致。",
+   "confidence": "high"
+  },
+  {
+   "index": 95,
+   "problem_id": "Goedel-Pset-1220952",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "π²-6π+9=(π-3)²，π>3 故 √=π-3，与结论一致。",
+   "confidence": "high"
+  },
+  {
+   "index": 465,
+   "problem_id": "Goedel-Pset-436545",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "由 a²<4b、c²<4d 得 (a+c)²≤2a²+2c²<8(b+d)，即判式 ((a+c)/2)²-4((b+d)/2)<0，正是结论。",
+   "confidence": "high"
+  },
+  {
+   "index": 489,
+   "problem_id": "Goedel-Pset-498555",
+   "verdict": "misaligned",
+   "error_type": "false_claim;encoding_bug",
+   "evidence": "a_n=2^{n-1}(n+1)，a₁+…+a₂₀₁₃=2013·2²⁰¹³，比值 2015/2013；但 Lean 的 ∑_{k<2013} a k = a₀+…+a₂₀₁₂ = 1/2+2012·2²⁰¹²（h₁ 在 n=0 给出 a₀=1/2），实际比值≈2.003≠2015/2013，Finset 范围错位一位。",
+   "confidence": "high"
+  },
+  {
+   "index": 453,
+   "problem_id": "Goedel-Pset-402871",
+   "verdict": "misaligned",
+   "error_type": "false_claim",
+   "evidence": "令 u=arcsin x∈[-π/2,π/2]，g=u(π/2-u)，值域为 [-π²/2, π²/16]；x=-1 时 g=-π²/2<0，故 g≥0 为假，最大值也是 π²/16 而非 π²/8。",
+   "confidence": "high"
+  },
+  {
+   "index": 671,
+   "problem_id": "Goedel-Pset-91941",
+   "verdict": "weak",
+   "error_type": "vacuous",
+   "evidence": "x=5、x=9 均不满足 x²+9(3x/(x-3))²=90（分别得 531.25、263.25），hx 与 h_eq 不可同时成立，前提不可满足；另 y(9)=1188/7≠169。",
+   "confidence": "high"
+  },
+  {
+   "index": 360,
+   "problem_id": "Goedel-Pset-221430",
+   "verdict": "misaligned",
+   "error_type": "false_claim;encoding_bug",
+   "evidence": "最小和为 10(5+6)+(7+8)=125（选 B），但 two_digit_numbers 在非法输入时返回 0，故 ∀a b c d, ·≥125 为假（如 a=b=c=d=0），且没有可达性断言。",
+   "confidence": "high"
+  },
+  {
+   "index": 608,
+   "problem_id": "Goedel-Pset-790387",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "“有理点取值全为有理数” ⟺ 系数全为有理数，双向断言正确，degree≤n 只是无害的界。",
+   "confidence": "high"
+  },
+  {
+   "index": 353,
+   "problem_id": "Goedel-Pset-215477",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "单价 28.20/3=9.40，5×9.40=47.00，与结论一致。",
+   "confidence": "high"
+  },
+  {
+   "index": 679,
+   "problem_id": "Goedel-Pset-944640",
+   "verdict": "misaligned",
+   "error_type": "false_claim",
+   "evidence": "t=3 时速度向量 (8,4)，速率=√(64+16)=√80=4√5≈8.944，非 √97。",
+   "confidence": "high"
+  },
+  {
+   "index": 668,
+   "problem_id": "Goedel-Pset-91468",
+   "verdict": "misaligned",
+   "error_type": "false_claim",
+   "evidence": "两式平方和给 cos(x-y)=-1/2，进而 sin(x+y)=28560/28561、cos x cos y=-29039/114044，tan x+tan y=-114240/29039≈-3.934（取 x≈105.2°、y≈-14.8° 满足前提），非 0。",
+   "confidence": "high"
+  },
+  {
+   "index": 426,
+   "problem_id": "Goedel-Pset-347603",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "1.3×1.2-1=0.56，面积增加 56%，与结论一致。",
+   "confidence": "high"
+  },
+  {
+   "index": 548,
+   "problem_id": "Goedel-Pset-650265",
+   "verdict": "weak",
+   "error_type": "circular",
+   "evidence": "答案 x=-15/2 作为前提 h₃ 给出，结论只是把它代回验证方程成立，属循环验算；也未断言解的唯一性。",
+   "confidence": "medium"
+  },
+  {
+   "index": 30,
+   "problem_id": "Goedel-Pset-1071595",
+   "verdict": "misaligned",
+   "error_type": "false_claim;encoding_bug",
+   "evidence": "ℕ 中 3/4=0，h₁ 退化为 24-g=0 得 g=24，于是 13+24=37≠31；按 ℚ 则 g=96/7 亦非整数，正确答案 13+18=31。",
+   "confidence": "high"
+  },
+  {
+   "index": 378,
+   "problem_id": "Goedel-Pset-264548",
+   "verdict": "misaligned",
+   "error_type": "false_claim;encoding_bug",
+   "evidence": "ℕ 截断除法下 book/22=569 只给出 book∈[12518,12539]（如 book=12520 满足前提），故 book=12518 不被推出。",
+   "confidence": "high"
+  },
+  {
+   "index": 277,
+   "problem_id": "Goedel-Pset-1634567",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "A=47-19=28，与结论一致。",
+   "confidence": "high"
+  },
+  {
+   "index": 146,
+   "problem_id": "Goedel-Pset-1334247",
+   "verdict": "malformed",
+   "error_type": "encoding_bug",
+   "evidence": "定理陈述中的 x 未绑定（自由变量），无法 elaboration；展开式 (2x+6)(x+10)=2x²+26x+60 本身正确。",
+   "confidence": "medium"
+  },
+  {
+   "index": 191,
+   "problem_id": "Goedel-Pset-1416178",
+   "verdict": "aligned",
+   "error_type": "",
+   "evidence": "A={2,3}，B⊆A：m=0 给 B=∅，m=-1/2 给 B={2}，m=-1/3 给 B={3}，恰为这三个值，与结论一致。",
+   "confidence": "high"
+  }
+ ]
+}
