@@ -195,8 +195,8 @@ def build():
 \setlength{\floatsep}{6pt plus 2pt minus 2pt}
 \setlength{\intextsep}{6pt plus 2pt minus 2pt}
 \title{""" + para(c.TITLE) + r"""}
-\author{[[AUTHOR\_NAME]]$^{1}$\\[2pt]
-$^{1}$\ [[AFFILIATION]] \quad [[EMAIL]] \quad Student ID [[STUDENT\_ID]]}
+\author{Wenqi SU$^{1}$\\[2pt]
+$^{1}$\ HKUST(GZ) \quad wsu053@connect.hkust-gz.edu.cn \quad Student ID 50027395}
 \date{}
 \begin{document}
 \twocolumn[{%

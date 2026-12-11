@@ -130,12 +130,12 @@ def title_slide(c, lang, font):
     c.line(64, 215, W - 64, 215)
     c.setFillColor(WHITE)
     c.setFont(font, 12.5)
-    c.drawString(64, 185, "[[AUTHOR_NAME]]   \u00b7   Student ID [[STUDENT_ID]]   \u00b7   [[EMAIL]]")
+    c.drawString(64, 185, "Wenqi SU   \u00b7   Student ID 50027395   \u00b7   wsu053@connect.hkust-gz.edu.cn")
     c.setFillColor(colors.HexColor("#9FB0C2"))
     c.setFont(font, 10.5)
-    c.drawString(64, 160, "[[AFFILIATION]]")
+    c.drawString(64, 160, "HKUST(GZ)")
     c.setFillColor(colors.HexColor("#8B9AAB"))
-    c.drawString(64, 62, "Report and video due 11 December 2026   \u00b7   [[DATE]]")
+    c.drawString(64, 62, "Report and video due 11 December 2026")
 
 
 def draw_slide(c, cfg, idx, total, lang, st, font):

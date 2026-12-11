@@ -133,10 +133,10 @@ def title_slide(prs, font, lang):
     add_text(s, 0.9, 1.85, 11.6, 1.6, clean(bd.TITLES[lang]), 34, font, True, WHITE, spacing=1.02)
     add_text(s, 0.9, 3.55, 11.4, 0.8, clean(bd.SUBTITLES[lang]), 16, font, False, RGBColor(0xC9, 0xD6, 0xE2))
     bar(s, 0.9, 4.6, 11.5, 0.02, RGBColor(0x3A, 0x4A, 0x5E))
-    add_text(s, 0.9, 4.85, 11.2, 0.4, "[[AUTHOR_NAME]]   \u00b7   Student ID [[STUDENT_ID]]   \u00b7   [[EMAIL]]",
+    add_text(s, 0.9, 4.85, 11.2, 0.4, "Wenqi SU   \u00b7   Student ID 50027395   \u00b7   wsu053@connect.hkust-gz.edu.cn",
              13, font, False, WHITE)
-    add_text(s, 0.9, 5.3, 11.2, 0.4, "[[AFFILIATION]]", 11, font, False, RGBColor(0x9F, 0xB0, 0xC2))
-    add_text(s, 0.9, 6.6, 11.2, 0.4, "Report and video due 11 December 2026   \u00b7   [[DATE]]", 10, font,
+    add_text(s, 0.9, 5.3, 11.2, 0.4, "HKUST(GZ)", 11, font, False, RGBColor(0x9F, 0xB0, 0xC2))
+    add_text(s, 0.9, 6.6, 11.2, 0.4, "Report and video due 11 December 2026", 10, font,
              False, RGBColor(0x8B, 0x9A, 0xAB))
     return s
 

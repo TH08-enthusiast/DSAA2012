@@ -411,10 +411,10 @@ def draw_title_slide(prs, font, lang):
     add_text(s, 0.9, 3.5, 11.2, 0.7, SUBTITLES[lang], 17, font, color=RGBColor(0xC9, 0xD6, 0xE2))
     line = s.shapes.add_shape(MSO_SHAPE.RECTANGLE, Inches(0.9), Inches(4.55), Inches(11.5), Inches(0.02))
     line.fill.solid(); line.fill.fore_color.rgb = RGBColor(0x3A, 0x4A, 0x5E); line.line.fill.background()
-    add_text(s, 0.9, 4.8, 11.0, 0.4, "[[AUTHOR_NAME]]  \u00b7  Student ID [[STUDENT_ID]]  \u00b7  [[EMAIL]]", 14, font,
+    add_text(s, 0.9, 4.8, 11.0, 0.4, "Wenqi SU  \u00b7  Student ID 50027395  \u00b7  wsu053@connect.hkust-gz.edu.cn", 14, font,
              color=WHITE)
-    add_text(s, 0.9, 5.25, 11.0, 0.4, "[[AFFILIATION]]", 12, font, color=RGBColor(0x9F, 0xB0, 0xC2))
-    add_text(s, 0.9, 6.55, 11.5, 0.4, "Report and video due 11 December 2026  \u00b7  [[DATE]]", 11, font,
+    add_text(s, 0.9, 5.25, 11.0, 0.4, "HKUST(GZ)", 12, font, color=RGBColor(0x9F, 0xB0, 0xC2))
+    add_text(s, 0.9, 6.55, 11.5, 0.4, "Report and video due 11 December 2026", 11, font,
              color=RGBColor(0x8B, 0x9A, 0xAB))
     return s
 

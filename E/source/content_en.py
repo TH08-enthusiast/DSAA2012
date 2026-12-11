@@ -4,9 +4,9 @@
 TITLE = ("Easy Random Mismatches, Hard Semantic Perturbations: "
          "Probing a Lightweight Aligner for Lean&#8211;Informal Theorem Pairs")
 
-AUTHORS = ("[[AUTHOR_NAME]]<super>1</super>"
-           "<br/><super>1</super> [[AFFILIATION]] &nbsp;&middot;&nbsp; "
-           "[[EMAIL]] &nbsp;&middot;&nbsp; Student ID [[STUDENT_ID]]")
+AUTHORS = ("Wenqi SU<super>1</super>"
+           "<br/><super>1</super> HKUST(GZ) &nbsp;&middot;&nbsp; "
+           "wsu053@connect.hkust-gz.edu.cn &nbsp;&middot;&nbsp; Student ID 50027395")
 
 ABSTRACT = (
     "Formal-mathematics corpora pair natural-language problems with Lean&nbsp;4 statements and are "
