@@ -7,8 +7,8 @@ code that produces every number in the report is in `scripts/`.
 | File | Pages | Description |
 |---|---|---|
 | `report/report_en.pdf` | 6 | Report, official NeurIPS 2025 LaTeX template: 4 pages of main text + references + appendices A–E (the submission version) |
-| `slides/slides_en.pdf` | 14 | Slides: 13 content pages + 1 references page (limit: 15 excluding references) |
-| `slides/slides_en_notes.pptx` | 14 | The same deck as an editable PPTX, with the narration for each page in the speaker-notes pane |
+| `slides/slides_en.pdf` | 8 | Slides for a 9-minute talk: title, six content pages, closing page |
+| `slides/slides_en_notes.pptx` | 8 | The same deck as an editable PPTX, with the narration for each page in the speaker-notes pane |
 
 ## Notes
 
